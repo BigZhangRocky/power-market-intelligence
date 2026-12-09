@@ -1,0 +1,37 @@
+name: SGCC procurement acceptance
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [codex/sgcc-procurement-collector]
+    paths:
+      - 'collectors/sgcc_procurement/**'
+      - '.github/workflows/sgcc-procurement-acceptance.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sgcc-procurement-acceptance
+  cancel-in-progress: true
+
+jobs:
+  official-live-regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r collectors/sgcc_procurement/requirements.txt
+      - run: python collectors/sgcc_procurement/verify.py --output tests/sgcc-procurement/run --state tests/sgcc-procurement/run/resume.sqlite
+      - if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: sgcc-procurement-acceptance
+          path: tests/sgcc-procurement/run/
+          if-no-files-found: warn
+          retention-days: 30
