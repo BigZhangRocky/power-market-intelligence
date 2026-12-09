@@ -1,0 +1,22 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "not_offered",
+  "awards": [],
+  "body_sha256": "68588182e9e74d19ff9bf01cd8aa30d2418b9327820915f36adeab308c2267cf",
+  "buyer": "国家电网有限公司",
+  "channel": "doci-win",
+  "date": "2026-09-04",
+  "demand": [],
+  "notice_id": "2609040030586872",
+  "numbers": [],
+  "org": "国家电网有限公司",
+  "packages": [],
+  "published_at": "2026-09-04 11:58:37",
+  "round": "未明示",
+  "source": "ecp",
+  "stage": "候选",
+  "title": "国家电网有限公司2026年数字化项目第三次设备公开招标采购推荐的中标候选人公示",
+  "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2609040030586872_2018060501171107"
+}
