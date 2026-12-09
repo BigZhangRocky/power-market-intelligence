@@ -76,6 +76,7 @@ def collect_pages(db, portal, key, source, args):
     cached = [json.loads(r[0]) for r in db.execute(
         "SELECT evidence FROM pages WHERE query=? ORDER BY number", (key,)
     )]
+    previously_seen = len(cached)
     first_page = listing(portal.html(source), source)
     first = page_evidence(first_page, source)
     if cached and first == cached[0] and len(cached) > 1:
@@ -94,7 +95,10 @@ def collect_pages(db, portal, key, source, args):
     seen_dates = [page["earliest"] for page in cached if page["earliest"]]
     if args.index and seen_dates and seen_dates[-1] < args.start:
         return "date_boundary"
-    for _ in range(args.max_pages):
+    budget = args.max_pages
+    if args.replay_page_budget and not cached:
+        budget += min(previously_seen, args.replay_page_budget)
+    for _ in range(budget):
         if not url:
             break
         page = first_page if url == source else listing(portal.html(url), url)
@@ -193,6 +197,8 @@ def parse_args():
     parser.add_argument("--category", choices=("", "货物", "工程", "服务"), default="")
     parser.add_argument("--org", choices=("", *DEFAULT_ORGS), default="")
     parser.add_argument("--max-pages", type=int, default=30, help="new pages per query per run")
+    parser.add_argument("--replay-page-budget", type=int, default=0,
+                        help="additional replay pages if a live list changes while resuming")
     parser.add_argument("--max-details", type=int, default=50, help="new detail requests per query per run")
     parser.add_argument("--state", type=Path, required=True)
     parser.add_argument("--archive", type=Path, default=Path("."))
@@ -200,7 +206,7 @@ def parse_args():
     args = parser.parse_args()
     if args.start != date.fromisoformat(args.start).isoformat() or args.end != date.fromisoformat(args.end).isoformat():
         parser.error("日期格式为 YYYY-MM-DD")
-    if args.start > args.end or min(args.max_pages, args.max_details) < 1:
+    if args.start > args.end or min(args.max_pages, args.max_details) < 1 or args.replay_page_budget < 0:
         parser.error("日期范围和分页预算无效")
     if args.index and (args.category or args.query):
         parser.error("公告索引模式不使用站内搜索关键词或类别参数")

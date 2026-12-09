@@ -32,3 +32,9 @@
 ## 阶段三与四
 
 GitHub Actions 只读验收流程保留现场查询记录、分页证据及断点状态。正式归档、日调度和历史回填以独立的实际运行记录为准。
+
+### 现场验收通过
+
+- 云端开发环境 19:31:34 通过在线回归。
+- [GitHub Actions 托管运行 48292082327](https://github.com/BigZhangRocky/power-market-intelligence/actions/runs/48292082327) 于 19:32 通过 GitHub 托管验收。标题与简词命中同一个独立站内搜索结果，采购编号查询仍为 0 条。4 个标包最高投标限价与官网一致。限定 2024-10-18 返回一条，限定 2024-10-19 后返回零条。重复采集的持久化公告仍有一条。“电力现货”在只读完第一页后续跑，最终依次采集 15、15、15、4 条，49 个唯一链接与站点总数一致。
+- [证据制品](https://github.com/BigZhangRocky/power-market-intelligence/actions/runs/48292082327/artifacts/16277761886) 包含各轮查询的实际请求 URL、逐页覆盖 JSON、断点数据库和验收摘要。
