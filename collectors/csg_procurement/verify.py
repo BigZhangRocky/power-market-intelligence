@@ -81,7 +81,8 @@ def main():
     counts = verify_pagination(output, state)
     index = run(output, "daily-index-pagination", state, "--index", "--start", "1900-01-01",
                 "--end", "1900-01-01", "--max-pages", "2", expected_exit=1)["coverage"][0]
-    require(index["status"] == "page_budget" and [p["page"] for p in index["pages"]] == [1, 2],
+    require(index["status"] in ("page_budget", "partial_page_budget")
+            and [p["page"] for p in index["pages"]] == [1, 2],
             "增量公告索引两页检查失败")
     result = {
         "validated_at": datetime.now(ZoneInfo("Asia/Shanghai")).isoformat(timespec="seconds"),

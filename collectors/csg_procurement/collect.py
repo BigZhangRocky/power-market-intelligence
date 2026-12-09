@@ -93,8 +93,10 @@ def collect_pages(db, portal, key, source, args):
     url = cached[-1]["next"] if cached else source
     visited = {item for page in cached for item in page["urls"]}
     seen_dates = [page["earliest"] for page in cached if page["earliest"]]
+    drifting = (sum(page["rows"] for page in cached) != len(visited) or
+                any(page["total"] != first["total"] or page["pages"] != first["pages"] for page in cached))
     if args.index and seen_dates and seen_dates[-1] < args.start:
-        return "date_boundary"
+        return "partial_date_boundary" if drifting else "date_boundary"
     budget = args.max_pages
     if args.replay_page_budget and not cached:
         budget += min(previously_seen, args.replay_page_budget)
@@ -103,10 +105,13 @@ def collect_pages(db, portal, key, source, args):
             break
         page = first_page if url == source else listing(portal.html(url), url)
         evidence = page_evidence(page, url)
-        if page.page != len(cached) + 1 or page.total != first["total"] or page.pages != first["pages"]:
-            raise PortalError("翻页过程中站点记录总数、页数或顺序变化")
-        if visited.intersection(evidence["urls"]):
-            raise PortalError("跨页重复公告，站点分页可能已移动")
+        if page.page != len(cached) + 1:
+            raise PortalError("翻页顺序变化")
+        changed = page.total != first["total"] or page.pages != first["pages"]
+        overlap = bool(visited.intersection(evidence["urls"]))
+        if (changed or overlap) and not args.index:
+            raise PortalError("搜索分页总数变化或跨页重复，无法验证完整性")
+        drifting = drifting or changed or overlap
         dates = [row["date"] for row in page.rows]
         if args.index and (dates != sorted(dates, reverse=True) or
                            seen_dates and dates and dates[0] > seen_dates[-1]):
@@ -125,9 +130,11 @@ def collect_pages(db, portal, key, source, args):
             seen_dates.append(min(dates))
         url = page.next_url
         if args.index and dates and min(dates) < args.start:
-            return "date_boundary"
+            return "partial_date_boundary" if drifting else "date_boundary"
     if url:
-        return "page_budget"
+        return "partial_page_budget" if drifting else "page_budget"
+    if args.index and drifting:
+        return "partial_all_pages"
     if len(visited) != first["total"]:
         raise PortalError(f"已见 {len(visited)} 个唯一链接，站点公布 {first['total']} 条")
     return "all_pages"
@@ -236,7 +243,7 @@ def main():
                 portal = Portal()
             status = collect_pages(db, portal, key, source, args)
             failures, detail_budget = collect_details(db, portal, key, args.max_details)
-            if detail_budget or failures:
+            if (detail_budget or failures) and not status.startswith("partial_"):
                 status = "partial_" + status
             set_attempt(db, key, status)
         except (PortalError, OSError, UnicodeError, ValueError) as error:
@@ -247,7 +254,7 @@ def main():
             "SELECT evidence FROM pages WHERE query=? ORDER BY number", (key,)
         )]
         coverage.append({"source": source, **dict(attempt), "pages": pages, "detail_failures": failures})
-        print(f"{attempt['status']} | {len(pages)} 页 | {source}", flush=True)
+        print(f"{attempt['status']} | {len(pages)} 页 | {source} | {attempt['message'] or ''}", flush=True)
     records = output_records(db, keys, args.archive)
     output = {
         "start": args.start, "end": args.end, "timezone": "Asia/Shanghai",

@@ -44,3 +44,7 @@ GitHub Actions 只读验收流程保留现场查询记录、分页证据及断�
 [历史单公告写入试验](https://github.com/BigZhangRocky/power-market-intelligence/actions/runs/48292580133) 通过，Actions 提交了 1 条机器采集公告、覆盖证据和 SQLite 状态。读回结果为历史日期 2024-10-18、1 页、1 个独立结果，覆盖记录还识别到既有历史归档中的同采购编号。
 
 增量索引和关键词搜索的分页位置不同。预部署云端检查发现混合索引把分页放在列表外的相邻容器，修正后加入 CI 的两页索引回归。
+
+- [增量索引窗口实测](daily-index-2026-12-09.json) 在云端执行环境从第 1 页读取到第 7 页，扫描 70 条列表行并到达 2026-12-08，核实 2026-12-09 日期窗口边界，解析 5 条候选公告。
+- [GitHub Actions 第一次增量索引测试](https://github.com/BigZhangRocky/power-market-intelligence/actions/runs/48292835526) 的第 1、2 页返回不同的官网总条数，原检查判失败。现记录各页实时总数，遇索引漂移时以部分覆盖状态保留可核实条目。关键词全量查询仍要求总数和唯一 URL 数量一致。
+- [手动重跑写入试验](https://github.com/BigZhangRocky/power-market-intelligence/actions/runs/48292580133/attempts/2) 显示原有目录记录保持 1 条，新增 0 条。
