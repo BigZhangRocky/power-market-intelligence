@@ -79,12 +79,16 @@ def main():
     state = output / "resume.sqlite"
     url, number_rows = regression(output, state)
     counts = verify_pagination(output, state)
+    index = run(output, "daily-index-pagination", state, "--index", "--start", "1900-01-01",
+                "--end", "1900-01-01", "--max-pages", "2", expected_exit=1)["coverage"][0]
+    require(index["status"] == "page_budget" and [p["page"] for p in index["pages"]] == [1, 2],
+            "增量公告索引两页检查失败")
     result = {
         "validated_at": datetime.now(ZoneInfo("Asia/Shanghai")).isoformat(timespec="seconds"),
         "notice_url": url, "number_search_total": number_rows,
         "pagination_rows_per_page": counts,
         "verified": ["title_recall", "keyword_recall", "number_association", "package_ceilings",
-                     "date_filter", "dedup", "resume", "pagination_totals"],
+                     "date_filter", "dedup", "resume", "pagination_totals", "daily_index_pagination"],
     }
     (output / "acceptance.json").write_text(
         json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"

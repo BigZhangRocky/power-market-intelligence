@@ -115,7 +115,10 @@ def listing(soup, url):
     container = soup.select_one(".List2")
     if container is None:
         raise PortalError("公告列表容器缺失")
-    footer = PAGINATION.search(container.get_text(" ", strip=True))
+    pagination = container.find_next_sibling(class_="fenye") if INDEX_PATH.fullmatch(urlsplit(url).path) else container
+    if pagination is None:
+        raise PortalError("列表缺失独立分页区域")
+    footer = PAGINATION.search(pagination.get_text(" ", strip=True))
     if not footer:
         raise PortalError("公告分页计数缺失")
     total, page, pages = map(int, footer.groups())
@@ -146,7 +149,7 @@ def listing(soup, url):
         })
     if (total == 0 and rows) or (total > 0 and not rows):
         raise PortalError("分页计数与列表行不一致")
-    next_link = container.find("a", string=lambda text: text and text.strip() == "下一页")
+    next_link = pagination.find("a", string=lambda text: text and text.strip() == "下一页")
     next_url = portal_url(next_link["href"], url) if next_link and next_link.get("href") else None
     if bool(next_url) != (page < pages):
         raise PortalError("分页尾部与下一页链接不一致")
@@ -233,6 +236,8 @@ def detail(soup, row):
     stage = row["channel"]
     if any(word in title for word in ("澄清", "变更", "更正", "延期")):
         stage = "变更"
+    elif any(word in title for word in ("流标", "采购失败", "招标失败", "采购终止", "招标终止")):
+        stage = "流标或终止"
     elif any(word in title for word in ("候选人", "成交候选")):
         stage = "候选"
     elif any(word in title for word in ("中标", "成交")):

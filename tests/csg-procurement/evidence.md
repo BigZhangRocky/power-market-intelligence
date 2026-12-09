@@ -38,3 +38,9 @@ GitHub Actions 只读验收流程保留现场查询记录、分页证据及断�
 - 云端开发环境 19:31:34 通过在线回归。
 - [GitHub Actions 托管运行 48292082327](https://github.com/BigZhangRocky/power-market-intelligence/actions/runs/48292082327) 于 19:32 通过 GitHub 托管验收。标题与简词命中同一个独立站内搜索结果，采购编号查询仍为 0 条。4 个标包最高投标限价与官网一致。限定 2024-10-18 返回一条，限定 2024-10-19 后返回零条。重复采集的持久化公告仍有一条。“电力现货”在只读完第一页后续跑，最终依次采集 15、15、15、4 条，49 个唯一链接与站点总数一致。
 - [证据制品](https://github.com/BigZhangRocky/power-market-intelligence/actions/runs/48292082327/artifacts/16277761886) 包含各轮查询的实际请求 URL、逐页覆盖 JSON、断点数据库和验收摘要。
+
+### 独立数据分支写入通过
+
+[历史单公告写入试验](https://github.com/BigZhangRocky/power-market-intelligence/actions/runs/48292580133) 通过，Actions 提交了 1 条机器采集公告、覆盖证据和 SQLite 状态。读回结果为历史日期 2024-10-18、1 页、1 个独立结果，覆盖记录还识别到既有历史归档中的同采购编号。
+
+增量索引和关键词搜索的分页位置不同。预部署云端检查发现混合索引把分页放在列表外的相邻容器，修正后加入 CI 的两页索引回归。
