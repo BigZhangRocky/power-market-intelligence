@@ -1,0 +1,316 @@
+{
+  "start": "2026-12-09",
+  "end": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "records": [
+    {
+      "attachment_labels": [],
+      "body_sha256": "effa7203e93b75dca656f7c8de749c38d0200c01dc420697152feefef5c2150c",
+      "channel": "公示公告",
+      "date": "2026-12-09",
+      "numbers": [
+        "CG2100022002438247"
+      ],
+      "org": "南方电网数字电网集团有限公司",
+      "packages": [
+        {
+          "name": "标包1：电力设备多维数据与业务闭环调度模块开发项目"
+        }
+      ],
+      "published_at": "2026-12-09 16:02:52",
+      "stage": "中标",
+      "stage_group": "CG2100022002438247|中标",
+      "title": "2026年人工智能公司电力设备多维数据与业务闭环调度模块开发项目服务类专项采购中标公示",
+      "url": "https://www.bidding.csg.cn/zbhxrgs/1200453773.jhtml",
+      "archive_exact": [],
+      "archive_number_candidates": []
+    },
+    {
+      "attachment_labels": [],
+      "body_sha256": "6576007f22cea8518242a617df4ead8cedd7209717a496d0f24a15f398e4e95e",
+      "channel": "公示公告",
+      "date": "2026-12-09",
+      "numbers": [
+        "CG0000022002439207"
+      ],
+      "org": "南方电网公司",
+      "packages": [
+        {
+          "name": "南方总调网级通信电源数据分析系统下级平台接入及智管助手等功能加装项目"
+        }
+      ],
+      "published_at": "2026-12-09 15:55:10",
+      "stage": "中标",
+      "stage_group": "CG0000022002439207|中标",
+      "title": "南方总调网级通信电源数据分析系统下级平台接入及智管助手等功能加装项目中标公示",
+      "url": "https://www.bidding.csg.cn/zbhxrgs/1200453775.jhtml",
+      "archive_exact": [],
+      "archive_number_candidates": []
+    },
+    {
+      "attachment_labels": [],
+      "body_sha256": "25a2a0ebe8e7fa131e4fe5263e79003fb7a3f64b12237447a866c34e5b223a90",
+      "channel": "招标公告",
+      "date": "2026-12-09",
+      "numbers": [
+        "CG0000022002406705"
+      ],
+      "org": "南方电网公司",
+      "packages": [
+        {
+          "ceiling": {
+            "column": "最高投标限价（万元）",
+            "value_text": "154"
+          },
+          "name": "标包1：南方总调调度指挥控制智能决策技术研究项目"
+        },
+        {
+          "ceiling": {
+            "column": "最高投标限价（万元）",
+            "value_text": "400"
+          },
+          "name": "标包2：南方总调调度运行控制决策多智能体应用研发项目"
+        },
+        {
+          "name": "标包1：南方总调调度指挥控制智能决策技术研究项目"
+        },
+        {
+          "name": "标包2：南方总调调度运行控制决策多智能体应用研发项目"
+        }
+      ],
+      "published_at": "2026-12-09 14:41:22",
+      "stage": "招标",
+      "stage_group": "CG0000022002406705|招标",
+      "title": "南方总调基于认知大模型驱动的调度操作调控决策智能体技术研究及应用项目招标公告",
+      "url": "https://www.bidding.csg.cn/zbgg/1200453741.jhtml",
+      "archive_exact": [],
+      "archive_number_candidates": []
+    },
+    {
+      "attachment_labels": [],
+      "body_sha256": "ae3c78a3ce1618b3674c987beae4fa1a60a946692e04f7a006dc780863873a8a",
+      "channel": "招标公告",
+      "date": "2026-12-09",
+      "numbers": [
+        "CG0000022002422535"
+      ],
+      "org": "南方电网公司",
+      "packages": [
+        {
+          "ceiling": {
+            "column": "最高投标限价（万元）",
+            "value_text": "680"
+          },
+          "name": "标包1"
+        }
+      ],
+      "published_at": "2026-12-09 11:04:25",
+      "stage": "招标",
+      "stage_group": "CG0000022002422535|招标",
+      "title": "南方总调考虑多类型设备影响的电力系统强度高效评估方法研究及应用项目招标公告",
+      "url": "https://www.bidding.csg.cn/zbgg/1200453708.jhtml",
+      "archive_exact": [],
+      "archive_number_candidates": []
+    },
+    {
+      "attachment_labels": [],
+      "body_sha256": "d980c6ecdb1a3e45247e98c723ee3c6c87405873b048001e57a0f92878c571b1",
+      "channel": "招标公告",
+      "date": "2026-12-09",
+      "numbers": [
+        "CG0000022002444542"
+      ],
+      "org": "南方电网公司",
+      "packages": [
+        {
+          "ceiling": {
+            "column": "最高投标限价（万元）",
+            "value_text": "587.07"
+          },
+          "name": "南方总调电力通信网智能监控技术研究与示范项目（课题1：大小模型协同及模型构建关键技术研究与示范）"
+        }
+      ],
+      "published_at": "2026-12-09 11:02:04",
+      "stage": "招标",
+      "stage_group": "CG0000022002444542|招标",
+      "title": "南方总调电力通信网智能监控技术研究与示范项目（课题1：大小模型协同及模型构建关键技术研究与示范）招标公告",
+      "url": "https://www.bidding.csg.cn/zbgg/1200453705.jhtml",
+      "archive_exact": [],
+      "archive_number_candidates": []
+    }
+  ],
+  "coverage": [
+    {
+      "source": "https://www.bidding.csg.cn/zbcg/index.jhtml",
+      "status": "date_boundary",
+      "message": null,
+      "pages": [
+        {
+          "earliest": "2026-12-09",
+          "latest": "2026-12-09",
+          "next": "https://www.bidding.csg.cn/zbcg/index_2.jhtml",
+          "page": 1,
+          "pages": 7575,
+          "rows": 10,
+          "signature": "df37b06e3530a9af3d3f93088b507127dcd54cd094d2537b7093a7f6d9a91c8a",
+          "total": 75747,
+          "url": "https://www.bidding.csg.cn/zbcg/index.jhtml",
+          "urls": [
+            "https://www.bidding.csg.cn/zbhxrgs/1200453755.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453756.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453757.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453779.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453777.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453758.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453759.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453760.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453764.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453763.jhtml"
+          ]
+        },
+        {
+          "earliest": "2026-12-09",
+          "latest": "2026-12-09",
+          "next": "https://www.bidding.csg.cn/zbcg/index_3.jhtml",
+          "page": 2,
+          "pages": 7575,
+          "rows": 10,
+          "signature": "393d017db39e37d2667f65011b5e50043bf2701a27dc1cc50a65a5bc1da8f96e",
+          "total": 75747,
+          "url": "https://www.bidding.csg.cn/zbcg/index_2.jhtml",
+          "urls": [
+            "https://www.bidding.csg.cn/zbhxrgs/1200453762.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453761.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453765.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453766.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453767.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453768.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453769.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453770.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453771.jhtml",
+            "https://www.bidding.csg.cn/zbgg/1200453788.jhtml"
+          ]
+        },
+        {
+          "earliest": "2026-12-09",
+          "latest": "2026-12-09",
+          "next": "https://www.bidding.csg.cn/zbcg/index_4.jhtml",
+          "page": 3,
+          "pages": 7575,
+          "rows": 10,
+          "signature": "e5733114de44e0c909007b74f9bd145e44f3fc597a6853b7e8cdb0378436d57e",
+          "total": 75747,
+          "url": "https://www.bidding.csg.cn/zbcg/index_3.jhtml",
+          "urls": [
+            "https://www.bidding.csg.cn/zbhxrgs/1200453772.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453773.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453787.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453774.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453775.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453776.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453786.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453785.jhtml",
+            "https://www.bidding.csg.cn/fzbgg/1200453783.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453782.jhtml"
+          ]
+        },
+        {
+          "earliest": "2026-12-09",
+          "latest": "2026-12-09",
+          "next": "https://www.bidding.csg.cn/zbcg/index_5.jhtml",
+          "page": 4,
+          "pages": 7575,
+          "rows": 10,
+          "signature": "ca85f79ba4020e059ade4f5dcdf4b6d17a7abaa6d7db947ae950d0232acde174",
+          "total": 75747,
+          "url": "https://www.bidding.csg.cn/zbcg/index_4.jhtml",
+          "urls": [
+            "https://www.bidding.csg.cn/zbhxrgs/1200453781.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453780.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453754.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453752.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453750.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453749.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453747.jhtml",
+            "https://www.bidding.csg.cn/zbgg/1200453741.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453737.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453728.jhtml"
+          ]
+        },
+        {
+          "earliest": "2026-12-09",
+          "latest": "2026-12-09",
+          "next": "https://www.bidding.csg.cn/zbcg/index_6.jhtml",
+          "page": 5,
+          "pages": 7575,
+          "rows": 10,
+          "signature": "1f6d591138d3c327f3e24f3f3f1edc7c89527435c18dc8498caaf1fc24fb0d84",
+          "total": 75747,
+          "url": "https://www.bidding.csg.cn/zbcg/index_5.jhtml",
+          "urls": [
+            "https://www.bidding.csg.cn/zbhxrgs/1200453717.jhtml",
+            "https://www.bidding.csg.cn/fzbgg/1200453716.jhtml",
+            "https://www.bidding.csg.cn/zbgg/1200453713.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453710.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453709.jhtml",
+            "https://www.bidding.csg.cn/zbgg/1200453708.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453706.jhtml",
+            "https://www.bidding.csg.cn/zbgg/1200453705.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453698.jhtml",
+            "https://www.bidding.csg.cn/fzbgg/1200453694.jhtml"
+          ]
+        },
+        {
+          "earliest": "2026-12-09",
+          "latest": "2026-12-09",
+          "next": "https://www.bidding.csg.cn/zbcg/index_7.jhtml",
+          "page": 6,
+          "pages": 7575,
+          "rows": 10,
+          "signature": "d335f99f46b175b29426318f627078f67374a5c546ed132b825e1a0ef9360136",
+          "total": 75747,
+          "url": "https://www.bidding.csg.cn/zbcg/index_6.jhtml",
+          "urls": [
+            "https://www.bidding.csg.cn/zbhxrgs/1200453695.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453691.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453680.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453675.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453673.jhtml",
+            "https://www.bidding.csg.cn/fzbgg/1200453672.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453671.jhtml",
+            "https://www.bidding.csg.cn/fzbgg/1200453669.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453668.jhtml",
+            "https://www.bidding.csg.cn/zbgg/1200453667.jhtml"
+          ]
+        },
+        {
+          "earliest": "2026-12-08",
+          "latest": "2026-12-09",
+          "next": "https://www.bidding.csg.cn/zbcg/index_8.jhtml",
+          "page": 7,
+          "pages": 7575,
+          "rows": 10,
+          "signature": "50d09ce7a29d3441b8cee719044eecb54e1b3f5faefd2fa7d07d796bf86e52eb",
+          "total": 75747,
+          "url": "https://www.bidding.csg.cn/zbcg/index_7.jhtml",
+          "urls": [
+            "https://www.bidding.csg.cn/zbhxrgs/1200453666.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453665.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453664.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453661.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453660.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453658.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453655.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453654.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200453647.jhtml",
+            "https://www.bidding.csg.cn/zbgg/1200453646.jhtml"
+          ]
+        }
+      ],
+      "detail_failures": []
+    }
+  ],
+  "coverage_complete": true,
+  "archive_exact_count": 0,
+  "archive_review_count": 0
+}

@@ -1,0 +1,110 @@
+name: CSG procurement collection
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Collection mode
+        type: choice
+        options: [daily, backfill]
+        default: daily
+  schedule:
+    - cron: '17 1 * * *'
+    - cron: '43 2 * * *'
+  push:
+    branches: [main, codex/csg-procurement-collector]
+    paths:
+      - '.github/workflows/csg-procurement-collection.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: csg-procurement-data
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: source
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: csg-procurement-data
+          path: data
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install HTML parser
+        working-directory: source
+        run: python -m pip install -r collectors/csg_procurement/requirements.txt
+      - name: Collect and retain coverage
+        env:
+          EVENT: ${{ github.event_name }}
+          SCHEDULE: ${{ github.event.schedule }}
+          BRANCH: ${{ github.ref_name }}
+          MANUAL_MODE: ${{ inputs.mode }}
+        working-directory: source
+        run: |
+          set -euo pipefail
+          mode=daily
+          if [[ "$EVENT" == schedule && "$SCHEDULE" == '43 2 * * *' ]]; then
+            mode=backfill
+          elif [[ "$EVENT" == workflow_dispatch && "$MANUAL_MODE" == backfill ]]; then
+            mode=backfill
+          fi
+          target=../data/csg-procurement
+          backfill_marker="$target/state/backfill-2022-2026.complete"
+          if [[ "$EVENT" == schedule && "$mode" == backfill && -f "$backfill_marker" ]]; then
+            exit 0
+          fi
+          result="${RUNNER_TEMP}/csg-procurement.json"
+          mkdir -p "$target/state"
+          if [[ "$EVENT" == push && "$BRANCH" != main ]]; then
+            # The branch smoke test uses the same write path with a small historical query.
+            mode=backfill
+            options=(--start 2024-10-18 --end 2024-10-18 --query 适应结算)
+            database="$target/state/smoke.sqlite"
+          elif [[ "$EVENT" == push ]]; then
+            mode=backfill
+            options=(--start 2022-01-01 --end 2026-12-09 --query 适应结算 --query 电力现货 --max-details 8)
+            database="$target/state/backfill-2022-2026.sqlite"
+          elif [[ "$mode" == backfill ]]; then
+            options=(--start 2022-01-01 --end 2026-12-09 --max-pages 6 --replay-page-budget 30 --max-details 12)
+            database="$target/state/backfill-2022-2026.sqlite"
+          else
+            options=(--index --max-pages 90 --max-details 60)
+            database="$target/state/daily.sqlite"
+          fi
+          code=0
+          python collectors/csg_procurement/collect.py "${options[@]}" --state "$database" \
+            --archive . --output "$result" || code=$?
+          if [[ -f "$result" ]]; then
+            python collectors/csg_procurement/publish.py "$target" "$result" "$mode" "${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          else
+            exit 1
+          fi
+          if [[ "$EVENT" != push && "$mode" == backfill && "$code" == 0 ]]; then
+            date -Iseconds > "$backfill_marker"
+          fi
+          printf 'CSG_COLLECTION_EXIT=%s\n' "$code" >> "$GITHUB_ENV"
+      - name: Commit to dedicated data branch
+        working-directory: data
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- csg-procurement
+          if ! git diff --cached --quiet; then
+            git commit -m "Record CSG collection ${GITHUB_RUN_ID}.${GITHUB_RUN_ATTEMPT}"
+            git push origin HEAD:refs/heads/csg-procurement-data
+          fi
+      - name: Report incomplete or failed coverage
+        if: env.CSG_COLLECTION_EXIT != '' && env.CSG_COLLECTION_EXIT != '0'
+        run: |
+          printf '%s\n' 'Collection incomplete. Inspect the run evidence in csg-procurement-data.'
+          exit 1
