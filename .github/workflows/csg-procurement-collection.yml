@@ -58,7 +58,8 @@ jobs:
             mode=backfill
           fi
           target=../data/csg-procurement
-          backfill_marker="$target/state/backfill-2022-2026.complete"
+          # Reuse the existing SQLite state: query keys include the date range; cached notices remain reusable.
+          backfill_marker="$target/state/backfill-2015-2026.complete"
           if [[ "$EVENT" == schedule && "$mode" == backfill && -f "$backfill_marker" ]]; then
             exit 0
           fi
@@ -71,10 +72,10 @@ jobs:
             database="$target/state/smoke.sqlite"
           elif [[ "$EVENT" == push ]]; then
             mode=backfill
-            options=(--start 2022-01-01 --end 2026-12-09 --query 适应结算 --query 电力现货 --max-details 8)
+            options=(--start 2015-01-01 --end 2026-12-09 --query 适应结算 --query 电力现货 --max-details 8)
             database="$target/state/backfill-2022-2026.sqlite"
           elif [[ "$mode" == backfill ]]; then
-            options=(--start 2022-01-01 --end 2026-12-09 --max-pages 6 --replay-page-budget 30 --max-details 12)
+            options=(--start 2015-01-01 --end 2026-12-09 --max-pages 6 --replay-page-budget 30 --max-details 12)
             database="$target/state/backfill-2022-2026.sqlite"
           else
             options=(--index --max-pages 90 --max-details 60)
