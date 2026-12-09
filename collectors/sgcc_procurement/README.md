@@ -17,3 +17,9 @@ python collectors/sgcc_procurement/collect.py --mode backfill --query 数字化�
 ```
 
 [官方回归和云端验收记录](../../tests/sgcc-procurement/evidence.md)
+
+## GitHub Actions
+
+- 每日北京时间 09:38 采集近期增量，10:55 轮换推进历史批次。手动入口提供增量、历史、冒烟验证三种模式。
+- 生产工作流只向私有 `sgcc-procurement-data` 分支的 `sgcc-procurement/` 写入。按年份与官方来源存放公告，公告变更保留旧版；`state/` 保存压缩检查点，`runs/` 保留查询、分页、请求和缺口审计。
+- 主分支首次部署运行限量历史批次。日常与历史批次受页数、详情和访问限制约束，遇不完整覆盖时先写入证据与断点，再让 Actions 发出非成功状态。当前未设置全量完成标记。
