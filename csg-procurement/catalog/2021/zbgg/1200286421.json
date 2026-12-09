@@ -1,0 +1,40 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "cba40c9cf67ac3d3178aa2f4acb2f660b03ed05052a390a3c90bfb03525f60fd",
+  "channel": "招标公告",
+  "date": "2021-04-09",
+  "numbers": [
+    "0002200000079487"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "1035"
+      },
+      "name": "平台及应用相关功能加装改造"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "550"
+      },
+      "name": "出清算法相关功能加装改造"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "150"
+      },
+      "name": "出清模型数学优化改造"
+    }
+  ],
+  "published_at": "2021-04-09 14:55:26",
+  "stage": "招标",
+  "stage_group": "0002200000079487|招标",
+  "title": "南方区域电力现货市场示范系统33项功能加装改造招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200286421.jhtml"
+}

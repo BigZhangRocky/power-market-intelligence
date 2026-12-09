@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "5be51fb889b17368db83d4bcdb811ecb60cde8a79f8b3f9380069c46c547c9fc",
+  "channel": "招标公告",
+  "date": "2021-12-21",
+  "numbers": [
+    "0002200000086520"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "143"
+      },
+      "name": "适应高比例可再生能源接入的电力现货市场国产定制化出清系统第三方验证分析研究与开发"
+    }
+  ],
+  "published_at": "2021-12-21 17:27:59",
+  "stage": "招标",
+  "stage_group": "0002200000086520|招标",
+  "title": "适应高比例可再生能源接入的电力现货市场国产定制化出清系统第三方验证分析研究与开发招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200302619.jhtml"
+}

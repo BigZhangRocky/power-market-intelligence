@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "74f5be4d5eb80885f374e7613974ef57b6d845eca2e64443e61f3aa238afac39",
+  "channel": "非招标公告",
+  "date": "2021-12-31",
+  "numbers": [
+    "0006200000086496"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "868.35"
+      },
+      "name": "适应高比例可再生能源接入的电力现货市场国产定制化出清系统研究与开发"
+    }
+  ],
+  "published_at": "2021-12-31 10:16:43",
+  "stage": "非招标采购",
+  "stage_group": "0006200000086496|非招标采购",
+  "title": "适应高比例可再生能源接入的电力现货市场国产定制化出清系统研究与开发采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200303326.jhtml"
+}

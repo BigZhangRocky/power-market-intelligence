@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "a198579250ffead4ba034fc9e7e60786d5cfabc2390166879eef412c1d3f9782",
+  "channel": "招标公告",
+  "date": "2021-08-16",
+  "numbers": [
+    "0002200000082514",
+    "00022000000825141"
+  ],
+  "org": "南方电网数字电网研究院有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "183"
+      },
+      "name": "电力现货市场出清建模和仿真部分关键技术研究"
+    }
+  ],
+  "published_at": "2021-08-16 15:22:16",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "2021年南网数研院数字电网分公司电力现货市场出清建模和仿真部分关键技术研究项目(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200294599.jhtml"
+}

@@ -1,8 +1,8 @@
 {
-  "archive_exact": [],
-  "archive_number_candidates": [
+  "archive_exact": [
     "history/procurement/2024.md"
   ],
+  "archive_number_candidates": [],
   "attachment_labels": [],
   "body_sha256": "54976403d19cdf2ca5fa737798fc082d0498a5e67b92d5670c36ee13bd0cafbb",
   "channel": "招标公告",

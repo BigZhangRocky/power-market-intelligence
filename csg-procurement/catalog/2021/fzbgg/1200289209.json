@@ -1,0 +1,58 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "99de825f89a851f4c8a825953eee56fceee9d53016b9dc2ca63f8d078965d7eb",
+  "channel": "非招标公告",
+  "date": "2021-05-25",
+  "numbers": [
+    "0006200000082064"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价( 万元)",
+        "value_text": "281.4"
+      },
+      "name": "广东电力现货市场双边报价交易及计划与市场并轨运行关键机制研究"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价( 万元)",
+        "value_text": "183.8"
+      },
+      "name": "现货市场阻塞分配及输电权交易机制研究"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价( 万元)",
+        "value_text": "261.4"
+      },
+      "name": "基于区块链的电力交易关键技术研究"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价( 万元)",
+        "value_text": "187.4"
+      },
+      "name": "交易机构安全生产风险管控研究与实践"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价( 万元)",
+        "value_text": "167.7"
+      },
+      "name": "基于电力交易数据的售电公司特征画像关键技术研究"
+    }
+  ],
+  "published_at": "2021-05-25 15:52:55",
+  "stage": "非招标采购",
+  "stage_group": "0006200000082064|非招标采购",
+  "title": "电力现货市场双边报价、输电权、区块链、安全生产风险管控、售电公司特征画像关键技术研究采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200289209.jhtml"
+}
