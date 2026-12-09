@@ -41,3 +41,15 @@ ECP 招标详情的“下载公告文件”调用 `downLoadBid`，用公告详�
 
 - [GitHub 托管运行 48302704869](https://github.com/BigZhangRocky/power-market-intelligence/actions/runs/48302704869) 已通过。运行器独立召回招标与最终中标公告、下载公开公告 ZIP、核对调度硬件和软件分标、解析需求行与项目单位、验证编号关联和重复运行去重。编号查询返回 0，ETP 的两次受限运行分别读到第 1 页和第 2 页，每页 20 条。对 2015 年窗口的测试确认本批 2026 年公告被排除；该测试不测旧平台库存。
 - [验收制品](https://github.com/BigZhangRocky/power-market-intelligence/actions/runs/48302704869/artifacts/16285405233) 包括逐请求日志、首轮回归、重复运行、ETP 两页检查和 SQLite 状态。候选人公示期已结束，官网只显示公示结束提示。
+
+
+## ETP 公开附件补验
+
+[省电力市场绿色消纳协同机制研究](https://sgccetp.com.cn/portal/#/doc/doci-bid/2025121501597251_2018032900295987) 于 2025-12-15 发布。云端从 ETP 全文检索独立召回，在 2025-12 日期窗口解析项目编号 `NARI-XTKJ-F24-202512038`，下载官方采购公告 ZIP 并解析其中 DOCX。文件成员 SHA-256 为 `cf9119b2e1e9d804188872d7997e7a8c2a1dfbcee4ac045582752e1eab819f7f`。 [公开附件](https://sgccetp.com.cn/ecpwcmcore/index/downLoadBid?noticeId=2025121501597251&noticeDetId=)
+
+## 部署与首次回填
+
+- [复验运行 48303060167](https://github.com/BigZhangRocky/power-market-intelligence/actions/runs/48303060167) 通过。独立数据分支 [生产写入冒烟测试](https://github.com/BigZhangRocky/power-market-intelligence/actions/runs/48303060205) 通过，回读确认 3 条公告和审计。真实 R001 数据的重复发布测试进一步验证了外层 ZIP 哈希变化不会新增公告版本，真实字段变化会保留前版。
+- [部署 PR](https://github.com/BigZhangRocky/power-market-intelligence/pull/2) 已合并。GitHub Actions 增量计划每天北京时间 09:38 执行，历史计划每天 10:55 分批执行。数据写到 `sgcc-procurement-data` 分支。首个定时增量尚未运行。
+- [首次历史试采及重跑](https://github.com/BigZhangRocky/power-market-intelligence/actions/runs/48303212597) 的查询区间为 2015-01-01 至 2026-12-09。ECP“数字化项目”当次返回 326 条。首轮读取第 1 页并写入 3 条，重跑验证首页后继续到第 2 页，再写入 3 条，已有 3 条不重复写入。两轮分页和详情预算触发部分覆盖。 [首轮审计](https://github.com/BigZhangRocky/power-market-intelligence/blob/sgcc-procurement-data/sgcc-procurement/runs/bootstrap/2026-12/2026-12-09-48303212597-1.json) · [续采审计](https://github.com/BigZhangRocky/power-market-intelligence/blob/sgcc-procurement-data/sgcc-procurement/runs/bootstrap/2026-12/2026-12-09-48303212597-2.json)
+- 首批记录均发布于 2026 年。早期年份和迁移资料、公共服务平台、未支持附件格式须保留为未验证范围。
