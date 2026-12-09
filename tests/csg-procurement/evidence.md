@@ -48,3 +48,11 @@ GitHub Actions 只读验收流程保留现场查询记录、分页证据及断�
 - [增量索引窗口实测](daily-index-2026-12-09.json) 在云端执行环境从第 1 页读取到第 7 页，扫描 70 条列表行并到达 2026-12-08，核实 2026-12-09 日期窗口边界，解析 5 条候选公告。
 - [GitHub Actions 第一次增量索引测试](https://github.com/BigZhangRocky/power-market-intelligence/actions/runs/48292835526) 的第 1、2 页返回不同的官网总条数，原检查判失败。现记录各页实时总数，遇索引漂移时以部分覆盖状态保留可核实条目。关键词全量查询仍要求总数和唯一 URL 数量一致。
 - [手动重跑写入试验](https://github.com/BigZhangRocky/power-market-intelligence/actions/runs/48292580133/attempts/2) 显示原有目录记录保持 1 条，新增 0 条。
+
+
+### 主分支部署与历史批次
+
+- [最终只读验收](https://github.com/BigZhangRocky/power-market-intelligence/actions/runs/48293698686) 于北京时间 19:42:54 通过。两页增量索引也在托管运行器成功读取。保留 [最终验收制品](https://github.com/BigZhangRocky/power-market-intelligence/actions/runs/48293698686/artifacts/16279382498)。
+- [部署 PR](https://github.com/BigZhangRocky/power-market-intelligence/pull/1) 已合并，生产工作流新增每日 09:17 增量采集和 10:43 历史批次。现有正式日档、历史档和原自动任务继续保持现状。
+- [首次历史试采](https://github.com/BigZhangRocky/power-market-intelligence/actions/runs/48294212493) 查询区间为 2022-01-01 至 2026-12-09。首轮写回 8 条新增、1 条已有；从同一状态重跑又新增 8 条、保留原 9 条。两轮均完整读取“电力现货”查询的 4 页 49 条列表，详情因每轮预算 8 条而标记部分覆盖。GitHub Actions 在保存数据和断点后把运行标为非成功，以提示仍有未完成范围。
+- [首轮审计](https://github.com/BigZhangRocky/power-market-intelligence/blob/csg-procurement-data/csg-procurement/runs/backfill/2026-12/2026-12-09-48294212493-1.json) 与 [续采审计](https://github.com/BigZhangRocky/power-market-intelligence/blob/csg-procurement-data/csg-procurement/runs/backfill/2026-12/2026-12-09-48294212493-2.json) 已从数据分支回读。当前目录有 17 条不同 URL，2023 至 2026 年分别有 5、9、1、2 条。2022 年和其余关键词、详情仍待后续覆盖。新数据分支暂未接入现有周期汇总。
