@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "324503a56a29ee47d7dc85304b9f7cf751c3fc146b3c19ad0b8a94c21b2f8a40",
+  "channel": "招标公告",
+  "date": "2024-08-08",
+  "numbers": [
+    "CG0200022001757541"
+  ],
+  "org": "南方电网储能股份有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "基于南方区域电力现货市场的辅助服务市场技术支持系统研究与开发"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "修试公司动态数据驱动的抽水蓄能机组多系统联合仿真及智能应用关键技术研究项目"
+    }
+  ],
+  "published_at": "2024-08-08 15:10:38",
+  "stage": "招标",
+  "stage_group": "CG0200022001757541|招标",
+  "title": "南网储能天二公司基于南方区域电力现货市场的辅助服务市场系统研发，修试公司抽蓄机组多系统联合仿真研究公开招标项目(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200366993.jhtml"
+}

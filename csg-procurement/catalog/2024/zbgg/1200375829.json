@@ -1,0 +1,75 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "8c9634c1e7eefa7a2c4b6a7032feb2febf4bce6e696b6d3c1c89d038d72b2e14",
+  "channel": "招标公告",
+  "date": "2024-10-28",
+  "numbers": [
+    "CG0700022001825906"
+  ],
+  "org": "海南电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "917.53"
+      },
+      "name": "海南电力现货（调峰）系统现货考核补偿及适应新型电力市场功能加装等项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "648.86"
+      },
+      "name": "主配协同无功电压自动控制等功能（海口主站）建设等项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "642.97"
+      },
+      "name": "主配协同无功电压自动控制等功能（三亚主站）建设等项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "633.35"
+      },
+      "name": "面向区域现货市场的主备调OCS适应性改造"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "519.61"
+      },
+      "name": "海南电网配网OMS本体加固等功能加装等项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "431.45"
+      },
+      "name": "海南电网备调IT资源池升级扩容等项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "411.5"
+      },
+      "name": "海南电网主网OMS硬件更换及功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "112.5672"
+      },
+      "name": "面向区域现货24小时值班技术支持服务（2024-2025年）"
+    }
+  ],
+  "published_at": "2024-10-28 17:01:12",
+  "stage": "招标",
+  "stage_group": "CG0700022001825906|招标",
+  "title": "海南电网有限责任公司2024年海南电力现货（调峰）系统现货考核补偿及适应新型电力市场功能加装等公开招标项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200375829.jhtml"
+}

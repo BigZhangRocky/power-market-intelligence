@@ -1,0 +1,40 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "1820d0aafa14e8233c8e0942d0fc9ef837790504c7ee28821cb6be541fd51c6d",
+  "channel": "招标公告",
+  "date": "2024-12-13",
+  "numbers": [
+    "CG0200022001949312"
+  ],
+  "org": "南方电网储能股份有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "300"
+      },
+      "name": "南网储能公司2025-2026年宣传视频拍摄制作服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "广西南宁抽水蓄能电站标识划线制作及安装服务项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "建管公司抽水蓄能电力现货市场交易辅助决策系统开发"
+    }
+  ],
+  "published_at": "2024-12-13 17:06:00",
+  "stage": "招标",
+  "stage_group": "CG0200022001949312|招标",
+  "title": "南网储能公司宣传视频拍摄、南宁电站标识划线制作安装、抽蓄电力现货市场交易辅助决策系统开发招标项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200382208.jhtml"
+}

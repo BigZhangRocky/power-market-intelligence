@@ -1,0 +1,54 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "d7efbb576f195e7c7815d6c49f1d92306e9ce59cf50be7b7b5f9f745cd9f20bf",
+  "channel": "招标公告",
+  "date": "2024-06-25",
+  "numbers": [
+    "CG0200022001757541"
+  ],
+  "org": "南方电网储能股份有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "基于南方区域电力现货市场的辅助服务市场技术支持系统研究与开发"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "修试公司适用于多场景的边缘侧智能采集装置研究及应用项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "修试公司动态数据驱动的抽水蓄能机组多系统联合仿真及智能应用关键技术研究项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "南网储能公司南宁抽水蓄能电站北斗监测技术研究"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "建管公司抽蓄基建业务规范数字化管理系统开发实施项目"
+    }
+  ],
+  "published_at": "2024-06-25 10:45:54",
+  "stage": "招标",
+  "stage_group": "CG0200022001757541|招标",
+  "title": "南网储能天二公司基于南方区域电力现货市场的辅助服务市场系统研发，修试公司智能采集装置研究、抽蓄机组多系统联合仿真研究，建管公司北斗监测技术研究、基建数字化管理系统开发公开招标项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200361771.jhtml"
+}

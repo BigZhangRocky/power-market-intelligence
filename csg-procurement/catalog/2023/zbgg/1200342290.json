@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "f39c24ce675a8c6ba87c1b20c25cceeeb5073a8907848e3aa4e52ca5f2513c12",
+  "channel": "招标公告",
+  "date": "2023-10-17",
+  "numbers": [
+    "CG0000022001632586"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "379.4"
+      },
+      "name": "南方区域电力现货市场动态监测系统6类功能加装与改造"
+    }
+  ],
+  "published_at": "2023-10-17 16:44:23",
+  "stage": "招标",
+  "stage_group": "CG0000022001632586|招标",
+  "title": "南方区域电力现货市场动态监测系统6类功能加装与改造项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200342290.jhtml"
+}

@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "7beb1a5b6b3455ca2bcee97d360ddf703f9a7f7f20603adf4469f0cdb2806997",
+  "channel": "招标公告",
+  "date": "2025-11-07",
+  "numbers": [
+    "CG0000022002183257"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "445.9"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "445.9"
+      },
+      "name": "南方电网智能调度运行平台（电力现货市场智能运营分析应用）建设项目"
+    }
+  ],
+  "published_at": "2025-11-07 15:09:19",
+  "stage": "招标",
+  "stage_group": "CG0000022002183257|招标",
+  "title": "南方电网智能调度运行平台（电力现货市场智能运营分析应用）建设项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200413028.jhtml"
+}
