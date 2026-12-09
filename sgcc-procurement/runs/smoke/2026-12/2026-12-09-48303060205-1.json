@@ -1,0 +1,138 @@
+{
+  "start": "2026-04-17",
+  "end": "2026-06-12",
+  "collected_date": "2026-12-09",
+  "mode": "smoke",
+  "coverage_complete": true,
+  "records": [
+    {
+      "source": "ecp",
+      "notice_id": "2606128518929893",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2606128518929893_2018060501171111",
+      "date": "2026-06-12",
+      "numbers": [
+        "0711-26OTL05112029"
+      ],
+      "stage": "中标或成交"
+    },
+    {
+      "source": "ecp",
+      "notice_id": "2606058379886743",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2606058379886743_2018060501171107",
+      "date": "2026-06-08",
+      "numbers": [],
+      "stage": "候选"
+    },
+    {
+      "source": "ecp",
+      "notice_id": "2604175515158662",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2604175515158662_2018032700291334",
+      "date": "2026-04-17",
+      "numbers": [
+        "0711-26OTL05112029"
+      ],
+      "stage": "招标或采购"
+    }
+  ],
+  "coverage": [
+    {
+      "source": "ecp",
+      "keyword": "国家电网有限公司2026年数字化项目第一次设备公开招标采购",
+      "robots": "no_response",
+      "list_status": "all_pages",
+      "outcomes": {
+        "new": 3
+      },
+      "detail_errors": [],
+      "detail_budget": false,
+      "unresolved_details": 0,
+      "unresolved_attachments": 0,
+      "pages": [
+        {
+          "first_day": "2026-04-17",
+          "last_day": "2026-06-12",
+          "notice_ids": [
+            "2606128518929893",
+            "2606058379886743",
+            "2604175515158662"
+          ],
+          "notices": [
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2606128518929893_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2606058379886743_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2604175515158662_2018032700291334"
+          ],
+          "page": 1,
+          "request": {
+            "json": {
+              "index": "1",
+              "keyWord": "国家电网有限公司2026年数字化项目第一次设备公开招标采购",
+              "searchValue": "",
+              "size": 20
+            },
+            "method": "POST",
+            "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/searchList"
+          },
+          "rows": 3,
+          "signature": "cad9b524be586adcbd52234f977961107ce106f5c905e2afde7bec8c575972b6",
+          "total": 3
+        }
+      ]
+    }
+  ],
+  "requests": [
+    {
+      "source": "ecp",
+      "method": "GET",
+      "url": "https://ecp.sgcc.com.cn/robots.txt",
+      "attempt": 1,
+      "error": "ConnectionError"
+    },
+    {
+      "source": "ecp",
+      "method": "POST",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/searchList",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "ecp",
+      "method": "POST",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/getNoticeBid",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "ecp",
+      "method": "GET",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/downLoadBid?noticeId=2604175515158662&noticeDetId=",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "APPLICATION/OCTET-STREAM"
+    },
+    {
+      "source": "ecp",
+      "method": "POST",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/getNoticeWin",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "ecp",
+      "method": "POST",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/getNoticeWin",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    }
+  ],
+  "source_errors": [],
+  "uncovered_sources": [
+    "中国招标投标公共服务平台、旧平台迁移前缺少验证"
+  ],
+  "outcomes": {
+    "new": 3
+  }
+}
