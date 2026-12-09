@@ -3,7 +3,7 @@
 
 ## 数据源、职责和写入边界
 - 原始机器数据：只读分支 csg-procurement-data。使用 GitHub 目录或递归 tree 查询实际路径：csg-procurement/catalog/<公告年份>/<栏目>/<公告ID>.json；运行审计 csg-procurement/runs/ 下实际存在的 daily/backfill 等目录（以目录结果为准），不得猜测文件名。读取 collection workflow 的实际执行状态、对应审计及 catalog 文件，避免只依赖定时点或 Actions success。部分运行即使 conclusion=failure 也可能已成功保存证据和断点；按实际 JSON coverage、records、outcomes 判断。不得写数据分支、修改采集器或 SQLite。
-- main 日常采购分析任务写 daily/procurement/ 及 indexes/YYYY/MM/procurement.md；历史整理任务写 history/procurement/YYYY.md、history/README.md 和 indexes/procurement-import/history/YYYY.md；两者不同时写同一路径。历史任务默认只归档公告日期在 2022-01-01 至 2026-12-09 的历史批次，日常任务对这些公告可作为补漏提示和引用，但不得重复建立日档记录。既有日档仍有效；跨流查重。增量运行中此前漏掉的历史公告由历史任务识别并整理，不能假定日期后移即已处理。
+- main 日常采购分析任务写 daily/procurement/ 及 indexes/YYYY/MM/procurement.md；历史整理任务写 history/procurement/YYYY.md、history/README.md 和 indexes/procurement-import/history/YYYY.md；两者不同时写同一路径。历史任务默认只归档公告日期在 2015-01-01 至 2026-12-09 的历史批次，日常任务对这些公告可作为补漏提示和引用，但不得重复建立日档记录。既有日档仍有效；跨流查重。增量运行中此前漏掉的历史公告由历史任务识别并整理，不能假定日期后移即已处理。
 - main 归档内容为分析层事实记录，机器原始 JSON 为证据层。报告读 main 的历史及日常记录，必要时读数据分支的实际原始证据和审计，但未经整理的候选不直接当作已确认采购。未读取/未整理记录须明确覆盖限制。
 
 ## 字段转换
@@ -23,3 +23,6 @@ JSON 的 title、url、date、published_at、org、channel、stage、numbers、p
 
 ## 2026-12-09 整合回归补充
 - URL查重仅匹配记录自身的“原文链接”字段或稳定公告ID；关联记录ID、补充来源、其他链接、机器证据路径中的URL不能作为该公告已归档的证明。处理索引中的“引用已有”必须定位并验证实际父记录。二次招标案例 CG0000022001598440 的首次公告 1200337485 与二次公告 1200341030 已分别入库，仍为一个项目。后续复跑应为零新增且不丢失任一公告。
+
+## 历史范围扩展
+2026-12-09：历史起点调整为2015-01-01，结束日期仍为2026-12-09。旧范围的完成标记不能证明新范围完整；2015—2021须独立记录覆盖证据。保留既有目录、处理索引及公告版本。
