@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "0b0b5f66f57d94da0c4865fd62620f0272a9246900152569ad4cd5083691db3b",
+  "channel": "招标公告",
+  "date": "2023-09-25",
+  "numbers": [
+    "CG0000022001598440"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "292.41"
+      },
+      "name": "标包：理论部分"
+    }
+  ],
+  "published_at": "2023-09-25 11:38:51",
+  "stage": "招标",
+  "stage_group": "CG0000022001598440|招标",
+  "title": "面向网级的区域电力现货市场交易运营风险智能化感知及分析关键技术研究(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200341030.jhtml"
+}

@@ -1,0 +1,32 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "c0627a3c5fc17449c121a4115f876a6b8edbadc2d69bfc6854c62fc53435c997",
+  "channel": "非招标公告",
+  "date": "2024-12-03",
+  "numbers": [
+    "CG0300062001959009"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价(万元)",
+        "value_text": "80"
+      },
+      "estimate": {
+        "column": "预计采购金额(万元)",
+        "value_text": "80"
+      },
+      "name": "2024-2025年广东电力交易中心有限责任公司电力现货市场法律风险防范研究项目"
+    }
+  ],
+  "published_at": "2024-12-03 18:39:13",
+  "stage": "非招标采购",
+  "stage_group": "CG0300062001959009|非招标采购",
+  "title": "2024-2025年广东电力交易中心有限责任公司电力现货市场法律风险防范研究项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200380852.jhtml"
+}

@@ -1,0 +1,41 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "109cfdfd6f8ecf636d2336292bbcf23c48bbcdf13cc879d0bf425a35e549ffb2",
+  "channel": "招标公告",
+  "date": "2023-08-04",
+  "numbers": [
+    "CG0000022001593407"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "228.29"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "564.29"
+      },
+      "name": "标包1：云原生多活容灾电力现货市场系统平台应用功能关键技术研发"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "336"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "564.29"
+      },
+      "name": "标包2：云原生多活容灾电力现货市场系统出清算法功能关键技术研发"
+    }
+  ],
+  "published_at": "2023-08-04 18:27:27",
+  "stage": "招标",
+  "stage_group": "CG0000022001593407|招标",
+  "title": "云原生多活容灾电力现货市场系统关键技术研究及应用招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200337806.jhtml"
+}

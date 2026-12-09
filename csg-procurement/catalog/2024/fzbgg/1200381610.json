@@ -1,0 +1,40 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "7ef98db4e5c4741e7dc02677d58f1c5500b44c24d81260e88c75746a7cf8bda0",
+  "channel": "非招标公告",
+  "date": "2024-12-10",
+  "numbers": [
+    "CG0200062001948880"
+  ],
+  "org": "南方电网储能股份有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "构网型储能系统技术研究"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "电力现货市场日前电价预测模型研究与开发"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "“十五五”通信规划咨询"
+    }
+  ],
+  "published_at": "2024-12-10 09:30:00",
+  "stage": "非招标采购",
+  "stage_group": "CG0200062001948880|非招标采购",
+  "title": "南网储能公司储研院构网型储能系统技术研究、电力现货市场日前电价预测模型研究与开发，信通公司“十五五”通信规划咨询公开竞争性谈判项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200381610.jhtml"
+}

@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "dbf752d3553b003fce81de643e8d962afaca4697f3edc82b38b8449d38e9b213",
+  "channel": "非招标公告",
+  "date": "2024-12-04",
+  "numbers": [
+    "CG3800062001949742"
+  ],
+  "org": "南方电网产业投资集团有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "24"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "24"
+      },
+      "name": "广东用户侧储能参与电力现货市场运营技术与应用研究-电能质量在线监测装置（含谐波监测）采购"
+    }
+  ],
+  "published_at": "2024-12-04 15:59:01",
+  "stage": "非招标采购",
+  "stage_group": "CG3800062001949742|非招标采购",
+  "title": "广东用户侧储能参与电力现货市场运营技术与应用研究-电能质量在线监测装置（含谐波监测）采购采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200380952.jhtml"
+}

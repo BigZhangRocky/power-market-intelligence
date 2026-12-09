@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "fb0f60cad3259d6eff94848cac2e2ac388000760de761408e62438d1d56356c7",
+  "channel": "非招标公告",
+  "date": "2024-07-16",
+  "numbers": [
+    "CG0000062001741806"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "20"
+      },
+      "name": "南方电网公司2024年南方区域电力现货市场运营"
+    }
+  ],
+  "published_at": "2024-07-16 15:20:04",
+  "stage": "非招标采购",
+  "stage_group": "CG0000062001741806|非招标采购",
+  "title": "南方电网公司2024年南方区域电力现货市场运营项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200364165.jhtml"
+}
