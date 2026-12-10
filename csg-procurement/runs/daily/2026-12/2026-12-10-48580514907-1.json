@@ -1,0 +1,21 @@
+{
+  "archive_exact_count": 0,
+  "archive_review_count": 0,
+  "collected_date": "2026-12-10",
+  "coverage": [
+    {
+      "detail_failures": [],
+      "message": "<urlopen error [Errno 101] Network is unreachable>",
+      "pages": [],
+      "source": "https://www.bidding.csg.cn/zbcg/index.jhtml",
+      "status": "failed"
+    }
+  ],
+  "coverage_complete": false,
+  "end": "2026-12-10",
+  "mode": "daily",
+  "outcomes": {},
+  "records": [],
+  "start": "2026-12-08",
+  "timezone": "Asia/Shanghai"
+}
