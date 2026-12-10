@@ -1,0 +1,25 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "unsupported_public_control",
+  "awards": [],
+  "body_sha256": "353b7b1d4d7711aba916f7835d940849cd16d35210b88dde5cfeba7ab66d436c",
+  "buyer": "国网黑龙江省电力有限公司电力科学研究院",
+  "channel": "doci-change",
+  "date": "2026-12-09",
+  "demand": [],
+  "lifecycle_key": "24FQK4",
+  "notice_id": "2612093238970795",
+  "numbers": [
+    "24FQK4"
+  ],
+  "org": "国网黑龙江省电力有限公司电力科学研究院",
+  "packages": [],
+  "published_at": "2026-12-09",
+  "round": "未明示",
+  "source": "ecp",
+  "stage": "变更",
+  "title": "国网黑龙江电力电科院2026年第四次服务类框架协议授权竞争性谈判采购变更公告1",
+  "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-change/2612093238970795_2018032900295987"
+}

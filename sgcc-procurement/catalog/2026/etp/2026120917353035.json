@@ -1,0 +1,31 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "unsupported_public_control",
+  "awards": [
+    {
+      "分包编号": "包1",
+      "分标名称": "国网新源磐安公司安全稳定装置设备购置合同现场接入辅助服务",
+      "分标编号": "标1"
+    }
+  ],
+  "body_sha256": "0ed38c63a4c2d8cc9d6fb6ed3621637e0649582207286066ae3ebb71e2a3c462",
+  "buyer": "国电南瑞科技股份有限公司电网安全稳定控制技术分公司",
+  "channel": "doci-win",
+  "date": "2026-12-09",
+  "demand": [],
+  "lifecycle_key": "NARI-WDGS-B73-202611003",
+  "notice_id": "2026120917353035",
+  "numbers": [
+    "NARI-WDGS-B73-202611003"
+  ],
+  "org": "国电南瑞科技股份有限公司电网安全稳定控制技术分公司",
+  "packages": [],
+  "published_at": "2026-12-09 18:11:34",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "候选",
+  "title": "国网新源磐安公司安全稳定装置设备购置合同现场接入辅助服务推荐的成交候选人公示",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2026120917353035_2018060501171107"
+}

@@ -1,0 +1,25 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "unsupported_public_control",
+  "awards": [],
+  "body_sha256": "02fc2a840411c615a220337aa09d711b52c9f9b9dd01db543477941aac4547b4",
+  "buyer": "国网电力科学研究院武汉南瑞有限责任公司",
+  "channel": "doci-win",
+  "date": "2026-12-09",
+  "demand": [],
+  "lifecycle_key": "NARI-WHNR-WHNR01-20260184",
+  "notice_id": "2026120915812168",
+  "numbers": [
+    "NARI-WHNR-WHNR01-20260184"
+  ],
+  "org": "武汉武咨招标代理有限公司",
+  "packages": [],
+  "published_at": "2026-12-09 10:50:33",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "中标或成交",
+  "title": "发电单元电磁模型辅助服务等成交公告",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2026120915812168_2018060501171111"
+}

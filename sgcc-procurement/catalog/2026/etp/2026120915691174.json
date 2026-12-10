@@ -1,0 +1,475 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "not_offered",
+  "awards": [
+    {
+      "分标编号": "CY0926SDSF11-01",
+      "包名称": "华东电试院电源技术中心2027年度涉网机组电力二次系统安全检查工作辅助配合",
+      "成交人": "上海正华电力科技集团有限公司",
+      "成交金额（万元）": "37.620000"
+    },
+    {
+      "分标编号": "CY0926SDSF11-01",
+      "包名称": "华东电试院电源技术中心2027年上海电网新能源及新型并网主体涉网技术分析框架",
+      "成交人": "上海市电机工程学会",
+      "成交金额（万元）": "92.00%"
+    },
+    {
+      "分标编号": "CY0926SDSF11-01",
+      "包名称": "华东电试院电源技术中心2027年发电厂技术监督质量评价协助",
+      "成交人": "上海铖势电力科技有限公司",
+      "成交金额（万元）": "34.660000"
+    },
+    {
+      "分标编号": "CY0926SDSF11-01",
+      "包名称": "华东电试院电源技术中心2027年上海电网源侧安全稳定运行风险分析评价服务",
+      "成交人": "科大智能科技股份有限公司",
+      "成交金额（万元）": "49.900000"
+    },
+    {
+      "分标编号": "CY0926SDSF11-01",
+      "包名称": "华东电试院电源技术中心2027年上海电网源侧热点问题分析研究配合",
+      "成交人": "上海市电力工程行业协会",
+      "成交金额（万元）": "17.819000"
+    },
+    {
+      "分标编号": "CY0926SDSF11-01",
+      "包名称": "华东电试院电源技术中心2027年国家实验室检验能力维持配合框架",
+      "成交人": "上海恒能泰企业管理有限公司",
+      "成交金额（万元）": "98.60%"
+    },
+    {
+      "分标编号": "CY0926SDSF11-01",
+      "包名称": "华东电试院电源技术中心2027年涉网电厂互感器和二次压降等现场检测试验配合框架",
+      "成交人": "上海恒能泰企业管理有限公司",
+      "成交金额（万元）": "98.60%"
+    },
+    {
+      "分标编号": "CY0926SDSF11-01",
+      "包名称": "华东电试院电源技术中心2027年华东涉网电厂卫星时钟和PMU装置等现场检测试验配合框架",
+      "成交人": "上海格延电气科技有限公司",
+      "成交金额（万元）": "98.50%"
+    },
+    {
+      "分标编号": "CY0926SDSF11-01",
+      "包名称": "华东电试院电源技术中心2027年主力并网机组涉网试验现场配合框架",
+      "成交人": "科大智能科技股份有限公司",
+      "成交金额（万元）": "99.90%"
+    },
+    {
+      "分标编号": "CY0926SDSF11-01",
+      "包名称": "中国石化上海石油化工股份有限公司金山电厂11、12、13、14号机组涉网试验现场配合",
+      "成交人": "江苏源储科技有限公司",
+      "成交金额（万元）": "76.000000"
+    },
+    {
+      "分标编号": "CY0926SDSF11-01",
+      "包名称": "奉贤1#海上光伏项目保护整定现场配合",
+      "成交人": "山东躬行能源科技有限公司",
+      "成交金额（万元）": "14.900000"
+    },
+    {
+      "分标编号": "CY0926SDSF11-01",
+      "包名称": "华东电试院2027年计量校准实验室数字化平台运维",
+      "成交人": "上海牵翼网络科技有限公司",
+      "成交金额（万元）": "16.950000"
+    },
+    {
+      "分标编号": "CY0926SDSF11-01",
+      "包名称": "华东电试院变电主设备全环节技术标准梳理及技术条款分析技术服务",
+      "成交人": "上海牵翼网络科技有限公司",
+      "成交金额（万元）": "97.800000"
+    },
+    {
+      "分标编号": "CY0926SDSF11-01",
+      "包名称": "华东电试院电试中心华东电网安全生产（事故）事件调查分析评估技术支撑",
+      "成交人": "上海东开自动化技术有限公司",
+      "成交金额（万元）": "19.959800"
+    },
+    {
+      "分标编号": "CY0926SDSF11-01",
+      "包名称": "实时数字仿真系统运行维护及电子熔丝与低压备自投试验配合",
+      "成交人": "上海璟延电气自动化有限公司",
+      "成交金额（万元）": "58.050000"
+    },
+    {
+      "分标编号": "CY0926SDSF11-01",
+      "包名称": "上海电网谐波影响溯源分析支撑",
+      "成交人": "北京可之智网科技有限公司",
+      "成交金额（万元）": "69.550000"
+    },
+    {
+      "分标编号": "CY0926SDSF11-01",
+      "包名称": "多源电能质量监测终端功能验证",
+      "成交人": "上海英隆电气科技有限公司",
+      "成交金额（万元）": "49.200000"
+    },
+    {
+      "分标编号": "CY0926SDSF11-01",
+      "包名称": "直流CLCC改造对多直流馈入受端电网故障特性的影响评估方法研究",
+      "成交人": "华北电力大学",
+      "成交金额（万元）": "59.500000"
+    },
+    {
+      "分标编号": "CY0926SDSF11-01",
+      "包名称": "控保板卡光器件光功率老化筛选检测平台研究",
+      "成交人": "上海植润机电工程有限公司",
+      "成交金额（万元）": "59.500000"
+    },
+    {
+      "分标编号": "CY0926SDSF11-01",
+      "包名称": "支撑城市规模化算电协同的隐私计算关键技术研究与场景应用",
+      "成交人": "上海交通大学",
+      "成交金额（万元）": "70.300000"
+    },
+    {
+      "分标编号": "CY0926SDSF11-01",
+      "包名称": "输变电装备高耐久外绝缘硅橡胶材料配方设计与成套成型技术研究",
+      "成交人": "重庆大学",
+      "成交金额（万元）": "49.100000"
+    },
+    {
+      "分标编号": "CY0926SDSF11-01",
+      "包名称": "户内油浸式变压器光谱热调控与热安全提升技术研究",
+      "成交人": "西南交通大学",
+      "成交金额（万元）": "59.000000"
+    },
+    {
+      "分标编号": "CY0926SDSF11-01",
+      "包名称": "配电网模块化固态稳压装置关键技术研究及开发",
+      "成交人": "上海翼祥源电气有限公司",
+      "成交金额（万元）": "64.850000"
+    },
+    {
+      "分标编号": "CY0926SDSF11-01",
+      "包名称": "零碳园区多元绿电协同利用与环境属性可信核算关键技术及标准化研究",
+      "成交人": "中国标准化研究院",
+      "成交金额（万元）": "44.550000"
+    },
+    {
+      "分标编号": "CY0926SDSF11-01",
+      "包名称": "南汇柔直中试平台数字孪生建模服务",
+      "成交人": "上海艾飞能源科技有限公司",
+      "成交金额（万元）": "69.060000"
+    },
+    {
+      "分标编号": "CY0926SDSF11-02",
+      "包名称": "华东电试院2027年生产性仪器仪表校验配合包1",
+      "成交人": "上海思创电器设备有限公司",
+      "成交金额（万元）": "97.00%"
+    },
+    {
+      "分标编号": "CY0926SDSF11-02",
+      "包名称": "华东电试院2027年生产性仪器仪表校验配合包2",
+      "成交人": "上海电动工具研究所（集团）有限公司",
+      "成交金额（万元）": "98.90%"
+    },
+    {
+      "分标编号": "CY0926SDSF11-02",
+      "包名称": "华东电试院2027年生产性仪器仪表校验配合包3",
+      "成交人": "浙江上检电力检测有限公司",
+      "成交金额（万元）": "99.30%"
+    }
+  ],
+  "body_sha256": "9f133d1e46a211ac9aa6038fe7d87d3daeae34bbb6a5489ff880f5044601f476",
+  "buyer": "国网上海市电力公司电力科学研究院",
+  "channel": "doci-win",
+  "date": "2026-12-09",
+  "demand": [],
+  "lifecycle_key": "CY0926SDSF11",
+  "notice_id": "2026120915691174",
+  "numbers": [
+    "CY0926SDSF11"
+  ],
+  "org": "国网上海市电力公司电力科学研究院",
+  "packages": [
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SDSF11-01",
+      "package_name": "华东电试院电源技术中心2027年度涉网机组电力二次系统安全检查工作辅助配合",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SDSF11-01",
+      "package_name": "华东电试院电源技术中心2027年上海电网新能源及新型并网主体涉网技术分析框架",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SDSF11-01",
+      "package_name": "华东电试院电源技术中心2027年发电厂技术监督质量评价协助",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SDSF11-01",
+      "package_name": "华东电试院电源技术中心2027年上海电网源侧安全稳定运行风险分析评价服务",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SDSF11-01",
+      "package_name": "华东电试院电源技术中心2027年上海电网源侧热点问题分析研究配合",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SDSF11-01",
+      "package_name": "华东电试院电源技术中心2027年国家实验室检验能力维持配合框架",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SDSF11-01",
+      "package_name": "华东电试院电源技术中心2027年涉网电厂互感器和二次压降等现场检测试验配合框架",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SDSF11-01",
+      "package_name": "华东电试院电源技术中心2027年华东涉网电厂卫星时钟和PMU装置等现场检测试验配合框架",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SDSF11-01",
+      "package_name": "华东电试院电源技术中心2027年主力并网机组涉网试验现场配合框架",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SDSF11-01",
+      "package_name": "中国石化上海石油化工股份有限公司金山电厂11、12、13、14号机组涉网试验现场配合",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SDSF11-01",
+      "package_name": "奉贤1#海上光伏项目保护整定现场配合",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SDSF11-01",
+      "package_name": "华东电试院2027年计量校准实验室数字化平台运维",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SDSF11-01",
+      "package_name": "华东电试院变电主设备全环节技术标准梳理及技术条款分析技术服务",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SDSF11-01",
+      "package_name": "华东电试院电试中心华东电网安全生产（事故）事件调查分析评估技术支撑",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SDSF11-01",
+      "package_name": "实时数字仿真系统运行维护及电子熔丝与低压备自投试验配合",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SDSF11-01",
+      "package_name": "上海电网谐波影响溯源分析支撑",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SDSF11-01",
+      "package_name": "多源电能质量监测终端功能验证",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SDSF11-01",
+      "package_name": "直流CLCC改造对多直流馈入受端电网故障特性的影响评估方法研究",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SDSF11-01",
+      "package_name": "控保板卡光器件光功率老化筛选检测平台研究",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SDSF11-01",
+      "package_name": "支撑城市规模化算电协同的隐私计算关键技术研究与场景应用",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SDSF11-01",
+      "package_name": "输变电装备高耐久外绝缘硅橡胶材料配方设计与成套成型技术研究",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SDSF11-01",
+      "package_name": "户内油浸式变压器光谱热调控与热安全提升技术研究",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SDSF11-01",
+      "package_name": "配电网模块化固态稳压装置关键技术研究及开发",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SDSF11-01",
+      "package_name": "零碳园区多元绿电协同利用与环境属性可信核算关键技术及标准化研究",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SDSF11-01",
+      "package_name": "南汇柔直中试平台数字孪生建模服务",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SDSF11-02",
+      "package_name": "华东电试院2027年生产性仪器仪表校验配合包1",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SDSF11-02",
+      "package_name": "华东电试院2027年生产性仪器仪表校验配合包2",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SDSF11-02",
+      "package_name": "华东电试院2027年生产性仪器仪表校验配合包3",
+      "package_numbers": [],
+      "project_units": []
+    }
+  ],
+  "published_at": "2026-12-09 09:44:21",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "中标或成交",
+  "title": "国网上海电力电科院（华东电试院）2026年第十一次服务授权谈判采购成交公告",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2026120915691174_2018060501171111"
+}

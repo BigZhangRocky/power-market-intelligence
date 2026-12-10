@@ -1,0 +1,38 @@
+{
+  "amount_fields": [],
+  "attachment": {
+    "bytes": 38414,
+    "filename": "采购公告.zip",
+    "members": [
+      {
+        "bytes": 40282,
+        "file": "湖北调控云图形及模型数据质量提升服务采购公告.docx",
+        "sha256": "0bceeeab77daf18fc7d3e45b807b34e1d971d09dcaad5127c3fe154d6fa96199",
+        "status": "parsed"
+      }
+    ],
+    "sha256": "4439fe01d0e626ba935f2eef217c30ebfbb8ffc2eaca64fcdbc72abec098424a",
+    "url": "https://sgccetp.com.cn/ecpwcmcore/index/downLoadBid?noticeId=2026120917210046&noticeDetId="
+  },
+  "attachment_notes": [],
+  "attachment_status": "downloaded",
+  "awards": [],
+  "body_sha256": "3c5d67136a6df677f5411b30678ebef4a29b62e6e1d1ccf6c189619829a033fe",
+  "buyer": "南京南瑞信息通信科技有限公司",
+  "channel": "doci-bid",
+  "date": "2026-12-09",
+  "demand": [],
+  "lifecycle_key": "NARI-XTKJ-F23-202612015",
+  "notice_id": "2026120917210046",
+  "numbers": [
+    "NARI-XTKJ-F23-202612015"
+  ],
+  "org": "南京南瑞信息通信科技有限公司",
+  "packages": [],
+  "published_at": "2026-12-09",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "招标或采购",
+  "title": "湖北调控云图形及模型数据质量提升服务",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-bid/2026120917210046_2018032900295987"
+}

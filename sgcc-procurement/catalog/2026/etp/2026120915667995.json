@@ -1,0 +1,235 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "not_offered",
+  "awards": [
+    {
+      "分标编号": "CY0926SPNF11-01",
+      "包名称": "2027年度隔油池及管道疏通污水处理技术服务(流标重招)",
+      "成交人": "上海蓝幸环保科技有限公司",
+      "成交折扣率/金额（万元）": "19.510360"
+    },
+    {
+      "分标编号": "CY0926SPNF11-01",
+      "包名称": "印刷机械维护保养(流标重招)",
+      "成交人": "流标",
+      "成交折扣率/金额（万元）": "/"
+    },
+    {
+      "分标编号": "CY0926SPNF11-01",
+      "包名称": "基于计量大数据的园区电-碳协同调控关键技术研究及平台研制应用",
+      "成交人": "上海海事大学",
+      "成交折扣率/金额（万元）": "61.904000"
+    },
+    {
+      "分标编号": "CY0926SPNF11-01",
+      "包名称": "电化学储能电池宽频动态特性及系统级半实物仿真研究",
+      "成交人": "上海交通大学",
+      "成交折扣率/金额（万元）": "96.800000"
+    },
+    {
+      "分标编号": "CY0926SPNF11-01",
+      "包名称": "输电杆塔地脚螺栓多维状态智能感知与长期服役性能评估研究与应用",
+      "成交人": "上海市建筑科学研究院有限公司",
+      "成交折扣率/金额（万元）": "79.420000"
+    },
+    {
+      "分标编号": "CY0926SPNF11-01",
+      "包名称": "新型储能安全管理系统技术服务",
+      "成交人": "苏州壹伏安科技有限公司",
+      "成交折扣率/金额（万元）": "53.622000"
+    },
+    {
+      "分标编号": "CY0926SPNF11-01",
+      "包名称": "固态变压器产业全链条分析与商业化应用对策研究培育咨询服务",
+      "成交人": "上海电力大学",
+      "成交折扣率/金额（万元）": "24.200000"
+    },
+    {
+      "分标编号": "CY0926SPNF11-02",
+      "包名称": "2026-2027年度一次设备及线材类物资到货前质量检测",
+      "成交人": "国网电力科学研究院有限公司",
+      "成交折扣率/金额（万元）": "95.00%"
+    },
+    {
+      "分标编号": "CY0926SPNF11-02",
+      "包名称": "2026-2027年度高压开关类物资到货前质量检测",
+      "成交人": "上海电气输配电试验中心有限公司",
+      "成交折扣率/金额（万元）": "97.60%"
+    },
+    {
+      "分标编号": "CY0926SPNF11-02",
+      "包名称": "2026-2027年度线圈开关类物资到货前质量检测",
+      "成交人": "苏州电器科学研究院股份有限公司",
+      "成交折扣率/金额（万元）": "99.00%"
+    },
+    {
+      "分标编号": "CY0926SPNF11-02",
+      "包名称": "2026-2027年度低压开关类物资到货前质量检测",
+      "成交人": "浙江华电器材检测研究院有限公司",
+      "成交折扣率/金额（万元）": "92.50%"
+    },
+    {
+      "分标编号": "CY0926SPNF11-02",
+      "包名称": "2026-2027年度低压开关及材料类物资到货前质量检测",
+      "成交人": "浙江华电器材检测研究院有限公司",
+      "成交折扣率/金额（万元）": "92.50%"
+    },
+    {
+      "分标编号": "CY0926SPNF11-02",
+      "包名称": "2026-2027年度线缆类物资到货前质量检测",
+      "成交人": "上海国缆检测股份有限公司",
+      "成交折扣率/金额（万元）": "92.20%"
+    }
+  ],
+  "body_sha256": "7a4470ec0f345b6e1fe80b22791ee341d9b144f65fe369e3fb14906797d2132f",
+  "buyer": "国网上海市电力公司电力科学研究院",
+  "channel": "doci-win",
+  "date": "2026-12-09",
+  "demand": [],
+  "lifecycle_key": "CY0926SPNF11",
+  "notice_id": "2026120915667995",
+  "numbers": [
+    "CY0926SPNF11"
+  ],
+  "org": "国网上海市电力公司电力科学研究院",
+  "packages": [
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SPNF11-01",
+      "package_name": "2027年度隔油池及管道疏通污水处理技术服务(流标重招)",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SPNF11-01",
+      "package_name": "印刷机械维护保养(流标重招)",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SPNF11-01",
+      "package_name": "基于计量大数据的园区电-碳协同调控关键技术研究及平台研制应用",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SPNF11-01",
+      "package_name": "电化学储能电池宽频动态特性及系统级半实物仿真研究",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SPNF11-01",
+      "package_name": "输电杆塔地脚螺栓多维状态智能感知与长期服役性能评估研究与应用",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SPNF11-01",
+      "package_name": "新型储能安全管理系统技术服务",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SPNF11-01",
+      "package_name": "固态变压器产业全链条分析与商业化应用对策研究培育咨询服务",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SPNF11-02",
+      "package_name": "2026-2027年度一次设备及线材类物资到货前质量检测",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SPNF11-02",
+      "package_name": "2026-2027年度高压开关类物资到货前质量检测",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SPNF11-02",
+      "package_name": "2026-2027年度线圈开关类物资到货前质量检测",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SPNF11-02",
+      "package_name": "2026-2027年度低压开关类物资到货前质量检测",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SPNF11-02",
+      "package_name": "2026-2027年度低压开关及材料类物资到货前质量检测",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SPNF11-02",
+      "package_name": "2026-2027年度线缆类物资到货前质量检测",
+      "package_numbers": [],
+      "project_units": []
+    }
+  ],
+  "published_at": "2026-12-09 09:30:58",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "中标或成交",
+  "title": "国网上海电力电科院（璞能）2026年第十一次服务授权谈判采购成交公告",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2026120915667995_2018060501171111"
+}

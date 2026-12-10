@@ -1,0 +1,38 @@
+{
+  "amount_fields": [],
+  "attachment": {
+    "bytes": 28331,
+    "filename": "采购公告.zip",
+    "members": [
+      {
+        "bytes": 29941,
+        "file": "采购公告15FU05.docx",
+        "sha256": "3cba7fb0004364c3d85b5fc652d9bbe71d46464910409466347d178f2c10eea9",
+        "status": "parsed"
+      }
+    ],
+    "sha256": "252454fbd8a0e173348cc81f65e2312807edd9a3bf303f454c68be35890ad9af",
+    "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/downLoadBid?noticeId=2612083228849246&noticeDetId="
+  },
+  "attachment_notes": [],
+  "attachment_status": "downloaded",
+  "awards": [],
+  "body_sha256": "c9e29c3f89bc196c6e2c11f462706bb8c6a38f83718747e737d1f207150af123",
+  "buyer": "国网湖北省电力有限公司电力科学研究院",
+  "channel": "doci-bid",
+  "date": "2026-12-08",
+  "demand": [],
+  "lifecycle_key": "15FU05",
+  "notice_id": "2612083228849246",
+  "numbers": [
+    "15FU05"
+  ],
+  "org": "国网湖北省电力有限公司电力科学研究院",
+  "packages": [],
+  "published_at": "2026-12-08",
+  "round": "未明示",
+  "source": "ecp",
+  "stage": "招标或采购",
+  "title": "国网湖北电力电科院2026年第五次服务授权谈判采购",
+  "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2612083228849246_2018032900295987"
+}

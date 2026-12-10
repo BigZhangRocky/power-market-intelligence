@@ -1,0 +1,25 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "not_offered",
+  "awards": [],
+  "body_sha256": "9f3d3e9bb1f5a0aae02acc398a2d7da4eba5537b9fd88bf0e8cf249e049582ab",
+  "buyer": "国电南瑞南京控制系统有限公司",
+  "channel": "doci-change",
+  "date": "2026-12-09",
+  "demand": [],
+  "lifecycle_key": "NARI-YDGS-D81-20261210",
+  "notice_id": "2026120915902904",
+  "numbers": [
+    "NARI-YDGS-D81-20261210"
+  ],
+  "org": "国电南瑞用电分公司",
+  "packages": [],
+  "published_at": "2026-12-09",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "变更",
+  "title": "国网上海电科院电能质量监测数据承载应用能力提升改造项目-业务研判数据服务模块变更公告1",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-change/2026120915902904_2018032900295987"
+}

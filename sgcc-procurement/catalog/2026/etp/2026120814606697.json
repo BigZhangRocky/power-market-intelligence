@@ -1,0 +1,38 @@
+{
+  "amount_fields": [],
+  "attachment": {
+    "bytes": 38312,
+    "filename": "采购公告.zip",
+    "members": [
+      {
+        "bytes": 40201,
+        "file": "湖北省调值班管理功能部署调试服务采购公告.docx",
+        "sha256": "da2528413134210f696b9aaa7cfe59534d047414ba2af8c5b34e3e676b78e7e7",
+        "status": "parsed"
+      }
+    ],
+    "sha256": "43f870a814f6b3e6f40c5ef4ca74e5eacabb2a18b5078dc99f2ae362dd69521c",
+    "url": "https://sgccetp.com.cn/ecpwcmcore/index/downLoadBid?noticeId=2026120814606697&noticeDetId="
+  },
+  "attachment_notes": [],
+  "attachment_status": "downloaded",
+  "awards": [],
+  "body_sha256": "db1a61c2b379aa76d5055317d36beb09855ef861bfbf408cef0a5ee31a04b98b",
+  "buyer": "南京南瑞信息通信科技有限公司",
+  "channel": "doci-bid",
+  "date": "2026-12-08",
+  "demand": [],
+  "lifecycle_key": "NARI-XTKJ-F30-202612015",
+  "notice_id": "2026120814606697",
+  "numbers": [
+    "NARI-XTKJ-F30-202612015"
+  ],
+  "org": "南京南瑞信息通信科技有限公司",
+  "packages": [],
+  "published_at": "2026-12-08",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "招标或采购",
+  "title": "湖北省调值班管理功能部署调试服务",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-bid/2026120814606697_2018032900295987"
+}

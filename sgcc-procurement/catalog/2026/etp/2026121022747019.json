@@ -1,0 +1,38 @@
+{
+  "amount_fields": [],
+  "attachment": {
+    "bytes": 38446,
+    "filename": "采购公告.zip",
+    "members": [
+      {
+        "bytes": 40320,
+        "file": "湖北调控云发电设备模型质量提升服务采购公告.docx",
+        "sha256": "663f0a73a0640b9e423f9655a8710cf334cbda7297bf893ce12bb32bf5760d48",
+        "status": "parsed"
+      }
+    ],
+    "sha256": "cd561882edcf3470e0c7448897bb080996189e4ac8375f589427c13784f6bcdc",
+    "url": "https://sgccetp.com.cn/ecpwcmcore/index/downLoadBid?noticeId=2026121022747019&noticeDetId="
+  },
+  "attachment_notes": [],
+  "attachment_status": "downloaded",
+  "awards": [],
+  "body_sha256": "88d206665d3c207852b9387e68ec6f5eb7ec03ea49a16c34565b6cd8facdd03e",
+  "buyer": "南京南瑞信息通信科技有限公司",
+  "channel": "doci-bid",
+  "date": "2026-12-10",
+  "demand": [],
+  "lifecycle_key": "NARI-XTKJ-F07-202612010",
+  "notice_id": "2026121022747019",
+  "numbers": [
+    "NARI-XTKJ-F07-202612010"
+  ],
+  "org": "南京南瑞信息通信科技有限公司",
+  "packages": [],
+  "published_at": "2026-12-10",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "招标或采购",
+  "title": "湖北调控云发电设备模型质量提升服务",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-bid/2026121022747019_2018032900295987"
+}
