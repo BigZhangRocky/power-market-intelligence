@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "0d785d5828509e48df5332001ebacb048a3bb79b1806c71b73fdae3be4821db3",
+  "channel": "招标公告",
+  "date": "2022-10-31",
+  "numbers": [
+    "CG0000022001540455"
+  ],
+  "org": "中国南方电网有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "284.85"
+      },
+      "name": "南网总调OCS系统跨省备用一键调用等4项功能加装项目"
+    }
+  ],
+  "published_at": "2022-10-31 16:02:59",
+  "stage": "招标",
+  "stage_group": "CG0000022001540455|招标",
+  "title": "南网总调OCS系统跨省备用一键调用等4项功能加装项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200320789.jhtml"
+}

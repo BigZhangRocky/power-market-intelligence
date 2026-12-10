@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "431ff222f7f8a2adb1ec9220f4ae3b2c6eb211b747d8b7788d11baa132410ec6",
+  "channel": "招标公告",
+  "date": "2023-10-10",
+  "numbers": [
+    "CG2100022001607866"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "630"
+      },
+      "name": "移动应用平台融合基座开发服务"
+    }
+  ],
+  "published_at": "2023-10-10 16:09:54",
+  "stage": "招标",
+  "stage_group": "CG2100022001607866|招标",
+  "title": "南方电网数字平台科技（广东）有限公司2023年移动应用平台信创适配改造及安全提升项目(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200341799.jhtml"
+}

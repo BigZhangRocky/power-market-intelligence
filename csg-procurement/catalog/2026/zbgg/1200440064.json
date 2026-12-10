@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "2a16d9e3bd558b4148b46d333327d86daca0ba720b5b27386e5336dd261db6ed",
+  "channel": "招标公告",
+  "date": "2026-08-21",
+  "numbers": [
+    "CG0600022002383807"
+  ],
+  "org": "贵州电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "单价最高限价（元/人/日）",
+        "value_text": "375"
+      },
+      "name": "【1-1】贵州电力建设监理咨询有限责任公司服务类2027-2028年监理技术辅助服务框架招标"
+    }
+  ],
+  "published_at": "2026-08-21 19:35:08",
+  "stage": "招标",
+  "stage_group": "CG0600022002383807|招标",
+  "title": "贵州电力建设监理咨询有限责任公司服务类2027-2028年监理技术辅助服务框架招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200440064.jhtml"
+}

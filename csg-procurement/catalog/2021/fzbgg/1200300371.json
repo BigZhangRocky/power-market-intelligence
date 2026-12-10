@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "4cebc246f552b349ba8b01871f3c3e79508684903bb73ca6dc9c3634a4644455",
+  "channel": "非招标公告",
+  "date": "2021-11-19",
+  "numbers": [
+    "0006200000086019",
+    "00062000000860191"
+  ],
+  "org": "南方电网数字电网研究院有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "35"
+      },
+      "name": "调度指挥控制系统与OCS系统接口采购"
+    }
+  ],
+  "published_at": "2021-11-19 08:52:08",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "2021年南网数研院数字电网分公司调度指挥控制系统与OCS系统接口采购采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200300371.jhtml"
+}

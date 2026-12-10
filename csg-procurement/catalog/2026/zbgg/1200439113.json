@@ -1,0 +1,109 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "d936b5376d07c5b44c0c832856fb746d00df79aaf3cd7f28bdfc16d8ee6a3f88",
+  "channel": "招标公告",
+  "date": "2026-08-13",
+  "numbers": [
+    "CG2700022002369347"
+  ],
+  "org": "广州供电局",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "142.5"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "142.5"
+      },
+      "name": "输电线路散股修复机器人的研究与应用（技术开发）"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "39.986"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "39.986"
+      },
+      "name": "输电线路散股修复机器人的研究与应用（设备试制）"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "137.2"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "137.2"
+      },
+      "name": "架空输电线路在线监测设备无人机挂拆技术研究（技术开发）"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "46.95"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "46.95"
+      },
+      "name": "架空输电线路在线监测设备无人机挂拆技术研究（设备试制）"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "173"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "173"
+      },
+      "name": "多组态多功能电力电子构建块关键技术研究——自适应决策控制技术研究"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "80.3"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "80.3"
+      },
+      "name": "多组态多功能电力电子构建块关键技术研究——多模块多组态综合治理装备试制"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "98.96"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "98.96"
+      },
+      "name": "电力电子互联系统电压与稳定性仿真研究（仿真研究）"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "133"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "133"
+      },
+      "name": "电力电子互联系统电压与稳定性仿真研究（能量路由器试制）"
+    }
+  ],
+  "published_at": "2026-08-13 10:22:37",
+  "stage": "招标",
+  "stage_group": "CG2700022002369347|招标",
+  "title": "2026年广州供电局科技项目（第十二批）之输电线路散股修复机器人的研究与应用、输电线路在线监测设备无人机挂拆技术研究、多组态多功能电力电子构建块关键技术研究、电力电子互联系统电压与稳定性仿真研究招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200439113.jhtml"
+}

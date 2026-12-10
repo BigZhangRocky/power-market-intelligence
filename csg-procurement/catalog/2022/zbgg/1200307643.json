@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "e2baf840248899c18b8af0066865faaf9010ba94934952e17e59a0180114874e",
+  "channel": "招标公告",
+  "date": "2022-03-31",
+  "numbers": [
+    "0002200000088734",
+    "00022000000887341"
+  ],
+  "org": "云南电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "/"
+      },
+      "name": "包1"
+    }
+  ],
+  "published_at": "2022-03-31 11:56:44",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "云南电网有限责任公司2022年电力调度控制中心第1批生产、信息等项目技术服务类专项采购（公开招标）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200307643.jhtml"
+}

@@ -1,0 +1,39 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "45bfc787f952ab4a4a4e53a24c7ad31a89c25b103c4781a1f8519c448506db78",
+  "channel": "招标公告",
+  "date": "2024-07-05",
+  "numbers": [
+    "CG0000022001801733"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "200"
+      },
+      "name": "电力系统实用化负荷模型研究"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "200"
+      },
+      "name": "变电站级负荷等值技术及模型准确度评价方法研究"
+    },
+    {
+      "name": "电力系统实用化负荷模型研究"
+    },
+    {
+      "name": "变电站级负荷等值技术及模型准确度评价方法研究"
+    }
+  ],
+  "published_at": "2024-07-05 15:43:15",
+  "stage": "招标",
+  "stage_group": "CG0000022001801733|招标",
+  "title": "南网总调面向新型电力系统安全稳定分析的负荷建模理论与工程实用技术研究项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200363007.jhtml"
+}

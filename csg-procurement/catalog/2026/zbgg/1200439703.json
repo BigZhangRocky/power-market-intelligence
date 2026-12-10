@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "63f26086bcf775cba41e6a0e7a537715a4bbc97530ff5f8465ad4ad96c051a62",
+  "channel": "招标公告",
+  "date": "2026-08-19",
+  "numbers": [
+    "CG3100022002363363"
+  ],
+  "org": "南方电网新型电力系统（北京）研究院有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "2/人月，框架采购限单价"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "720"
+      },
+      "name": "南网北京研究院2026-2029年科技研发辅助服务项目"
+    }
+  ],
+  "published_at": "2026-08-19 15:14:27",
+  "stage": "招标",
+  "stage_group": "CG3100022002363363|招标",
+  "title": "南网北京研究院2026-2029年科技研发辅助服务项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200439703.jhtml"
+}

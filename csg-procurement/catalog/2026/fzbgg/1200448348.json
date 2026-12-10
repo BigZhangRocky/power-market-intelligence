@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "4a74bb17b095fb011e47a127481307af15bdd77d6a44cab3d54b848b18995c3c",
+  "channel": "非招标公告",
+  "date": "2026-11-03",
+  "numbers": [
+    "CG2100062002421798"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "89"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "89"
+      },
+      "name": "标包1"
+    }
+  ],
+  "published_at": "2026-11-03 16:54:56",
+  "stage": "非招标采购",
+  "stage_group": "CG2100062002421798|非招标采购",
+  "title": "南方电网数字电网集团有限公司2026年度人工智能人才培养项目运营服务公开谈判采购项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200448348.jhtml"
+}

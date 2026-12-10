@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "9ace0feda8bb1fc1aeeeaebf9b3eb993cc12d13b77dc90506b7001761013ed63",
+  "channel": "非招标公告",
+  "date": "2026-08-26",
+  "numbers": [
+    "CG2100062002354966"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "45"
+      },
+      "name": "加密装置技术服务"
+    }
+  ],
+  "published_at": "2026-08-26 18:10:01",
+  "stage": "非招标采购",
+  "stage_group": "CG2100062002354966|非招标采购",
+  "title": "2026年南方电网数据平台与安全（广东）有限公司研发仿真安全支撑服务等2个标的采购项目公开谈判(二次采购)采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200440425.jhtml"
+}

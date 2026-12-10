@@ -1,0 +1,47 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "54854b622b2de073f0e14e8dc9462793745ed4d982ff0cfff60860d3c686c9ec",
+  "channel": "招标公告",
+  "date": "2026-09-30",
+  "numbers": [
+    "CG0000022002309987"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "191.4"
+      },
+      "name": "新型储能为主的调节资源数据治理及全维运行特性量化评估技术"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "351.6"
+      },
+      "name": "新型储能响应性能指标体系构建与调度运行评价关键技术"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "361.28"
+      },
+      "name": "基于随机生产模拟的新型储能优化调度决策技术"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "409"
+      },
+      "name": "新型储能为主的调节资源全景监视及综合评估系统研发"
+    }
+  ],
+  "published_at": "2026-09-30 15:54:27",
+  "stage": "招标",
+  "stage_group": "CG0000022002309987|招标",
+  "title": "南方总调新型储能调度运行全景监视、运营分析与高效运用技术与系统研发项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200444600.jhtml"
+}

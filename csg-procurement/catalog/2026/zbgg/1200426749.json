@@ -1,0 +1,45 @@
+{
+  "archive_exact": [
+    "history/procurement/2026.md"
+  ],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "5193302ed6cdc10a839e12251c5b0c91309313cd9a0e70fca7f4a6eabe60737b",
+  "channel": "招标公告",
+  "date": "2026-04-08",
+  "numbers": [
+    "CG0000022002262327"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "332.93"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "332.93"
+      },
+      "name": "标包1：平台及应用相关功能加装改造"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "499.4"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "499.4"
+      },
+      "name": "标包2：出清算法相关功能加装改造"
+    }
+  ],
+  "published_at": "2026-04-08 17:08:55",
+  "stage": "招标",
+  "stage_group": "CG0000022002262327|招标",
+  "title": "南方区域电力现货市场技术支持系统19项功能加装项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200426749.jhtml"
+}

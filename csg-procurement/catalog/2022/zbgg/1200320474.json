@@ -1,0 +1,273 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "c5d52c1173a5fc1220157ff281aeb7c29b8abb18d70a22265292615ec9db8c8b",
+  "channel": "招标公告",
+  "date": "2022-10-26",
+  "numbers": [
+    "CG0300022001541418"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "540"
+      },
+      "name": "潮州供电局主网OCS功能加装、备调OCS到期更换"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "364.7871"
+      },
+      "name": "潮州供电局配网OCS系统功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "605"
+      },
+      "name": "东莞供电局主网OCS系统功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "814.7"
+      },
+      "name": "佛山供电局主配网OCS系统功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "585.5195"
+      },
+      "name": "河源供电局主、配网OCS功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "40"
+      },
+      "name": "河源供电局电网运行管理系统全量流程及数据迁移功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "200"
+      },
+      "name": "惠州供电局主网OCS系统功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "394"
+      },
+      "name": "惠州供电局配网OCS系统功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "215"
+      },
+      "name": "江门供电局主网OCS系统功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "599"
+      },
+      "name": "江门供电局配网OCS系统功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "812"
+      },
+      "name": "揭阳供电局主、配网OCS功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "53.2"
+      },
+      "name": "揭阳供电局OMS全量流程及数据迁移改造"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "725.0472"
+      },
+      "name": "茂名供电局主、配网OCS系统功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "272.440152"
+      },
+      "name": "梅州供电局地调OCS系统10kV母线失压辅助监测等功能配套改造"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "160"
+      },
+      "name": "梅州供电局配网OCS本质安全等功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "70"
+      },
+      "name": "清远供电局主网系统功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "70"
+      },
+      "name": "清远供电局配网系统功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "656.31"
+      },
+      "name": "汕头供电局主网OCS系统功能改造"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "395.5175"
+      },
+      "name": "汕头供电局配网OCS系统功能改造"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "904.693"
+      },
+      "name": "汕尾供电局主、配网OCS系统功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "1324"
+      },
+      "name": "韶关供电局主配网OCS系统功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "50"
+      },
+      "name": "韶关供电局OMS全量流程及数据迁移改造"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "659.7038"
+      },
+      "name": "阳江供电局配网OCS系统功能加装技术开发"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "825.09"
+      },
+      "name": "阳江供电局主网OCS系统功能加装技术开发"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "156.6592"
+      },
+      "name": "阳江供电局主网OMS系统全量流程及数据迁移等项目技术开发"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "546"
+      },
+      "name": "云浮供电局主网OCS系统功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "52.5"
+      },
+      "name": "云浮供电局电网运行管理系统（OMS）全量流程及数据迁移改造"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "263.8321"
+      },
+      "name": "湛江供电局主网OCS系统源端维护等功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "58.0992"
+      },
+      "name": "湛江供电局主网OMS系统全量流程及数据迁移"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "554.8493"
+      },
+      "name": "湛江供电局配网OCS功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "510"
+      },
+      "name": "肇庆供电局地调OCS系统功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "70"
+      },
+      "name": "肇庆供电局主网备调系统权限改造配套功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "981"
+      },
+      "name": "肇庆供电局配网OCS系统功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "682.88"
+      },
+      "name": "中山供电局主网OCS主站系统一键停控等功能加装（2022）"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "54.75"
+      },
+      "name": "中山供电局OMS全量流程及数据迁移改造（2022）"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "756"
+      },
+      "name": "珠海局主配网OCS功能加装"
+    }
+  ],
+  "published_at": "2022-10-26 18:00:42",
+  "stage": "招标",
+  "stage_group": "CG0300022001541418|招标",
+  "title": "广东电网有限责任公司2022年-2023年调度自动化主站系统功能开发公开招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200320474.jhtml"
+}

@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "4e93ce37f75d92795c9f4e02b143c0bfe772e0c46ea8f87b7986d3448fccab3e",
+  "channel": "招标公告",
+  "date": "2022-04-24",
+  "numbers": [
+    "0002200000089205",
+    "00022000000892051"
+  ],
+  "org": "南方电网数字电网研究院有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "160"
+      },
+      "name": "输电线路微气象MEMS风速风向传感技术研究"
+    }
+  ],
+  "published_at": "2022-04-24 11:13:01",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "2022年南网数研院输电线路微气象MEMS风速风向传感技术研究项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200308948.jhtml"
+}

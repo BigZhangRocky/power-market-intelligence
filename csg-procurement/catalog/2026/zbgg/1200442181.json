@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "e6faccea8e9ee4e67031363482a2e31feada50ce4d7e6a59262e16ea8b1ef1aa",
+  "channel": "招标公告",
+  "date": "2026-09-11",
+  "numbers": [
+    "CG1500022002390956"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "90"
+      },
+      "name": "全自主化多物理场仿真软件采购"
+    }
+  ],
+  "published_at": "2026-09-11 15:37:22",
+  "stage": "招标",
+  "stage_group": "CG1500022002390956|招标",
+  "title": "南网科研院全自主化多物理场仿真软件公开招标采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200442181.jhtml"
+}

@@ -1,0 +1,41 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "ff7c89d4e5ad1108020a76cb158687850f4011c2c53bb72bdac0881f623fc266",
+  "channel": "非招标公告",
+  "date": "2023-12-11",
+  "numbers": [
+    "CG0500062001654989",
+    "CG05000620016549891"
+  ],
+  "org": "云南电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "详见报价表"
+      },
+      "name": "包1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "30.318"
+      },
+      "name": "包1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "43.8"
+      },
+      "name": "包1"
+    }
+  ],
+  "published_at": "2023-12-11 17:45:52",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "云南电网有限责任公司2023年电力调度控制中心搬迁及升级改造工程自动化专业物资扩容货物类专项采购（公开竞争性谈判）采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200347143.jhtml"
+}

@@ -1,0 +1,65 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "42740561d0f2fb8bed5c3840e2c152e9b5878db287c032fc29ebc15d8ec1c1af",
+  "channel": "非招标公告",
+  "date": "2026-10-22",
+  "numbers": [
+    "CG0300062002415664"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "26"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "26"
+      },
+      "name": "移动检测装置样机试制-雷电冲击模块（二次）"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "72"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "72"
+      },
+      "name": "MEMS微水传感器等一批材料"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "34.43"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "34.43"
+      },
+      "name": "基于鸿蒙操作系统的视频终端（挂线型+枪型、内置国密算法硬件加密）设备试制"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "8.7"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "8.7"
+      },
+      "name": "液氮"
+    }
+  ],
+  "published_at": "2026-10-22 21:39:57",
+  "stage": "非招标采购",
+  "stage_group": "CG0300062002415664|非招标采购",
+  "title": "广东电科院2026年第7批货物（移动检测装置样机试制-雷电冲击模块（二次）、MEMS微水传感器等一批材料、基于鸿蒙操作系统的视频终端（挂线型+枪型、内置国密算法硬件加密）设备试制等4个标的）购置采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200446757.jhtml"
+}

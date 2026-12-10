@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "483e8d09a83a2beb4be1d74231a10a88c2f344229b360e9fbd77c2204a0233a3",
+  "channel": "招标公告",
+  "date": "2022-07-21",
+  "numbers": [
+    "00022000000901331"
+  ],
+  "org": "海南电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "6433.3875"
+      },
+      "name": "海南电网新一代省地一体化OCS建设工程-设备采购及系统集成"
+    }
+  ],
+  "published_at": "2022-07-21 17:59:56",
+  "stage": "招标",
+  "stage_group": "00022000000901331|招标",
+  "title": "海南电网有限责任公司2022年新一代省地一体化OCS建设工程-设备采购及系统集成招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200314130.jhtml"
+}

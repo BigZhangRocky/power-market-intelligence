@@ -1,0 +1,52 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "97aa2f9593792500f07baea89056b55f35d291eebc45b9097a9d3b2affe2dd5f",
+  "channel": "招标公告",
+  "date": "2026-09-11",
+  "numbers": [
+    "CG2700022002381888"
+  ],
+  "org": "广州供电局",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "495.75"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "495.75"
+      },
+      "name": "基于固态自旋效应的中距离电流非接触测量技术研究（技术开发）"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "130.91"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "130.91"
+      },
+      "name": "大规模分布式资源接入的新型配电网仿真与运行实用化功能开发（技术开发）"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "340"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "340"
+      },
+      "name": "融合通感一体的电力专用5G-A轻量化智简核心网关键技术研究及场景化示范验证（系统研制与设备研制）"
+    }
+  ],
+  "published_at": "2026-09-11 16:12:28",
+  "stage": "招标",
+  "stage_group": "CG2700022002381888|招标",
+  "title": "2026年广州供电局科技项目（第三批）之电流非接触测量、配电网仿真、电力专用5G-A等招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200442297.jhtml"
+}

@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "6d9c74812e9ba676f7bd24870c9c3e1eab89566fc4bc8b62abab4e779ab4cae9",
+  "channel": "非招标公告",
+  "date": "2026-10-26",
+  "numbers": [
+    "CG0200062002430671"
+  ],
+  "org": "南方电网储能股份有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "47.315"
+      },
+      "name": "修试公司2027-2028年档案管理服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "72"
+      },
+      "name": "云南储能公司2027-2029年档案辅助服务"
+    }
+  ],
+  "published_at": "2026-10-26 15:25:20",
+  "stage": "非招标采购",
+  "stage_group": "CG0200062002430671|非招标采购",
+  "title": "南网储能修试公司、云南储能公司档案辅助服务公开谈判采购项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200447111.jhtml"
+}

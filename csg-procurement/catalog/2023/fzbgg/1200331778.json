@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "729b0119bbfcfd982c45e5c857ef1797a76fea58ca9cb2979faa201c4bb2519a",
+  "channel": "非招标公告",
+  "date": "2023-04-28",
+  "numbers": [
+    "CG1500062001577052",
+    "CG15000620015770521"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "296"
+      },
+      "name": "MEMS油中溶解气体分离传感芯片制片、集成及测试"
+    }
+  ],
+  "published_at": "2023-04-28 16:42:45",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "南网科研院MEMS油中溶解气体分离传感芯片制片、集成及测试采购采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200331778.jhtml"
+}

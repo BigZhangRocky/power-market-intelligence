@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "3f81bbb6f2f4912845b1794f7f3cfab1d0f9863e9461387c5e6477446bfabe42",
+  "channel": "非招标公告",
+  "date": "2022-02-24",
+  "numbers": [
+    "0002200000087201",
+    "00022000000872011"
+  ],
+  "org": "云南电网公司",
+  "packages": [
+    {
+      "name": "包1：变压器"
+    }
+  ],
+  "published_at": "2022-02-24 12:05:23",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "云南电网有限责任公司2021年南方电网“调度云”云南备用节点建设工程-基础设施部分货物类专项采购（标5包1转公开竞争性谈判）采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200305926.jhtml"
+}

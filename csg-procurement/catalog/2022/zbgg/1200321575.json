@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "c49fa65fd633e6f65f47719e28a6999812718a884603ef4d43742d6ace13fb78",
+  "channel": "招标公告",
+  "date": "2022-11-10",
+  "numbers": [
+    "0002200000091791",
+    "00022000000917911"
+  ],
+  "org": "南方电网数字电网研究院有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "233"
+      },
+      "name": "2022年南网数研院基于MEMS的微型智能集成传感技术研究支持"
+    }
+  ],
+  "published_at": "2022-11-10 22:38:06",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "2022年南网数研院基于MEMS的微型智能集成传感技术研究支持项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200321575.jhtml"
+}

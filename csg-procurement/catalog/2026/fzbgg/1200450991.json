@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "43de3b11275f2dc6b7ed4847905a7ac8b679a8b331c2afc025ecf11837d82bc0",
+  "channel": "非招标公告",
+  "date": "2026-11-20",
+  "numbers": [
+    "CG3800062002446512"
+  ],
+  "org": "南方电网贵州电动汽车服务有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "/"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "81.2"
+      },
+      "name": "【1-1】南方电网贵州电动汽车服务有限公司服务类2026年-2028年充电桩计量前置检测、法定计量强检全流程辅助服务及安全检测公开谈判"
+    }
+  ],
+  "published_at": "2026-11-20 18:32:56",
+  "stage": "非招标采购",
+  "stage_group": "CG3800062002446512|非招标采购",
+  "title": "南方电网贵州电动汽车服务有限公司服务类2026年-2028年充电桩计量前置检测、法定计量强检全流程辅助服务及安全检测公开谈判采购采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200450991.jhtml"
+}

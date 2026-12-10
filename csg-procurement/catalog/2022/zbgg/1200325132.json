@@ -1,0 +1,47 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "9ac39f50c002adbd05bbcd43e0ef8c674a29f45d690297ec27231f40ac6fb792",
+  "channel": "招标公告",
+  "date": "2022-12-23",
+  "numbers": [
+    "CG07000220015449761"
+  ],
+  "org": "海南电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "312.7316"
+      },
+      "name": "海南电网配网OMS系统软硬件功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "169.0072"
+      },
+      "name": "海南电网调度运行数据分析与报表管理功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "162.1052"
+      },
+      "name": "海南电网调度自动化运行管控系统功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "113.9033"
+      },
+      "name": "海南电网通信运行管控系统优化升级项目"
+    }
+  ],
+  "published_at": "2022-12-23 20:57:14",
+  "stage": "招标",
+  "stage_group": "CG07000220015449761|招标",
+  "title": "海南电网有限责任公司2022年配网OMS系统软硬件功能加装等项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200325132.jhtml"
+}

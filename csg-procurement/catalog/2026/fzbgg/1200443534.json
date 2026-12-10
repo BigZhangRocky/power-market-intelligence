@@ -1,0 +1,28 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "c2df3ba57e9ae2030958de34f596860b607a4c97b1653337566caae1e7e7794c",
+  "channel": "非招标公告",
+  "date": "2026-09-21",
+  "numbers": [
+    "CG1500062002393887"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "19.8"
+      },
+      "name": "南网科研院2026年柔性直流主动支撑电网的控制技术与装备（课题二）仿真平台材料采购"
+    }
+  ],
+  "published_at": "2026-09-21 14:17:53",
+  "stage": "非招标采购",
+  "stage_group": "CG1500062002393887|非招标采购",
+  "title": "南网科研院2026年柔性直流主动支撑电网的控制技术与装备（课题二）仿真平台材料采购采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200443534.jhtml"
+}

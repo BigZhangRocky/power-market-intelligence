@@ -1,0 +1,63 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "af01ecda5d1965f0261c601f055b9798e46a0d085a60092599f1b72fce86f95d",
+  "channel": "招标公告",
+  "date": "2026-09-11",
+  "numbers": [
+    "CG2400022002270957"
+  ],
+  "org": "南方电网资本控股有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "详见报价表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "300"
+      },
+      "name": "2026-2028年基金业务辅助服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "详见报价表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "300"
+      },
+      "name": "2026-2028年融资租赁业务辅助服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "详见报价表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "500"
+      },
+      "name": "2026-2028年保险经纪业务辅助服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "详见报价表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "400"
+      },
+      "name": "2026-2028年金融综合辅助服务"
+    }
+  ],
+  "published_at": "2026-09-11 17:26:25",
+  "stage": "招标",
+  "stage_group": "CG2400022002270957|招标",
+  "title": "南方电网产融控股集团有限公司所属单位2026-2028年业务辅助服务框架采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200442362.jhtml"
+}

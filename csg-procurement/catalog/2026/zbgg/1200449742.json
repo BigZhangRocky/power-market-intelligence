@@ -1,0 +1,109 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "b82484dbe0ccbe306aaa59c6ffa875dac6267198103d3721545afc5ca7f0c1d9",
+  "channel": "招标公告",
+  "date": "2026-11-12",
+  "numbers": [
+    "CG0900022002448508"
+  ],
+  "org": "深圳供电局有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "2756.01"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "2756.01"
+      },
+      "name": "MEMS类脑听觉、嗅觉传感芯片流片测试化验加工服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "2289.59"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "2289.59"
+      },
+      "name": "40nmCMOS类脑逻辑计算芯片流片、感算集成封装测试化验加工服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "636"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "636"
+      },
+      "name": "电力设备类脑多源多模态数据加工测试化验加工服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "1420"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "1420"
+      },
+      "name": "视觉类脑感知终端非核心组部件设备研试制服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "1280.81"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "1280.81"
+      },
+      "name": "听嗅觉类脑感知终端和类脑计算终端非核心组部件设备研试制服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价(万元)",
+        "value_text": "2756.01"
+      },
+      "name": "MEMS类脑听觉、嗅觉传感芯片流片测试化验加工服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价(万元)",
+        "value_text": "2289.59"
+      },
+      "name": "40nmCMOS类脑逻辑计算芯片流片、感算集成封装测试化验加工服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价(万元)",
+        "value_text": "636"
+      },
+      "name": "电力设备类脑多源多模态数据加工测试化验加工服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价(万元)",
+        "value_text": "1420"
+      },
+      "name": "视觉类脑感知终端非核心组部件设备研试制服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价(万元)",
+        "value_text": "1280.81"
+      },
+      "name": "听嗅觉类脑感知终端和类脑计算终端非核心组部件设备研试制服务"
+    }
+  ],
+  "published_at": "2026-11-12 21:15:59",
+  "stage": "招标",
+  "stage_group": "CG0900022002448508|招标",
+  "title": "深圳供电局有限公司2026年创新项目（MEMS类脑听觉、嗅觉传感芯片流片测试化验加工服务项目等）服务专项公开招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200449742.jhtml"
+}

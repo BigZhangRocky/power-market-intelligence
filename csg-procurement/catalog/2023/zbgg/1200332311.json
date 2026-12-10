@@ -1,0 +1,34 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "3ecca0f137b2cb9179512ccae29d142b30c1a28c3c9fe5a64127e8686bef0d63",
+  "channel": "招标公告",
+  "date": "2023-05-10",
+  "numbers": [
+    "CG0500022001590773",
+    "CG05000220015907731"
+  ],
+  "org": "云南电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "详见“投标报价表"
+      },
+      "name": "包1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "详见“投标报价表”"
+      },
+      "name": "包1"
+    }
+  ],
+  "published_at": "2023-05-10 17:57:19",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "云南电网有限责任公司2023年云南电力调度控制中心自动化专业服务类专项采购（公开招标）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200332311.jhtml"
+}

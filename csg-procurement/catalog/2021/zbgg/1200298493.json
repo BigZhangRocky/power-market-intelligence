@@ -1,0 +1,131 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "cf0a7c1a30e43cb4e3be28e5cdbfe4977eb2f1211ec149013b2cd21d9bbd42c4",
+  "channel": "招标公告",
+  "date": "2021-10-21",
+  "numbers": [
+    "00022000000798161"
+  ],
+  "org": "海南电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "466.7213"
+      },
+      "name": "海南电网配网OMS系统三期功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "458.841"
+      },
+      "name": "海南电网OPEN3000关键节点设备冗余加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "420.8286"
+      },
+      "name": "主网OMS系统电厂DMZ接入区建设"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "280.456"
+      },
+      "name": "海南电网基于电力市场的OCS功能适应性改造"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "270.0216"
+      },
+      "name": "海南电网应用系统双因子功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "294.7933"
+      },
+      "name": "海南电网调度大屏可视化应用功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "247.3286"
+      },
+      "name": "海南电网自动化机房动环系统改造"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "260.6982"
+      },
+      "name": "海南电网主网自动化主站镜像及培训系统（MTT)建设"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "205.4333"
+      },
+      "name": "海南电网调度信息披露建设"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "222.289"
+      },
+      "name": "海南电网调度自动化系统远程运维调试网建设"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "193.3057"
+      },
+      "name": "配电自动化系统安全接入区功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "173.7221"
+      },
+      "name": "海南电网18个供电局配网工作站加装及安防改造"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "144.1867"
+      },
+      "name": "海南电网配网主站自动调试功能加装项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "146.84"
+      },
+      "name": "海南电网OCS系统功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "115.2753"
+      },
+      "name": "海南电网三个地调（琼海、三亚、儋州）电池组更换"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "114.3748"
+      },
+      "name": "自动化机房规范化整治"
+    }
+  ],
+  "published_at": "2021-10-21 11:57:34",
+  "stage": "招标",
+  "stage_group": "00022000000798161|招标",
+  "title": "海南电网有限责任公司主网OMS系统电厂DMZ接入区建设等项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200298493.jhtml"
+}

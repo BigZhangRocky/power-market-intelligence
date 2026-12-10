@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "52ef5e07753952613ed20860d0ed3cece57d6d9d0b0237b278acfc891d1b0b0e",
+  "channel": "非招标公告",
+  "date": "2026-08-17",
+  "numbers": [
+    "CG2100062002308547"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "39.7894"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "39.7894"
+      },
+      "name": "南网数字集团海南公司2026年配网OMS适应调度业务优化功能基础软件采购"
+    }
+  ],
+  "published_at": "2026-08-17 12:54:11",
+  "stage": "非招标采购",
+  "stage_group": "CG2100062002308547|非招标采购",
+  "title": "南方电网数字电网集团（海南）有限公司2026年配网OMS适应调度业务优化功能基础软件采购公开询比项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200439392.jhtml"
+}

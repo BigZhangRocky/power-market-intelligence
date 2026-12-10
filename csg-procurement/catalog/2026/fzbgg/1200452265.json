@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "79c5aa402e97cfbf4d24962ed3fef756b261c4d25d9cec7a52cc26ac828c61d4",
+  "channel": "非招标公告",
+  "date": "2026-11-30",
+  "numbers": [
+    "CG0500062002425238"
+  ],
+  "org": "云南电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "单价最高限价（元）",
+        "value_text": "详见采购项目报价表"
+      },
+      "name": "包1"
+    }
+  ],
+  "published_at": "2026-11-30 15:51:26",
+  "stage": "非招标采购",
+  "stage_group": "CG0500062002425238|非招标采购",
+  "title": "云南电网有限责任公司2026-2029年会计档案装订及零星辅助服务框架采购（公开询比采购）采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200452265.jhtml"
+}

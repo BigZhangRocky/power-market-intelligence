@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "581b5205f0b6efdd9a5269f44ff44a8bfdbcb05eb8502a34037d4ea9f4e22274",
+  "channel": "非招标公告",
+  "date": "2026-11-09",
+  "numbers": [
+    "CG0000062002349187"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "3818"
+      },
+      "name": "标包1"
+    }
+  ],
+  "published_at": "2026-11-09 18:22:53",
+  "stage": "非招标采购",
+  "stage_group": "CG0000062002349187|非招标采购",
+  "title": "南方总调组件化电力系统定制优化算子库关键技术研究项目（核心算法研发）采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200449163.jhtml"
+}

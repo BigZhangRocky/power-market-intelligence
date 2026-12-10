@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "e242c5a94b16116da61166cb6ba8009df363b191260c6da87893f1e4339d7637",
+  "channel": "招标公告",
+  "date": "2026-11-06",
+  "numbers": [
+    "CG0000022002428460"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "332.58"
+      },
+      "name": "标包1"
+    }
+  ],
+  "published_at": "2026-11-06 16:20:55",
+  "stage": "招标",
+  "stage_group": "CG0000022002428460|招标",
+  "title": "南方总调电力监控网络安全全栈感知与人机协同防控关键技术研究及应用（子项目1：面向网络安全智能感知与自动化运营的协同调度技术研究及应用）项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200448990.jhtml"
+}

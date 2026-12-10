@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "dd13301ca5aec83ddd61267c76a0a73f4e7523e7cb2697ed96968e023e637df0",
+  "channel": "非招标公告",
+  "date": "2022-05-11",
+  "numbers": [
+    "0002200000089513",
+    "00022000000895131"
+  ],
+  "org": "南方电网数字电网研究院有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "62"
+      },
+      "name": "2022年南网数研院主网OMS APP后台服务开发、联调及实施运维"
+    }
+  ],
+  "published_at": "2022-05-11 16:31:48",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "2022年南网数研院主网OMS APP后台服务开发、联调及实施运维项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200309857.jhtml"
+}

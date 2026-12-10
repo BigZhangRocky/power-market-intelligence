@@ -1,0 +1,29 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "01b073d5bc2c80f68d8de0aef9876f92aa5e91133b4f7703532da34298f5c786",
+  "channel": "招标公告",
+  "date": "2021-12-31",
+  "numbers": [
+    "0002200000087491",
+    "00022000000874911"
+  ],
+  "org": "云南电网公司",
+  "packages": [
+    {
+      "name": "包1：基础设施施工"
+    },
+    {
+      "name": "包1：工程监理"
+    }
+  ],
+  "published_at": "2021-12-31 18:42:37",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "云南电网有限责任公司2021年南方电网“调度云”云南备用节点建设工程-基础设施施工及监理采购（公开招标）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200303424.jhtml"
+}

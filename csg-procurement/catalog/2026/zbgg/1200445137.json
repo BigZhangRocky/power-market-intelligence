@@ -1,0 +1,40 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "9dfde762aaf9fbb17fa6f94efbfe61624995f535426297118651f62a780b9f83",
+  "channel": "招标公告",
+  "date": "2026-10-10",
+  "numbers": [
+    "CG0200022002413752"
+  ],
+  "org": "南方电网储能股份有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "450"
+      },
+      "name": "南方电网储能股份有限公司2027年-2029年宣传视频拍摄制作服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "320"
+      },
+      "name": "南方电网储能股份有限公司2027-2029年内部刊物美编刊印服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "187"
+      },
+      "name": "南方电网调峰调频发电有限公司储能科研院面向储能资产参与电力现货市场的报价辅助决策技术开发"
+    }
+  ],
+  "published_at": "2026-10-10 14:34:53",
+  "stage": "招标",
+  "stage_group": "CG0200022002413752|招标",
+  "title": "南网储能公司宣传视频拍摄制作、内部刊物美编刊印服务，储能科研院面向储能资产参与电力现货市场的报价辅助决策技术开发公开招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200445137.jhtml"
+}

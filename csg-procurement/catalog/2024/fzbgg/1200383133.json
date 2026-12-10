@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "acbd51b446b79a5989e5266c6ad8b9e4a08563e19a2a0f0010ca4445ab506656",
+  "channel": "非招标公告",
+  "date": "2024-12-23",
+  "numbers": [
+    "CG0700062001918790"
+  ],
+  "org": "海南电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "75.210847"
+      },
+      "name": "调度控制中心升级改造建设等EPC总承包项目调度通信系统安装工程施工材料采购"
+    }
+  ],
+  "published_at": "2024-12-23 17:30:48",
+  "stage": "非招标采购",
+  "stage_group": "CG0700062001918790|非招标采购",
+  "title": "海南电力产业发展有限责任公司2024年省级调度控制中心升级改造建设等EPC总承包项目调度通信系统安装工程施工材料公开询价采购项目(二次采购)采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200383133.jhtml"
+}

@@ -1,0 +1,54 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "cd2e611fd6370bf27062b6f772b2324531a49a4eb32a03e2ea694c276c9a4832",
+  "channel": "非招标公告",
+  "date": "2024-10-11",
+  "numbers": [
+    "CG0700062001761391"
+  ],
+  "org": "海南电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "64.5"
+      },
+      "name": "2023-2025年配网OMS技术服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "29.6"
+      },
+      "name": "2024年应急通信指挥车技术支持服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "29.2706"
+      },
+      "name": "海南电网有限责任公司2024年通信运行管控系统维保项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "25.988141"
+      },
+      "name": "2024-2025年海南电网备调AVC系统技术支持服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "24.318"
+      },
+      "name": "海南电网有限责任公司通信仪器仪表检定校验采购项目"
+    }
+  ],
+  "published_at": "2024-10-11 10:55:15",
+  "stage": "非招标采购",
+  "stage_group": "CG0700062001761391|非招标采购",
+  "title": "海南电网有限责任公司2024年配网OMS技术服务等项目竞争性谈判采购采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200373791.jhtml"
+}

@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "271657ebb76a58d06a3f7a84ab84c3bc343a1f57fc287b94bc9f7497578400ba",
+  "channel": "招标公告",
+  "date": "2026-11-06",
+  "numbers": [
+    "CG0000022002411480"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "277.5"
+      },
+      "name": "标包1"
+    }
+  ],
+  "published_at": "2026-11-06 14:41:35",
+  "stage": "招标",
+  "stage_group": "CG0000022002411480|招标",
+  "title": "南方总调基于量子计算的电力市场出清模拟研究招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200448904.jhtml"
+}

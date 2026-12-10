@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "c64f9eed8d7cde8eb1c8ee5a35917d11824e7d856e30af22a30b83cc6a95278f",
+  "channel": "招标公告",
+  "date": "2022-05-05",
+  "numbers": [
+    "0002200000089683"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "255"
+      },
+      "name": "南网总调OCS系统专业定检及应急支持服务合同（2022-2025）"
+    }
+  ],
+  "published_at": "2022-05-05 11:06:56",
+  "stage": "招标",
+  "stage_group": "0002200000089683|招标",
+  "title": "南网总调OCS系统专业定检及应急支持服务合同（2022-2025）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200309451.jhtml"
+}

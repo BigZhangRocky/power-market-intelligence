@@ -1,5 +1,7 @@
 {
-  "archive_exact": [],
+  "archive_exact": [
+    "history/procurement/2026.md"
+  ],
   "archive_number_candidates": [],
   "attachment_labels": [],
   "body_sha256": "60ef4af63c5dfd616918ba689d6c55f5b328778ff77f24c46db83b98311c4401",

@@ -1,0 +1,28 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "4a5c30656148cf6be3bb3127b4c01060b2bcc400d496f1aa84c9a946884ac8a7",
+  "channel": "招标公告",
+  "date": "2022-03-24",
+  "numbers": [
+    "CG0300022001511724"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "/"
+      },
+      "name": "2022年-2023年调控中心创新成果凝练技术服务采购"
+    }
+  ],
+  "published_at": "2022-03-24 17:39:32",
+  "stage": "招标",
+  "stage_group": "CG0300022001511724|招标",
+  "title": "2022年-2023年广东电网有限责任公司电力调度控制中心新建科技项目服务框架招标(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200307348.jhtml"
+}

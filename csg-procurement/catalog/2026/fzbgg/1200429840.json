@@ -1,0 +1,29 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "6e09f60d1dadcc4f09735074355646597bee362be047ea261f53d557d2a1f702",
+  "channel": "非招标公告",
+  "date": "2026-05-18",
+  "numbers": [
+    "CG0000062002316629"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "469.29"
+      },
+      "name": "南方电网公司南方区域电力市场转正（交易部分）第三方评估检验项目"
+    },
+    {
+      "name": "南方电网公司南方区域电力市场转正（交易部分）第三方评估检验项目"
+    }
+  ],
+  "published_at": "2026-05-18 10:52:25",
+  "stage": "非招标采购",
+  "stage_group": "CG0000062002316629|非招标采购",
+  "title": "南方电网公司南方区域电力市场转正（交易部分）第三方评估检验项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200429840.jhtml"
+}

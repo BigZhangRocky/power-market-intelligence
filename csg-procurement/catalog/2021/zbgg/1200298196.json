@@ -1,0 +1,34 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "441e8c76a7f20c744f1f332bafd3626f28b74ccc0e7849255bc3b43f5cc95223",
+  "channel": "招标公告",
+  "date": "2021-10-15",
+  "numbers": [
+    "0002200000080237",
+    "00022000000802371"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "126"
+      },
+      "name": "OCS网级主站镜像系统扩容（硬件部分）"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "46.17"
+      },
+      "name": "OCS网级主站镜像系统扩容（软件部分）"
+    }
+  ],
+  "published_at": "2021-10-15 16:24:08",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "OCS网级主站镜像系统扩容(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200298196.jhtml"
+}

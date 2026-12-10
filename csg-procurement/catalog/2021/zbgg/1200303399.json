@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "eec110546442d0d9fe7c05b2ccb5326650f1e4b5ca34f5814104d9fbaadaf86d",
+  "channel": "招标公告",
+  "date": "2021-12-31",
+  "numbers": [
+    "0002200000087192",
+    "00022000000871921"
+  ],
+  "org": "云南电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "4683.9"
+      },
+      "name": "包1：云平台软硬件"
+    }
+  ],
+  "published_at": "2021-12-31 17:45:37",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "云南电网有限责任公司2021年南方电网“调度云”云南备用节点建设工程-云平台部分货物类专项采购（公开招标）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200303399.jhtml"
+}

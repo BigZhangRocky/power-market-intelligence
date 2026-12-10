@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "97a3e390747987c53ef29a2f2f8476e07693a959b88a7b81064bc816dce4847e",
+  "channel": "非招标公告",
+  "date": "2026-10-30",
+  "numbers": [
+    "CG1800062002422361"
+  ],
+  "org": "广州电力交易中心有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "68.6"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "68.6"
+      },
+      "name": "南方区域电力市场下的创新发展方向与策划方法研究"
+    }
+  ],
+  "published_at": "2026-10-30 17:04:05",
+  "stage": "非招标采购",
+  "stage_group": "CG1800062002422361|非招标采购",
+  "title": "南方区域电力市场下的创新发展方向与策划方法研究采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200447925.jhtml"
+}

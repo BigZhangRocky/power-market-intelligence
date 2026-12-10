@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "8098a28f1c6a2190bd36c8cf063c4ab7753c8f304b6addcc1fc2a828c922ff71",
+  "channel": "招标公告",
+  "date": "2026-07-09",
+  "numbers": [
+    "CG1500022002303891"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "108"
+      },
+      "name": "南网科研院量子潮流计算方法研究与集成验证公开招标采购项目"
+    }
+  ],
+  "published_at": "2026-07-09 17:49:41",
+  "stage": "招标",
+  "stage_group": "CG1500022002303891|招标",
+  "title": "南网科研院量子潮流计算方法研究与集成验证公开招标采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200435602.jhtml"
+}

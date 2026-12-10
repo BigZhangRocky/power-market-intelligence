@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "d1279c2c19543b06711f295a807fadb7a683ba0f35895ae9f6a6e43cade1b4f9",
+  "channel": "招标公告",
+  "date": "2026-09-09",
+  "numbers": [
+    "CG3800022002379367"
+  ],
+  "org": "南方电网产业投资集团有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "详见报价明细表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "500"
+      },
+      "name": "南方电网电动汽车服务有限公司2026年业务辅助服务框架公开招标项目"
+    }
+  ],
+  "published_at": "2026-09-09 14:34:19",
+  "stage": "招标",
+  "stage_group": "CG3800022002379367|招标",
+  "title": "南方电网电动汽车服务有限公司2026年业务辅助服务框架公开招标项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200441963.jhtml"
+}

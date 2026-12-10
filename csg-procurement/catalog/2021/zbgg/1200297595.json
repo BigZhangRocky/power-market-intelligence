@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "bc4803857ebd4c96a13ed4b84b4e9b6ce22456beff88705321e557a9c7db58fd",
+  "channel": "招标公告",
+  "date": "2021-09-30",
+  "numbers": [
+    "0002200000085434"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "/"
+      },
+      "estimate": {
+        "column": "标包预计采购金额(万元)",
+        "value_text": "156"
+      },
+      "name": "广东电网有限责任公司2021-2022年电力调度控制中心调度大楼供配电系统运行值守服务项目"
+    }
+  ],
+  "published_at": "2021-09-30 17:24:34",
+  "stage": "招标",
+  "stage_group": "0002200000085434|招标",
+  "title": "广东电网有限责任公司2021-2022年电力调度控制中心调度大楼供配电系统运行值守服务项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200297595.jhtml"
+}

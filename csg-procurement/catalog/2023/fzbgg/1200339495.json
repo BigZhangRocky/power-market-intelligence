@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "67e9c8d231632de635549079f4d519f0b3478546346c1892bdfaaff7f9971722",
+  "channel": "非招标公告",
+  "date": "2023-09-01",
+  "numbers": [
+    "CG07000620016183491"
+  ],
+  "org": "海南电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "89.0097"
+      },
+      "name": "海南中调安全监督管控系统建设"
+    }
+  ],
+  "published_at": "2023-09-01 11:58:10",
+  "stage": "非招标采购",
+  "stage_group": "CG07000620016183491|非招标采购",
+  "title": "海南电网有限责任公司2023年海南中调安全监督管控系统建设采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200339495.jhtml"
+}

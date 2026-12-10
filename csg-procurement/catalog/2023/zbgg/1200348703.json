@@ -1,0 +1,28 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "e8542b526e79dbb8fc44ea39400b1dc65cd878769a2774ac2d3e1d72b1d41011",
+  "channel": "招标公告",
+  "date": "2023-12-27",
+  "numbers": [
+    "CG0300022001669298"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "广东电网有限责任公司调控中心南网调度云延伸机房及辅助用房消防系统加装（专项）工程"
+    }
+  ],
+  "published_at": "2023-12-27 18:28:57",
+  "stage": "招标",
+  "stage_group": "CG0300022001669298|招标",
+  "title": "广东电网有限责任公司2024年系统运行第一批施工类公开招标（南网调度云延伸机房及辅助用房消防系统加装（专项）工程）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200348703.jhtml"
+}

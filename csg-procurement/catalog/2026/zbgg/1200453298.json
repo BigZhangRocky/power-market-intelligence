@@ -1,0 +1,36 @@
+{
+  "archive_exact": [
+    "daily/procurement/2026/12/2026-12-09.md",
+    "indexes/2026/12/procurement.md"
+  ],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "f2bca089ccfd2f2be0fa9c5b4c226852ea2cef478a81883218972771fc2f6ec1",
+  "channel": "招标公告",
+  "date": "2026-12-07",
+  "numbers": [
+    "CG0000022002438792"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "330.75"
+      },
+      "name": "标包1：区域现货出清模型与全约束影子价格矩阵映射关系研究等3个研究内容"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "294.8"
+      },
+      "name": "标包2：南方区域电力市场差异化考核补偿机制适配优化研究"
+    }
+  ],
+  "published_at": "2026-12-07 15:17:42",
+  "stage": "招标",
+  "stage_group": "CG0000022002438792|招标",
+  "title": "南方总调面向南方区域电力现货市场连续结算运营分析关键技术及运营平台研究项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200453298.jhtml"
+}

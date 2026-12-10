@@ -1,0 +1,32 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "35f6e9c014bae4c35c192f901b11dd2e8d50f28a716eb9a6cea60d59d06f543b",
+  "channel": "招标公告",
+  "date": "2026-07-13",
+  "numbers": [
+    "CG1500022002334199"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "120"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "120"
+      },
+      "name": "南网科研院220kV及以上电压等级典型交流线路保护数字化建模方法及实时仿真接口技术研究"
+    }
+  ],
+  "published_at": "2026-07-13 14:37:33",
+  "stage": "招标",
+  "stage_group": "CG1500022002334199|招标",
+  "title": "南网科研院220kV及以上电压等级典型交流线路保护数字化建模方法及实时仿真接口技术研究招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200435777.jhtml"
+}

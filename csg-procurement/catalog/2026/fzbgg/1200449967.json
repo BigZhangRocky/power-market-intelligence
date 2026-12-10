@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "7af418fd75b5e5236d7ec22d8a489321159ada4144effbaa04692965b788b47e",
+  "channel": "非招标公告",
+  "date": "2026-11-13",
+  "numbers": [
+    "CG2100062002449934"
+  ],
+  "org": "广东电力人工智能试验研究院有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "9"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "9"
+      },
+      "name": "广东电力人工智能试验研究院有限公司2026年内控合规第三方评价及核查服务"
+    }
+  ],
+  "published_at": "2026-11-13 19:38:02",
+  "stage": "非招标采购",
+  "stage_group": "CG2100062002449934|非招标采购",
+  "title": "广东电力人工智能试验研究院有限公司2026年内控合规第三方评价及核查服务公开询比采购项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200449967.jhtml"
+}

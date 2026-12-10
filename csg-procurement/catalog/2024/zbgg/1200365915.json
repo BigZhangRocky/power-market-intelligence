@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "9792a29b375e69b5a33c1a18a13da2fdfdc4918656725560529abba8122386c4",
+  "channel": "招标公告",
+  "date": "2024-07-30",
+  "numbers": [
+    "CG0000022001792948"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "530.78"
+      },
+      "name": "风光水火集群接入区域电网安全稳定全景分析和协调控制方法研究"
+    }
+  ],
+  "published_at": "2024-07-30 15:48:45",
+  "stage": "招标",
+  "stage_group": "CG0000022001792948|招标",
+  "title": "南网总调风光水火集群接入区域电网安全稳定全景分析和协调控制方法研究项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200365915.jhtml"
+}

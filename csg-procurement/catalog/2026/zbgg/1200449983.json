@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "b1eb9c43cf7eaed43ae669c561bfcfe1aae8ee8c75e690fe0fae7778328fd3d0",
+  "channel": "招标公告",
+  "date": "2026-11-13",
+  "numbers": [
+    "CG2100022002453020"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "1157.30"
+      },
+      "name": "图谱驱动的运营管理制度流程与要素周期智能化研发项目采购"
+    }
+  ],
+  "published_at": "2026-11-13 19:37:55",
+  "stage": "招标",
+  "stage_group": "CG2100022002453020|招标",
+  "title": "2026年南方电网人工智能科技有限公司图谱驱动的运营管理制度流程与要素周期智能化研发技术服务采购项目公开招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200449983.jhtml"
+}

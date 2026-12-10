@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "3b782733a164d317277293ea8c7b13203928d464191f52275eb03e4bdcb95f87",
+  "channel": "招标公告",
+  "date": "2023-10-26",
+  "numbers": [
+    "CG07000220016202921"
+  ],
+  "org": "海南电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "151.0946"
+      },
+      "name": "中调自动化机房空调改造项目"
+    }
+  ],
+  "published_at": "2023-10-26 17:18:33",
+  "stage": "招标",
+  "stage_group": "CG07000220016202921|招标",
+  "title": "海南电网有限责任公司2023年中调自动化机房空调改造项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200343100.jhtml"
+}

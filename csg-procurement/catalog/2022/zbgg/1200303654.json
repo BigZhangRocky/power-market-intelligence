@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "7774fde31461b7c25d47043b2338e5c86175a52dcad8cc8cc2931f6e24bf4182",
+  "channel": "招标公告",
+  "date": "2022-01-06",
+  "numbers": [
+    "0002200000087381",
+    "00022000000873811"
+  ],
+  "org": "南方电网数字电网研究院有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "220"
+      },
+      "name": "2021年南网数研院数字企业分公司融资租赁管理系统信创研发项目"
+    }
+  ],
+  "published_at": "2022-01-06 14:51:49",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "2021年南网数研院数字企业分公司融资租赁管理系统信创研发项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200303654.jhtml"
+}

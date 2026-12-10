@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "0137822cd705d1fa04e0e26c2ac1fee91b895458129d0e51d11df5e94da0c72a",
+  "channel": "招标公告",
+  "date": "2024-06-25",
+  "numbers": [
+    "CG0000022001739862"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "770.12"
+      },
+      "name": "南网总调2024-2025年调度域数据资产管理提升"
+    }
+  ],
+  "published_at": "2024-06-25 10:25:40",
+  "stage": "招标",
+  "stage_group": "CG0000022001739862|招标",
+  "title": "南网总调2024-2025年调度域数据资产管理提升项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200361767.jhtml"
+}

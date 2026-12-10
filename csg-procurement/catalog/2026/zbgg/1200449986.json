@@ -1,0 +1,41 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "1b3c88fdd0cb731808c2f8bc88873c544f4dd9119ecfdd7873e956d5cfae128e",
+  "channel": "招标公告",
+  "date": "2026-11-13",
+  "numbers": [
+    "CG2100022002416973"
+  ],
+  "org": "广东电力人工智能试验研究院有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "560"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "560"
+      },
+      "name": "模型研发子平台开发项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "330"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "330"
+      },
+      "name": "数据安全计算子平台开发项目"
+    }
+  ],
+  "published_at": "2026-11-13 19:33:53",
+  "stage": "招标",
+  "stage_group": "CG2100022002416973|招标",
+  "title": "2026年广东电力人工智能试验研究院有限公司中试共创平台配套子平台开发项目(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200449986.jhtml"
+}

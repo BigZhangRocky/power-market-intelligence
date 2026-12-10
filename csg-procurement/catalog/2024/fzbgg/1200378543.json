@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "72cea8b9d15421bec93ad0d02f89a38336ff13731c27c6edcaba987b05324b6b",
+  "channel": "非招标公告",
+  "date": "2024-11-15",
+  "numbers": [
+    "CG0500062001935256"
+  ],
+  "org": "昆明电力交易中心",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "18.0000"
+      },
+      "name": "包01：电力零售市场运营与建设相关成果出版服务"
+    }
+  ],
+  "published_at": "2024-11-15 17:43:56",
+  "stage": "非招标采购",
+  "stage_group": "CG0500062001935256|非招标采购",
+  "title": "昆明电力交易中心有限责任公司关于电力零售市场运营与建设相关成果出版服务（公开竞争性谈判）采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200378543.jhtml"
+}

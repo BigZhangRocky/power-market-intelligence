@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "a60af4863660aadbf00287cbfb0785160a2e56833db7da662ee3deea07de4437",
+  "channel": "非招标公告",
+  "date": "2026-02-03",
+  "numbers": [
+    "CG2100062002225113"
+  ],
+  "org": "贵州广思信息网络有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "单价最高限价（元/千瓦时）",
+        "value_text": "0.384"
+      },
+      "name": "2026年度贵州广思信息网络有限公司电力市场交易服务专项采购项目公开谈判"
+    }
+  ],
+  "published_at": "2026-02-03 17:28:29",
+  "stage": "非招标采购",
+  "stage_group": "CG2100062002225113|非招标采购",
+  "title": "2026年度贵州广思信息网络有限公司电力市场交易服务专项采购项目公开谈判(三次采购)采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200422617.jhtml"
+}

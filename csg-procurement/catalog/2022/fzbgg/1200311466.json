@@ -1,0 +1,54 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "78044d5c26839671e6e1df47e873cb3bce98cbec235ea1934b17fb7ac0358947",
+  "channel": "非招标公告",
+  "date": "2022-06-08",
+  "numbers": [
+    "00062000000888871"
+  ],
+  "org": "海南电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "72.211583"
+      },
+      "name": "海南电网中调自动化机房UPS改造"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "81.877771"
+      },
+      "name": "海南电网Ⅰ、Ⅱ区刀箱数据库服务器硬件设备改造及数据库迁移"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "47.049543"
+      },
+      "name": "海南电网备调III区存储扩容"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "18.296015"
+      },
+      "name": "海南中调自动化机房气体灭火系统改造"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "14.866667"
+      },
+      "name": "2022-2023年国产数据库维保服务（达梦、金仓）"
+    }
+  ],
+  "published_at": "2022-06-08 16:28:45",
+  "stage": "非招标采购",
+  "stage_group": "00062000000888871|非招标采购",
+  "title": "海南电网有限责任公司中调自动化机房UPS改造等项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200311466.jhtml"
+}

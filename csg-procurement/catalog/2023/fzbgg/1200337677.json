@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "f2aedffcf34cf1f5587d063372f18fecc5a12c59c6350859355334eba1f1af63",
+  "channel": "非招标公告",
+  "date": "2023-08-03",
+  "numbers": [
+    "CG1100062001609054",
+    "CG11000620016090541"
+  ],
+  "org": "南方电网国际有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "越南永新燃煤电厂一期项目脱硫净烟气出口CEMSCo量程技术改造"
+    }
+  ],
+  "published_at": "2023-08-03 17:18:51",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "越南永新燃煤电厂一期项目脱硫净烟气出口CEMSCo量程技术改造采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200337677.jhtml"
+}

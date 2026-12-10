@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "b105c20ede25358e8870bb45e999fb792b392848bec77be52fb69723a92ef819",
+  "channel": "非招标公告",
+  "date": "2026-12-03",
+  "numbers": [
+    "CG0500062002463766"
+  ],
+  "org": "昆明电力交易中心",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "59.86"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "59.86"
+      },
+      "name": "包1：信创云平台DNS服务器采购"
+    }
+  ],
+  "published_at": "2026-12-03 18:16:54",
+  "stage": "非招标采购",
+  "stage_group": "CG0500062002463766|非招标采购",
+  "title": "昆明电力交易中心有限责任公司信创云平台DNS服务器货物专项采购（询比采购）采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200452878.jhtml"
+}

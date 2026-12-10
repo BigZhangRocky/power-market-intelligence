@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "8a01c3a19459aa1124338f39a302aca206aabebc36fa04f8a18c6814d1e40307",
+  "channel": "招标公告",
+  "date": "2024-07-23",
+  "numbers": [
+    "CG0000022001821228"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "80"
+      },
+      "name": "南网总调科研基地自动化机房环境及辅助设施检修项目（2024-2025）"
+    }
+  ],
+  "published_at": "2024-07-23 11:22:20",
+  "stage": "招标",
+  "stage_group": "CG0000022001821228|招标",
+  "title": "南网总调科研基地自动化机房环境及辅助设施检修项目（2024-2025）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200364948.jhtml"
+}

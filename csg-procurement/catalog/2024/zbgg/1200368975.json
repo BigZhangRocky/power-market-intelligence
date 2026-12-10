@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "228258035a67d39a1080350bd9a144a8acf8e5f08bdcfcf26547972b3e3e1bac",
+  "channel": "招标公告",
+  "date": "2024-08-26",
+  "numbers": [
+    "CG0700022001823753"
+  ],
+  "org": "海南电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "649.86"
+      },
+      "name": "海南电网中调OPEN3000数据迁移及备调D5000系统延伸网络加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "506"
+      },
+      "name": "海南电网公司220kV大英山站等37个站点通信蓄电池远程核容装置加装项目设备采购"
+    }
+  ],
+  "published_at": "2024-08-26 17:20:54",
+  "stage": "招标",
+  "stage_group": "CG0700022001823753|招标",
+  "title": "海南电网有限责任公司2024年海南电网中调OPEN3000数据迁移及备调D5000系统延伸网络加装等公开招标项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200368975.jhtml"
+}

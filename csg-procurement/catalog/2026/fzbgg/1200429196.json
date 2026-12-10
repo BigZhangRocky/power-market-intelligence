@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "3479987a02df5a191db6ecfde62a1d1078e4eedee4edea1e318e0c07d9a31730",
+  "channel": "非招标公告",
+  "date": "2026-05-09",
+  "numbers": [
+    "CG2100062002284028"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "75.6"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "75.6"
+      },
+      "name": "南网数字集团海南公司2026年环保发电厂接入调度自动化系统技术服务"
+    }
+  ],
+  "published_at": "2026-05-09 17:04:16",
+  "stage": "非招标采购",
+  "stage_group": "CG2100062002284028|非招标采购",
+  "title": "南方电网数字电网集团（海南）有限公司2026年环保发电厂接入调度自动化系统技术服务公开谈判项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200429196.jhtml"
+}

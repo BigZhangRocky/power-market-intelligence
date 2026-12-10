@@ -1,0 +1,30 @@
+{
+  "archive_exact": [
+    "history/procurement/2022.md"
+  ],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "580b97e0f0ad26b2e451c1fa6835b7d9d5a1e8309bccb0228052f13b17ee1aa7",
+  "channel": "招标公告",
+  "date": "2022-05-05",
+  "numbers": [
+    "0002200000089337"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "298"
+      },
+      "name": "南网总调OCS等系统硬件和数据库专业定检及应急支持服务（2022-2025）"
+    }
+  ],
+  "published_at": "2022-05-05 11:06:03",
+  "stage": "招标",
+  "stage_group": "0002200000089337|招标",
+  "title": "南网总调OCS等系统硬件和数据库专业定检及应急支持服务（2022-2025)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200309450.jhtml"
+}

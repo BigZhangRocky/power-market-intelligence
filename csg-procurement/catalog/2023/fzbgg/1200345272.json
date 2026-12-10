@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "24130e52d4c65c2c329059081e9cd0ffca82aeb49c35787c508fe5eda3aba77e",
+  "channel": "非招标公告",
+  "date": "2023-11-21",
+  "numbers": [
+    "CG0500062001635288",
+    "CG05000620016352881"
+  ],
+  "org": "云南电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "详见采购清册及权重"
+      },
+      "name": "包1"
+    }
+  ],
+  "published_at": "2023-11-21 15:37:13",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "云南电网有限责任公司2023-2025年电力调度控制中心及信息技术业务用房项目（一、二、三期）规划测量、测绘咨询服务框架采购（公开竞争性谈判）采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200345272.jhtml"
+}

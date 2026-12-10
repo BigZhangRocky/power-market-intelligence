@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "cde9095ad2af67a0df048d24b4d35ee6361a0ed248d8aecb75d2b3326d3d599b",
+  "channel": "招标公告",
+  "date": "2022-08-01",
+  "numbers": [
+    "CG0000022001526706"
+  ],
+  "org": "中国南方电网有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "174.92"
+      },
+      "name": "调度云2022-2023年硬件维保服务"
+    }
+  ],
+  "published_at": "2022-08-01 13:53:29",
+  "stage": "招标",
+  "stage_group": "CG0000022001526706|招标",
+  "title": "调度云2022-2023年硬件维保服务项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200314801.jhtml"
+}

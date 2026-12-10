@@ -1,0 +1,47 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "5385350602f642c16e182250b4ba4ad08b7eb50d7e221950c5d4d563a022b533",
+  "channel": "非招标公告",
+  "date": "2024-03-04",
+  "numbers": [
+    "CG0200062001703961"
+  ],
+  "org": "南方电网储能股份有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "41.719763"
+      },
+      "name": "云南储能2023年文山办公大楼电梯加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "云南储能2024年小河沟发电厂调速器技改设备专项采购"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "云南储能2023年7座发电厂接入文山地调新OCS系统专项采购"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "修试公司2023-2024年广蓄B厂GIS大厅SF6气体泄漏报警系统加装（紧急）"
+    }
+  ],
+  "published_at": "2024-03-04 14:57:26",
+  "stage": "非招标采购",
+  "stage_group": "CG0200062001703961|非招标采购",
+  "title": "南网储能公司云南储能公司文山办公楼电梯加装、小河沟电厂调速器采购、7座发电厂接入文山地调新OCS系统采购、修试公司广蓄SF6气体泄漏报警系统采购公开竞争性谈判项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200352720.jhtml"
+}

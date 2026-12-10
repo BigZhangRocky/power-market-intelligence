@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "756491c6d16d6ec170e8036c048bc344b22a8a205fabd6eae7974338f220981a",
+  "channel": "招标公告",
+  "date": "2026-11-06",
+  "numbers": [
+    "CG0000022002422104"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "293.2"
+      },
+      "name": "南方总调面向全生命周期的高可靠高寿命新一代继电保护装置关键技术研究与应用（课题2：新一代继电保护装置本体数智化提升关键技术研究）项目"
+    }
+  ],
+  "published_at": "2026-11-06 17:42:14",
+  "stage": "招标",
+  "stage_group": "CG0000022002422104|招标",
+  "title": "南方总调面向全生命周期的高可靠高寿命新一代继电保护装置关键技术研究与应用（课题2：新一代继电保护装置本体数智化提升关键技术研究）项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200448973.jhtml"
+}

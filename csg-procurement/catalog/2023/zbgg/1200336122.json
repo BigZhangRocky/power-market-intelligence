@@ -1,0 +1,41 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "4f7f4e58230a367247643a27e306e313db91e0644b16c04c7140fd074671d28c",
+  "channel": "招标公告",
+  "date": "2023-07-10",
+  "numbers": [
+    "CG0000022001583427"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "380"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "765"
+      },
+      "name": "基于谐波大数据的谐波潮流计算方法"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "385"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "765"
+      },
+      "name": "基于谐波大数据的谐波潮流计算及优化软件研发"
+    }
+  ],
+  "published_at": "2023-07-10 16:28:13",
+  "stage": "招标",
+  "stage_group": "CG0000022001583427|招标",
+  "title": "基于谐波大数据的谐波潮流计算及优化分析招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200336122.jhtml"
+}

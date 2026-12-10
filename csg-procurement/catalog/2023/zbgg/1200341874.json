@@ -1,0 +1,24 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "273215b8ad5e80bfc6741e5ab6e0f7ea767013dd6e21d0019857707da9a1312d",
+  "channel": "招标公告",
+  "date": "2023-10-11",
+  "numbers": [
+    "CG0300022001630731"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "name": "标包1"
+    }
+  ],
+  "published_at": "2023-10-11 18:21:36",
+  "stage": "招标",
+  "stage_group": "CG0300022001630731|招标",
+  "title": "阳江供电局调度控制中心技术业务用房项目可研勘察设计招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200341874.jhtml"
+}

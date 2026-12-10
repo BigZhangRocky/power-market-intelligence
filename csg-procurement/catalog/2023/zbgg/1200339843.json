@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "56eb1856975f40201ae2069be2280d1c705231785997c81085c835ddcc5fb954",
+  "channel": "招标公告",
+  "date": "2023-09-06",
+  "numbers": [
+    "CG0900022001604927"
+  ],
+  "org": "深圳供电局有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "250.7"
+      },
+      "name": "电力调度控制中心人民桥调度室（21楼、22楼）升级改造（施工部分）"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "125.6083"
+      },
+      "name": "深圳供电局坂田基地调度机房建设（施工部分）"
+    }
+  ],
+  "published_at": "2023-09-06 16:52:58",
+  "stage": "招标",
+  "stage_group": "CG0900022001604927|招标",
+  "title": "深圳供电局有限公司2023年电力调度控制中心人民桥调度室（21楼、22楼）升级改造（施工部分）等2个项目第一批次工程专项公开招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200339843.jhtml"
+}

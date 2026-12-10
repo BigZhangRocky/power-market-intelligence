@@ -1,0 +1,28 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "f3b6fbdbd3edc0c25ed2f5e83a8fdc786adeae25064565a7f169ef30a4623398",
+  "channel": "非招标公告",
+  "date": "2026-01-20",
+  "numbers": [
+    "CG2100062002214582"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "2025年南网电算工程公司绿色电力证书框架采购项目"
+    }
+  ],
+  "published_at": "2026-01-20 11:35:56",
+  "stage": "非招标采购",
+  "stage_group": "CG2100062002214582|非招标采购",
+  "title": "2026年南网电算工程公司电力市场交易服务专项采购与2025年绿色电力证书框架采购项目(二次采购)采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200421469.jhtml"
+}

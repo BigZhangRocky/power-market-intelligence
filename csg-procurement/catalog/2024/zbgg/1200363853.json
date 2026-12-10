@@ -1,0 +1,40 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "239561257363ec0a03503ab2fd5ecd7fed91b72ff947058950215c9512a71888",
+  "channel": "招标公告",
+  "date": "2024-07-12",
+  "numbers": [
+    "CG0000022001756751"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "180"
+      },
+      "name": "应对非常规风险的电力系统情景构建理论及核心技术研究"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "150"
+      },
+      "name": "应对非常规风险的电网韧性分阶段量化评估与提升策略研究"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "200"
+      },
+      "name": "考虑非常规风险的大电网快速恢复策略研究及决策支持软件研发"
+    }
+  ],
+  "published_at": "2024-07-12 16:25:40",
+  "stage": "招标",
+  "stage_group": "CG0000022001756751|招标",
+  "title": "南网总调非常规系统性风险的防控机制及支撑技术研究项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200363853.jhtml"
+}

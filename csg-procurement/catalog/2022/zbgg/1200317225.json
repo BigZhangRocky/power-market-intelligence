@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "f992aef16197c5320944bc742f33fbc8ce0347385ab4d55683010072b1be473d",
+  "channel": "招标公告",
+  "date": "2022-09-05",
+  "numbers": [
+    "CG0000022001523818"
+  ],
+  "org": "中国南方电网有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "140.65"
+      },
+      "name": "南网总调态势感知风险管控子系统（调度云、南网云、互联网出口系统）及资产台账联动模块"
+    }
+  ],
+  "published_at": "2022-09-05 09:27:05",
+  "stage": "招标",
+  "stage_group": "CG0000022001523818|招标",
+  "title": "南网总调态势感知风险管控子系统（调度云、南网云、互联网出口系统）及资产台账联动模块加装项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200317225.jhtml"
+}

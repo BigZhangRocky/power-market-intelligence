@@ -1,0 +1,41 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "a5b97916f32f1403b5766ea570062aba02e9519396a75eb2a1d70a02c2605e3e",
+  "channel": "非招标公告",
+  "date": "2026-04-24",
+  "numbers": [
+    "CG0700062002228188"
+  ],
+  "org": "海南电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "89.0892"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "89.0892"
+      },
+      "name": "2026-2027年海南电网主网OMS本地节点运维服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "设置单价最高限价，详见《分项报价表》"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "78.84"
+      },
+      "name": "2026-2027年海南调度自动化AVC系统维保"
+    }
+  ],
+  "published_at": "2026-04-24 17:27:05",
+  "stage": "非招标采购",
+  "stage_group": "CG0700062002228188|非招标采购",
+  "title": "海南电网有限责任公司2026-2027年海南电网主网OMS本地节点运维服务等专项公开询比项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200428174.jhtml"
+}

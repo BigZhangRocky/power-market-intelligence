@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "466949e007c62e8488f341f3cb095f950c38550297140836a0c7ba8c3d12ffc6",
+  "channel": "非招标公告",
+  "date": "2024-11-19",
+  "numbers": [
+    "CG1500062001930431"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "6.8"
+      },
+      "name": "南网科研院多物理场计算软件适配用国产信创终端"
+    }
+  ],
+  "published_at": "2024-11-19 17:11:17",
+  "stage": "非招标采购",
+  "stage_group": "CG1500062001930431|非招标采购",
+  "title": "南网科研院多物理场计算软件适配用国产信创终端采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200378858.jhtml"
+}

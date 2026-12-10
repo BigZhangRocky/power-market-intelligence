@@ -1,0 +1,40 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "dfa7c60159f943b8785aab693a227156e968ce672d40b547b327d20a61e95bc7",
+  "channel": "招标公告",
+  "date": "2022-02-08",
+  "numbers": [
+    "00022000000798161"
+  ],
+  "org": "海南电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "420.8286"
+      },
+      "name": "主网OMS系统电厂DMZ接入区建设"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "260.6982"
+      },
+      "name": "海南电网主网自动化主站镜像及培训系统（MTT)建设"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "205.4333"
+      },
+      "name": "海南电网调度信息披露建设"
+    }
+  ],
+  "published_at": "2022-02-08 10:23:02",
+  "stage": "招标",
+  "stage_group": "00022000000798161|招标",
+  "title": "海南电网有限责任公司主网OMS系统电厂DMZ接入区建设等项目(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200305104.jhtml"
+}

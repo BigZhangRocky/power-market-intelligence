@@ -1,0 +1,52 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "9a1b348a503ef8d92f6775720e8bcb99c2f53cf5fd9859ac75bfa993a130a1d1",
+  "channel": "非招标公告",
+  "date": "2026-04-27",
+  "numbers": [
+    "CG0900062002257909"
+  ],
+  "org": "深圳供电局有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "18.72"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "18.72"
+      },
+      "name": "虚拟电厂聚合家庭用户参与电力市场交易的商业模式与运营机制研究项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "19.59"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "19.59"
+      },
+      "name": "中小企业聚合入市的关键机制与商业模式研究"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "34.8"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "34.8"
+      },
+      "name": "深圳供电局“十四五”期间业扩外线投资有效性研究"
+    }
+  ],
+  "published_at": "2026-04-27 17:01:05",
+  "stage": "非招标采购",
+  "stage_group": "CG0900062002257909|非招标采购",
+  "title": "深圳供电局有限公司2026年虚拟电厂聚合家庭用户参与电力市场交易的商业模式与运营机制研究等3个软课题研究项目服务专项公开询比采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200428241.jhtml"
+}

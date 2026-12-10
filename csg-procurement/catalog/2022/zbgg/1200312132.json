@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "a0f8201794ff6684271e8ccc6cbb9ca8570e534862cdb00bba51734bff0b5cd8",
+  "channel": "招标公告",
+  "date": "2022-06-20",
+  "numbers": [
+    "0002200000090214",
+    "00022000000902141"
+  ],
+  "org": "南方电网数字电网研究院有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "101"
+      },
+      "name": "南网数研院2022年金融业务系统2.0信创项目开发服务"
+    }
+  ],
+  "published_at": "2022-06-20 15:40:48",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南网数研院2022年金融业务系统2.0信创项目开发服务招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200312132.jhtml"
+}

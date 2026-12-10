@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "accf6ebd89b70c0d74967c7ea14eded9c305eadcff2c66d8fbc2c981049b9549",
+  "channel": "招标公告",
+  "date": "2022-11-01",
+  "numbers": [
+    "CG0000022001543799"
+  ],
+  "org": "中国南方电网有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "378.26"
+      },
+      "name": "调度运行及市场运营信息披露功能扩建技改项目"
+    }
+  ],
+  "published_at": "2022-11-01 17:40:02",
+  "stage": "招标",
+  "stage_group": "CG0000022001543799|招标",
+  "title": "调度运行及市场运营信息披露功能扩建技改项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200320936.jhtml"
+}

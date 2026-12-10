@@ -1,0 +1,40 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "6ff41ba9ca7a29320d591dd0b102059a13f5b33ff0db34eb9d769da8ad262f1b",
+  "channel": "非招标公告",
+  "date": "2026-12-09",
+  "numbers": [
+    "CG2100062002476036"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "2027年南网电算工程公司电力市场交易服务采购项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "2027年惠州数网汇公司电力市场交易服务采购项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "2027年贵州广思公司电力市场交易服务采购项目"
+    }
+  ],
+  "published_at": "2026-12-09 17:54:46",
+  "stage": "非招标采购",
+  "stage_group": "CG2100062002476036|非招标采购",
+  "title": "2027年南网电算工程公司（含代管公司）电力市场交易服务采购项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200453815.jhtml"
+}

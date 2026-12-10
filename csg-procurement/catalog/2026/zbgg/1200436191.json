@@ -1,0 +1,61 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "95a58b08f293a0fb05c426f694ca21159358cc94d72f1c3edd474eb4aabd2ebf",
+  "channel": "招标公告",
+  "date": "2026-07-16",
+  "numbers": [
+    "CG0300022002349871"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "580.82"
+      },
+      "name": "远海风电多端异构换流送出系统实时仿真系统"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "1017"
+      },
+      "name": "异构直流控制保护系统"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "35"
+      },
+      "name": "电力系统仿真计算软件"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "45"
+      },
+      "name": "电磁暂态仿真软件"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "224.87"
+      },
+      "name": "数字化换流阀多物理场仿真软件"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "224.87"
+      },
+      "name": "数字化换流阀数字孪生模型软件"
+    }
+  ],
+  "published_at": "2026-07-16 19:22:37",
+  "stage": "招标",
+  "stage_group": "CG0300022002349871|招标",
+  "title": "广东电网有限责任公司电网规划研究中心2026年度远海风电多端异构换流送出系统半实物仿真试验平台等2项科技项目货物专项招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200436191.jhtml"
+}

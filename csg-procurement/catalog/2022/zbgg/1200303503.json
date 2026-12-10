@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "b0de037de2910f767875dc27fbd03320e58455987b4a313e323f6fc1d755ecfc",
+  "channel": "招标公告",
+  "date": "2022-01-04",
+  "numbers": [
+    "0002200000087250"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "195"
+      },
+      "name": "南网总调OCS存储扩容及前置网络探针加装项目"
+    }
+  ],
+  "published_at": "2022-01-04 15:28:16",
+  "stage": "招标",
+  "stage_group": "0002200000087250|招标",
+  "title": "南网总调OCS存储扩容及前置网络探针加装项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200303503.jhtml"
+}

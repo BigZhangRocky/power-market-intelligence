@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "e457c59083c9295fa13c5bfbad04274a0875d8706bfd912ac2436799c1f1acea",
+  "channel": "招标公告",
+  "date": "2026-10-29",
+  "numbers": [
+    "CG0000022002411679"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "729.3"
+      },
+      "name": "标包1"
+    }
+  ],
+  "published_at": "2026-10-29 15:12:42",
+  "stage": "招标",
+  "stage_group": "CG0000022002411679|招标",
+  "title": "南方总调组件化电力系统定制优化算子库关键技术研究项目（支撑软件采购）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200447666.jhtml"
+}

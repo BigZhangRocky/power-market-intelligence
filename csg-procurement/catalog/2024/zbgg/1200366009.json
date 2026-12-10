@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "6f7e0b802a2319e8f29c464bba03f7c3a57cdc4ed53756355cd8b9ae074240a3",
+  "channel": "招标公告",
+  "date": "2024-07-31",
+  "numbers": [
+    "CG0000022001746672"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "700"
+      },
+      "name": "南网总调基于AI语义大模型的电力调度领域新兴技术态势感知方法研究项目"
+    }
+  ],
+  "published_at": "2024-07-31 11:36:13",
+  "stage": "招标",
+  "stage_group": "CG0000022001746672|招标",
+  "title": "南网总调基于AI语义大模型的电力调度领域新兴技术态势感知方法研究项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200366009.jhtml"
+}

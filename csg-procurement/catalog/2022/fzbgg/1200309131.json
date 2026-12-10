@@ -1,0 +1,50 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "e44d37fd0615c22365cbe6bcd5af186334f526df0a1984918b9a834fb76ea102",
+  "channel": "非招标公告",
+  "date": "2022-04-27",
+  "numbers": [
+    "0006200000089632",
+    "00062000000896321"
+  ],
+  "org": "云南电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价( 万元)",
+        "value_text": "96.7"
+      },
+      "name": "包1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价( 万元)",
+        "value_text": "33.96"
+      },
+      "name": "包1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价( 万元)",
+        "value_text": "50"
+      },
+      "name": "包1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价( 万元)",
+        "value_text": "25"
+      },
+      "name": "包1"
+    }
+  ],
+  "published_at": "2022-04-27 11:55:42",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "云南电网有限责任公司2022年电力调度控制中心第2批生产、信息等项目技术服务类项目专项采购（公开竞争性谈判）采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200309131.jhtml"
+}

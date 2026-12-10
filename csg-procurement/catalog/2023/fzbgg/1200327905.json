@@ -1,0 +1,21 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "432ef0294004d61a073ed1d256967638cad5a789ca79c30a5392af55e081dd3f",
+  "channel": "非招标公告",
+  "date": "2023-02-16",
+  "numbers": [
+    "CG0300062001557618"
+  ],
+  "org": "广东电网公司",
+  "packages": [],
+  "published_at": "2023-02-16 17:03:40",
+  "stage": "非招标采购",
+  "stage_group": "CG0300062001557618|非招标采购",
+  "title": "广东电网公司2022年第三批框架公开竞争性谈判（调度自动化系统前置采集装置、沙箱控制装置、机架式kvm）(二次采购)采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200327905.jhtml"
+}

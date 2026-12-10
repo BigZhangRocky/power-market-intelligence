@@ -1,0 +1,36 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "a2ac157065a61cf0ac2c22ae74f88dc84bb3bfc88ad444a0228df8d493cbc9ac",
+  "channel": "招标公告",
+  "date": "2021-12-07",
+  "numbers": [
+    "0002200000085988",
+    "00022000000859881"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "105.6"
+      },
+      "name": "110kV模型拼接系统历史数据归集与导入导出功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "66.4"
+      },
+      "name": "云化SCADA系统历史数据上云功能加装"
+    }
+  ],
+  "published_at": "2021-12-07 14:28:46",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南方电网OCS历史数据归集上云总调侧系统功能加装招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200301659.jhtml"
+}

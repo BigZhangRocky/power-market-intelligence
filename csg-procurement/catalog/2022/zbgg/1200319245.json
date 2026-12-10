@@ -1,0 +1,22 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "930778703ac5d68a3b2ecf990c6bc4f0fcecda92897e872a66e6e814e8dd6d8e",
+  "channel": "招标公告",
+  "date": "2022-10-10",
+  "numbers": [
+    "CG0300022001543135",
+    "CG03000220015431351"
+  ],
+  "org": "广东电网公司",
+  "packages": [],
+  "published_at": "2022-10-10 17:49:23",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "广东电网公司2022年第二批框架招标（调度自动化系统用交流不间断电源系统设备、微机式二次消谐装置）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200319245.jhtml"
+}

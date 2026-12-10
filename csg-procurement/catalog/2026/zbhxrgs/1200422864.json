@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "81d0af043b8c2c6d1df4c9c290a416b312ba95252e0e67b4ac265a581a0eab0a",
+  "channel": "公示公告",
+  "date": "2026-02-06",
+  "numbers": [
+    "CG0300062002249854"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "estimate": {
+        "column": "标的预计采购金额（万元）",
+        "value_text": "48.411"
+      },
+      "name": "调控中心粤港联网电量计量计费系统（REMS）维保"
+    }
+  ],
+  "published_at": "2026-02-06 14:43:28",
+  "stage": "公示",
+  "stage_group": "CG0300062002249854|公示",
+  "title": "广东电网有限责任公司2026年系统运行服务类第一批框架直接采购（调控中心粤港联网电量计量计费系统（REMS）维保）直接采购公示",
+  "url": "https://www.bidding.csg.cn/zbhxrgs/1200422864.jhtml"
+}

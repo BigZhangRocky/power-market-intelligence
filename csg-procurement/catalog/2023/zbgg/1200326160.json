@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "885a10c1fb349b2d3ccef778c128b83a15dfb45c5c32cb167db4a5e7cff0eba0",
+  "channel": "招标公告",
+  "date": "2023-01-10",
+  "numbers": [
+    "CG0000022001529879"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "已完成招标"
+      },
+      "name": "2022-2023年南方电网调度云基础平台扩容项目（硬件扩容）"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "610.04"
+      },
+      "name": "2022-2023年南方电网调度云基础平台扩容项目（运营服务）"
+    }
+  ],
+  "published_at": "2023-01-10 18:54:51",
+  "stage": "招标",
+  "stage_group": "CG0000022001529879|招标",
+  "title": "2022-2023年南方电网调度云基础平台扩容项目（硬件扩容与运营服务）(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200326160.jhtml"
+}

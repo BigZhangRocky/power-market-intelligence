@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "5b5e80d06e4d6ba549c815af667b827e313dcfd2a0aa28de4d641bb8e9c60123",
+  "channel": "招标公告",
+  "date": "2021-11-08",
+  "numbers": [
+    "0002200000085850"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "80"
+      },
+      "name": "防范极端风险的电力调度控制中心反恐理论体系研究项目"
+    }
+  ],
+  "published_at": "2021-11-08 10:09:34",
+  "stage": "招标",
+  "stage_group": "0002200000085850|招标",
+  "title": "防范极端风险的电力调度控制中心反恐理论体系研究项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200299572.jhtml"
+}

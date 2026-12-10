@@ -1,0 +1,23 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "f7cfaf90aa40f5e73d8e7f26606138be9ed78f80d19d3426fc90f2838cf78543",
+  "channel": "招标公告",
+  "date": "2023-05-15",
+  "numbers": [
+    "CG0500022001568222",
+    "CG05000220015682221"
+  ],
+  "org": "云南电网公司",
+  "packages": [
+    {
+      "name": "包1"
+    }
+  ],
+  "published_at": "2023-05-15 11:04:46",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "云南电网有限责任公司2023-2025年电力调度控制中心自动化专业服务类框架采购（公开招标）(标5包1第二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200332512.jhtml"
+}

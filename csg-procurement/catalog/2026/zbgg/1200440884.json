@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "68c432dd755bbdb7aecd7882e487cbf72a75f77b270e550db03fb07dc6116b14",
+  "channel": "招标公告",
+  "date": "2026-08-31",
+  "numbers": [
+    "CG0900022002311312"
+  ],
+  "org": "深圳供电局有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "759.7533"
+      },
+      "name": "标包1"
+    }
+  ],
+  "published_at": "2026-08-31 17:04:30",
+  "stage": "招标",
+  "stage_group": "CG0900022002311312|招标",
+  "title": "深圳供电局有限公司2026年培训设备、计量产品（变电站综合仿真培训系统、电能计量智能仿真培训设备）第一批次物资专项公开招标(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200440884.jhtml"
+}

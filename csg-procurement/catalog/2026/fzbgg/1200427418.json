@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "77527c06d811f9841aba41551e77cad073e0f3aacc1109e2c0c6a35657d47a83",
+  "channel": "非招标公告",
+  "date": "2026-04-17",
+  "numbers": [
+    "CG0700062002248360"
+  ],
+  "org": "海南电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "设置单价最高限价，详见《分项报价表》"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "95.127693"
+      },
+      "name": "2026年中调调度大厅空调改造项目"
+    }
+  ],
+  "published_at": "2026-04-17 14:49:29",
+  "stage": "非招标采购",
+  "stage_group": "CG0700062002248360|非招标采购",
+  "title": "海南电网有限责任公司2026年中调调度大厅空调改造项目专项公开询比采购项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200427418.jhtml"
+}

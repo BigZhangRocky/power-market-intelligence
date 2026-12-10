@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "706432a7fcf81e4a2ac7283d6bf29f8a7fc468e088fa76d55520f9f69a647cc8",
+  "channel": "非招标公告",
+  "date": "2026-09-16",
+  "numbers": [
+    "CG2400062002399682"
+  ],
+  "org": "鼎和财产保险股份有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "67.8213"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "67.8213"
+      },
+      "name": "管会系统信创改造项目"
+    }
+  ],
+  "published_at": "2026-09-16 15:00:42",
+  "stage": "非招标采购",
+  "stage_group": "CG2400062002399682|非招标采购",
+  "title": "鼎和财产保险股份有限公司管会系统信创改造项目公开谈判采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200442877.jhtml"
+}

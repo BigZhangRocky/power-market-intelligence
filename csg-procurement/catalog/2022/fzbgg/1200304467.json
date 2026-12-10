@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "ced4e76f13b626d7dc12979ea4e5b9827c4d4e9e7ded3f61cc509397773a8d6e",
+  "channel": "非招标公告",
+  "date": "2022-01-21",
+  "numbers": [
+    "0006200000087605",
+    "00062000000876051"
+  ],
+  "org": "南方电网数字电网研究院有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "25"
+      },
+      "name": "2021-2022年南网数研院协同办公系统信创环境下运行监测及优化技术支持项目"
+    }
+  ],
+  "published_at": "2022-01-21 17:27:43",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "2021-2022年南网数研院协同办公系统信创环境下运行监测及优化技术支持项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200304467.jhtml"
+}

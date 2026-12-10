@@ -1,0 +1,54 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "f851c761430c9a78b70fbe4310fae36b7fce8a2e6d90632d87c159bdbebf1bbb",
+  "channel": "招标公告",
+  "date": "2026-09-22",
+  "numbers": [
+    "CG0200022002405200"
+  ],
+  "org": "南方电网储能股份有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "484.034000"
+      },
+      "name": "信通公司态势感知系统运营分析系统建设项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "133.173900"
+      },
+      "name": "信通公司东部电厂数据网综合监视平台建设项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "432.000000"
+      },
+      "name": "西部修试公司西部地区通信设备日常维护"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "231.000000"
+      },
+      "name": "储能科研院分布式MMC直流直挂储能系统控制算法开发技术服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "105.000000"
+      },
+      "name": "储能科研院压缩空气储能系统物理仿真技术服务"
+    }
+  ],
+  "published_at": "2026-09-22 14:09:17",
+  "stage": "招标",
+  "stage_group": "CG0200022002405200|招标",
+  "title": "南网储能信通公司态势感知系统运营分析系统建设、数据网综合监视平台建设、西部修试公司通信设备运维、储能科研院分布式MMC直流直挂储能系统控制算法开发、压缩空气储能系统物理仿真服务类公开招标项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200443657.jhtml"
+}

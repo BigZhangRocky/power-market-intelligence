@@ -1,0 +1,41 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "230e44c5be403134ac6de872aaa3eb2b43cdd2b333efc091c337b6c2c734a033",
+  "channel": "非招标公告",
+  "date": "2025-04-10",
+  "numbers": [
+    "CG2000062002019766"
+  ],
+  "org": "南方电网澜湄国际能源有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "/"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "10.82"
+      },
+      "name": "包1：南方电网澜湄国际能源有限责任公司2025年老挝调度自动化系统捐赠项目造价咨询服务专项项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "/"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "28"
+      },
+      "name": "包2：南方电网澜湄国际能源有限责任公司2025年老挝调度自动化系统捐赠项目设计评审咨询服务项目"
+    }
+  ],
+  "published_at": "2025-04-10 16:28:21",
+  "stage": "非招标采购",
+  "stage_group": "CG2000062002019766|非招标采购",
+  "title": "南方电网澜湄国际能源有限责任公司2025年老挝调度自动化系统捐赠项目造价咨询及设计评审服务类专项采购项目（公开竞争性谈判）采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200391106.jhtml"
+}

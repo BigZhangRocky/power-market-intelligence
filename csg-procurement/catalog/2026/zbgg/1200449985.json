@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "8ffc7b51eb7b8dff9809d76f9876e5f53e1d36850722f35581125e0bbb005d2b",
+  "channel": "招标公告",
+  "date": "2026-11-13",
+  "numbers": [
+    "CG2100022002455637"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "339.91"
+      },
+      "name": "2026年南方电网人工智能科技有限公司电力人工智能数据资源建设技术服务采购公开招标"
+    }
+  ],
+  "published_at": "2026-11-13 19:34:52",
+  "stage": "招标",
+  "stage_group": "CG2100022002455637|招标",
+  "title": "2026年南方电网人工智能科技有限公司电力人工智能数据资源建设技术服务采购公开招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200449985.jhtml"
+}

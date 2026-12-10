@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "151c46bfe28dd741e7aa6aac8ec357306a8e13bc73632fe8541477dfc0146fb8",
+  "channel": "招标公告",
+  "date": "2021-07-13",
+  "numbers": [
+    "0002200000083176",
+    "00022000000831761"
+  ],
+  "org": "南方电网数字电网研究院有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "50"
+      },
+      "name": "2021年南网数研院配网OMS系统差异化功能扩展（配网值长工作台与个人工作台等）项目"
+    }
+  ],
+  "published_at": "2021-07-13 15:44:04",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "2021年南网数研院配网OMS系统差异化功能扩展（配网值长工作台与个人工作台等）项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200292449.jhtml"
+}

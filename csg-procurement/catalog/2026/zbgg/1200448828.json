@@ -1,0 +1,52 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "76b36dbce9646c8cb4ee59ad204d2b5f0c7ec9d38c374f6deb982c26c29e4e99",
+  "channel": "招标公告",
+  "date": "2026-11-06",
+  "numbers": [
+    "CG0000022002391047"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "/"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "829.5"
+      },
+      "name": "标包1：可研编制及勘察设计"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "/"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "355.5"
+      },
+      "name": "标包2：可研编制及勘察设计"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "/"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "337.5"
+      },
+      "name": "标包1：初步设计评审及施工图评审（含概算评审）"
+    }
+  ],
+  "published_at": "2026-11-06 11:26:00",
+  "stage": "招标",
+  "stage_group": "CG0000022002391047|招标",
+  "title": "南方总调2027-2028年度生产项目可研编制、勘察设计及设计评审框架招标项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200448828.jhtml"
+}

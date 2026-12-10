@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "211d0f1ef7b9681ca03eef5b501be7a0c270b28c43c23fe784c523a717313b0f",
+  "channel": "招标公告",
+  "date": "2024-07-18",
+  "numbers": [
+    "CG0000022001793224"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "240"
+      },
+      "name": "新型电力系统故障后稳定响应及仿真诊断评估技术体系研究"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "675"
+      },
+      "name": "新型电力系统故障后稳定响应分析、智能仿真诊断技术研究与系统研发"
+    }
+  ],
+  "published_at": "2024-07-18 14:37:27",
+  "stage": "招标",
+  "stage_group": "CG0000022001793224|招标",
+  "title": "南网总调新型电力系统故障后稳定响应分析及智能仿真诊断技术研究与应用项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200364457.jhtml"
+}

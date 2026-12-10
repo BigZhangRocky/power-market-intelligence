@@ -1,0 +1,28 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "2077a40593fad8e0d93e21737221c66216d7dd98be768e1a3860f8bd3277f22e",
+  "channel": "非招标公告",
+  "date": "2022-08-15",
+  "numbers": [
+    "CG0300062001535144"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "37.415484"
+      },
+      "name": "废旧房屋资产拆除工程"
+    }
+  ],
+  "published_at": "2022-08-15 17:54:09",
+  "stage": "非招标采购",
+  "stage_group": "CG0300062001535144|非招标采购",
+  "title": "广东电网有限责任公司电力调度控制中心2022年废旧房屋资产拆除工程公开竞争性谈判采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200315898.jhtml"
+}

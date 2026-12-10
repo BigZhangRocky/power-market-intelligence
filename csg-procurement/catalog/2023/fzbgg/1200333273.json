@@ -1,0 +1,40 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "9b790e7c2adf4a502202993c164d6c9e5b3eaf8ba3a6db613945e9bf61e9c6ca",
+  "channel": "非招标公告",
+  "date": "2023-05-26",
+  "numbers": [
+    "CG2100062001582636"
+  ],
+  "org": "南方电网数字电网研究院有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "16.00"
+      },
+      "name": "主机安全管理系统采购项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "20.50"
+      },
+      "name": "信创终端安全管控采购项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "27.95"
+      },
+      "name": "终端数据防泄漏系统采购项目"
+    }
+  ],
+  "published_at": "2023-05-26 14:45:21",
+  "stage": "非招标采购",
+  "stage_group": "CG2100062001582636|非招标采购",
+  "title": "2023年南方电网数字平台科技（广东）有限公司终端数据防泄漏系统、主机安全防护系统及信创终端安全系统采购项目公开竞争性谈判采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200333273.jhtml"
+}

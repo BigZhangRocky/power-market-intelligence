@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "1050347313f5f366d2d36481db916c3502b8abd7ee5d22c71b93361ec5b1dae5",
+  "channel": "非招标公告",
+  "date": "2023-10-08",
+  "numbers": [
+    "CG2100062001630005"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "68.300000"
+      },
+      "name": "2023年南方电网数字平台科技（广东）有限公司调控中心调度云边缘集群功能加装项目配套设备采购项目"
+    }
+  ],
+  "published_at": "2023-10-08 16:05:14",
+  "stage": "非招标采购",
+  "stage_group": "CG2100062001630005|非招标采购",
+  "title": "2023年南方电网数字平台科技（广东）有限公司调控中心调度云边缘集群功能加装项目配套设备采购项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200341673.jhtml"
+}

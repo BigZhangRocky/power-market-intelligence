@@ -1,0 +1,35 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [
+    "history/procurement/2026.md"
+  ],
+  "attachment_labels": [],
+  "body_sha256": "35e3f1282e89857e55a553f733dc3d9a8fdea4751ebf6096aef11c65a099eec3",
+  "channel": "招标公告",
+  "date": "2026-11-16",
+  "numbers": [
+    "CG0000022002438051"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "270"
+      },
+      "name": "标包1：研究任务1-研究任务4"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "109"
+      },
+      "name": "标包2：研究任务5-研究任务6"
+    }
+  ],
+  "published_at": "2026-11-16 14:38:53",
+  "stage": "招标",
+  "stage_group": "CG0000022002438051|招标",
+  "title": "南方区域电力现货市场出清机理重构研究招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200450069.jhtml"
+}

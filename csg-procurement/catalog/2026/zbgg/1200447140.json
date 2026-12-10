@@ -1,0 +1,41 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "247bdd7b73927f5beeec377838488d58ed4f8bf5a85ea4b67ad19008ff36a321",
+  "channel": "招标公告",
+  "date": "2026-10-26",
+  "numbers": [
+    "CG0000022002415184"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "190"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "190"
+      },
+      "name": "电力生产域短临预报大模型技术研究"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "120.25"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "120.25"
+      },
+      "name": "面向新能源及负荷预测场景的气象大模型部署建设技术研究"
+    }
+  ],
+  "published_at": "2026-10-26 16:15:40",
+  "stage": "招标",
+  "stage_group": "CG0000022002415184|招标",
+  "title": "南方总调高分辨率长时效的电力气象大模型技术研究及应用（课题2：基于大模型的短临预报及支撑新能源功率和负荷预测的气象预报技术研究）项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200447140.jhtml"
+}

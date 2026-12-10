@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "3d37a7cfb43c79a2c2a512afe50bb3f48cc7b33771d39bd4f113575f01c60093",
+  "channel": "非招标公告",
+  "date": "2022-03-31",
+  "numbers": [
+    "0006200000088735",
+    "00062000000887351"
+  ],
+  "org": "云南电网公司",
+  "packages": [
+    {
+      "name": "包1"
+    }
+  ],
+  "published_at": "2022-03-31 11:59:25",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "云南电网有限责任公司2022年电力调度控制中心第1批生产、信息等项目技术服务类专项采购（公开竞争性谈判）采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200307644.jhtml"
+}

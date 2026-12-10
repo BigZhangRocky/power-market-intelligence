@@ -1,0 +1,28 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "86b126e19acdcc6621d9b2967e9b68f446151e433f19cc027c32be59979ab229",
+  "channel": "招标公告",
+  "date": "2022-10-12",
+  "numbers": [
+    "CG0300022001542895"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "2496.32"
+      },
+      "name": "调控中心调度云边缘集群功能加装"
+    }
+  ],
+  "published_at": "2022-10-12 17:49:26",
+  "stage": "招标",
+  "stage_group": "CG0300022001542895|招标",
+  "title": "广东电网有限责任公司2022年系统运行服务类第二批专项招标（调度云边缘集群功能等）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200319448.jhtml"
+}

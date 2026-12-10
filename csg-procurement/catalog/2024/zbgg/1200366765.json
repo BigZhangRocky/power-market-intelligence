@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "844c9e596c4041dcc20c2ad936d949d429d099c8881d310654040cff2fd334d6",
+  "channel": "招标公告",
+  "date": "2024-08-06",
+  "numbers": [
+    "CG2100022001720404"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "410"
+      },
+      "name": "面向云原生应用的信创云中间件及平台关键技术研究"
+    }
+  ],
+  "published_at": "2024-08-06 11:49:30",
+  "stage": "招标",
+  "stage_group": "CG2100022001720404|招标",
+  "title": "2024年南方电网数字平台科技（广东）有限公司面向云原生应用的信创云中间件及平台关键技术研究项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200366765.jhtml"
+}

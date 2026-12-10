@@ -1,0 +1,29 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "c76deab54998b75b5689617cee1dc43a6efb932ae9393abe4a4331d75f850fbb",
+  "channel": "招标公告",
+  "date": "2026-11-10",
+  "numbers": [
+    "CG0000022002373817"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "447.59"
+      },
+      "name": "南方区域电力现货市场动态监测系统电能量市场成员监测等11项功能改造项目"
+    },
+    {
+      "name": "南方区域电力现货市场动态监测系统电能量市场成员监测等11项功能改造项目"
+    }
+  ],
+  "published_at": "2026-11-10 10:31:49",
+  "stage": "招标",
+  "stage_group": "CG0000022002373817|招标",
+  "title": "南方区域电力现货市场动态监测系统电能量市场成员监测等11项功能改造项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200449242.jhtml"
+}

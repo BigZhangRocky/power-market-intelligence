@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "eb86c6423b30ef629af9173252d3fd171601d2461190c13cb05c5de805893c6d",
+  "channel": "非招标公告",
+  "date": "2024-12-17",
+  "numbers": [
+    "CG2000062001975766"
+  ],
+  "org": "南方电网澜湄国际能源有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "/"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "30.85"
+      },
+      "name": "包1：南方电网澜湄国际能源有限责任公司老挝调度自动化系统技术方案研究项目专项采购（公开竞谈）"
+    }
+  ],
+  "published_at": "2024-12-17 17:50:36",
+  "stage": "非招标采购",
+  "stage_group": "CG2000062001975766|非招标采购",
+  "title": "南方电网澜湄国际能源有限责任公司2024年老挝调度自动化系统技术方案研究项目专项采购（公开竞谈）采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200382598.jhtml"
+}

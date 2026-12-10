@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "9aa3ef574e0bfd3839aefc8b6031121835df8c6d4534bb3800e5ca2c6ca35407",
+  "channel": "非招标公告",
+  "date": "2026-11-23",
+  "numbers": [
+    "CG3800062002441340"
+  ],
+  "org": "南方电网产业投资集团有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "详见报价表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "88"
+      },
+      "name": "南网产业发展集团2027-2028年财务辅助服务项目"
+    }
+  ],
+  "published_at": "2026-11-23 16:25:18",
+  "stage": "非招标采购",
+  "stage_group": "CG3800062002441340|非招标采购",
+  "title": "南网产业发展集团2027-2028年财务辅助服务项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200451185.jhtml"
+}

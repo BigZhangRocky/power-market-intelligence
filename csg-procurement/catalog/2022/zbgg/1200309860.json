@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "97985be8cd293fbe83b47862dfac3e060bc78c0cbe7239f4dd99e78da50515ad",
+  "channel": "招标公告",
+  "date": "2022-05-11",
+  "numbers": [
+    "0002200000089119"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "325.4"
+      },
+      "name": "南网总调区域调频辅助服务市场实时出清安全校核和辅助决策功能加装项目"
+    }
+  ],
+  "published_at": "2022-05-11 16:57:25",
+  "stage": "招标",
+  "stage_group": "0002200000089119|招标",
+  "title": "南网总调区域调频辅助服务市场实时出清安全校核和辅助决策功能加装项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200309860.jhtml"
+}

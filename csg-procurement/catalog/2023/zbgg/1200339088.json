@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "068ec35e6ee7b46d729283b45f21f3fc5c3736ac9d06c5db994dd7180a2303fb",
+  "channel": "招标公告",
+  "date": "2023-08-25",
+  "numbers": [
+    "CG0600022001612778",
+    "CG06000220016127782"
+  ],
+  "org": "贵州电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "1500"
+      },
+      "name": "【1-1】面向二次设备（保护、综自）高效运营的关键技术与柔性装备研究课题3：新一代国产安全可控保护测控装置研制与应用"
+    }
+  ],
+  "published_at": "2023-08-25 19:39:05",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "贵州电网有限责任公司电力调度控制中心2023年科技技术服务（除国家级、南网公司重点项目外项目）公开招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200339088.jhtml"
+}

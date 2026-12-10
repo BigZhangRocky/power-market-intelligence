@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "98a31ae274521560dc12d336d49867b732898ea7d274166b715a54a141caa72c",
+  "channel": "招标公告",
+  "date": "2022-07-21",
+  "numbers": [
+    "00022000000898931"
+  ],
+  "org": "海南电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "522.79"
+      },
+      "name": "海南电网有限责任公司2022年调度自动化系统关系型数据库框架采购项目"
+    }
+  ],
+  "published_at": "2022-07-21 12:04:30",
+  "stage": "招标",
+  "stage_group": "00022000000898931|招标",
+  "title": "海南电网有限责任公司2022年调度自动化系统关系型数据库框架采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200314062.jhtml"
+}

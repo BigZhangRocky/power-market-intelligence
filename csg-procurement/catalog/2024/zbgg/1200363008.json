@@ -1,0 +1,29 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "0c90a11b6bbce7e4d496a9fa1265a71abdb745d1fde7cf766961802a749d2a3b",
+  "channel": "招标公告",
+  "date": "2024-07-05",
+  "numbers": [
+    "CG0000022001763278"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "72.5"
+      },
+      "name": "南网总调科研基地自动化机房UPS系统易损件改造更换"
+    },
+    {
+      "name": "南网总调科研基地自动化机房UPS系统易损件改造更换"
+    }
+  ],
+  "published_at": "2024-07-05 15:44:09",
+  "stage": "招标",
+  "stage_group": "CG0000022001763278|招标",
+  "title": "南网总调科研基地自动化机房UPS系统易损件改造更换项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200363008.jhtml"
+}

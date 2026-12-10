@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "8e023e343df315447f373006b3fafd99ace94bd65d07981e8b1a65e4791d718d",
+  "channel": "非招标公告",
+  "date": "2023-02-03",
+  "numbers": [
+    "CG0500062001564593",
+    "CG05000620015645931"
+  ],
+  "org": "云南电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "88"
+      },
+      "name": "包1"
+    }
+  ],
+  "published_at": "2023-02-03 18:17:52",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "云南电网有限责任公司2023年电力调度控制中心第1批物资批次采购（公开竞争性谈判）采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200327319.jhtml"
+}

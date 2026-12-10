@@ -1,0 +1,65 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "3bef07bc350fede30adb1ab0fdc3c3d1455f72516cee79d99afca3fd51b279d7",
+  "channel": "非招标公告",
+  "date": "2026-11-05",
+  "numbers": [
+    "CG0300062002434512"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "55.2"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "55.2"
+      },
+      "name": "《全氟异丁腈(C4F7N)混合气体理论基础与应用》《酯类绝缘液及其电力装备技术》《Ester-basedInsulatingLiquidsandPowerEquipmentTechnology》相关专著编辑出版服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "82.69"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "82.69"
+      },
+      "name": "合成酯绝缘油油品理化特性及化合物定性结构变化评测"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "44.2"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "44.2"
+      },
+      "name": "电缆多叠层界面缺陷仿真"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "12.1848"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "12.1848"
+      },
+      "name": "2027年电科院仪器设备检定"
+    }
+  ],
+  "published_at": "2026-11-05 19:54:34",
+  "stage": "非招标采购",
+  "stage_group": "CG0300062002434512|非招标采购",
+  "title": "广东电科院2026年第八批服务（专著编辑出版、合成酯绝缘油油品理化特性及化合物定性结构变化评测、电缆多叠层界面缺陷仿真、2027年电科院仪器设备检定）询比采购采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200448778.jhtml"
+}

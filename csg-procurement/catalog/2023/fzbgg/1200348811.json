@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "1d64ce87e347d825c1ac6358890ca804fba3fb06ef90998ec316977cd74db0eb",
+  "channel": "非招标公告",
+  "date": "2023-12-29",
+  "numbers": [
+    "CG07000620016230841"
+  ],
+  "org": "海南电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "海南电网有限责任公司2023年省级调度控制中心升级改造建设项目设计评审"
+    }
+  ],
+  "published_at": "2023-12-29 10:51:24",
+  "stage": "非招标采购",
+  "stage_group": "CG07000620016230841|非招标采购",
+  "title": "海南电网有限责任公司2023年省级调度控制中心升级改造建设项目设计评审(二次采购)采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200348811.jhtml"
+}

@@ -1,0 +1,76 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "21e0c6f532a279c87e06f36f66732344a058fe6b86323ef8fd5bd793d45f0688",
+  "channel": "非招标公告",
+  "date": "2024-09-10",
+  "numbers": [
+    "070000ST23080001",
+    "CG0700062001819998"
+  ],
+  "org": "海南电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "181.9"
+      },
+      "name": "海南电网商用密码保障系统建设（密码产品）"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "94.7408"
+      },
+      "name": "海南电网备调I区存储扩容及中调等SAN交换机更换"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "86.05"
+      },
+      "name": "中调调度数据网A平面板卡加装及更换"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "74.82"
+      },
+      "name": "海南中调主站安防设备扩容及加装项目（沙箱）"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "23.12"
+      },
+      "name": "海南电网公司110kV港万站等12个站通信电源改造项目设备采购"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "17.07"
+      },
+      "name": "信通分公司2024年三亚、琼海、保亭供电局调度机构录音系统采购"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "16"
+      },
+      "name": "中调1706通信机房精密空调改造"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "5.5"
+      },
+      "name": "海南电网电力监控系统网络安全远程运维平台（工作站）"
+    }
+  ],
+  "published_at": "2024-09-10 08:50:25",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "海南电网有限责任公司2024年中调主站安防设备扩容及加装等项目物资公开竞争性谈判采购项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200370740.jhtml"
+}

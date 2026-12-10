@@ -1,0 +1,52 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "b89d8aea22d9fbb35a9b2107152c0966132004cba915379933914d39983d0d1d",
+  "channel": "非招标公告",
+  "date": "2024-10-31",
+  "numbers": [
+    "CG0700062001839220"
+  ],
+  "org": "海南电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "75.3474"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "75.3474"
+      },
+      "name": "2024-2025年海南中调自动化主站“值班助手”技术支持"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "68"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "68"
+      },
+      "name": "海南电网电力监控系统网络安全远程运维平台建设（统一恶意代码防护管控模块）"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "19.555525"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "19.555525"
+      },
+      "name": "海南电网调度应急处置辅助系统维保项目"
+    }
+  ],
+  "published_at": "2024-10-31 11:48:32",
+  "stage": "非招标采购",
+  "stage_group": "CG0700062001839220|非招标采购",
+  "title": "海南电网有限责任公司2024-2025年海南中调自动化主站“值班助手”技术支持等项目公开竞争性谈判项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200376305.jhtml"
+}

@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "e719266d8f20067e20f35e4df6b7339193cfbddfab72219fdd7c553fe1d510a3",
+  "channel": "非招标公告",
+  "date": "2021-06-04",
+  "numbers": [
+    "0006200000082169",
+    "00062000000821691"
+  ],
+  "org": "广州电力交易中心有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "80"
+      },
+      "name": "适应新形势下监管要求的南方区域电力市场运营应急管理机制研究"
+    }
+  ],
+  "published_at": "2021-06-04 16:20:50",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "适应新形势下监管要求的南方区域电力市场运营应急管理机制研究采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200289983.jhtml"
+}

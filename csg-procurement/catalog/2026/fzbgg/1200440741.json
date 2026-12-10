@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "d322a66170109f1f29361d2b3c09f7006a33dc22fad7680d82cd7a14c0690b41",
+  "channel": "非招标公告",
+  "date": "2026-08-28",
+  "numbers": [
+    "CG1800062002354772"
+  ],
+  "org": "广州电力交易中心有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "27"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "27"
+      },
+      "name": "南方区域电力市场管理委员会信息展示技术服务项目"
+    }
+  ],
+  "published_at": "2026-08-28 17:04:28",
+  "stage": "非招标采购",
+  "stage_group": "CG1800062002354772|非招标采购",
+  "title": "南方区域电力市场管理委员会信息展示技术服务项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200440741.jhtml"
+}

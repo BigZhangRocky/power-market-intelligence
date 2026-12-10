@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "7575675e0e70da1f464a984497ccef167b45e4b33c87bca28cba66b4703089c9",
+  "channel": "非招标公告",
+  "date": "2026-11-04",
+  "numbers": [
+    "CG2800062002416619"
+  ],
+  "org": "南方电网新能设计研究院（广东）有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "详见报价表。"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "15"
+      },
+      "name": "南网新能院2026年-2029年人事档案辅助服务框架"
+    }
+  ],
+  "published_at": "2026-11-04 09:21:24",
+  "stage": "非招标采购",
+  "stage_group": "CG2800062002416619|非招标采购",
+  "title": "南网新能院2026年-2029年人事档案辅助服务框架项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200448463.jhtml"
+}

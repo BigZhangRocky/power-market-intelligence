@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "56451f8b25de2d329bb28bae40fc138be460c720d01891788c7e5feb1f475985",
+  "channel": "招标公告",
+  "date": "2026-08-26",
+  "numbers": [
+    "CG0600022002378941"
+  ],
+  "org": "贵州电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元/工日）",
+        "value_text": "0.026"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "260"
+      },
+      "name": "【1-1】贵州送变电有限责任公司2026-2028年安全工器具检测辅助服务"
+    }
+  ],
+  "published_at": "2026-08-26 17:51:58",
+  "stage": "招标",
+  "stage_group": "CG0600022002378941|招标",
+  "title": "贵州送变电有限责任公司服务类2026-2028年安全工器具检测辅助服务公开招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200440478.jhtml"
+}

@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "dba5b31421992226283d9f9c16b40204749b9d5a8e88a954e536583d8a78872f",
+  "channel": "招标公告",
+  "date": "2023-09-25",
+  "numbers": [
+    "CG0000022001611116"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "4926.11"
+      },
+      "name": "标包1"
+    }
+  ],
+  "published_at": "2023-09-25 15:38:42",
+  "stage": "招标",
+  "stage_group": "CG0000022001611116|招标",
+  "title": "电网运行管理系统OMS2.0建设项目（一期）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200341013.jhtml"
+}

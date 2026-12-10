@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "e92185b6d9437827f7bff8e42a45bb67e5aac3dc31233e3d9f60e33d4196827c",
+  "channel": "招标公告",
+  "date": "2022-01-07",
+  "numbers": [
+    "0002200000087144"
+  ],
+  "org": "广州供电局有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "/"
+      },
+      "name": "调控中心异址双活模式OCS系统建设（应用软件部分）"
+    }
+  ],
+  "published_at": "2022-01-07 17:01:14",
+  "stage": "招标",
+  "stage_group": "0002200000087144|招标",
+  "title": "广州供电局调控中心异址双活模式OCS系统建设项目公开招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200303696.jhtml"
+}

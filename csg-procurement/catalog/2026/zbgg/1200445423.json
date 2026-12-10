@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "a56d19f3b47a971054dc002e589c516a504286217398c0f5a9c78f65449903f2",
+  "channel": "招标公告",
+  "date": "2026-10-13",
+  "numbers": [
+    "CG0000022002405654"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "300"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "300"
+      },
+      "name": "南方总调2026-2028年电力监控系统第三方并网安全测评服务框架采购"
+    }
+  ],
+  "published_at": "2026-10-13 08:50:20",
+  "stage": "招标",
+  "stage_group": "CG0000022002405654|招标",
+  "title": "南方总调2026-2028年电力监控系统第三方并网安全测评服务框架采购招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200445423.jhtml"
+}

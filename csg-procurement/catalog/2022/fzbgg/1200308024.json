@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "59937f6af720f429421bcb7af9d56130d93fa33c024eb8b0a8592fe959987c3a",
+  "channel": "非招标公告",
+  "date": "2022-04-07",
+  "numbers": [
+    "0006200000088846",
+    "00062000000888461"
+  ],
+  "org": "南方电网数字电网研究院有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "36"
+      },
+      "name": "OS2主站主网OCS系统硬件维保服务及性能优化服务项目"
+    }
+  ],
+  "published_at": "2022-04-07 17:07:07",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "2022年南方电网深圳数字电网研究院有限公司OS2主站主网OCS系统硬件维保服务及性能优化服务项目专项采购采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200308024.jhtml"
+}
