@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import {pathToFileURL} from "node:url";
 function parseArchive(raw, date, stream) {
  const m=raw.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n/);
  if(!m) throw Error("缺少归档元数据");
@@ -41,7 +42,7 @@ function publicRecord(r){
  const f=r.fields, url=safeUrl(f["原文链接"]||"",true);
  const title=r.title, rawDate=f["发布日期"]||"", date=rawDate.match(/^\d{4}-\d{2}-\d{2}/)?.[0];
  const uncertain=/待核|未核实|未取得|未确认|截图|第三方|非公开|内部|涉密|保密|密码[:：]|凭据|密钥|账号|令牌|token|password|secret|github\.com|https?:\/\/|@/i;
- if(!url||!date||!title||title.length>180||uncertain.test(title)||uncertain.test(rawDate)||uncertain.test(f["阶段"]||"")||uncertain.test(f["发布机构"]||"")||f["公开发布"]==="否"||/[\x00-\x1f<>]/.test(title))return null;
+ if(!url||!date||!title||!["政策","新闻","采购"].includes(f["类型"])||title.length>180||uncertain.test(title)||uncertain.test(rawDate)||uncertain.test(f["阶段"]||"")||uncertain.test(f["发布机构"]||"")||f["公开发布"]==="否"||/[\x00-\x1f<>]/.test(title))return null;
  // Only these public metadata fields ever leave the private repo; no original body, analysis or free-text log.
  return {title,date,url,collected:r.collected,category:{"policy-news":"政策新闻","procurement":"南网采购","sgcc-procurement":"国网采购"}[r.stream]};
 }
@@ -75,6 +76,7 @@ function renderMail(archives,date){
  const html='<!doctype html><html lang="zh-CN"><meta charset="utf-8"><body style="font:15px/1.7 system-ui,sans-serif;color:#243547;max-width:760px;margin:auto;padding:20px"><header style="background:#14334e;color:white;padding:20px"><h1 style="font-size:23px">'+esc(intro)+'</h1></header><p>按收录日期整理；含历史补录。缺档不等于无新增，媒体转载与技术影响研判请核实原文。</p>'+body+'<p style="font-size:12px;color:#586b7a">金额以公告类型为准；中标候选人不是最终中标人。此为个人邮件，不用于公开网站。</p></body></html>';
  return {key:"daily-"+date,subject:"【电力市场情报】"+date+" 每日简报",text,html};
 }
+function main(){
 const root=process.cwd();
 const args=process.argv.slice(2);
 const date=args.find(x=>/^\d{4}-\d{2}-\d{2}$/.test(x))||new Intl.DateTimeFormat("sv-SE",{timeZone:"Asia/Shanghai",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
@@ -115,4 +117,6 @@ for(let i=0;i<7;i++){
 fs.writeFileSync(path.join(out,"mail","messages.json"),JSON.stringify(messages));
 console.log(JSON.stringify({date,public_records:pub.count,email_messages:messages.length,streams:archives.map(a=>({stream:a.stream,status:a.status,count:a.records.length}))}));
 if(process.env.GITHUB_OUTPUT)fs.appendFileSync(process.env.GITHUB_OUTPUT,"public_count="+pub.count+"\n");
+}
+if(process.argv[1] && import.meta.url===pathToFileURL(process.argv[1]).href)main();
 export {parseArchive,safeUrl,esc,publicRecord,publicPage,renderMail};
