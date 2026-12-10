@@ -1,0 +1,123 @@
+name: Intelligence publisher
+on:
+  pull_request:
+    paths:
+      - 'publisher/**'
+      - '.github/workflows/intelligence-publisher.yml'
+  schedule:
+    - cron: '30 4,7 * * *' # 12:30 and 15:30 Beijing
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Preview only, or publish today's ready data
+        type: choice
+        options: [preview, publish]
+        default: preview
+      date:
+        description: Optional Beijing date for preview only (YYYY-MM-DD)
+        required: false
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: intelligence-publisher
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    outputs:
+      public_count: ${{ steps.build.outputs.public_count }}
+      business_date: ${{ steps.date.outputs.business_date }}
+      late: ${{ steps.date.outputs.late }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Regression tests
+        run: |
+          node --test publisher/test.mjs
+          python3 -m py_compile publisher/send_email.py
+      - name: Determine business date
+        id: date
+        env:
+          PREVIEW_DATE: ${{ inputs.date }}
+          MODE: ${{ inputs.mode }}
+        shell: bash
+        run: |
+          today=$(TZ=Asia/Shanghai date +%F)
+          date="$today"
+          if [[ -n "$PREVIEW_DATE" ]]; then
+            [[ "$MODE" == preview && "$PREVIEW_DATE" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]] || exit 1
+            date="$PREVIEW_DATE"
+          fi
+          echo "business_date=$date" >> "$GITHUB_OUTPUT"
+          hour=$(TZ=Asia/Shanghai date +%H)
+          if (( 10#$hour >= 15 )); then echo "late=true" >> "$GITHUB_OUTPUT"; else echo "late=false" >> "$GITHUB_OUTPUT"; fi
+      - name: Generate public site and private email locally
+        id: build
+        env:
+          BUSINESS_DATE: ${{ steps.date.outputs.business_date }}
+          LATE: ${{ steps.date.outputs.late }}
+        shell: bash
+        run: |
+          node publisher/render.mjs "$BUSINESS_DATE" $([[ "$LATE" == true ]] && echo --allow-missing || true)
+          test -f publisher-build/site/index.html
+          test "$(find publisher-build/site -type f | wc -l)" -eq 1
+      - name: Public-only preview
+        uses: actions/upload-artifact@v4
+        with:
+          name: intelligence-public-preview
+          path: publisher-build/site/index.html
+          retention-days: 7
+      - name: Upload public Pages artifact
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && (github.event_name == 'schedule' || inputs.mode == 'publish') && vars.PAGES_ENABLED == 'true' && steps.build.outputs.public_count != '0'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: publisher-build/site
+  pages:
+    needs: build
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && (github.event_name == 'schedule' || inputs.mode == 'publish') && vars.PAGES_ENABLED == 'true' && needs.build.outputs.public_count != '0'
+    permissions:
+      pages: write
+      id-token: write
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
+  email:
+    needs: build
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && (github.event_name == 'schedule' || inputs.mode == 'publish') && vars.EMAIL_ENABLED == 'true'
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build private messages, never upload them
+        env:
+          BUSINESS_DATE: ${{ needs.build.outputs.business_date }}
+          LATE: ${{ needs.build.outputs.late }}
+        shell: bash
+        run: |
+          node publisher/render.mjs "$BUSINESS_DATE" $([[ "$LATE" == true ]] && echo --allow-missing || true)
+      - name: Send individual emails with persistent delivery claims
+        env:
+          EMAIL_ENABLED: ${{ vars.EMAIL_ENABLED }}
+          SMTP_USERNAME: ${{ secrets.SMTP_USERNAME }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          EMAIL_RECIPIENTS: ${{ secrets.EMAIL_RECIPIENTS }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python publisher/send_email.py
