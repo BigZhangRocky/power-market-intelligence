@@ -9,3 +9,11 @@
 - ID/规范化键：https://dianli.mysteel.com/a/26120914/31930703144AD599.html；发布日期：2026-12-09（转载日期，方案原始发布日期待核实）；标题：贵州2027年电力市场化交易实施方案解读；文号：未披露；阶段：方案解读（原文待核实）；URL：https://dianli.mysteel.com/a/26120914/31930703144AD599.html；归档路径：daily/policy-news/2026/12/2026-12-09.md
 - ID/规范化键：https://dianli.mysteel.com/a/26120911/D7A82A6FA9581C49.html；发布日期：2026-12-09（转载日期）；标题：广东新建抽水蓄能电站电价政策征求意见；文号：未披露；阶段：征求意见；URL：https://dianli.mysteel.com/a/26120911/D7A82A6FA9581C49.html；归档路径：daily/policy-news/2026/12/2026-12-09.md
 - ID/规范化键：政策|国家发展改革委|2026年第52号令|正式发布；发布日期：2026-12-04（官网发布页）；标题：《电网公平开放监管办法》；文号：2026年第52号令；阶段：正式发布；URL：https://www.ndrc.gov.cn/xxgk/zcfb/fzggwl/202612/t20261204_1409265.html；归档路径：daily/policy-news/2026/12/2026-12-09.md
+
+## 2026-12-10
+
+- ID/规范化键：https://www.nea.gov.cn/20261204/422b8eecefb5469aaa6b6f00ee060364/c.html；发布日期：2026-12-04（国家能源局公开转载日期）；标题：西北—华东首笔省间、省内绿电联合交易落地；文号：未披露；阶段：新闻进展；URL：https://www.nea.gov.cn/20261204/422b8eecefb5469aaa6b6f00ee060364/c.html；归档路径：daily/policy-news/2026/12/2026-12-10.md
+- ID/规范化键：https://dianli.mysteel.com/a/26120311/6B91EA01F68F1570.html；发布日期：2026-12-03（媒体报道日期；报道指向12月2日发布）；标题：广东电力中长期市场实施细则（2027年V1.0版）发布报道；文号：未核实；阶段：修订发布（转载，待核实官方原文）；URL：https://dianli.mysteel.com/a/26120311/6B91EA01F68F1570.html；归档路径：daily/policy-news/2026/12/2026-12-10.md
+- ID/规范化键：https://dianli.mysteel.com/a/26120717/32ACB1E01DE7FD41.html；发布日期：2026-12-07（媒体转载日期，官方发布日期待核实）；标题：云南2027年电网优先发电计划安排；文号：未核实；阶段：正式通知（转载，待核实官方原文）；URL：https://dianli.mysteel.com/a/26120717/32ACB1E01DE7FD41.html；归档路径：daily/policy-news/2026/12/2026-12-10.md
+- ID/规范化键：政策|四川省发展改革委、四川省能源局、国家能源局四川监管办公室|川发改能源〔2026〕548号|修订发布；发布日期：2026-12-08（转载日期；报道所述发布日12月7日）；标题：四川印发2027年电力市场交易总体方案及市场规则体系V5.0；文号：川发改能源〔2026〕548号；阶段：修订发布（转载，待核实官方原文）；URL：https://dianli.mysteel.com/a/26120816/38AF95B1C8E9B3A6.html；归档路径：daily/policy-news/2026/12/2026-12-10.md
+- ID/规范化键：https://dianli.mysteel.com/a/26120810/B8D082B865161149.html；发布日期：2026-12-08（转载日期）；标题：广东2027年度中长期交易截至12月7日累计成交48.55亿千瓦时；文号：未披露；阶段：新闻进展；URL：https://dianli.mysteel.com/a/26120810/B8D082B865161149.html；归档路径：daily/policy-news/2026/12/2026-12-10.md
