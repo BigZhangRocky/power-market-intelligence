@@ -1,0 +1,27 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "unsupported_public_control",
+  "awards": [
+    {
+      "分标编号": "18AVD19003001-28",
+      "成交人": "江西腾达电力设计院有限公司"
+    }
+  ],
+  "body_sha256": "8c747321de03063926d1a5a58d43f60637214c47a8ca86e4c9db376d8a9dfa17",
+  "buyer": "国网江西省电力物资有限公司",
+  "channel": "doci-win",
+  "date": "2021-12-17",
+  "demand": [],
+  "notice_id": "2021121753612579",
+  "numbers": [],
+  "org": "国网江西省电力物资有限公司",
+  "packages": [],
+  "published_at": "2021-12-17 17:06:05",
+  "round": "未明示",
+  "source": "ecp",
+  "stage": "中标或成交",
+  "title": "江西电力交易中心有限公司2022年江西电力市场机制设计研究项目竞争性谈判采购项目成交结果公告",
+  "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2021121753612579_2018060501171111"
+}

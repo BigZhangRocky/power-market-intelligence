@@ -1,0 +1,38 @@
+{
+  "amount_fields": [],
+  "attachment": {
+    "bytes": 728814,
+    "filename": "采购公告.zip",
+    "members": [
+      {
+        "bytes": 729014,
+        "file": "18AVD1招标公告.zip",
+        "sha256": "825f6082e227bbd2f3d194ed14bfa34be630a119a6ba8c546c357e9e68dbbf3e",
+        "status": "unsupported_format"
+      }
+    ],
+    "sha256": "b79030221c237c7cddcb4c21e8e05f7074f1638339fb47587577340231002931",
+    "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/downLoadBid?noticeId=2021120778532105&noticeDetId="
+  },
+  "attachment_notes": [],
+  "attachment_status": "partial_parse",
+  "awards": [],
+  "body_sha256": null,
+  "buyer": "国网江西省电力物资有限公司",
+  "channel": "doci-bid",
+  "date": "2021-12-07",
+  "demand": [],
+  "lifecycle_key": "18AVD1",
+  "notice_id": "2021120778532105",
+  "numbers": [
+    "18AVD1"
+  ],
+  "org": "国网江西省电力物资有限公司",
+  "packages": [],
+  "published_at": "2021-12-07",
+  "round": "未明示",
+  "source": "ecp",
+  "stage": "招标或采购",
+  "title": "江西电力交易中心有限公司2022年江西电力市场机制设计研究项目竞争性谈判采购项目",
+  "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2021120778532105_2018032900295987"
+}

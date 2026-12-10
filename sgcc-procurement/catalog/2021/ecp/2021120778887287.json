@@ -1,0 +1,25 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "unsupported_public_control",
+  "awards": [],
+  "body_sha256": "02fc2a840411c615a220337aa09d711b52c9f9b9dd01db543477941aac4547b4",
+  "buyer": "国网江西省电力物资有限公司",
+  "channel": "doci-change",
+  "date": "2021-12-07",
+  "demand": [],
+  "lifecycle_key": "18AVD1",
+  "notice_id": "2021120778887287",
+  "numbers": [
+    "18AVD1"
+  ],
+  "org": "国网江西省电力物资有限公司",
+  "packages": [],
+  "published_at": "2021-12-07",
+  "round": "未明示",
+  "source": "ecp",
+  "stage": "变更",
+  "title": "江西电力交易中心有限公司2022年江西电力市场机制设计研究项目竞争性谈判采购项目变更公告1",
+  "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-change/2021120778887287_2018032900295987"
+}

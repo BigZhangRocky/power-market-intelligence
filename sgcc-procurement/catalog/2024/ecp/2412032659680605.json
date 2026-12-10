@@ -1,0 +1,76 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "not_offered",
+  "awards": [
+    {
+      "中标人": "国网信通亿力科技有限责任公司",
+      "中标状态": "中标",
+      "分标名称": "网络设备",
+      "分标编号": "SG2425-2400-12003",
+      "包号": "包1",
+      "项目单位": "国网山东省电力公司"
+    },
+    {
+      "中标人": "国网信通亿力科技有限责任公司",
+      "中标状态": "中标",
+      "分标名称": "网络设备",
+      "分标编号": "SG2425-2400-12003",
+      "包号": "包14",
+      "项目单位": "国网黑龙江省电力有限公司,国家电网有限公司信息通信分公司,国网河南省电力公司,国网新源集团有限公司,国网四川省电力公司,国网天津市电力公司"
+    }
+  ],
+  "body_sha256": "deb263e9cfbc1c3ff9fc5942e65828d8fe55b03958c160c8bf310b783ba8b07b",
+  "buyer": "国家电网有限公司",
+  "channel": "doci-win",
+  "date": "2024-12-03",
+  "demand": [],
+  "lifecycle_key": "0711-24OTL11812048",
+  "notice_id": "2412032659680605",
+  "numbers": [
+    "0711-24OTL11812048"
+  ],
+  "org": "国家电网有限公司",
+  "packages": [
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [
+        "网络设备"
+      ],
+      "lot_number": "SG2425-2400-12003",
+      "package_name": "包1",
+      "package_numbers": [],
+      "project_units": [
+        "国网山东省电力公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [
+        "网络设备"
+      ],
+      "lot_number": "SG2425-2400-12003",
+      "package_name": "包14",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司信息通信分公司",
+        "国网四川省电力公司",
+        "国网天津市电力公司",
+        "国网新源集团有限公司",
+        "国网河南省电力公司",
+        "国网黑龙江省电力有限公司"
+      ]
+    }
+  ],
+  "published_at": "2024-12-03 10:58:21",
+  "round": "未明示",
+  "source": "ecp",
+  "stage": "中标或成交",
+  "title": "国家电网有限公司2024年第七十九批采购（数字化项目第四次设备招标采购）补充中标公告",
+  "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2412032659680605_2018060501171111"
+}
