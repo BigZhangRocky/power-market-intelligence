@@ -39,6 +39,7 @@ jobs:
       - name: Regression tests
         run: |
           node --test publisher/test.mjs
+          python3 -m unittest discover -s publisher -p 'test_*.py' -v
           python3 -m py_compile publisher/send_email.py
       - name: Determine business date
         id: date
