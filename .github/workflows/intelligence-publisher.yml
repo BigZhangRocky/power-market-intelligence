@@ -1,5 +1,10 @@
 name: Intelligence publisher
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'publisher/render.mjs'
+      - '.github/workflows/intelligence-publisher.yml'
   pull_request:
     paths:
       - 'publisher/**'
@@ -9,9 +14,9 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: Preview only, or publish today's ready data
+        description: Preview, publish today's website only, or publish today's website and enabled email
         type: choice
-        options: [preview, publish]
+        options: [preview, pages-only, publish]
         default: preview
       date:
         description: Optional Beijing date for preview only (YYYY-MM-DD)
@@ -51,7 +56,10 @@ jobs:
           today=$(TZ=Asia/Shanghai date +%F)
           date="$today"
           if [[ -n "$PREVIEW_DATE" ]]; then
-            [[ "$MODE" == preview && "$PREVIEW_DATE" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]] || exit 1
+            if [[ "$MODE" != preview || ! "$PREVIEW_DATE" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]; then
+              echo "::error::The date input is only for preview and must use YYYY-MM-DD. Leave it blank to publish."
+              exit 1
+            fi
             date="$PREVIEW_DATE"
           fi
           echo "business_date=$date" >> "$GITHUB_OUTPUT"
@@ -74,13 +82,13 @@ jobs:
           path: publisher-build/site/index.html
           retention-days: 7
       - name: Upload public Pages artifact
-        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && (github.event_name == 'schedule' || inputs.mode == 'publish') && vars.PAGES_ENABLED == 'true' && steps.build.outputs.public_count != '0'
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && (github.event_name == 'schedule' || github.event_name == 'push' || inputs.mode == 'pages-only' || inputs.mode == 'publish') && vars.PAGES_ENABLED == 'true' && steps.build.outputs.public_count != '0'
         uses: actions/upload-pages-artifact@v3
         with:
           path: publisher-build/site
   pages:
     needs: build
-    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && (github.event_name == 'schedule' || inputs.mode == 'publish') && vars.PAGES_ENABLED == 'true' && needs.build.outputs.public_count != '0'
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && (github.event_name == 'schedule' || github.event_name == 'push' || inputs.mode == 'pages-only' || inputs.mode == 'publish') && vars.PAGES_ENABLED == 'true' && needs.build.outputs.public_count != '0'
     permissions:
       pages: write
       id-token: write
