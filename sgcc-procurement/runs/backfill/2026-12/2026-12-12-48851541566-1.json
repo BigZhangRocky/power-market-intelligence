@@ -1,0 +1,261 @@
+{
+  "start": "2015-01-01",
+  "end": "2026-12-09",
+  "collected_date": "2026-12-12",
+  "mode": "backfill",
+  "coverage_complete": false,
+  "records": [],
+  "coverage": [
+    {
+      "source": "ecp",
+      "keyword": "调度自动化",
+      "robots": "no_response",
+      "list_status": "all_pages",
+      "outcomes": {},
+      "detail_errors": [],
+      "detail_budget": false,
+      "unresolved_details": 0,
+      "unresolved_attachments": 0,
+      "pages": [
+        {
+          "first_day": null,
+          "last_day": null,
+          "notice_ids": [],
+          "notices": [],
+          "page": 1,
+          "request": {
+            "json": {
+              "index": "1",
+              "keyWord": "调度自动化",
+              "searchValue": "",
+              "size": 20
+            },
+            "method": "POST",
+            "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/searchList"
+          },
+          "rows": 0,
+          "signature": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "total": 0
+        }
+      ]
+    },
+    {
+      "source": "ecp",
+      "keyword": "调度控制",
+      "robots": "no_response",
+      "list_status": "all_pages",
+      "outcomes": {},
+      "detail_errors": [
+        {
+          "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-spec/2022031055509006_2018032700290425",
+          "error": "详情栏目待验证：doc-spec",
+          "status": "unsupported"
+        },
+        {
+          "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-spec/2022031055698841_2018032700291334",
+          "error": "详情栏目待验证：doc-spec",
+          "status": "unsupported"
+        }
+      ],
+      "detail_budget": false,
+      "unresolved_details": 2,
+      "unresolved_attachments": 0,
+      "pages": [
+        {
+          "first_day": "2022-03-10",
+          "last_day": "2022-03-10",
+          "notice_ids": [
+            "2022031055698841",
+            "2022031055509006"
+          ],
+          "notices": [
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-spec/2022031055698841_2018032700291334",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-spec/2022031055509006_2018032700290425"
+          ],
+          "page": 1,
+          "request": {
+            "json": {
+              "index": "1",
+              "keyWord": "调度控制",
+              "searchValue": "",
+              "size": 20
+            },
+            "method": "POST",
+            "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/searchList"
+          },
+          "rows": 2,
+          "signature": "cbffd415bd1f29931db4a759a60fd1f05c38565bbc164e2dcf767d0d30e86d19",
+          "total": 2
+        }
+      ]
+    },
+    {
+      "source": "ecp",
+      "keyword": "电力调度",
+      "robots": "no_response",
+      "list_status": "all_pages",
+      "outcomes": {},
+      "detail_errors": [
+        {
+          "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-spec/2023080791037550_2018032700291334",
+          "error": "详情栏目待验证：doc-spec",
+          "status": "unsupported"
+        },
+        {
+          "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-spec/2023081529672763_2018032700291334",
+          "error": "详情栏目待验证：doc-spec",
+          "status": "unsupported"
+        },
+        {
+          "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-spec/2023082314436502_2018032700291334",
+          "error": "详情栏目待验证：doc-spec",
+          "status": "unsupported"
+        },
+        {
+          "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-spec/2023122030366549_2018032700291334",
+          "error": "详情栏目待验证：doc-spec",
+          "status": "unsupported"
+        },
+        {
+          "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-spec/2407150246585835_2018032700291334",
+          "error": "详情栏目待验证：doc-spec",
+          "status": "unsupported"
+        }
+      ],
+      "detail_budget": true,
+      "unresolved_details": 14,
+      "unresolved_attachments": 0,
+      "pages": [
+        {
+          "first_day": "2023-08-07",
+          "last_day": "2026-09-10",
+          "notice_ids": [
+            "2605298228799722",
+            "2605258174870344",
+            "2604225898732369",
+            "2609010010699638",
+            "2608219788583767",
+            "2606258958904822",
+            "2606228733176408",
+            "2506058600831610",
+            "2407220290136270",
+            "2407150246585835",
+            "2023122030366549",
+            "2023082314436502",
+            "2023081529672763",
+            "2023080791037550"
+          ],
+          "notices": [
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-spec/2605298228799722_2018032700291334",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-spec/2605258174870344_2018032700291334",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-spec/2604225898732369_2018032700291334",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-spec/2609010010699638_2018032700291334",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-spec/2608219788583767_2018032700291334",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2606258958904822_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2606228733176408_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2506058600831610_2504180256157854",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-spec/2407220290136270_2018032700291334",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-spec/2407150246585835_2018032700291334",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-spec/2023122030366549_2018032700291334",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-spec/2023082314436502_2018032700291334",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-spec/2023081529672763_2018032700291334",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-spec/2023080791037550_2018032700291334"
+          ],
+          "page": 1,
+          "request": {
+            "json": {
+              "index": "1",
+              "keyWord": "电力调度",
+              "searchValue": "",
+              "size": 20
+            },
+            "method": "POST",
+            "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/searchList"
+          },
+          "rows": 14,
+          "signature": "0cdaf62d317b4be72b155cb470a917141d31e7555f71af505e80ca678424cc9c",
+          "total": 14
+        }
+      ]
+    },
+    {
+      "source": "ecp",
+      "keyword": "安全校核",
+      "robots": "no_response",
+      "list_status": "all_pages",
+      "outcomes": {},
+      "detail_errors": [],
+      "detail_budget": false,
+      "unresolved_details": 0,
+      "unresolved_attachments": 0,
+      "pages": [
+        {
+          "first_day": null,
+          "last_day": null,
+          "notice_ids": [],
+          "notices": [],
+          "page": 1,
+          "request": {
+            "json": {
+              "index": "1",
+              "keyWord": "安全校核",
+              "searchValue": "",
+              "size": 20
+            },
+            "method": "POST",
+            "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/searchList"
+          },
+          "rows": 0,
+          "signature": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "total": 0
+        }
+      ]
+    }
+  ],
+  "requests": [
+    {
+      "source": "ecp",
+      "method": "GET",
+      "url": "https://ecp.sgcc.com.cn/robots.txt",
+      "attempt": 1,
+      "error": "ConnectionError"
+    },
+    {
+      "source": "ecp",
+      "method": "POST",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/searchList",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "ecp",
+      "method": "POST",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/searchList",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "ecp",
+      "method": "POST",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/searchList",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "ecp",
+      "method": "POST",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/searchList",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    }
+  ],
+  "source_errors": [],
+  "uncovered_sources": [
+    "中国招标投标公共服务平台、旧平台迁移前缺少验证"
+  ],
+  "outcomes": {}
+}
