@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "9499195eccc9749302d62f5c1d2e0dc28146752b9bfbab67b0c1c975a4a8db70",
+  "channel": "招标公告",
+  "date": "2026-12-10",
+  "numbers": [
+    "CG2100022002465718"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "245.34"
+      },
+      "name": "标包1：运维质量评价智能体研发"
+    }
+  ],
+  "published_at": "2026-12-10 18:27:01",
+  "stage": "招标",
+  "stage_group": "CG2100022002465718|招标",
+  "title": "2026年南方电网人工智能科技有限公司输电运维分析辅助功能应用服务类专项采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200454011.jhtml"
+}

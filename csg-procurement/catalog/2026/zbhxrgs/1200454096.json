@@ -1,0 +1,25 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "b6527c46fe0088afbe8c0a84ef23b99c3b08b556a74c98386e3d16ccfc31da25",
+  "channel": "公示公告",
+  "date": "2026-12-11",
+  "numbers": [
+    "CG2100022002457236"
+  ],
+  "org": "南方电网数字电网研究院股份有限公司",
+  "packages": [
+    {
+      "name": "标包1：服务器及存储关键零部件"
+    },
+    {
+      "name": "标包2：服务器及存储代工生产及非关键零部件"
+    }
+  ],
+  "published_at": "2026-12-11 14:38:25",
+  "stage": "中标",
+  "stage_group": "CG2100022002457236|中标",
+  "title": "2026年南方电网人工智能科技有限公司高性能算力集群设备代工生产及零部件框架采购公开招标中标公示",
+  "url": "https://www.bidding.csg.cn/zbhxrgs/1200454096.jhtml"
+}

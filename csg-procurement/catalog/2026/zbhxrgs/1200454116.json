@@ -1,0 +1,28 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "fcf42a8b762d25344fb976440bfec9bb01bbbf74953ee63151736ca2fe342a05",
+  "channel": "公示公告",
+  "date": "2026-12-11",
+  "numbers": [
+    "CG0000022002416854"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "name": "标包1：高渗透率分布式资源动态运行特性研究"
+    },
+    {
+      "name": "标包2：高渗透率新能源接入环网对有源配电网的影响机理研究"
+    },
+    {
+      "name": "标包3：新型有源配电网中低压区域电力平衡调控策略及装置研发"
+    }
+  ],
+  "published_at": "2026-12-11 15:23:06",
+  "stage": "中标",
+  "stage_group": "CG0000022002416854|中标",
+  "title": "南方总调面向海量分布式资源高渗透率并网运行的新型有源配电网智能动态自适应平衡调控关键技术研究课题1：新型有源配电网运行机理及调控关键技术研究中标公示",
+  "url": "https://www.bidding.csg.cn/zbhxrgs/1200454116.jhtml"
+}

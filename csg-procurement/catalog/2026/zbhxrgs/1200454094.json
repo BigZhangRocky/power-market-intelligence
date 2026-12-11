@@ -1,0 +1,22 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "c73df2852bb0f303d71370df3a416e6e5b1f9ceaa7f651cbf6bd59c6b1d8107b",
+  "channel": "公示公告",
+  "date": "2026-12-11",
+  "numbers": [
+    "CG0000022002411480"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "name": "标包1"
+    }
+  ],
+  "published_at": "2026-12-11 14:30:15",
+  "stage": "中标",
+  "stage_group": "CG0000022002411480|中标",
+  "title": "南方总调基于量子计算的电力市场出清模拟研究中标公告",
+  "url": "https://www.bidding.csg.cn/zbhxrgs/1200454094.jhtml"
+}

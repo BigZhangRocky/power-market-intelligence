@@ -1,0 +1,25 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "5038562b8008e7f112af82912117ebd9db9538cc10592cc8bbafe48d4d84f208",
+  "channel": "公示公告",
+  "date": "2026-12-11",
+  "numbers": [
+    "CG2100022002441605"
+  ],
+  "org": "南方电网数字电网研究院股份有限公司",
+  "packages": [
+    {
+      "name": "标包1：实时仿真平台"
+    },
+    {
+      "name": "标包2：调试测试设备"
+    }
+  ],
+  "published_at": "2026-12-11 14:45:42",
+  "stage": "中标",
+  "stage_group": "CG2100022002441605|中标",
+  "title": "2026年南网数研院智能电网重大专项实时仿真及调试测试等相关设备公开招标采购项目中标公示",
+  "url": "https://www.bidding.csg.cn/zbhxrgs/1200454100.jhtml"
+}

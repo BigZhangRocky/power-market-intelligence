@@ -1,0 +1,28 @@
+{
+  "archive_exact": [
+    "daily/procurement/2026/12/2026-12-10.md",
+    "indexes/2026/12/procurement.md"
+  ],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "54fec013d88914dd66b382e393848d34af10c3e155761b8f0d49a41c2d37b4cf",
+  "channel": "公示公告",
+  "date": "2026-12-10",
+  "numbers": [
+    "CG0000022002421547"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "name": "基于深度强化学习的多源多目标协调自动控制技术研究（课题1：基于深度强化学习的电网实时控制仿真训练环境研究）"
+    },
+    {
+      "name": "复杂环境下的新型电力系统调度控制系统本质安全技术研究与应用（课题1：IT与OT融合的系统本质安全体系设计及关键技术研究）"
+    }
+  ],
+  "published_at": "2026-12-10 09:03:58",
+  "stage": "中标",
+  "stage_group": "CG0000022002421547|中标",
+  "title": "南方总调基于深度强化学习的多源多目标协调自动控制技术研究（课题1）及复杂环境下的新型电力系统调度控制系统本质安全技术研究与应用（课题1）2个项目中标公示",
+  "url": "https://www.bidding.csg.cn/zbhxrgs/1200453863.jhtml"
+}
