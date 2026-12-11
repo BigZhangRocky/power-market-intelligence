@@ -12,3 +12,9 @@
 ## 2026-12-10
 
 - ID/规范化键：采购|https://www.bidding.csg.cn/zbhxrgs/1200453863.jhtml；发布日期：2026-12-10；标题：南方总调深度强化学习与调度控制系统本质安全技术研究2个项目；项目编号：CG0000022002421547；阶段：中标候选人公示；URL：https://www.bidding.csg.cn/zbhxrgs/1200453863.jhtml；归档路径：daily/procurement/2026/12/2026-12-10.md
+
+## 2026-12-11
+
+- ID/规范化键：采购|https://www.bidding.csg.cn/zbgg/1200453988.jhtml；发布日期：2026-12-10；标题：南方总调虚拟电厂数智化调度及新能源功率预测智能验证研究（2标的6标包）；项目编号：CG0000022002423945；阶段：公开招标；URL：https://www.bidding.csg.cn/zbgg/1200453988.jhtml；归档路径：daily/procurement/2026/12/2026-12-11.md
+- ID/规范化键：采购|https://www.bidding.csg.cn/zbhxrgs/1200454025.jhtml；发布日期：2026-12-10；标题：云南电网第五批科技项目专项采购（云南中调4个核心标包）；项目编号：CG0500022002434918；阶段：中标候选人公示；URL：https://www.bidding.csg.cn/zbhxrgs/1200454025.jhtml；归档路径：daily/procurement/2026/12/2026-12-11.md
+- ID/规范化键：采购|https://www.bidding.csg.cn/zbgg/1200454024.jhtml；发布日期：2026-12-10；标题：广东电网自主可控云化迁移框架采购（关联业务）；项目编号：CG0300022002422230；阶段：公开招标；URL：https://www.bidding.csg.cn/zbgg/1200454024.jhtml；归档路径：daily/procurement/2026/12/2026-12-11.md
