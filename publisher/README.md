@@ -14,6 +14,6 @@ node publisher/render.mjs 2026-12-10 --allow-missing
 2. 在 Settings → Secrets and variables → Actions → Variables 添加 PAGES_ENABLED=true。若暂不希望公开则保持未设置/false。
 3. 在 Secrets 中配置 SMTP_USERNAME（发件 Gmail）、SMTP_PASSWORD（应用专用密码，开启两步验证且账号允许；生产亦可后续升级 OAuth）、EMAIL_RECIPIENTS（逗号分隔的 Gmail 和163邮箱）。勿在对话/代码/日志中暴露。
 4. 建立私有 publisher-state 分支（从 main 创建一次），用于 deliveries/ 持久化状态。确认 GitHub Actions 的 GITHUB_TOKEN 可写该分支。设置变量 EMAIL_ENABLED=true；否则不会连接 SMTP。
-5. 合并开发分支后，在 Actions → Intelligence publisher → Run workflow，先 preview；确认预览仅包含允许字段，再选 publish（仅发布当天）。仅 main 上 schedule 或 publish 模式、相应变量为 true 时才实际发布。PR 只测试和生成公开预览。部署环境 github-pages 建议限制 main。
+5. 在 Actions → Intelligence publisher → Run workflow 选择 `main`。`preview` 只生成公开预览，可填写北京时间日期。`pages-only` 发布当天生成的网站，日期留空。`publish` 同时执行已启用的网页和邮件发布，日期留空。`main` 上发布工作流或渲染脚本更新时会尝试重新部署网页。网页和邮件各自受对应变量控制。PR 只测试和生成公开预览。部署环境 `github-pages` 建议限制 `main`。
 6. SMTP 按每个收件人分别发送，状态在 publisher-state 分支写入后再发，SMTP 接受后记 sent；已 sent 不重复发。连接/认证失败不建立发送占位，可在下一轮重试。若发送结果不确定或发送后状态写入失败，保留 claimed/uncertain，禁止自动重发，人工核实收件后才能处理状态。自动不重发已发送报告的修订版；后续需单独设计修订通知。SMTP 接受不保证收件箱最终投递。
 7. 真实部署、Gmail及163实际到达验证需配置后执行。当前不配置微信，不改历史归档与现有任务。
