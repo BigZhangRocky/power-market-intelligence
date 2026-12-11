@@ -1,0 +1,31 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "not_offered",
+  "awards": [
+    {
+      "分包编号": "包1",
+      "分标名称": "光储充典型场景仿真模型开发服务",
+      "分标编号": "标1"
+    }
+  ],
+  "body_sha256": "a6d85efef3a1f3fad17859445cf3b80cc4da23e7d6a82bd2a20dee2c443d0991",
+  "buyer": "国电南瑞用电分公司",
+  "channel": "doci-win",
+  "date": "2026-12-11",
+  "demand": [],
+  "lifecycle_key": "NARI-YDGS-SW07-20261151",
+  "notice_id": "2026121127218067",
+  "numbers": [
+    "NARI-YDGS-SW07-20261151"
+  ],
+  "org": "国电南瑞用电分公司",
+  "packages": [],
+  "published_at": "2026-12-11 22:59:38",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "候选",
+  "title": "云南电科院2025年面向电力市场的光储充关键技术研究技术服务项目-光储充典型场景仿真模型开发服务成交候选人公示",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2026121127218067_2018060501171107"
+}

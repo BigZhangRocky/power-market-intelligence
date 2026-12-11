@@ -1,0 +1,25 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "unsupported_public_control",
+  "awards": [],
+  "body_sha256": "02fc2a840411c615a220337aa09d711b52c9f9b9dd01db543477941aac4547b4",
+  "buyer": "国网安徽省电力有限公司电力科学研究院",
+  "channel": "doci-win",
+  "date": "2026-12-10",
+  "demand": [],
+  "lifecycle_key": "CY1226SKY009",
+  "notice_id": "2026121020948282",
+  "numbers": [
+    "CY1226SKY009"
+  ],
+  "org": "国网安徽省电力有限公司电力科学研究院",
+  "packages": [],
+  "published_at": "2026-12-10 14:44:29",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "候选",
+  "title": "国网安徽电力电科院2026年原集体企业第九次服务授权竞争性谈判采购预成交公示",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2026121020948282_2018060501171107"
+}

@@ -1,0 +1,25 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "unsupported_public_control",
+  "awards": [],
+  "body_sha256": "02fc2a840411c615a220337aa09d711b52c9f9b9dd01db543477941aac4547b4",
+  "buyer": "国电南瑞科技股份有限公司电网安全稳定控制技术分公司",
+  "channel": "doci-win",
+  "date": "2026-12-11",
+  "demand": [],
+  "lifecycle_key": "NARI-WDGS-B73-202611004",
+  "notice_id": "2026121123700010",
+  "numbers": [
+    "NARI-WDGS-B73-202611004"
+  ],
+  "org": "国电南瑞科技股份有限公司电网安全稳定控制技术分公司",
+  "packages": [],
+  "published_at": "2026-12-11 08:11:38",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "中标或成交",
+  "title": "广东东莞220kV学前变清远220kV民平变安稳加装现场接入辅助服务成交公告",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2026121123700010_2018060501171111"
+}
