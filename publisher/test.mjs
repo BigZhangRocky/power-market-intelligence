@@ -90,3 +90,47 @@ test("generated filter script operates on public cards",()=>{
   assert.equal(elements.error.hidden,false);assert.ok(cards.every(x=>x.hidden));
   elements.reset.events.click();assert.equal(elements.error.hidden,true);assert.equal(elements.basis.value,"published");
 });
+
+test("mandatory policy originals and aliases are published with date caveats",()=>{
+  const asOf="2026-12-12";
+  const years=[2015,2017,2019,2020,2021,2022,2023,2024,2025];
+  const records=years.flatMap(y=>parseHistory(fs.readFileSync("history/policy-news/"+y+".md","utf8"),y,"policy-news",asOf));
+  const page=publicPage(records,asOf);
+  const nine=page.items.find(x=>x.number==="中发〔2015〕9号");
+  assert.equal(nine.url,"https://www.yjx.gov.cn/contentImg/uploadfile/document_20140902/20150401090452829.pdf");
+  assert.equal(nine.date,"2015-04-09");assert.ok(nine.dateNote.includes("2015-03-15"));
+  assert.ok(nine.aliases.includes("电改9号文原文"));
+  assert.ok(page.items.find(x=>x.number==="发改体改〔2022〕118号").aliases.includes("全国统一电力市场建设"));
+  assert.ok(page.items.find(x=>x.number==="发改价格〔2025〕136号").aliases.includes("新能源全量入市"));
+  assert.ok(page.items.find(x=>x.number==="南方监能市场〔2025〕65号").aliases.includes("连续结算试运行"));
+  for(const n of ["发改办能源〔2017〕1453号","发改办能源规〔2019〕828号","发改能源规〔2020〕889号","发改价格〔2021〕1439号","发改办体改〔2023〕813号"])assert.ok(page.items.some(x=>x.number===n),n);
+  assert.ok(page.items.some(x=>x.url.includes("t20240913_269509.html")));
+  assert.ok(page.items.some(x=>x.url.includes("c_1310787424.htm")));
+  assert.ok(page.items.some(x=>x.url.includes("t20250624_34712.html")&&x.aliases.includes("现货电能量交易实施细则")));
+  assert.ok(!/github\.com|机器证据|技术影响|检索覆盖与限制/.test(page.html));
+  const r=records.find(r=>r.fields["文号或项目编号"]==="中发〔2015〕9号");
+  assert.equal(publicRecord({...r,fields:{...r.fields,"公开发布":"否"}}),null);
+  assert.equal(publicRecord({...r,title:"内部资料"}),null);
+});
+test("narrow official URL exceptions do not expose arbitrary PDFs or query parameters",()=>{
+  assert.ok(safeUrl("https://zfxxgk.ndrc.gov.cn/web/iteminfo.jsp?id=20379",true));
+  assert.ok(safeUrl("https://www.yjx.gov.cn/contentImg/uploadfile/document_20140902/20150401090452829.pdf",true));
+  assert.ok(safeUrl("https://www.gzpec.cn/law/jygz/202506/t20250624_34712.html",true));
+  for(const u of ["https://www.yjx.gov.cn/unknown.pdf","https://zfxxgk.ndrc.gov.cn/web/iteminfo.jsp?id=20379&token=x","https://www.nea.gov.cn/a.html?id=1","https://www.gzpec.cn/private.html","https://www.yjx.gov.cn/contentImg/uploadfile/document_20140902/20150401090452829.pdf?x=1"])assert.equal(safeUrl(u,true),"");
+});
+test("generated browser keyword filter finds the core policies by common names",()=>{
+  const asOf="2026-12-12";
+  const records=[2015,2022,2025].flatMap(y=>parseHistory(fs.readFileSync("history/policy-news/"+y+".md","utf8"),y,"policy-news",asOf));
+  const page=publicPage(records,asOf);
+  const ids=["q","cat","basis","from","to","year","sort","size","items","error","count","empty","pager","pageinfo","prev","next","all","reset"];
+  const els=Object.fromEntries(ids.map(id=>[id,{value:"",hidden:false,events:{},addEventListener(type,fn){this.events[type]=fn;}}]));
+  els.basis.value="published";els.sort.value="desc";els.size.value="50";
+  const cards=page.items.map(x=>({dataset:{category:x.category,published:x.date,collected:x.collected},textContent:[x.title,x.number,x.aliases,x.dateNote,x.date].join(" "),hidden:false,number:x.number}));
+  els.items.querySelectorAll=()=>cards;els.items.appendChild=()=>{};
+  runInNewContext(page.html.match(/<script>([\s\S]+)<\/script>/)[1],{document:{getElementById:id=>els[id],querySelectorAll:()=>[]}});
+  for(const [q,n] of [["电改9号文原文","中发〔2015〕9号"],["全国统一电力市场建设","发改体改〔2022〕118号"],["新能源全量入市","发改价格〔2025〕136号"],["136号文","发改价格〔2025〕136号"],["南方监能市场〔2025〕65号","南方监能市场〔2025〕65号"]]){
+    els.q.value=q;els.q.events.input();assert.equal(cards.find(x=>x.number===n).hidden,false,q);
+  }
+  els.year.value="2024";els.year.events.change();assert.equal(cards.find(x=>x.number==="南方监能市场〔2025〕65号").hidden,true);
+  els.reset.events.click();assert.equal(cards.find(x=>x.number==="南方监能市场〔2025〕65号").hidden,false);
+});
