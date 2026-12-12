@@ -27,3 +27,14 @@
 - ID/规范化键：https://dianli.mysteel.com/a/26121010/377B8AB1BDE949B8.html；发布日期：2026-12-10（转载日期）；标题：广东2027年度零售合同签订风险提示；文号：未披露；阶段：新闻进展（风险提示转载，官方原文待核实）；URL：https://dianli.mysteel.com/a/26121010/377B8AB1BDE949B8.html；归档路径：daily/policy-news/2026/12/2026-12-11.md
 - ID/规范化键：政策|广东省发展改革委、广东省能源局|粤发改能源〔2026〕389号|正式发布；发布日期：2026-12-10（转载日期）；标题：广东省能源发展“十五五”规划印发；文号：粤发改能源〔2026〕389号；阶段：正式发布（转载，官方发布页待核实）；URL：https://cpnn.com.cn/news/dfny/202612/t20261210_1932503.html；归档路径：daily/policy-news/2026/12/2026-12-11.md
 - ID/规范化键：https://news.mysteel.com/a/26121015/6DA7D2EB517BE25C.html；发布日期：2026-12-10（转载日期）；标题：河北调整2027年煤电容量电价标准；文号：本次通知文号未披露；阶段：正式通知（转载，官方原文待核实）；URL：https://news.mysteel.com/a/26121015/6DA7D2EB517BE25C.html；归档路径：daily/policy-news/2026/12/2026-12-11.md
+
+## 2026-12-12
+
+- ID/规范化键：https://www.nea.gov.cn/20261211/abe8e2b2fa064a859f6a2ff0665b4aa2/c.html；发布日期：2026-12-11；标题：南方能源监管局召开南方区域电力市场交易座谈会；文号：未披露；阶段：新闻进展；URL：https://www.nea.gov.cn/20261211/abe8e2b2fa064a859f6a2ff0665b4aa2/c.html；归档路径：daily/policy-news/2026/12/2026-12-12.md
+- ID/规范化键：政策|国家能源局华中监管局|华中监能市场规〔2026〕118号|正式发布；发布日期：2026-12-11；标题：湖北、江西、重庆电力备用辅助服务交易实施细则印发；文号：华中监能市场规〔2026〕118号；阶段：正式发布；URL：https://hzj.nea.gov.cn/dtyw/tzgg/202612/t20261211_314204.html；归档路径：daily/policy-news/2026/12/2026-12-12.md
+- ID/规范化键：https://henb.nea.gov.cn/dtyw/tzgg/202612/t20261211_314226.html；发布日期：2026-12-11；标题：河南集中式新能源发电企业集中报价实施方案印发；文号：未披露；阶段：正式发布；URL：https://henb.nea.gov.cn/dtyw/tzgg/202612/t20261211_314226.html；归档路径：daily/policy-news/2026/12/2026-12-12.md
+- ID/规范化键：https://henb.nea.gov.cn/dtyw/tzgg/202612/t20261211_314225.html；发布日期：2026-12-11；标题：河南省电力辅助服务市场实施细则（试行）修订印发；文号：未披露；阶段：修订发布；URL：https://henb.nea.gov.cn/dtyw/tzgg/202612/t20261211_314225.html；归档路径：daily/policy-news/2026/12/2026-12-12.md
+- ID/规范化键：https://www.nea.gov.cn/20261211/fa1ac0b2ffcc4e669d885f51a9c0cd0c/c.html；发布日期：2026-12-11；标题：新疆开展电力交易平台风险防控应急演练；文号：未披露；阶段：新闻进展；URL：https://www.nea.gov.cn/20261211/fa1ac0b2ffcc4e669d885f51a9c0cd0c/c.html；归档路径：daily/policy-news/2026/12/2026-12-12.md
+- ID/规范化键：https://www.nea.gov.cn/20261211/f48da2657d9441b39e73ea5a106bc10a/c.html；发布日期：2026-12-11；标题：华东能源监管局召开上海调频辅助服务市场专题会；文号：未披露；阶段：新闻进展；URL：https://www.nea.gov.cn/20261211/f48da2657d9441b39e73ea5a106bc10a/c.html；归档路径：daily/policy-news/2026/12/2026-12-12.md
+- ID/规范化键：https://zjb.nea.gov.cn/dtyw/jgdt/202612/t20261210_314141.html；发布日期：2026-12-10；标题：浙江电力市场实施细则4.0版修订工作进展；文号：未披露；阶段：新闻进展；URL：https://zjb.nea.gov.cn/dtyw/jgdt/202612/t20261210_314141.html；归档路径：daily/policy-news/2026/12/2026-12-12.md
+- ID/规范化键：政策|国家能源局浙江监管办公室|浙监能市场〔2026〕9号|正式发布；发布日期：2026-12-10（官网通知目录）；标题：浙江规范开展2027年度电力市场交易有关事项通知；文号：浙监能市场〔2026〕9号；阶段：正式发布；URL：https://zjb.nea.gov.cn/dtyw/tzgg/202612/P020261210534210146129.pdf；归档路径：daily/policy-news/2026/12/2026-12-12.md
