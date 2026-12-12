@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "e934a165095d3a120c91dbba409baefef52b77dfbf85ab71dd5583278f3791fd",
+  "channel": "招标公告",
+  "date": "2025-05-30",
+  "numbers": [
+    "CG0300022002003884"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "757.76"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "757.76"
+      },
+      "name": "2025年广东电网有限责任公司信息中心信创环境下软硬件故障诊断智能运维关键技术研究和应用项目"
+    }
+  ],
+  "published_at": "2025-05-30 18:13:48",
+  "stage": "招标",
+  "stage_group": "CG0300022002003884|招标",
+  "title": "2025年广东电网有限责任公司信息中心信创环境下软硬件故障诊断智能运维关键技术研究和应用项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200395671.jhtml"
+}

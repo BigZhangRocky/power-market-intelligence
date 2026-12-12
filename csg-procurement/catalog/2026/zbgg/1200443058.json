@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "d676cb4952ec69d2a08a4ba29fc373e16da5d4823ac02764d80c8bfbece940f0",
+  "channel": "招标公告",
+  "date": "2026-09-17",
+  "numbers": [
+    "CG1200022002351469"
+  ],
+  "org": "鼎和财产保险股份有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "182.1227"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "182.1227"
+      },
+      "name": "2026年智算平台采购项目"
+    }
+  ],
+  "published_at": "2026-09-17 15:21:30",
+  "stage": "招标",
+  "stage_group": "CG1200022002351469|招标",
+  "title": "鼎和财产保险股份有限公司2026年人工智能创新项目公开招标(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200443058.jhtml"
+}

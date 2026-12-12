@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "12a28e3f41d623b92a9dfa00a0ae269fe1d1d11fe1c1943463d205e066ae1f89",
+  "channel": "招标公告",
+  "date": "2026-09-17",
+  "numbers": [
+    "CG2100022002403657"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "详见报价表"
+      },
+      "name": "智能调度联调机器人试制配套材料采购"
+    }
+  ],
+  "published_at": "2026-09-17 18:24:42",
+  "stage": "招标",
+  "stage_group": "CG2100022002403657|招标",
+  "title": "2026年南方电网人工智能科技有限公司智能调度联调机器人试制配套材料采购招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200443166.jhtml"
+}

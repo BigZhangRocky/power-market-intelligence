@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "578a98f89f0a29e1c6daae6e7c2b50c998890b66997b68c998ceac85fb9a4c45",
+  "channel": "招标公告",
+  "date": "2026-04-20",
+  "numbers": [
+    "CG2100022002297704"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "514.84"
+      },
+      "name": "基于信创内核感知管理软件"
+    }
+  ],
+  "published_at": "2026-04-20 18:44:08",
+  "stage": "招标",
+  "stage_group": "CG2100022002297704|招标",
+  "title": "2026年南网数字运营软件科技（广东）有限公司基于信创内核感知管理软件采购项目公开招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200427666.jhtml"
+}

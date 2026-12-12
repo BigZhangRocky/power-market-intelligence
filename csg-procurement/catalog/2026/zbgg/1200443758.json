@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "ffef0c99f1a0f00b6b5dbf2512ff0e1c53511e50f81ef08dbf077d5c53ed99e4",
+  "channel": "招标公告",
+  "date": "2026-09-22",
+  "numbers": [
+    "CG2100022002405735"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "158.9145"
+      },
+      "name": "电力行业人工智能高质量数据集测评关键技术研究项目"
+    }
+  ],
+  "published_at": "2026-09-22 19:02:26",
+  "stage": "招标",
+  "stage_group": "CG2100022002405735|招标",
+  "title": "2026年南方电网人工智能科技有限公司电力行业人工智能高质量数据集测评关键技术研究项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200443758.jhtml"
+}

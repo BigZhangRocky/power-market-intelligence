@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "9d861a755b823d0ea873fadcf0affa4add645f0bfbd3f8d59eef19b9af3c87c4",
+  "channel": "非招标公告",
+  "date": "2021-05-17",
+  "numbers": [
+    "0006200000081874"
+  ],
+  "org": "广州供电局有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "/"
+      },
+      "name": "调度自动化专业技能培训设备购置及安装项目的施工招标"
+    }
+  ],
+  "published_at": "2021-05-17 10:45:47",
+  "stage": "非招标采购",
+  "stage_group": "0006200000081874|非招标采购",
+  "title": "广州供电局2021年调度自动化专业技能培训设备购置及安装施工招标采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200288637.jhtml"
+}

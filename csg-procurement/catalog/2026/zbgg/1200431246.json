@@ -1,0 +1,61 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "b12a82620ceb7365aa0efe95c38d3cc0354e1cb7ff138f2490ffac78f107a90b",
+  "channel": "招标公告",
+  "date": "2026-05-29",
+  "numbers": [
+    "CG0000022002310932"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "56.67"
+      },
+      "name": "标包1：2027-2029年南方电网调度数据网运行维护项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "43.75"
+      },
+      "name": "标包2：2026-2029年南方电网综合数据网运行维护项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "60"
+      },
+      "name": "标包3：2026-2029年南方电网语音视频局域网运行维护项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "50"
+      },
+      "name": "标包4：2026-2029年南方电网主干ASON网运行维护项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "40"
+      },
+      "name": "标包5：2026-2029年主干OTN网运行维护项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "50"
+      },
+      "name": "标包6：2026-2029年南方电网保底网骨干域及主备调华为OTN设备运行维护项目"
+    }
+  ],
+  "published_at": "2026-05-29 17:40:47",
+  "stage": "招标",
+  "stage_group": "CG0000022002310932|招标",
+  "title": "2026-2029年南方总调通信设备类运行维护项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200431246.jhtml"
+}

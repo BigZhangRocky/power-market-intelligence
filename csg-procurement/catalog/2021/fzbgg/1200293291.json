@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "5fe6b220e2e0a0cc80a08a1562c46d77cf8b823aca8dc9248f1c89066e764a40",
+  "channel": "非招标公告",
+  "date": "2021-07-27",
+  "numbers": [
+    "0006200000081462",
+    "00062000000814621"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "93"
+      },
+      "name": "适应电力市场仿真需求的电网分析计算程序开发"
+    }
+  ],
+  "published_at": "2021-07-27 14:45:49",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "南网科研院适应电力市场仿真需求的电网分析计算程序开发项目(二次采购)采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200293291.jhtml"
+}

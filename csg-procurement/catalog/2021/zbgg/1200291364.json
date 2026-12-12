@@ -1,0 +1,58 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "63ed8bf1af4aa87e39298beaf235358f51ca2ace9df3eb762f48bbf1347f7102",
+  "channel": "招标公告",
+  "date": "2021-06-28",
+  "numbers": [
+    "00022000000824221"
+  ],
+  "org": "广西电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "35"
+      },
+      "name": "钦州地调调度指令控制系统配套接口修理"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "80"
+      },
+      "name": "崇左局调度自动化系统配网功能升级"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "25"
+      },
+      "name": "桂林地调OCS系统与DCCS调度网络发令系统接口调试服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "35"
+      },
+      "name": "崇左供电局地调调度指挥控制系统配套接口调试"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "45"
+      },
+      "name": "2021-2022年钦州网区变电管理所监控系统及二次安防系统维保"
+    }
+  ],
+  "published_at": "2021-06-28 08:07:48",
+  "stage": "招标",
+  "stage_group": "00022000000824221|招标",
+  "title": "广西电网公司2021年第三批系统运行专业调度自动化系统建设与改造等2个公开招标采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200291364.jhtml"
+}

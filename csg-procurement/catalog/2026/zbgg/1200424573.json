@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "16a81f6939dfcdb8c751b16ff3ab4956a23aa11c00077ccf68df658c1823c36f",
+  "channel": "招标公告",
+  "date": "2026-03-10",
+  "numbers": [
+    "CG0000022002262733"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "396.3216"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "396.3216"
+      },
+      "name": "南方总调调度交换系统智能语音及融合应用功能加装"
+    }
+  ],
+  "published_at": "2026-03-10 16:35:23",
+  "stage": "招标",
+  "stage_group": "CG0000022002262733|招标",
+  "title": "南方总调调度交换系统智能语音及融合应用功能加装项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200424573.jhtml"
+}

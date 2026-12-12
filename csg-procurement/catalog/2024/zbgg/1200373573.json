@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "d406360363d8b643b81610f87d8115a10365701440b1e783a1a337769e59a660",
+  "channel": "招标公告",
+  "date": "2024-10-09",
+  "numbers": [
+    "CG1200022001899271"
+  ],
+  "org": "鼎和财产保险股份有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "206"
+      },
+      "name": "鼎和财产保险股份有限公司2024年信创应用中间件采购项目"
+    }
+  ],
+  "published_at": "2024-10-09 16:47:58",
+  "stage": "招标",
+  "stage_group": "CG1200022001899271|招标",
+  "title": "鼎和财产保险股份有限公司2024年信创应用中间件采购项目公开招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200373573.jhtml"
+}

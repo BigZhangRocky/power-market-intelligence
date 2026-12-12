@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "48e8aeda1ddeb0af55934c5dd04b8e4bbb3d1c800e623936e3e7b0920ff3e480",
+  "channel": "招标公告",
+  "date": "2026-09-21",
+  "numbers": [
+    "CG2100022002405743"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "158.4345"
+      },
+      "name": "电力行业大模型可信微调关键技术研究项目"
+    }
+  ],
+  "published_at": "2026-09-21 17:39:59",
+  "stage": "招标",
+  "stage_group": "CG2100022002405743|招标",
+  "title": "2026年南方电网人工智能科技有限公司电力行业大模型可信微调关键技术研究项目公开招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200443635.jhtml"
+}

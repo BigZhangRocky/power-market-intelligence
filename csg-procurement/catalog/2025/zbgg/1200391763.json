@@ -1,0 +1,28 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "ed53d88edad5100eff8a7a4825acf9cad3db2b0831c9c6a725f8ec4ed686bc0d",
+  "channel": "招标公告",
+  "date": "2025-04-17",
+  "numbers": [
+    "CG0300022002042506"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价金额(万元)",
+        "value_text": "576.048027"
+      },
+      "name": "广东电力通信科技有限公司2025年调控中心南网调度云延伸机房加装项目专项采购"
+    }
+  ],
+  "published_at": "2025-04-17 17:47:40",
+  "stage": "招标",
+  "stage_group": "CG0300022002042506|招标",
+  "title": "广东电力通信科技有限公司2025年调控中心南网调度云延伸机房加装项目专项采购招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200391763.jhtml"
+}

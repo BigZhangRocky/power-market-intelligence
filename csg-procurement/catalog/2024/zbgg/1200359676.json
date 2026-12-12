@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "8019d6b4ef9e493ea39c61046b1e651781fcf3a7d0d2b7240757e8b613e7eb50",
+  "channel": "招标公告",
+  "date": "2024-06-04",
+  "numbers": [
+    "CG0000022001775298"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "33.3"
+      },
+      "name": "南网总调备调OCS系统硬件专业定检及应急支持服务（2024-2025）"
+    }
+  ],
+  "published_at": "2024-06-04 15:25:41",
+  "stage": "招标",
+  "stage_group": "CG0000022001775298|招标",
+  "title": "南网总调备调OCS系统硬件专业定检及应急支持服务（2024-2025）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200359676.jhtml"
+}

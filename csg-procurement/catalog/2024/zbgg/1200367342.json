@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "854a9de25d15bd83d0bd1e366a9571dfda5691c663b531d4da08178db43171f1",
+  "channel": "招标公告",
+  "date": "2024-08-12",
+  "numbers": [
+    "CG0000022001739874"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "1931.04"
+      },
+      "name": "2024-2026年南方电网调度云平台运营服务"
+    }
+  ],
+  "published_at": "2024-08-12 17:41:27",
+  "stage": "招标",
+  "stage_group": "CG0000022001739874|招标",
+  "title": "2024-2026年南方电网调度云平台运营服务项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200367342.jhtml"
+}

@@ -1,0 +1,28 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "cff15c7115dcc39c7d7f9500a055517d4fbcb8b1e34b05d2f12b07a248283469",
+  "channel": "非招标公告",
+  "date": "2022-07-07",
+  "numbers": [
+    "CG0300062001526760"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "38.65"
+      },
+      "name": "基于电力市场化交易背景下的合同关系研究与实践"
+    }
+  ],
+  "published_at": "2022-07-07 17:43:13",
+  "stage": "非招标采购",
+  "stage_group": "CG0300062001526760|非招标采购",
+  "title": "广东电网公司基于电力市场化交易背景下的合同关系研究与实践项目(二次采购)采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200313285.jhtml"
+}

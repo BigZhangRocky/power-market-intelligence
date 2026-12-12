@@ -1,0 +1,29 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "ffc0ffe4e9ce05ff2f38cfbc19cda4c3b23f62a1ceb00117889ec642ad700093",
+  "channel": "非招标公告",
+  "date": "2023-02-10",
+  "numbers": [
+    "CG0100062001566658"
+  ],
+  "org": "超高压输电公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "超高压公司适应南方区域电力市场发展的跨省输电价格机制研究"
+    },
+    {
+      "name": "超高压公司适应南方区域电力市场发展的跨省输电价格机制研究"
+    }
+  ],
+  "published_at": "2023-02-10 10:16:24",
+  "stage": "非招标采购",
+  "stage_group": "CG0100062001566658|非招标采购",
+  "title": "超高压输电公司2023年适应南方区域电力市场发展的跨省输电价格机制研究紧急公开竞争性谈判采购项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200327595.jhtml"
+}

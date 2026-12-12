@@ -1,0 +1,32 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "40bdc972d2a1a5cced55640dbd8cb38210420623e71ba335f3c9c2a4d850a0bd",
+  "channel": "招标公告",
+  "date": "2026-06-16",
+  "numbers": [
+    "CG0300022002325390"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "/"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "380.2496"
+      },
+      "name": "信创适配测试实施子项"
+    }
+  ],
+  "published_at": "2026-06-16 22:06:19",
+  "stage": "招标",
+  "stage_group": "CG0300022002325390|招标",
+  "title": "2026年广东电网有限责任公司数智运营中心信创适配测试实施专项采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200433199.jhtml"
+}

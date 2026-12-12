@@ -1,0 +1,28 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "3561619fdda9536a2ff5fdc2c4de6ac55b19539b872e12237478a4360139c30c",
+  "channel": "招标公告",
+  "date": "2024-08-21",
+  "numbers": [
+    "CG0300022001865708"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "40.8"
+      },
+      "name": "广东电力通信科技有限公司2024年基于OCS系统的软压板程序化远方投退接口定制开发技术服务"
+    }
+  ],
+  "published_at": "2024-08-21 18:28:04",
+  "stage": "招标",
+  "stage_group": "CG0300022001865708|招标",
+  "title": "广东电力通信科技有限公司2024年基于OCS系统的软压板程序化远方投退接口定制开发技术服务招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200368529.jhtml"
+}

@@ -1,0 +1,29 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "2c257f9ee0268bd6baa48812705790c514960ce182c2b7b75c8cc1ca4be72569",
+  "channel": "招标公告",
+  "date": "2021-02-09",
+  "numbers": [
+    "0002200000078578"
+  ],
+  "org": "云南电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "/"
+      },
+      "name": "包1.电梯"
+    },
+    {
+      "name": "标1"
+    }
+  ],
+  "published_at": "2021-02-09 16:50:01",
+  "stage": "招标",
+  "stage_group": "0002200000078578|招标",
+  "title": "云南电网电力调度控制中心及信息技术业务用房一期、二期和省级计量检定中心电梯、多联机空调采购(标1包1第二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200283633.jhtml"
+}

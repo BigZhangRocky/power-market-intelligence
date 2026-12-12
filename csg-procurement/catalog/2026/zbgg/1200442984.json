@@ -1,0 +1,65 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "a082a5e120a3103ea9c41c6223e8dcddf28adb867683441cd165c006e1eefca2",
+  "channel": "招标公告",
+  "date": "2026-09-16",
+  "numbers": [
+    "CG0300022002379810"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价(万元)",
+        "value_text": "241"
+      },
+      "estimate": {
+        "column": "标的预计采购金额（万元）",
+        "value_text": "241"
+      },
+      "name": "现场作业智能管控（主网工程场景）"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价(万元)",
+        "value_text": "228"
+      },
+      "estimate": {
+        "column": "标的预计采购金额（万元）",
+        "value_text": "228"
+      },
+      "name": "设计评审智能体（变电场景）"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价(万元)",
+        "value_text": "99"
+      },
+      "estimate": {
+        "column": "标的预计采购金额（万元）",
+        "value_text": "99"
+      },
+      "name": "危大工程施工方案智能审查（主网线路场景）"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价(万元)",
+        "value_text": "568"
+      },
+      "estimate": {
+        "column": "标的预计采购金额（万元）",
+        "value_text": "568"
+      },
+      "name": "/"
+    }
+  ],
+  "published_at": "2026-09-16 18:37:14",
+  "stage": "招标",
+  "stage_group": "CG0300022002379810|招标",
+  "title": "广东电网有限责任公司基建域“人工智能+”应用场景专题服务招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200442984.jhtml"
+}

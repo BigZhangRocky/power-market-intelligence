@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "94d7b8a2a7c1f226ce039a3675dc78a6bad51eb95797dde873fa96c0409e39c1",
+  "channel": "非招标公告",
+  "date": "2025-11-20",
+  "numbers": [
+    "CG0900062002105318"
+  ],
+  "org": "深圳供电局有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "58.00"
+      },
+      "name": "标包1"
+    }
+  ],
+  "published_at": "2025-11-20 17:30:09",
+  "stage": "非招标采购",
+  "stage_group": "CG0900062002105318|非招标采购",
+  "title": "深圳供电局有限公司2025年信息类软硬件（电力系统电磁暂态仿真软件PSCAD/EMTDC、入侵检测系统、电力调度数字证书系统等10个标的）第一批次物资专项公开询比采购(二次采购)采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200414837.jhtml"
+}

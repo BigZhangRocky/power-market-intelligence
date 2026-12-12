@@ -1,0 +1,47 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "5382f38cceaa7b1d7b1aca6a90bc56c8816119a89007ce673cbaf199e2e5c222",
+  "channel": "非招标公告",
+  "date": "2023-04-14",
+  "numbers": [
+    "CG0200062001582265"
+  ],
+  "org": "调峰调频发电公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "抽水蓄能电站电气二次系统成套设备自主可控应用策略及路径研究"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "面向新型电力系统运行需求的可变速抽蓄机组性能指标要求研究"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "抽水蓄能电站参与电力市场后的生产经营应对策略研究技术服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "超高水头超大容量高稳定性抽水蓄能机组技术成果总结咨询服务项目"
+    }
+  ],
+  "published_at": "2023-04-14 16:51:55",
+  "stage": "非招标采购",
+  "stage_group": "CG0200062001582265|非招标采购",
+  "title": "南网储能公司抽蓄电站课题研究项目（电气二次自主可控研究、可变速机组性能指标研究、参与电力市场经营策略研究、技术成果总结咨询服务）采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200330907.jhtml"
+}

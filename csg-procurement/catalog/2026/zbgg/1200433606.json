@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "5f26fb971509e60171765795a980b88201abe9d0dd6570b91da8b9bf53660e6d",
+  "channel": "招标公告",
+  "date": "2026-06-22",
+  "numbers": [
+    "CG0000022002311378"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "73.2"
+      },
+      "name": "气象+新能源预测－决策组合机制研究"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "89.8"
+      },
+      "name": "电力气象观测数据驱动的电网业务协同创新研究"
+    }
+  ],
+  "published_at": "2026-06-22 15:58:35",
+  "stage": "招标",
+  "stage_group": "CG0000022002311378|招标",
+  "title": "南方总调电力气象观测数据驱动的电网业务协同与气象+新能源预测的决策组合机制创新研究招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200433606.jhtml"
+}

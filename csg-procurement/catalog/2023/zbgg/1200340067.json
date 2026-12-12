@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "6f923dcdec8045d54326e739c5bc058e7283659c3f0a7f47591a1332b6cebe2f",
+  "channel": "招标公告",
+  "date": "2023-09-11",
+  "numbers": [
+    "CG0000022001604470"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "1210.75"
+      },
+      "name": "南网总调OCS系统硬件到期改造项目（一期）"
+    }
+  ],
+  "published_at": "2023-09-11 11:57:46",
+  "stage": "招标",
+  "stage_group": "CG0000022001604470|招标",
+  "title": "南网总调OCS系统硬件到期改造项目（一期）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200340067.jhtml"
+}

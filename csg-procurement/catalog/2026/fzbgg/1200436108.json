@@ -1,0 +1,41 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "7544124d9c4d819ac42d9daf18b2bdf9f8ecdbe0ebac1aa44096017bf4b2bce7",
+  "channel": "非招标公告",
+  "date": "2026-07-15",
+  "numbers": [
+    "CG2900062002333252"
+  ],
+  "org": "南方电网电碳服务有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "详见报价表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "27"
+      },
+      "name": "南方电网电碳服务有限责任公司2026年财务基础服务及管理提升服务采购项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "84.8"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "84.8"
+      },
+      "name": "南方电网电碳业务法律风险防范专项研究法律服务项目"
+    }
+  ],
+  "published_at": "2026-07-15 17:07:12",
+  "stage": "非招标采购",
+  "stage_group": "CG2900062002333252|非招标采购",
+  "title": "南方电网电碳服务有限责任公司2026年财务基础辅助服务、电碳业务法律风险研究项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200436108.jhtml"
+}

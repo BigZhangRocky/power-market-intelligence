@@ -1,0 +1,41 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "0f1d6bb77f4fa9f388ee27e1e1e1ca053b1d915ce844febffb9fd6fc9dba2ddd",
+  "channel": "招标公告",
+  "date": "2025-11-05",
+  "numbers": [
+    "CG2100022002175277"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "154.54"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "154.54"
+      },
+      "name": "计量自动化系统全链路仿真实验室硬件采购"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "119.52"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "119.52"
+      },
+      "name": "计量自动化系统全链路仿真实验室全链路技术验证测试工具采购"
+    }
+  ],
+  "published_at": "2025-11-05 15:02:48",
+  "stage": "招标",
+  "stage_group": "CG2100022002175277|招标",
+  "title": "2025年南网数字集团计量中心计量自动化系统全链路仿真实验室建设项目专项采购（公开招标）项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200412642.jhtml"
+}

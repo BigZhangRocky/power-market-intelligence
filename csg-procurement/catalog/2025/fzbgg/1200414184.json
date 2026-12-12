@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "11bebaa7a3a4776dad590ec4e22c789b9de41d6fdeade6362ebb411956e1676d",
+  "channel": "非招标公告",
+  "date": "2025-11-17",
+  "numbers": [
+    "CG1500062002202287"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "90.3"
+      },
+      "name": "南网科研院建筑集群电-碳耦合市场协同优化策略与模型仿真技术研究"
+    }
+  ],
+  "published_at": "2025-11-17 08:31:29",
+  "stage": "非招标采购",
+  "stage_group": "CG1500062002202287|非招标采购",
+  "title": "南网科研院建筑集群电-碳耦合市场协同优化策略与模型仿真技术研究采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200414184.jhtml"
+}

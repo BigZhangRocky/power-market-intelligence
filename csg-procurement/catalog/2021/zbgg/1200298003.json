@@ -1,0 +1,29 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "8a4ce292ac584365c0ea16183fd92019d0565343d29791ce2b4ccad4e23b1b1b",
+  "channel": "招标公告",
+  "date": "2021-10-12",
+  "numbers": [
+    "0002200000084375"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高单价限价",
+        "value_text": "1000元/（人·天）"
+      },
+      "name": "2021年度广东电网有限责任公司调度自动化主站系统集成商维保（非原厂商）服务"
+    }
+  ],
+  "published_at": "2021-10-12 16:58:51",
+  "stage": "招标",
+  "stage_group": "0002200000084375|招标",
+  "title": "2021年度广东电网有限责任公司调度自动化主站系统集成商维保（非原厂商）服务框架招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200298003.jhtml"
+}

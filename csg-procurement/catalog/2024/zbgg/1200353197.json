@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "2e9c5f6f06c595632329c2e83622fb40b1f5e4143f85b877cf76be9b87cd5f23",
+  "channel": "招标公告",
+  "date": "2024-03-11",
+  "numbers": [
+    "CG0200022001688029"
+  ],
+  "org": "南方电网储能股份有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "深蓄电站新增集控侧和电厂侧发电计划曲线工作站接入调度新OCS系统"
+    }
+  ],
+  "published_at": "2024-03-11 16:49:06",
+  "stage": "招标",
+  "stage_group": "CG0200022001688029|招标",
+  "title": "南网储能公司修试公司深蓄电站新增集控侧和电厂侧发电计划曲线工作站接入调度新OCS系统招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200353197.jhtml"
+}

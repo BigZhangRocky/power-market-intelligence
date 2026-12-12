@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "b2873e79d815b1dbba190a42b2c03a5640c704adf9a3a3b132433d8c37a23639",
+  "channel": "招标公告",
+  "date": "2025-12-15",
+  "numbers": [
+    "CG0000022002191212"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "80"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "80"
+      },
+      "name": "南方总调适应新型电力系统源网荷储互动模式下的日前调度计划系统运维服务（2025-2027年）项目"
+    }
+  ],
+  "published_at": "2025-12-15 17:35:16",
+  "stage": "招标",
+  "stage_group": "CG0000022002191212|招标",
+  "title": "南方总调适应新型电力系统源网荷储互动模式下的日前调度计划系统运维服务（2025-2027年）项目(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200418213.jhtml"
+}

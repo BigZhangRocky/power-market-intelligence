@@ -1,0 +1,41 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "aba0b8cdde73184917c1a161878a5fd025a123c3794dd56b51d5be607dc76ff3",
+  "channel": "非招标公告",
+  "date": "2022-11-22",
+  "numbers": [
+    "CG1800062001543859",
+    "CG18000620015438591"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "87.4"
+      },
+      "name": "南方区域电力市场统一结算实施路径关键问题和相关机制研究"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "90"
+      },
+      "name": "南方区域统一电力市场输电权定价与交易机制研究"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "97.6"
+      },
+      "name": "南方区域电力市场效能分析体系研究及建设"
+    }
+  ],
+  "published_at": "2022-11-22 15:06:49",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "南方区域电力市场结算相关服务项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200322573.jhtml"
+}

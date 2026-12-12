@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "6a4bbb0e6d55e7f443debe7d2044f3c32a5fb4a523c6d02af6679efa8bda28a6",
+  "channel": "招标公告",
+  "date": "2022-11-01",
+  "numbers": [
+    "CG0000022001541731"
+  ],
+  "org": "中国南方电网有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "35.1"
+      },
+      "name": "南网总调早汇报室等大屏幕显示系统多屏拼接处理器加装项目"
+    }
+  ],
+  "published_at": "2022-11-01 15:43:00",
+  "stage": "招标",
+  "stage_group": "CG0000022001541731|招标",
+  "title": "南网总调早汇报室等大屏幕显示系统多屏拼接处理器加装项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200320862.jhtml"
+}

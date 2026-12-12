@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "8afc9adb313abdb4af097065592dc6a51d8c9b6e0598f958b8a9ad527c8666e7",
+  "channel": "招标公告",
+  "date": "2025-12-18",
+  "numbers": [
+    "CG1500022002219634"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "75"
+      },
+      "name": "2025年仿真所空调机组设备采购"
+    }
+  ],
+  "published_at": "2025-12-18 17:46:05",
+  "stage": "招标",
+  "stage_group": "CG1500022002219634|招标",
+  "title": "南网科研院2025年仿真所空调机组设备采购招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200418743.jhtml"
+}

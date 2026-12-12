@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "dd373329b207f3f70e9752157cdafa6216dbb8159efee2f6d31a46208d992fcb",
+  "channel": "招标公告",
+  "date": "2022-11-01",
+  "numbers": [
+    "CG0000022001543341"
+  ],
+  "org": "中国南方电网有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "168.29"
+      },
+      "name": "南网总调调度操作准时性全过程分析评价功能加装项目"
+    }
+  ],
+  "published_at": "2022-11-01 15:35:35",
+  "stage": "招标",
+  "stage_group": "CG0000022001543341|招标",
+  "title": "南网总调调度操作准时性全过程分析评价功能加装项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200320855.jhtml"
+}

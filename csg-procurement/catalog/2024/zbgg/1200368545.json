@@ -1,0 +1,32 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "07aa3e9ad166b6135bf31b1452f5e41df491c3d8a523019a44aca8c2afd42669",
+  "channel": "招标公告",
+  "date": "2024-08-21",
+  "numbers": [
+    "CG0300022001866319"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "146.8"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "146.8"
+      },
+      "name": "广东电力通信科技有限公司2024年基于OCS系统的重合闸投退程序化操作接口定制开发技术服务"
+    }
+  ],
+  "published_at": "2024-08-21 19:27:37",
+  "stage": "招标",
+  "stage_group": "CG0300022001866319|招标",
+  "title": "广东电力通信科技有限公司2024年基于OCS系统的重合闸投退程序化操作接口定制开发技术服务招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200368545.jhtml"
+}

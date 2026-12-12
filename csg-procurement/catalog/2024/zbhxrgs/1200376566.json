@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "de9683975c75f36c7ba81167f7cb84cfe2ce9ccfe3b6952e04f82190cb40e419",
+  "channel": "公示公告",
+  "date": "2024-11-01",
+  "numbers": [
+    "CG0000022001865787"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "5288.46（各单位限价详见报价表）"
+      },
+      "name": "南方电网电网运行管理系统OMS2.0建设项目（二期）"
+    }
+  ],
+  "published_at": "2024-11-01 16:56:20",
+  "stage": "变更",
+  "stage_group": "CG0000022001865787|变更",
+  "title": "南方电网电网运行管理系统OMS2.0建设项目（二期）[CG0000022001865787]--变更文件--招标1",
+  "url": "https://www.bidding.csg.cn/zbhxrgs/1200376566.jhtml"
+}

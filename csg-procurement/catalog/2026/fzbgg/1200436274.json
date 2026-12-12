@@ -1,0 +1,50 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "e76ca186eefde6886335c8bee5c971da9e955e9bd8b89d475235feefd1206832",
+  "channel": "非招标公告",
+  "date": "2026-07-17",
+  "numbers": [
+    "CG0400022002244709",
+    "CG0400062002333421"
+  ],
+  "org": "广西电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "广西电网有限责任公司电力科学研究院实验研究中心2026-2028年实验室检测辅助性业务外委服务采购"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "45.000000"
+      },
+      "name": "电力科学研究院配用电实境试验平台（二期）委托运行维护项目采购服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "54.129200"
+      },
+      "name": "电科院洪涝预警系统自主可控适配服务采购"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "52.000000"
+      },
+      "name": "广西电网公司电力科学研究院2026-2027年创新业务外委服务"
+    }
+  ],
+  "published_at": "2026-07-17 11:57:21",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "广西电网公司电力科学研究院2026年第二批生产技术专业工器具及仪器仪表检测辅助服务等4个公开询比项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200436274.jhtml"
+}

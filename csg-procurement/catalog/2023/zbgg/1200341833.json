@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "643ec3780f6419b5bbf2e8ae52aee195aea13f564005cc212c25cdc128a84f46",
+  "channel": "招标公告",
+  "date": "2023-10-10",
+  "numbers": [
+    "CG0000022001630648"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "360.22"
+      },
+      "name": "南网总调OCS系统适应DL476规约的模型拼接功能改造等13项功能加装项目"
+    }
+  ],
+  "published_at": "2023-10-10 18:26:53",
+  "stage": "招标",
+  "stage_group": "CG0000022001630648|招标",
+  "title": "南网总调OCS系统适应DL476规约的模型拼接功能改造等13项功能加装项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200341833.jhtml"
+}

@@ -1,0 +1,32 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "3975a63694df796109dec88d70fd837ac63313f24c19e484658918befbc3e838",
+  "channel": "招标公告",
+  "date": "2024-12-24",
+  "numbers": [
+    "CG2100022001951554"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "127"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "127"
+      },
+      "name": "标包1：2024年南网数字集团信通公司信创邮件系统建设项目"
+    }
+  ],
+  "published_at": "2024-12-24 18:26:50",
+  "stage": "招标",
+  "stage_group": "CG2100022001951554|招标",
+  "title": "2024年南网数字集团信通公司信创邮件系统建设项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200383306.jhtml"
+}

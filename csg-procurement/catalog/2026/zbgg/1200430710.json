@@ -1,0 +1,40 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "7d723157560dd2d3da0c92e7ce67898a71d85803a27a7d632c34e7cd9c62b8d4",
+  "channel": "招标公告",
+  "date": "2026-05-26",
+  "numbers": [
+    "CG0000022002303735"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "76"
+      },
+      "name": "标包1：南方总调科研基地2026-2028年自动化机房环境及辅助设施检修项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "158.31"
+      },
+      "name": "标包2：南方总调2027-2028年自动化机房UPS保养项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "195.216"
+      },
+      "name": "标包3：南网综合科研基地2026-2028年调度大厅、应急指挥中心等大屏幕显示系统维护服务项目"
+    }
+  ],
+  "published_at": "2026-05-26 11:15:01",
+  "stage": "招标",
+  "stage_group": "CG0000022002303735|招标",
+  "title": "南方总调2026-2028年自动化机房动力环境及基础设施类运行维护项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200430710.jhtml"
+}

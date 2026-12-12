@@ -1,0 +1,44 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "9943abfa0d1fa909b6a740fb0a300596ef73dcb1a0b1e4dbd4f492afa70db48e",
+  "channel": "招标公告",
+  "date": "2021-05-18",
+  "numbers": [
+    "0002200000082272",
+    "00022000000822721"
+  ],
+  "org": "云南电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "/"
+      },
+      "name": "包1：2021年省调主、备调OCS系统硬件定检及维护"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "/"
+      },
+      "name": "包1：全省变电站“四遥”基础信息统一梳理维护"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "/"
+      },
+      "name": "包1：南方电网“调度云”云南备用节点建设工程设计"
+    }
+  ],
+  "published_at": "2021-05-18 17:00:29",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "云南电网公司2021年电力调度控制中心第1批生产、信息、科技项目技术服务类专项采购（公开招标）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200288808.jhtml"
+}

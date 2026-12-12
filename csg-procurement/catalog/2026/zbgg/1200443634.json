@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "0993b35c6cc8532ed321a49fcaaab7b31e36d29d4aec8f47a7b5685a110d4bfb",
+  "channel": "招标公告",
+  "date": "2026-09-21",
+  "numbers": [
+    "CG2100022002403432"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "453"
+      },
+      "name": "多智能体融合的关键设备全流程智能化管控系统"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "110.65"
+      },
+      "name": "断路器多模态机理分析及知识库构建"
+    }
+  ],
+  "published_at": "2026-09-21 17:56:12",
+  "stage": "招标",
+  "stage_group": "CG2100022002403432|招标",
+  "title": "2026年南方电网人工智能科技有限公司面向变电关键设备的人工智能状态研判与标准化数据治理工具研发项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200443634.jhtml"
+}

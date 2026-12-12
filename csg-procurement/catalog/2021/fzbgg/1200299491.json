@@ -1,0 +1,22 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "68cde3d6661e794410309003c79bbc06607976c9f9a294b1d28d0302764432d9",
+  "channel": "非招标公告",
+  "date": "2021-11-05",
+  "numbers": [
+    "00062000000833303"
+  ],
+  "org": "海南电网公司",
+  "packages": [
+    {
+      "name": "调度自动化主站系统关键硬件备品备件采购"
+    }
+  ],
+  "published_at": "2021-11-05 16:18:56",
+  "stage": "非招标采购",
+  "stage_group": "00062000000833303|非招标采购",
+  "title": "调度自动化主站系统关键硬件备品备件采购(二次采购)采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200299491.jhtml"
+}

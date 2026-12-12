@@ -1,0 +1,28 @@
+{
+  "archive_exact": [
+    "history/procurement/2022.md"
+  ],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "31005b5936d4a7d9f3dc27d40fb08590ea4ebda90be6673aaf2e9c2e6fbe707d",
+  "channel": "招标公告",
+  "date": "2022-11-01",
+  "numbers": [
+    "CG0000022001543232"
+  ],
+  "org": "中国南方电网有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "213.24"
+      },
+      "name": "南网总调调度指挥控制系统功能加装项目"
+    }
+  ],
+  "published_at": "2022-11-01 15:40:10",
+  "stage": "招标",
+  "stage_group": "CG0000022001543232|招标",
+  "title": "南网总调调度指挥控制系统功能加装项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200320858.jhtml"
+}

@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "1fa08d746c80b833349b7a095c29939f8c3f1fefa21f9a278cbc659ae500be2d",
+  "channel": "招标公告",
+  "date": "2022-10-31",
+  "numbers": [
+    "CG0000022001543224"
+  ],
+  "org": "中国南方电网有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "162.8"
+      },
+      "name": "南网总调电力系统运行驾驶舱（Web端）功能升级改造项目"
+    }
+  ],
+  "published_at": "2022-10-31 17:01:36",
+  "stage": "招标",
+  "stage_group": "CG0000022001543224|招标",
+  "title": "南网总调电力系统运行驾驶舱（Web端）功能升级改造项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200320805.jhtml"
+}

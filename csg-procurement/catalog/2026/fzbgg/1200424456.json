@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "d32ac073efa621f8e2efaabbfbdd7775abb56981543a522221418ad2b1223379",
+  "channel": "非招标公告",
+  "date": "2026-03-09",
+  "numbers": [
+    "CG2100062002269932"
+  ],
+  "org": "南方电网数字电网研究院股份有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "72"
+      },
+      "name": "版图设计与链路仿真分析软件"
+    }
+  ],
+  "published_at": "2026-03-09 17:15:17",
+  "stage": "非招标采购",
+  "stage_group": "CG2100062002269932|非招标采购",
+  "title": "2026年南网数研院版图设计与链路仿真分析软件公开谈判采购项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200424456.jhtml"
+}

@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "119de6904d593fd5d12581628f00228d6d634f2807aa2a5b697e784e07f8a077",
+  "channel": "招标公告",
+  "date": "2022-10-31",
+  "numbers": [
+    "CG0000022001543363"
+  ],
+  "org": "中国南方电网有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "171.63"
+      },
+      "name": "南网总调运行控制断面管理系统自动校核等7项功能加装"
+    }
+  ],
+  "published_at": "2022-10-31 16:01:03",
+  "stage": "招标",
+  "stage_group": "CG0000022001543363|招标",
+  "title": "南网总调运行控制断面管理系统自动校核等7项功能加装项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200320788.jhtml"
+}

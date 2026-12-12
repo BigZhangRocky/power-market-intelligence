@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "3c304debff12f04da368e6c7aad7ae2fefd5090e3c0237d2a44af72e320fb9f6",
+  "channel": "招标公告",
+  "date": "2024-09-04",
+  "numbers": [
+    "CG0000022001836482"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "2494（其中：（1）主节点（总调机房）：2365.6万元；（2）主节点（棠下机房）（贵州）：45.8万元；（3）主节点（棠下机房）（深圳）：82.6万元）"
+      },
+      "name": "2024-2025年南方电网调度云基础平台扩容项目（其他设备扩容）"
+    }
+  ],
+  "published_at": "2024-09-04 17:46:05",
+  "stage": "招标",
+  "stage_group": "CG0000022001836482|招标",
+  "title": "2024-2025年南方电网调度云基础平台扩容项目（其他设备扩容）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200370217.jhtml"
+}

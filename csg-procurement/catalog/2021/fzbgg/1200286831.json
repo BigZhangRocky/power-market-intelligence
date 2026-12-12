@@ -1,0 +1,29 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "bd3c5e2fc0c0d6fce61e637a764af75c971d06f89d01b1137922fe13c2c93ee2",
+  "channel": "非招标公告",
+  "date": "2021-04-16",
+  "numbers": [
+    "0006200000081247",
+    "00062000000812471"
+  ],
+  "org": "云南电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "90"
+      },
+      "name": "包1"
+    }
+  ],
+  "published_at": "2021-04-16 08:53:16",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "云南电力调度控制中心2021年科技项目第一批专项集中采购（公开竞争性谈判部分）采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200286831.jhtml"
+}

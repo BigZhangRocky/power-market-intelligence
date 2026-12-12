@@ -1,0 +1,32 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接",
+    "已发现公开正文链接",
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "d825b7944d73ad9edbdc2cc048555d2f1112e6283bb996ec605d7ca7e99f5455",
+  "channel": "非招标公告",
+  "date": "2021-12-21",
+  "numbers": [
+    "0006200000086596"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "19.14"
+      },
+      "name": "2021年度广东电力市场零售结算核查项目"
+    }
+  ],
+  "published_at": "2021-12-21 17:16:40",
+  "stage": "非招标采购",
+  "stage_group": "0006200000086596|非招标采购",
+  "title": "2021年度广东电力市场零售结算核查项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200302632.jhtml"
+}

@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "6bdb06e0d9d4e89c131e3222d50f06e0f54012c82ebc16ca8615ec9861ae9a1d",
+  "channel": "招标公告",
+  "date": "2024-08-12",
+  "numbers": [
+    "CG0000022001784816"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "798.07"
+      },
+      "name": "标包一：调度云数据安全规划及数据安全供给关键技术研究与应用"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "419.68"
+      },
+      "name": "标包二：调度云商用密码合规性保护关键技术研究与应用"
+    }
+  ],
+  "published_at": "2024-08-12 11:15:40",
+  "stage": "招标",
+  "stage_group": "CG0000022001784816|招标",
+  "title": "调度云数据安全保护关键技术研究与应用项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200367256.jhtml"
+}

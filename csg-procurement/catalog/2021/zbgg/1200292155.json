@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "83971db11b054a95895d2c09b2a6ae785245bb4b70e5fe1f953c5b6979caa59b",
+  "channel": "招标公告",
+  "date": "2021-07-08",
+  "numbers": [
+    "0002200000082808"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "412.1"
+      },
+      "name": "模块化自重构应急保底调度自动化系统研究"
+    }
+  ],
+  "published_at": "2021-07-08 14:36:32",
+  "stage": "招标",
+  "stage_group": "0002200000082808|招标",
+  "title": "模块化自重构应急保底调度自动化系统研究招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200292155.jhtml"
+}

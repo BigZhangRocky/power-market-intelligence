@@ -1,0 +1,54 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "6ea5f17c0f917b7a2d8b66c746ea58c6c26d7f68de1afc92ad1dc3df48d443d4",
+  "channel": "非招标公告",
+  "date": "2021-07-30",
+  "numbers": [
+    "00062000000795071"
+  ],
+  "org": "海南电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "123.75"
+      },
+      "name": "海南电网儋州、琼中、屯昌供电局调度控制中心改造"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "61.055937"
+      },
+      "name": "电力光纤专网与5G公网网络切换技术研究及业务验证配套设备采购项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "43.267838"
+      },
+      "name": "南方电网统一通信系统下沉部署改造（海南电网公司部分）"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "39.766667"
+      },
+      "name": "海南电网华为光传输网管升级改造"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "/"
+      },
+      "name": "通信及自动化项目监理服务"
+    }
+  ],
+  "published_at": "2021-07-30 14:21:15",
+  "stage": "非招标采购",
+  "stage_group": "00062000000795071|非招标采购",
+  "title": "海南电网有限责任公司儋州、琼中、屯昌供电局调度控制中心改造等项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200293549.jhtml"
+}

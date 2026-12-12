@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "4c15cb9c3cf0d09b13f4d1e08d8ec26d2879db646bfd3f78f5db286728c917dd",
+  "channel": "招标公告",
+  "date": "2025-11-27",
+  "numbers": [
+    "CG0000022002079428"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "详见报价表"
+      },
+      "name": "2025-2026年南方电网调度云基础平台扩容（安防部分）"
+    }
+  ],
+  "published_at": "2025-11-27 17:04:13",
+  "stage": "招标",
+  "stage_group": "CG0000022002079428|招标",
+  "title": "2025-2026年南方电网调度云基础平台扩容（安防部分）(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200415832.jhtml"
+}

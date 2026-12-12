@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "0bcbafe4bbd4a0b4921f72d8f65c645129027298056bb75b94b7e2964529fcab",
+  "channel": "招标公告",
+  "date": "2026-11-30",
+  "numbers": [
+    "CG2100022002456446"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "87.92"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "87.92"
+      },
+      "name": "信创软件漏洞自动化挖掘软件专用硬件采购"
+    }
+  ],
+  "published_at": "2026-11-30 18:52:31",
+  "stage": "招标",
+  "stage_group": "CG2100022002456446|招标",
+  "title": "2026年信通公司信创软件漏洞自动化挖掘专用硬件采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200452346.jhtml"
+}

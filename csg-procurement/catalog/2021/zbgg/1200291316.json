@@ -1,0 +1,43 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "be6fb07b7170091ce1d44f9c732d3a318c6692a5ea8d35e820b6f71d76cc3183",
+  "channel": "招标公告",
+  "date": "2021-06-25",
+  "numbers": [
+    "0002200000082493"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "61"
+      },
+      "name": "省地继电保护管理生态研究与重构管理科学创新"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "52.5"
+      },
+      "name": "省地继电保护管理生态研究与重构专业管理创新"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "28"
+      },
+      "name": "广东电网有限责任公司电力调度控制中心省重项目监理"
+    }
+  ],
+  "published_at": "2021-06-25 17:28:45",
+  "stage": "招标",
+  "stage_group": "0002200000082493|招标",
+  "title": "2021年度广东电网有限责任公司科技项目第一批次公开招标（含省地继电保护管理生态研究与重构管理创新项目、广东电网有限责任公司电力调度控制中心省重项目监理 ）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200291316.jhtml"
+}

@@ -1,0 +1,47 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "02947e342164d98c2af3a003228c3401f3441ca2014854e13dcab08d7eab658d",
+  "channel": "招标公告",
+  "date": "2026-09-22",
+  "numbers": [
+    "CG2100022002415755"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "269"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "269"
+      },
+      "name": "电网调度业务智能协同管控软件非核心功能开发（异常分析部分）"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "168"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "168"
+      },
+      "name": "电网调度业务智能协同管控软件非核心功能开发（辅助管理部分）"
+    },
+    {
+      "name": "标包1：电网调度业务智能协同管控软件非核心功能开发（异常分析部分）"
+    },
+    {
+      "name": "标包2：电网调度业务智能协同管控软件非核心功能开发（辅助管理部分）"
+    }
+  ],
+  "published_at": "2026-09-22 18:59:07",
+  "stage": "招标",
+  "stage_group": "CG2100022002415755|招标",
+  "title": "2026年南方电网人工智能科技有限公司调度业务第五批服务类专项采购招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200443760.jhtml"
+}

@@ -1,0 +1,45 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接",
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "fef598998c96fd65ec0116bce1314fdcab1c1a8d345cbd944c27b73d4d7a6bfc",
+  "channel": "非招标公告",
+  "date": "2021-09-30",
+  "numbers": [
+    "00062000000847293"
+  ],
+  "org": "广西电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "5.8"
+      },
+      "name": "崇左供电局自动化两套UPS系统年度维保服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "25"
+      },
+      "name": "南宁供电局配电自动化主站对外接口及功能修理"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "30"
+      },
+      "name": "河池供电局地调调度指挥控制系统配套接口修理"
+    }
+  ],
+  "published_at": "2021-09-30 15:06:02",
+  "stage": "非招标采购",
+  "stage_group": "00062000000847293|非招标采购",
+  "title": "广西电网公司2021年第五批系统运行专业调度自动化系统建设与改造服务等3个公开询价采购项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200297495.jhtml"
+}

@@ -1,0 +1,47 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "dcc27478513a37a2435675e595167107b30fc49315a297d73a1a8d4a40b99eaf",
+  "channel": "招标公告",
+  "date": "2026-09-21",
+  "numbers": [
+    "CG0500022002383860"
+  ],
+  "org": "云南电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "159.46"
+      },
+      "name": "包1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "78.58"
+      },
+      "name": "包1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "87.9"
+      },
+      "name": "包1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "130"
+      },
+      "name": "包1"
+    }
+  ],
+  "published_at": "2026-09-21 18:35:30",
+  "stage": "招标",
+  "stage_group": "CG0500022002383860|招标",
+  "title": "云南电网有限责任公司2026年基于人工智能的35kV-500kV交流输变电工程造价智能编审关键技术及其应用研究等4项咨询服务类专项采购（公开招标）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200443632.jhtml"
+}

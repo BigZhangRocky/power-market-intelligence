@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "a61a75797afdc96cc5124f3abc7cacfff36a0065679cfa900b9d04631bc9087a",
+  "channel": "招标公告",
+  "date": "2026-05-21",
+  "numbers": [
+    "CG0200022002288871"
+  ],
+  "org": "南方电网储能股份有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "132"
+      },
+      "name": "西部修试公司2026-2028年档案管理、南宁仓储管理辅助服务"
+    }
+  ],
+  "published_at": "2026-05-21 09:41:38",
+  "stage": "招标",
+  "stage_group": "CG0200022002288871|招标",
+  "title": "南网储能公司西部修试公司档案管理、南宁仓储管理辅助服务公开招标(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200430166.jhtml"
+}

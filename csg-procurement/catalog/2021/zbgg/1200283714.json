@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "3b8fe384336dac937fb2ff7eea04b925205d8b778080546ba1c1d89b6407e085",
+  "channel": "招标公告",
+  "date": "2021-02-10",
+  "numbers": [
+    "00022000000758011"
+  ],
+  "org": "海南电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "/"
+      },
+      "name": "调度自动化基础环境运维服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "/"
+      },
+      "name": "调度自动化系统关键硬件设备运维服务"
+    }
+  ],
+  "published_at": "2021-02-10 15:02:40",
+  "stage": "招标",
+  "stage_group": "00022000000758011|招标",
+  "title": "海南电网有限责任公司调度自动化系统运行维护服务招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200283714.jhtml"
+}

@@ -1,0 +1,85 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "0f173bd05b56ac6984015f5468d38f8bf78dfe56945932ceb64d655e55630b64",
+  "channel": "招标公告",
+  "date": "2026-05-22",
+  "numbers": [
+    "CG2600022002293651"
+  ],
+  "org": "南方电网互联网服务有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "详见报价表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "1640"
+      },
+      "name": "标包1：通用业务辅助运营服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "详见报价表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "1640"
+      },
+      "name": "标包2：通用业务辅助运营服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "详见报价表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "1000"
+      },
+      "name": "标包3：客服中心运营服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "详见报价表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "350"
+      },
+      "name": "标包4：技术辅助运营服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "详见报价表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "293"
+      },
+      "name": "标包5：财务辅助服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "详见报价表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "210"
+      },
+      "name": "标包6：金融服务辅助运营服务"
+    }
+  ],
+  "published_at": "2026-05-22 16:29:43",
+  "stage": "招标",
+  "stage_group": "CG2600022002293651|招标",
+  "title": "南方电网互联网服务有限公司2026-2027年业务辅助服务框架采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200430462.jhtml"
+}

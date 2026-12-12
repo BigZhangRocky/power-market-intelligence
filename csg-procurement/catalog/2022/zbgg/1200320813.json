@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "cc85d3f94885d7107be71a4adc29d27abe2a6d63014d55b94da0aecd00ddb49d",
+  "channel": "招标公告",
+  "date": "2022-10-31",
+  "numbers": [
+    "CG0000022001527086"
+  ],
+  "org": "中国南方电网有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "90"
+      },
+      "name": "2022年南网总调电力监控系统商用密码应用安全性评估服务（二次招标）"
+    }
+  ],
+  "published_at": "2022-10-31 17:35:50",
+  "stage": "招标",
+  "stage_group": "CG0000022001527086|招标",
+  "title": "2022年南网总调电力监控系统商用密码应用安全性评估服务(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200320813.jhtml"
+}

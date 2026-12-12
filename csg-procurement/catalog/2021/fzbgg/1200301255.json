@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "86aa0c9edceb3c06f78fbe77a6ae23a33500643e045294f7a238c5ee89715e44",
+  "channel": "非招标公告",
+  "date": "2021-12-01",
+  "numbers": [
+    "00062000000843901"
+  ],
+  "org": "海南电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "89.16"
+      },
+      "name": "电力监控系统网络安全监控中心等项目建设"
+    }
+  ],
+  "published_at": "2021-12-01 16:25:04",
+  "stage": "非招标采购",
+  "stage_group": "00062000000843901|非招标采购",
+  "title": "海南电网有限责任公司2021年调度控制中心调度室改造类项目(二次采购)采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200301255.jhtml"
+}

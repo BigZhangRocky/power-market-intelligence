@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "190fa93614c37b6c5cdcdccef8ad68931d875bad643991495258a0b9c68d9df2",
+  "channel": "非招标公告",
+  "date": "2025-11-17",
+  "numbers": [
+    "CG0200062002200359"
+  ],
+  "org": "南方电网储能股份有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "基于数字孪生与数据智能的多学科联合系统级建模仿真平台软件"
+    }
+  ],
+  "published_at": "2025-11-17 14:41:56",
+  "stage": "非招标采购",
+  "stage_group": "CG0200062002200359|非招标采购",
+  "title": "南网储能公司修试公司基于数字孪生与数据智能的多学科联合系统级建模仿真平台软件公开谈判采购项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200414232.jhtml"
+}

@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "88ec10851ade7b123529e2d27ac4ffe7afc8511a53e5e8cc69eaa19f291fb0cf",
+  "channel": "非招标公告",
+  "date": "2026-03-09",
+  "numbers": [
+    "CG0700062002236755"
+  ],
+  "org": "海南电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "76.78"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "76.78"
+      },
+      "name": "仿真测试平台代加工服务"
+    }
+  ],
+  "published_at": "2026-03-09 15:04:49",
+  "stage": "非招标采购",
+  "stage_group": "CG0700062002236755|非招标采购",
+  "title": "海南电力产业发展有限责任公司2026年高功率电动车有序充电仿真测试平台代加工服务专项公开询比采购项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200424401.jhtml"
+}

@@ -1,0 +1,52 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "2bc41b278f7e74f5fb914e578f111461c54a935245b7e2a47b8b3ffa6589423e",
+  "channel": "招标公告",
+  "date": "2026-06-23",
+  "numbers": [
+    "CG0000022002291252"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "240"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "240"
+      },
+      "name": "标包1：2026-2029年南方总调视频及统一通信系统运行维护项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "82.0398"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "82.0398"
+      },
+      "name": "标包2：2026-2029年南方总调应急通信系统运行维护项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "17"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "17"
+      },
+      "name": "标包3：2026-2027年南方电网主干通信网运行管控系统运行维护项目"
+    }
+  ],
+  "published_at": "2026-06-23 17:38:47",
+  "stage": "招标",
+  "stage_group": "CG0000022002291252|招标",
+  "title": "2026-2029年南方总调通信系统类运行维护项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200433796.jhtml"
+}

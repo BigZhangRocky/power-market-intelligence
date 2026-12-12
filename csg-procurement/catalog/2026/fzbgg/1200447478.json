@@ -1,0 +1,52 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "66a0733f10a79ae272a28eb3a5f217058f507f2fe00ebcb9a015e7817e8f36b4",
+  "channel": "非招标公告",
+  "date": "2026-10-30",
+  "numbers": [
+    "CG1200062002379677"
+  ],
+  "org": "鼎和财产保险股份有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "89.8904"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "89.8904"
+      },
+      "name": "标包1：AI光伏风险评分智能体"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "93.8277"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "93.8277"
+      },
+      "name": "标包2：增值服务智能化升级服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "97.9892"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "97.9892"
+      },
+      "name": "标包3：电网承保理赔异构数据提取智能体"
+    }
+  ],
+  "published_at": "2026-10-30 15:08:10",
+  "stage": "非招标采购",
+  "stage_group": "CG1200062002379677|非招标采购",
+  "title": "鼎和财产保险股份有限公司2026年人工智能项目（第二批）公开谈判采购项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200447478.jhtml"
+}

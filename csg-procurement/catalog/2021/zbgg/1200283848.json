@@ -1,0 +1,28 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "80c4020f9155caf36cee5c45b65da8b3c790ab88c12bb9b236c04b477b94b428",
+  "channel": "招标公告",
+  "date": "2021-02-20",
+  "numbers": [
+    "0002200000079840"
+  ],
+  "org": "云南电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价( 万元)",
+        "value_text": "/"
+      },
+      "name": "云南电网有限责任公司瑞丽供电局电力调度控制中心及信息技术业务用房配套调度自动化系统、通信专项工程勘察设计招标"
+    }
+  ],
+  "published_at": "2021-02-20 10:00:13",
+  "stage": "招标",
+  "stage_group": "0002200000079840|招标",
+  "title": "云南电网有限责任公司瑞丽供电局调度控制中心及信息技术业务用房配套调度自动化系统、通信专项工程勘察设计招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200283848.jhtml"
+}

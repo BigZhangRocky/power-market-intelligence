@@ -1,0 +1,82 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "345a173b46771dd1f25721d69ad01d7c637776db93d3f023153cd73e9738f4e4",
+  "channel": "招标公告",
+  "date": "2026-11-24",
+  "numbers": [
+    "CG0000022002393473"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "2825.24"
+      },
+      "name": "标包1"
+    },
+    {
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "693.61"
+      },
+      "name": "标包1"
+    },
+    {
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "796.96"
+      },
+      "name": "标包1"
+    },
+    {
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "292.56"
+      },
+      "name": "标包1"
+    },
+    {
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "492.21"
+      },
+      "name": "标包1"
+    },
+    {
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "241.00"
+      },
+      "name": "标包1"
+    },
+    {
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "133.92"
+      },
+      "name": "标包1"
+    },
+    {
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "174.98"
+      },
+      "name": "标包1"
+    },
+    {
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "2825.24"
+      },
+      "name": "标包1"
+    }
+  ],
+  "published_at": "2026-11-24 14:37:45",
+  "stage": "招标",
+  "stage_group": "CG0000022002393473|招标",
+  "title": "南方总调2027-2029年南方电网调度云平台运营服务项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200451406.jhtml"
+}

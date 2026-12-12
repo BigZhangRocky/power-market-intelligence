@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "85aac9f8971249bf967301727ccd9b67aff9e69d3836c3aaead430bf3ff516b0",
+  "channel": "非招标公告",
+  "date": "2026-03-17",
+  "numbers": [
+    "CG1000062002266648"
+  ],
+  "org": "南方电网财务有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "49"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "49"
+      },
+      "name": "南方电网财务有限公司2026年基于资源配置仿真预测模型的资产负债协同管控与资金管理效能提升项目"
+    }
+  ],
+  "published_at": "2026-03-17 11:26:45",
+  "stage": "非招标采购",
+  "stage_group": "CG1000062002266648|非招标采购",
+  "title": "南方电网财务有限公司2026年基于资源配置仿真预测模型的资产负债协同管控与资金管理效能提升项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200424973.jhtml"
+}

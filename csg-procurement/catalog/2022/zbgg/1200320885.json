@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "bd5b85c718bf6cfd647dfeefd64bd53e91658c12cb2c4d1d389a65f61859fa57",
+  "channel": "招标公告",
+  "date": "2022-11-01",
+  "numbers": [
+    "CG0000022001542966"
+  ],
+  "org": "中国南方电网有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "187.16"
+      },
+      "name": "南网总调调度工作评价系统升级改造项目"
+    }
+  ],
+  "published_at": "2022-11-01 15:44:40",
+  "stage": "招标",
+  "stage_group": "CG0000022001542966|招标",
+  "title": "南网总调调度工作评价系统升级改造项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200320885.jhtml"
+}

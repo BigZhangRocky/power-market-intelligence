@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "5164bae8be187a13fad22966275c37d0ce7597eb268096595c6bf6e938560ecb",
+  "channel": "招标公告",
+  "date": "2025-12-18",
+  "numbers": [
+    "CG0300022002226508"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "293.8"
+      },
+      "name": "高比例新能源低压动模仿真平台"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "429.4"
+      },
+      "name": "智能配电网电动汽车承载力评估及提升的优化平台"
+    }
+  ],
+  "published_at": "2025-12-18 17:49:57",
+  "stage": "招标",
+  "stage_group": "CG0300022002226508|招标",
+  "title": "广东电科院2025年第7批货物（高比例新能源低压动模仿真平台、智能配电网电动汽车承载力评估及提升的优化平台）公开招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200418740.jhtml"
+}

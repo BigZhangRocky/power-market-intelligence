@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "4197d98fc52abcbc56c6b27bbf58232e3d8df7a031e7ebae465a16388dedbc88",
+  "channel": "招标公告",
+  "date": "2025-11-06",
+  "numbers": [
+    "CG1500022002197502"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "1600"
+      },
+      "name": "基于ARM架构国产芯片的电磁暂态实时仿真计算平台建设"
+    }
+  ],
+  "published_at": "2025-11-06 18:16:00",
+  "stage": "招标",
+  "stage_group": "CG1500022002197502|招标",
+  "title": "南网科研院2025年基于ARM架构国产芯片的电磁暂态实时仿真计算平台建设招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200412903.jhtml"
+}

@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "58460564e260364ed68faba6bb244bb7a102c3f2d8fcc3bffcdb8516c20ead7c",
+  "channel": "招标公告",
+  "date": "2021-03-16",
+  "numbers": [],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "7428.69"
+      },
+      "name": "广东电网生产调度中心新大楼调度生产用房辅助系统加装"
+    }
+  ],
+  "published_at": "2021-03-16 17:39:19",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "2021年广东电网有限责任公司电力调度控制中心广东电网生产调度中心新大楼调度生产用房辅助系统加装（专项）-其他电压等级（通信类及自动化专业）生产技改项目施工招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200285120.jhtml"
+}

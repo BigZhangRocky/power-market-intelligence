@@ -1,0 +1,32 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "e9e1685fc5246c56ed32c1d8c924eccc7c47558bba2bbc1d9d602f9cd2e64d23",
+  "channel": "非招标公告",
+  "date": "2026-07-15",
+  "numbers": [
+    "CG2100062002331445"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "11.25"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "11.25"
+      },
+      "name": "广西博联信息通信技术有限责任公司2026年计量自动化系统运营类学术成果辅助服务"
+    }
+  ],
+  "published_at": "2026-07-15 14:33:03",
+  "stage": "非招标采购",
+  "stage_group": "CG2100062002331445|非招标采购",
+  "title": "广西博联信息通信技术有限责任公司2026年计量自动化系统运营类学术成果辅助服务公开询比采购项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200436060.jhtml"
+}

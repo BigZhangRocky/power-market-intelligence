@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "f456de9f3a29562b09fb333d3c8d09a09ec40970be4d9850ce061438729ea2e8",
+  "channel": "招标公告",
+  "date": "2026-09-21",
+  "numbers": [
+    "CG2100022002403186"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "117.41"
+      },
+      "name": "2026年南方电网人工智能科技有限公司电网规划业务场景大模型可信测评与场景化验证技术研究"
+    }
+  ],
+  "published_at": "2026-09-21 17:34:27",
+  "stage": "招标",
+  "stage_group": "CG2100022002403186|招标",
+  "title": "2026年南方电网人工智能科技有限公司电网规划业务场景大模型可信测评与场景化验证技术研究项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200443639.jhtml"
+}

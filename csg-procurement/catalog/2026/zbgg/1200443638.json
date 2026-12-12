@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "68f621ae1aecf3068b92a5dac790a691e6bcacb564b16055ac1bcaee972764c9",
+  "channel": "招标公告",
+  "date": "2026-09-21",
+  "numbers": [
+    "CG2100022002403448"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "179"
+      },
+      "name": "2026年南方电网人工智能科技有限公司非先验机载实时线路隐患查找技术研究服务采购"
+    }
+  ],
+  "published_at": "2026-09-21 17:36:11",
+  "stage": "招标",
+  "stage_group": "CG2100022002403448|招标",
+  "title": "2026年南方电网人工智能科技有限公司非先验机载实时线路隐患查找技术研究项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200443638.jhtml"
+}

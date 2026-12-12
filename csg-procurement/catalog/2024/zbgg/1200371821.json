@@ -1,0 +1,29 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "ede0f61a79296879636bf249abc6f68ee8651a6e38f3869d06576ef24deda1af",
+  "channel": "招标公告",
+  "date": "2024-09-20",
+  "numbers": [
+    "CG0000022001764200"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "304.3434"
+      },
+      "name": "调度云平台统一纳管功能加装"
+    },
+    {
+      "name": "调度云平台统一纳管功能加装"
+    }
+  ],
+  "published_at": "2024-09-20 11:31:27",
+  "stage": "招标",
+  "stage_group": "CG0000022001764200|招标",
+  "title": "调度云平台统一纳管功能加装项目(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200371821.jhtml"
+}

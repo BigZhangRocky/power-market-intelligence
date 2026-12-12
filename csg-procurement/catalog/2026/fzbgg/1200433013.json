@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "cfff48edb446999c8b3027d98a4e8280f63d5f185e4c749abf316dcd1abdcb08",
+  "channel": "非招标公告",
+  "date": "2026-06-15",
+  "numbers": [
+    "CG1500062002314543"
+  ],
+  "org": "广州南网科研技术有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "48.33"
+      },
+      "name": "2026年南网技术公司安自装置标准化测试辅助服务"
+    }
+  ],
+  "published_at": "2026-06-15 17:48:06",
+  "stage": "非招标采购",
+  "stage_group": "CG1500062002314543|非招标采购",
+  "title": "2026年南网技术公司安自装置标准化测试辅助服务采购采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200433013.jhtml"
+}

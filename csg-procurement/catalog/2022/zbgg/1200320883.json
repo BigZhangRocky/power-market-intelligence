@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "e1e38d87d0c4f2248ac9e94981ecd7dd5e8cf887a682cd63c1479074887cd60c",
+  "channel": "招标公告",
+  "date": "2022-11-01",
+  "numbers": [
+    "CG0000022001539529"
+  ],
+  "org": "中国南方电网有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "139.3404"
+      },
+      "name": "南网总调主调OCS系统虚拟工作站加装项目通用硬件采购部分"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "206.74"
+      },
+      "name": "南网总调主调OCS系统虚拟工作站加装项目虚拟化系统采购及实施部分"
+    }
+  ],
+  "published_at": "2022-11-01 15:43:17",
+  "stage": "招标",
+  "stage_group": "CG0000022001539529|招标",
+  "title": "南网总调主调OCS系统虚拟工作站加装项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200320883.jhtml"
+}

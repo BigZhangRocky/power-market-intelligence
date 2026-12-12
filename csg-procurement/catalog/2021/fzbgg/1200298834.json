@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "35d94181c2cca5cd1b4919e7d2d8bbafb71f04c3f743f9cc4b7fa4daa9587bcf",
+  "channel": "非招标公告",
+  "date": "2021-10-26",
+  "numbers": [
+    "00062000000843901"
+  ],
+  "org": "海南电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "125.12"
+      },
+      "name": "临高、定安局调度控制中心升级改造"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "89.16"
+      },
+      "name": "电力监控系统网络安全监控中心等项目建设"
+    }
+  ],
+  "published_at": "2021-10-26 15:58:12",
+  "stage": "非招标采购",
+  "stage_group": "00062000000843901|非招标采购",
+  "title": "海南电网有限责任公司2021年调度控制中心调度室改造类项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200298834.jhtml"
+}

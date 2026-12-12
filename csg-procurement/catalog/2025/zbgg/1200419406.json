@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "aaf5ee532c4c6831fccb843b20719174a75490c29eff58a522e60172f79699b7",
+  "channel": "招标公告",
+  "date": "2025-12-24",
+  "numbers": [
+    "CG2800022002213532"
+  ],
+  "org": "南方电网能源发展研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "117"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "117"
+      },
+      "name": "面向新型配电系统的配电网典型场景规划配置及仿真技术研究"
+    }
+  ],
+  "published_at": "2025-12-24 10:42:36",
+  "stage": "招标",
+  "stage_group": "CG2800022002213532|招标",
+  "title": "南网能源院面向新型配电系统的配电网典型场景规划配置及仿真技术研究招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200419406.jhtml"
+}

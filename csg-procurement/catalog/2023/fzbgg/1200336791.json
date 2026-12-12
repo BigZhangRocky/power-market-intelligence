@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "2fd5341a88e853d6ac497148150586ebb6f9bd48c10ff5d2ce546f7df65ed82a",
+  "channel": "非招标公告",
+  "date": "2023-07-20",
+  "numbers": [
+    "CG1500062001601242",
+    "CG15000620016012421"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "50"
+      },
+      "name": "南网科研院考虑海上风电和需求响应接入的电力市场仿真模拟可视化展示软件开发"
+    }
+  ],
+  "published_at": "2023-07-20 16:29:44",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "南网科研院考虑海上风电和需求响应接入的电力市场仿真模拟可视化展示软件开发采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200336791.jhtml"
+}

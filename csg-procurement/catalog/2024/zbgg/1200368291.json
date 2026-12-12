@@ -1,0 +1,40 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "607c4b640f8e352885bf6a678938e93f41aa76eb343cc1f8b643e92b9e00e1ea",
+  "channel": "招标公告",
+  "date": "2024-08-20",
+  "numbers": [
+    "CG2800022001807146"
+  ],
+  "org": "南方电网能源发展研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "115"
+      },
+      "name": "基于一云多芯的信创环境电力仿真体系研究"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "165"
+      },
+      "name": "零碳变电站全寿命周期碳排放强度指标核算与应用工具开发研究咨询"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "134"
+      },
+      "name": "数字孪生技术在智能电网生产领域的典型场景应用研究"
+    }
+  ],
+  "published_at": "2024-08-20 15:21:18",
+  "stage": "招标",
+  "stage_group": "CG2800022001807146|招标",
+  "title": "南网能源院2024年基于一云多芯的信创环境电力仿真体系研究等3项研究咨询项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200368291.jhtml"
+}

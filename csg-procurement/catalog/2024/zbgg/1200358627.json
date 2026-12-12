@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "41513aa73bd7f86a0729ed719e4efc07d61c8fc34320597e8a90dec1e9870ba3",
+  "channel": "招标公告",
+  "date": "2024-05-24",
+  "numbers": [
+    "CG0000022001740966"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "314.2636"
+      },
+      "name": "南网总调主调OCS密码平台及机房监控系统密码合规性改造"
+    }
+  ],
+  "published_at": "2024-05-24 14:48:39",
+  "stage": "招标",
+  "stage_group": "CG0000022001740966|招标",
+  "title": "南网总调主调OCS密码平台及机房监控系统密码合规性改造项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200358627.jhtml"
+}

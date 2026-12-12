@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "67867991fed1ba483b0a8adec57842ad3b681718efa45aabf06d11088da47744",
+  "channel": "招标公告",
+  "date": "2025-12-24",
+  "numbers": [
+    "CG1500022002210141"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "35"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "35"
+      },
+      "name": "南网科研院电网仿真与控制技术专利布局与创新性分析咨询服务采购项目"
+    }
+  ],
+  "published_at": "2025-12-24 18:42:00",
+  "stage": "招标",
+  "stage_group": "CG1500022002210141|招标",
+  "title": "南网科研院电网仿真与控制技术专利布局与创新性分析咨询服务采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200419485.jhtml"
+}

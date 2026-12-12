@@ -1,0 +1,32 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接",
+    "已发现公开正文链接",
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "b8157b77a72e094a765f11f07d1ad670066201f77ecf8e7f5b93c59b7dc7d3e6",
+  "channel": "非招标公告",
+  "date": "2021-08-27",
+  "numbers": [
+    "0002200000081289"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "300"
+      },
+      "name": "2021-2022年广东电网有限责任公司电力调度控制中心年度职工健康体检"
+    }
+  ],
+  "published_at": "2021-08-27 17:08:35",
+  "stage": "非招标采购",
+  "stage_group": "0002200000081289|非招标采购",
+  "title": "2021-2022年广东电网有限责任公司电力调度控制中心年度职工健康体检(二次采购)采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200295387.jhtml"
+}
