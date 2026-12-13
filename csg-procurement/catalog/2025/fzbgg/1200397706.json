@@ -1,0 +1,40 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "ec8fe15022c53c6c162a8f658053a282854de6ef27f7377d10afd7bb42254f4c",
+  "channel": "非招标公告",
+  "date": "2025-06-19",
+  "numbers": [
+    "CG0200062002084442"
+  ],
+  "org": "南方电网储能股份有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "/"
+      },
+      "name": "锂离子电池储能电站安全评价实证软件代码编写技术服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "/"
+      },
+      "name": "水力-机械系统过渡过程预测研究和仿真模型开发"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "/"
+      },
+      "name": "惯量飞轮耦合压缩空气发电机组的同步运行控制技术研究"
+    }
+  ],
+  "published_at": "2025-06-19 16:34:20",
+  "stage": "非招标采购",
+  "stage_group": "CG0200062002084442|非招标采购",
+  "title": "南网储能公司储能科研院储能站安全评价实证平台代码编写、水力-机械系统过渡过程预测研究和仿真模型开发、惯量飞轮耦合压缩空气发电机组技术研究公开竞争性谈判项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200397706.jhtml"
+}

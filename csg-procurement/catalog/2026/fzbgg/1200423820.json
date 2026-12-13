@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "cb5c6336b2a55c62b38b393eb5c394a584c4da856bc03bdafc65b7f5038f288d",
+  "channel": "非招标公告",
+  "date": "2026-02-27",
+  "numbers": [
+    "CG1600062002246341"
+  ],
+  "org": "南网党校（南网人才发展中心、南网领导力研修院、南网工匠研习院）",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "50"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "50"
+      },
+      "name": "南网人才发展中心2026-2027年工会活动实施辅助服务"
+    }
+  ],
+  "published_at": "2026-02-27 10:33:24",
+  "stage": "非招标采购",
+  "stage_group": "CG1600062002246341|非招标采购",
+  "title": "南网人才发展中心2026-2027年工会活动实施辅助服务项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200423820.jhtml"
+}

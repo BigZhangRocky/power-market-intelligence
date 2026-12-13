@@ -1,0 +1,28 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "db9a3e04f9bc0ba2670bdcc3f5be9011fb1b71fe2f0917c0f6ee50ca9c1dcfe1",
+  "channel": "招标公告",
+  "date": "2023-01-29",
+  "numbers": [
+    "CG0300022001561067"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "详见最高限价表"
+      },
+      "name": "调控中心2023年汽车驾驶服务"
+    }
+  ],
+  "published_at": "2023-01-29 17:25:03",
+  "stage": "招标",
+  "stage_group": "CG0300022001561067|招标",
+  "title": "广东电网有限责任公司电力调度控制中心2023年汽车驾驶服务项目框架招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200326988.jhtml"
+}

@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "e09343977f56eadc8d63d29afa83d37f3fbe0271e5141503571acd452ffadbef",
+  "channel": "招标公告",
+  "date": "2021-10-09",
+  "numbers": [
+    "0002200000076490",
+    "00022000000764901"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "327.6"
+      },
+      "name": "2020年南网总调第一批硬件集中采购"
+    }
+  ],
+  "published_at": "2021-10-09 15:28:49",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "2020年南网总调第一批硬件集中采购(重新招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200297809.jhtml"
+}

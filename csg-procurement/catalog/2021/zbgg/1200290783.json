@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "ce234d082afde700384982e20c802334f9be6726d7a1c070288a0945dff92ef0",
+  "channel": "招标公告",
+  "date": "2021-06-18",
+  "numbers": [
+    "0002200000081490"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "85"
+      },
+      "name": "南网总调2021年数据中心运维服务"
+    }
+  ],
+  "published_at": "2021-06-18 10:05:07",
+  "stage": "招标",
+  "stage_group": "0002200000081490|招标",
+  "title": "南网总调2021年数据中心运维服务招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200290783.jhtml"
+}

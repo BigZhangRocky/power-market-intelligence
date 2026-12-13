@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "2c9ae79a9c793bd9392fbfc091cb80e63305f4c5d3c954990657e2adc782c023",
+  "channel": "招标公告",
+  "date": "2022-06-23",
+  "numbers": [
+    "0002200000090513",
+    "00022000000905131"
+  ],
+  "org": "云南电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价( 万元)",
+        "value_text": "限价设置为单价方式，详见报价明细表。"
+      },
+      "name": "包01：公司2022年-2024年公司调度自动化技术服务"
+    }
+  ],
+  "published_at": "2022-06-23 17:46:28",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "云南文山电力股份有限公司2022年-2024年公司调度自动化技术服务框架采购（公开招标）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200312438.jhtml"
+}

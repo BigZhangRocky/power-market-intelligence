@@ -1,0 +1,49 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "e299074b1ef48a8f47dc0352b4c7b610d8cca8a7741f15ccf9b012870e2c8b24",
+  "channel": "招标公告",
+  "date": "2022-11-16",
+  "numbers": [
+    "CG0300022001541420"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "450.000000"
+      },
+      "name": "东莞供电局基于调度运行中台的配网自动化实用化分析等功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "80.000000"
+      },
+      "name": "惠州供电局变电站监控信息自动验收功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "50.000000"
+      },
+      "name": "茂名供电局自动化运维管理辅助功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "435.000000"
+      },
+      "name": "珠海局数字输电网调度运行规则在线提取中台微服务加装"
+    }
+  ],
+  "published_at": "2022-11-16 18:03:05",
+  "stage": "招标",
+  "stage_group": "CG0300022001541420|招标",
+  "title": "广东电网有限责任公司2022年-2023年调度自动化主站系统功能开发第二批公开招标(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200322148.jhtml"
+}

@@ -1,0 +1,52 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "a7b8119f38bf7315335a4d56024a9d7459dd2ecc85a6d000d6d7150e910fde15",
+  "channel": "招标公告",
+  "date": "2025-06-06",
+  "numbers": [
+    "CG0000022002058053"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "138"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "138"
+      },
+      "name": "南方总调能源安全与气象预警协同发展研究"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "89"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "89"
+      },
+      "name": "南方总调南方区域可调度新型储能关键政策及市场机制研究"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "98"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "98"
+      },
+      "name": "南方总调南方区域统一电力市场体系下多层级虚拟电厂调度与市场机制衔接和关键问题研究"
+    }
+  ],
+  "published_at": "2025-06-06 15:17:16",
+  "stage": "招标",
+  "stage_group": "CG0000022002058053|招标",
+  "title": "南方总调新型电力系统安全运行保障机制及新型经营主体发展专项研究项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200396257.jhtml"
+}

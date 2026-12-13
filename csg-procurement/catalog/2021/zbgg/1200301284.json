@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "5202f558ccf3e979d84ee82923dd3cd8e7a49294c5336f0e1ed872f1292ac72e",
+  "channel": "招标公告",
+  "date": "2021-12-01",
+  "numbers": [
+    "0002200000084455"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "775"
+      },
+      "name": "中山供电局主用调度自动化主站系统改造"
+    }
+  ],
+  "published_at": "2021-12-01 16:45:21",
+  "stage": "招标",
+  "stage_group": "0002200000084455|招标",
+  "title": "2021年度广东电网有限责任公司调度自动化主站系统功能开发公开招标(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200301284.jhtml"
+}

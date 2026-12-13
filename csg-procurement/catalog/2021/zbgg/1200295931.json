@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "ec56efb29f56ddfdf94f3e8dc3fc5f0fc67d4cd6680c763e2656e42f4f598081",
+  "channel": "招标公告",
+  "date": "2021-09-07",
+  "numbers": [
+    "0002200000084508",
+    "00022000000845081"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "99.29"
+      },
+      "name": "南网总调主调调度台KVM系统双冗余链路KVM终端及USB高速通道板卡加装"
+    }
+  ],
+  "published_at": "2021-09-07 09:39:28",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南网总调主调调度台KVM系统双冗余链路KVM终端及USB高速通道板卡加装招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200295931.jhtml"
+}

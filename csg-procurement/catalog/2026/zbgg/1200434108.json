@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "d3859ff74d2f1fed36a370c39cff9aae640de4d96a5f7498229cee0d1b4bf46b",
+  "channel": "招标公告",
+  "date": "2026-06-25",
+  "numbers": [
+    "CG2100022002342167"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "182.05"
+      },
+      "name": "基于光储联调的有源配电网电能质量协同优化关键技术研究服务采购"
+    }
+  ],
+  "published_at": "2026-06-25 19:16:17",
+  "stage": "招标",
+  "stage_group": "CG2100022002342167|招标",
+  "title": "2026年南方电网人工智能科技有限公司智慧能碳有源配电网电能质量协同优化关键技术研究服务采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200434108.jhtml"
+}

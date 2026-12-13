@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "8e221b03c8b52cb8e8012a582c9789354496411dafe32d30d7db11bd002b30c2",
+  "channel": "招标公告",
+  "date": "2026-06-24",
+  "numbers": [
+    "CG1000022002310862"
+  ],
+  "org": "南方电网财务有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "657.4165"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "657.4165"
+      },
+      "name": "南方电网财务有限公司人工智能建设（二期）"
+    }
+  ],
+  "published_at": "2026-06-24 16:57:28",
+  "stage": "招标",
+  "stage_group": "CG1000022002310862|招标",
+  "title": "南方电网财务有限公司人工智能建设（二期）项目(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200433934.jhtml"
+}

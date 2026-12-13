@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "9b83a53926b0f1493a28f84dd2746cd9f8bd6e2f8c072f3bf2c20a53291470bd",
+  "channel": "非招标公告",
+  "date": "2026-06-22",
+  "numbers": [
+    "CG3800062002297446"
+  ],
+  "org": "南方电网产业投资集团有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "97.5"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "97.5"
+      },
+      "name": "南网产业发展集团2026年基于先进人工智能技术的数智员工应用规划研究"
+    }
+  ],
+  "published_at": "2026-06-22 09:48:55",
+  "stage": "非招标采购",
+  "stage_group": "CG3800062002297446|非招标采购",
+  "title": "南网产业发展集团2026年基于先进人工智能技术的数智员工应用规划研究采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200433567.jhtml"
+}

@@ -1,0 +1,56 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "f20e2fd1b1d67cb4ac8693ea475dd6c04715280d0e2b2049288d71e389fd4115",
+  "channel": "招标公告",
+  "date": "2025-12-22",
+  "numbers": [
+    "CG0300022002217531"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "estimate": {
+        "column": "标的预计采购金额（万元）",
+        "value_text": "424"
+      },
+      "name": "广东电科院试验检验辅助服务"
+    },
+    {
+      "estimate": {
+        "column": "标的预计采购金额（万元）",
+        "value_text": "500"
+      },
+      "name": "茂名检测平台试验检验辅助服务"
+    },
+    {
+      "estimate": {
+        "column": "标的预计采购金额（万元）",
+        "value_text": "318"
+      },
+      "name": "东莞检测平台试验检验辅助服务"
+    },
+    {
+      "estimate": {
+        "column": "标的预计采购金额（万元）",
+        "value_text": "1000"
+      },
+      "name": "清远检测平台试验检验辅助服务（标包1）"
+    },
+    {
+      "estimate": {
+        "column": "标的预计采购金额（万元）",
+        "value_text": "1000"
+      },
+      "name": "清远检测平台试验检验辅助服务（标包2）"
+    }
+  ],
+  "published_at": "2025-12-22 19:00:07",
+  "stage": "招标",
+  "stage_group": "CG0300022002217531|招标",
+  "title": "广东电网2026年试验检验辅助服务招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200419166.jhtml"
+}

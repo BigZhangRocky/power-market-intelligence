@@ -1,0 +1,75 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "1638651f54abcad0bfd3ec388699ebf89449dbbb2a9fcf3423983d688aadca59",
+  "channel": "招标公告",
+  "date": "2024-10-25",
+  "numbers": [
+    "CG0900022001822599"
+  ],
+  "org": "深圳供电局有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "309.193200"
+      },
+      "name": "变电站自动化设备远程运维系统SCD可视化、配置参数管理等高级功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "302.297100"
+      },
+      "name": "深圳电网OCS系统商用密码应用功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "166.575100"
+      },
+      "name": "深圳电网OCS系统谐波谐振监测分析功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "89.872200"
+      },
+      "name": "深圳电网核心关键系统（OCS系统）网络安全防护提升改造"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "89.201600"
+      },
+      "name": "深圳电网节能环保一体化监测系统上调度云改造"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "72.842800"
+      },
+      "name": "深圳电网OS2主站运行管控系统网省协同功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "277.918500"
+      },
+      "name": "深圳电网异地（深汕）应急备调建设（网络发令系统）"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "197.508400"
+      },
+      "name": "配网调度新能源与网架融合智能诊断分析功能加装"
+    }
+  ],
+  "published_at": "2024-10-25 17:42:16",
+  "stage": "招标",
+  "stage_group": "CG0900022001822599|招标",
+  "title": "深圳供电局有限公司2024年电力调度控制中心变电站自动化设备远程运维系统SCD可视化、配置参数管理等高级功能加装等8个项目第二批次服务专项公开招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200375673.jhtml"
+}

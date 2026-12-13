@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "72eecfef03d466e06f6d13f8f9e1ee9c922245b66a44ca474903e9e02d2344e0",
+  "channel": "招标公告",
+  "date": "2023-11-21",
+  "numbers": [
+    "CG0900022001633322"
+  ],
+  "org": "深圳供电局有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "802.0862"
+      },
+      "name": "电力调度控制中心调度大厅智能化改造工程施工"
+    }
+  ],
+  "published_at": "2023-11-21 14:37:18",
+  "stage": "招标",
+  "stage_group": "CG0900022001633322|招标",
+  "title": "深圳供电局有限公司2023年电力调度控制中心调度大厅智能化改造（施工部分）第二批次工程专项公开招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200345248.jhtml"
+}

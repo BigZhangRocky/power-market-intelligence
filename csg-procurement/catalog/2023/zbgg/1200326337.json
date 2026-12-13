@@ -1,0 +1,133 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "c9fd2fabd02ca62e1b9ead2cc965db83681a2915153a66eb8ad8e3d18ed8e567",
+  "channel": "招标公告",
+  "date": "2023-01-12",
+  "numbers": [
+    "CG0400022001558864"
+  ],
+  "org": "广西电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "设备机柜1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "交流不间断电源系统（UPS）（信息专项）1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "机房专用空调1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "影音播放设备1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "影音播放设备2"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "KVM设备1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "监控台1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "显示器1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "交流不间断电源系统（UPS）（调度专项）1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "交流不间断电源系统（UPS）（调度专项）2"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "门禁系统1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "动力环境监控设备1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "动力环境监控设备2"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "系统工作站1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "OS2省级主站功能及平台1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "OS2省级主站功能及平台（自动化运管系统）1"
+    }
+  ],
+  "published_at": "2023-01-12 18:10:12",
+  "stage": "招标",
+  "stage_group": "CG0400022001558864|招标",
+  "title": "广西电网公司2022年省级物资集中采购第六批公开招标（电力调度控制中心项目）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200326337.jhtml"
+}

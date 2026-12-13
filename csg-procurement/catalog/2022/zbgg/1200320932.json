@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "57af04b36cd74a24bbab2e67c01496e4579981b221228cafe4b73aded56c94b7",
+  "channel": "招标公告",
+  "date": "2022-11-01",
+  "numbers": [
+    "CG0000022001543402"
+  ],
+  "org": "中国南方电网有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "185.60"
+      },
+      "name": "调度自动化系统新能源（新业态）并网调度管理系统加装项目"
+    }
+  ],
+  "published_at": "2022-11-01 17:27:19",
+  "stage": "招标",
+  "stage_group": "CG0000022001543402|招标",
+  "title": "调度自动化系统新能源（新业态）并网调度管理系统加装项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200320932.jhtml"
+}

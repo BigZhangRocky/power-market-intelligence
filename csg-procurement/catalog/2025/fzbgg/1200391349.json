@@ -1,0 +1,40 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "a0f4f983826c4d8a03fdde42b9b41dab68ee689f95374387501dd52b5dce70c7",
+  "channel": "非招标公告",
+  "date": "2025-04-14",
+  "numbers": [
+    "CG0900062002011580"
+  ],
+  "org": "深圳供电局有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "18"
+      },
+      "name": "蓄电池智能管理装置"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "4.8"
+      },
+      "name": "培训装置（电缆检测教学仿真黑箱）【NWSG-HX型】"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "10.8"
+      },
+      "name": "一指提轻便升流器"
+    }
+  ],
+  "published_at": "2025-04-14 15:12:10",
+  "stage": "非招标采购",
+  "stage_group": "CG0900062002011580|非招标采购",
+  "title": "深圳南方电网深港科技创新有限公司2025-2026年蓄电池智能管理装置、培训装置（电缆检测教学仿真黑箱）【NWSG-HX型】、一指提轻便升流器OEM供应商框架采购项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200391349.jhtml"
+}

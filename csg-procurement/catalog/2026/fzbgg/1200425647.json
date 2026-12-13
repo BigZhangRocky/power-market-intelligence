@@ -1,0 +1,41 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "22a825e2717265350d4b12f1b36a793dc02754190539912a3450dd88d37c3904",
+  "channel": "非招标公告",
+  "date": "2026-03-25",
+  "numbers": [
+    "CG3800062002265334"
+  ],
+  "org": "南方电网产业投资集团有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标单价限价（万元）",
+        "value_text": "7.97"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "93.24"
+      },
+      "name": "南网电动公司2026年会计辅助服务项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标单价限价（万元）",
+        "value_text": "0.36"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "31.68"
+      },
+      "name": "南网电动公司2026年财务合规与审验服务项目"
+    }
+  ],
+  "published_at": "2026-03-25 14:55:38",
+  "stage": "非招标采购",
+  "stage_group": "CG3800062002265334|非招标采购",
+  "title": "南方电网电动汽车服务有限公司2026年财务辅助服务框架公开谈判项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200425647.jhtml"
+}

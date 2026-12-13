@@ -1,0 +1,28 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "8643dc2be32b09a3c4199697e2268a5d588ed1f978e6f3ed19aa39826bfb9a3c",
+  "channel": "招标公告",
+  "date": "2021-08-11",
+  "numbers": [
+    "0002200000083792"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "100"
+      },
+      "name": "2021-2023年南网总调企业文化宣传建设项目"
+    }
+  ],
+  "published_at": "2021-08-11 14:57:31",
+  "stage": "招标",
+  "stage_group": "0002200000083792|招标",
+  "title": "2021-2023年南网总调企业文化宣传建设项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200294328.jhtml"
+}

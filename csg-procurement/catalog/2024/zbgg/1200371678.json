@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "78f8a6e9415be52b323c2c002f4d3633c8666bd48ee848fc3f383047e0527d1e",
+  "channel": "招标公告",
+  "date": "2024-09-19",
+  "numbers": [
+    "CG0900022001799541"
+  ],
+  "org": "深圳供电局有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "606.905"
+      },
+      "name": "电力调度控制中心商用密码保障系统建设"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "554.9256"
+      },
+      "name": "深圳电网保护设备远程监控运维平台保护设备全景识别模块等功能加装"
+    }
+  ],
+  "published_at": "2024-09-19 14:59:04",
+  "stage": "招标",
+  "stage_group": "CG0900022001799541|招标",
+  "title": "深圳供电局有限公司2024年电力调度控制中心商用密码保障系统建设等2个项目服务专项公开招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200371678.jhtml"
+}

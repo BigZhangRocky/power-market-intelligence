@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "2920be02f796aa164fe0881388f6459a7c7f2f2c29d6ed8c4d0a180fadfc04b4",
+  "channel": "招标公告",
+  "date": "2024-02-04",
+  "numbers": [
+    "CG1500022001687168",
+    "CG15000220016871681"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "261"
+      },
+      "name": "南网科研院2024年网络安全靶场（仿真、培训等模块）优化建设项目"
+    }
+  ],
+  "published_at": "2024-02-04 16:16:22",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南网科研院2024年网络安全靶场（仿真、培训等模块）优化建设项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200351342.jhtml"
+}

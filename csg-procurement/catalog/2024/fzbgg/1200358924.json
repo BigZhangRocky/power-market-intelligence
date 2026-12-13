@@ -1,0 +1,98 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "d75f186508ba4523ec984c2542dbedcc624ab35c5115b525892b32b512449137",
+  "channel": "非招标公告",
+  "date": "2024-05-28",
+  "numbers": [
+    "CG0300062001762027"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "85"
+      },
+      "name": "SF6红外成像检漏仪灵敏度评估系统购置"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "42.5"
+      },
+      "name": "体征监测与身心减压设备采购"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "30"
+      },
+      "name": "AI漏洞检测平台试制"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "89"
+      },
+      "name": "自动化渗透测试系统试制"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "15"
+      },
+      "name": "新型混合绝缘子试样及原料"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "72"
+      },
+      "name": "输电线路绝缘子电晕放电无人机紫外边缘智能终端"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "22.11"
+      },
+      "name": "催化活性中心物质"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "98"
+      },
+      "name": "人机工程仿真系统购置"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "15.5"
+      },
+      "name": "气体、分解特性实验及监测技术研究相关配件等采购"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "42.5"
+      },
+      "name": "暂态电压电流监测装置试制"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "17"
+      },
+      "name": "机械暂态信号监测装置试制"
+    }
+  ],
+  "published_at": "2024-05-28 09:51:52",
+  "stage": "非招标采购",
+  "stage_group": "CG0300062001762027|非招标采购",
+  "title": "广东电科院2024第3批物资（检漏仪评估、体征监测及减压、无人机智能终端、人机工程仿真）及（漏洞、自动化渗透、暂态电压电流、机械暂态信号）检测设备，催化剂、绝缘子原料等材料及配件采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200358924.jhtml"
+}

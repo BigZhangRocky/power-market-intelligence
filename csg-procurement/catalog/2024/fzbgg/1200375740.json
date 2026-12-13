@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "34843ae8ad2681e32ec333c84021f9c9e3213d8fc65e321f59f8c1fcdda4c26f",
+  "channel": "非招标公告",
+  "date": "2024-10-28",
+  "numbers": [
+    "CG1500062001910084"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "323.95"
+      },
+      "name": "电力高危网络安全攻击仿真及推演评估技术研究"
+    }
+  ],
+  "published_at": "2024-10-28 11:26:09",
+  "stage": "非招标采购",
+  "stage_group": "CG1500062001910084|非招标采购",
+  "title": "南网科研院电力高危网络安全攻击仿真及推演评估技术研究项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200375740.jhtml"
+}

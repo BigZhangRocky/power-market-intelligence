@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "24e5f445afab3d05b9fa1e860109440b324c0204d6a7c9bbf0b77e179c02c8eb",
+  "channel": "招标公告",
+  "date": "2024-11-05",
+  "numbers": [
+    "CG0900022001872572"
+  ],
+  "org": "深圳供电局有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "1196.0909"
+      },
+      "name": "深圳电网备用OCS系统到期升级改造"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "635.9698"
+      },
+      "name": "深圳电网异地（深汕）应急备调建设（OCS系统软件开发部分）"
+    }
+  ],
+  "published_at": "2024-11-05 21:27:25",
+  "stage": "招标",
+  "stage_group": "CG0900022001872572|招标",
+  "title": "深圳供电局有限公司2024年深圳电网备用OCS系统到期升级改造等2个项目第二批次服务专项公开招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200377061.jhtml"
+}

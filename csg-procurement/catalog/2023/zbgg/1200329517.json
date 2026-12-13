@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "0f298ce00ca89e3e0952c8d2291ff99d87e6ca15b82478265c887a076c087a70",
+  "channel": "招标公告",
+  "date": "2023-03-20",
+  "numbers": [
+    "CG2100022001568320",
+    "CG21000220015683201"
+  ],
+  "org": "南方电网数字电网科技（广东）有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "单价限价详见报价明细表"
+      },
+      "name": "调度自动化一键停控硬件部分委托生产"
+    }
+  ],
+  "published_at": "2023-03-20 11:31:39",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "2023年南方电网数字电网科技（广东）有限公司调度自动化一键停控硬件部分委托生产框架采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200329517.jhtml"
+}

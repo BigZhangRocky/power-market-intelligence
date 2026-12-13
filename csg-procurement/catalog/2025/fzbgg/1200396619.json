@@ -1,0 +1,54 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "be1205dc699155771469b16b1229c6f874845e1579f1c01bf9aef23eb1b6d8d7",
+  "channel": "非招标公告",
+  "date": "2025-06-10",
+  "numbers": [
+    "CG0200062002077943"
+  ],
+  "org": "南方电网储能股份有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "海蓄琼中电厂2025年上库闸门动水关闭仿真试验"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "海蓄琼中电厂2025年主变油气在线监测装置校验"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "海蓄琼中电厂2025-2027年绝缘子污秽度测量"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "海蓄琼中电厂2025年局部放电在线监测系统校验"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "西修天鲁两厂2025年局部放电在线监测装置检查维护"
+    }
+  ],
+  "published_at": "2025-06-10 16:28:05",
+  "stage": "非招标采购",
+  "stage_group": "CG0200062002077943|非招标采购",
+  "title": "南网储能公司海蓄上库闸门动水关闭仿真试验、主变油气在线监测装置校验，绝缘子污秽度测量，海蓄公司琼中电厂、西修公司天鲁两厂局部放电在线监测校验与维护公开竞争性谈判项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200396619.jhtml"
+}

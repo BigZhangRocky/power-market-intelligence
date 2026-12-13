@@ -1,0 +1,32 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "c439d74a2655eeb66a9d602618ab69b3e238ce3fb2214b1fb5e356c2cc323125",
+  "channel": "非招标公告",
+  "date": "2024-10-29",
+  "numbers": [
+    "CG2100062001907156"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "25.5"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "25.5"
+      },
+      "name": "2025年南网大数据公司电力市场交易服务采购项目"
+    }
+  ],
+  "published_at": "2024-10-29 17:37:52",
+  "stage": "非招标采购",
+  "stage_group": "CG2100062001907156|非招标采购",
+  "title": "2025年南网大数据公司电力市场交易服务采购项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200376022.jhtml"
+}

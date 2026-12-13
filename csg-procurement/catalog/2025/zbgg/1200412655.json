@@ -1,0 +1,52 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "f55019c83da8e3cc0a0e6145e4bfc5c63496b681174c09d686d39aafbec170e5",
+  "channel": "招标公告",
+  "date": "2025-11-05",
+  "numbers": [
+    "CG0000022002173570"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "220"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "220"
+      },
+      "name": "标包1：跟网/构网新能源控制响应过程和故障演化机理分析"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "404"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "404"
+      },
+      "name": "标包2：电力电子主动支撑传统继电保护故障辨识的控制优化策略"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "278"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "278"
+      },
+      "name": "标包3：与电力电子故障主动控制策略多维度协同的保护原理研究"
+    }
+  ],
+  "published_at": "2025-11-05 11:53:14",
+  "stage": "招标",
+  "stage_group": "CG0000022002173570|招标",
+  "title": "南方总调电力电子控制与继电保护协同的新型电力系统故障分析和故障隔离技术外委研究部分项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200412655.jhtml"
+}

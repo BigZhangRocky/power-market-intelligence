@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "dafae6b0cf6eb647944379332f884d01b69ea2b87ecec2e1ca4bb189b543a301",
+  "channel": "招标公告",
+  "date": "2022-10-17",
+  "numbers": [
+    "CG0000022001540992"
+  ],
+  "org": "中国南方电网有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "79.37"
+      },
+      "name": "未来电网调度控制中心发展研究项目"
+    }
+  ],
+  "published_at": "2022-10-17 11:25:57",
+  "stage": "招标",
+  "stage_group": "CG0000022001540992|招标",
+  "title": "未来电网调度控制中心发展研究项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200319640.jhtml"
+}

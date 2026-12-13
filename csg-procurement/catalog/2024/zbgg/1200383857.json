@@ -1,0 +1,54 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "9400c3fd4e7cf5e728ff23a3bba94a3db840efcfd4630b4304afac5b489d6cad",
+  "channel": "招标公告",
+  "date": "2024-12-30",
+  "numbers": [
+    "CG0900022001970893"
+  ],
+  "org": "深圳供电局有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "449.9399"
+      },
+      "name": "有源配电网经济运行方式策略智能生成系统建设"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "369.7332"
+      },
+      "name": "基于调度指挥控制系统的自驾驶业务提升及监控信号治理与信息快速传递等应用功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "349.7581"
+      },
+      "name": "配网调度运行管理系统无人化调度功能模块加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "278.2660"
+      },
+      "name": "深圳电网继电保护大数据分析评价及安全评估系统二次系统涉网管理等6项功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "89.2016"
+      },
+      "name": "深圳电网节能环保一体化监测系统上调度云改造"
+    }
+  ],
+  "published_at": "2024-12-30 14:34:30",
+  "stage": "招标",
+  "stage_group": "CG0900022001970893|招标",
+  "title": "深圳供电局有限公司2024年电力调度控制中心有源配电网经济运行方式策略智能生成系统建设等5个项目第二批次服务专项公开招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200383857.jhtml"
+}

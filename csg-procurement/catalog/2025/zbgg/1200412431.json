@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "08a8ed37b84772e0207a8855532de176a02c894e637ce7e68c3c74311f4ef6a4",
+  "channel": "招标公告",
+  "date": "2025-11-04",
+  "numbers": [
+    "CG0000022002076800"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "460"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "460"
+      },
+      "name": "基于行为边界的广域分层集群协同精准控制技术"
+    }
+  ],
+  "published_at": "2025-11-04 10:41:14",
+  "stage": "招标",
+  "stage_group": "CG0000022002076800|招标",
+  "title": "南方总调分层集群协同精准控制机理及关键技术研究项目(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200412431.jhtml"
+}

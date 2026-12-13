@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "60174b587f49a01bbb5ec4348ee024a8a982346f57d736e98b7986ea7d60b93a",
+  "channel": "招标公告",
+  "date": "2024-03-04",
+  "numbers": [
+    "CG1500022001700896",
+    "CG15000220017008961"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "298"
+      },
+      "name": "靶标仿真及监视功能辅助设计"
+    }
+  ],
+  "published_at": "2024-03-04 09:52:37",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南网科研院2024年靶标仿真及监视功能辅助设计经营支撑项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200352709.jhtml"
+}

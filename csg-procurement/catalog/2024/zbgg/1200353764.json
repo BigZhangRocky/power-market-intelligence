@@ -1,0 +1,34 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "f852e87f08b05086107c99e0539f2d10d1616eda9884bed9bf8cddf36aab8cd6",
+  "channel": "招标公告",
+  "date": "2024-03-20",
+  "numbers": [
+    "CG2100022001701833",
+    "CG21000220017018331"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "355"
+      },
+      "name": "国产化强化学习高并发框架研发与技术支持"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "150"
+      },
+      "name": "高比例可再生能源新型电力系统的智能辅助决策模型研究"
+    }
+  ],
+  "published_at": "2024-03-20 11:44:32",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "2024年南网数研院面向电力系统稳定分析与仿真的高并发强化学习智能体训练技术研发项目采购招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200353764.jhtml"
+}

@@ -1,0 +1,29 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "7cc6b890eee3edc2be8d8a3b827d891f90547b719315c5ba01abbfb7bf1bafa2",
+  "channel": "招标公告",
+  "date": "2023-04-13",
+  "numbers": [
+    "CG0600022001578113",
+    "CG06000220015781132"
+  ],
+  "org": "贵州电网公司",
+  "packages": [
+    {
+      "name": "【1-1】调度自动化系统设备"
+    },
+    {
+      "name": "【1-2】调度自动化系统设备"
+    },
+    {
+      "name": "【2-1】大屏系统"
+    }
+  ],
+  "published_at": "2023-04-13 18:14:05",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "贵州电网有限责任公司2023年招标领导小组办公室管控目录物资类（调度自动化系统设备等）专项招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200330850.jhtml"
+}

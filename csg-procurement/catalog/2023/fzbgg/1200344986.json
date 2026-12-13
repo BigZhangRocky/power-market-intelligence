@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "b6d6c6f7a8c70f34aa25b6f49be429d99d99c204ebd4ad4d232ba0870537a13e",
+  "channel": "非招标公告",
+  "date": "2023-11-17",
+  "numbers": [
+    "CG1800062001640922",
+    "CG18000620016409221"
+  ],
+  "org": "广州电力交易中心有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "94"
+      },
+      "name": "南方区域电力市场统一数字身份管理体系研究"
+    }
+  ],
+  "published_at": "2023-11-17 10:11:40",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "南方区域电力市场统一数字身份管理体系研究采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200344986.jhtml"
+}

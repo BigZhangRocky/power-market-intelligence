@@ -1,0 +1,29 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "d9c8fc1e5211d256075d72060a4c0148d7d083baa48bfab200990b00be350194",
+  "channel": "招标公告",
+  "date": "2024-04-10",
+  "numbers": [
+    "CG2100022001680591",
+    "CG21000220016805911"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "466.1"
+      },
+      "name": "2024年南方电网数字电网科技（广东）有限公司数字生产仿真环境改造项目-标包1"
+    }
+  ],
+  "published_at": "2024-04-10 18:09:59",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "2024年南方电网数字电网科技（广东）有限公司数字生产仿真环境改造项目(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200355290.jhtml"
+}

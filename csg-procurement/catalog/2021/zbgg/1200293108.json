@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "707dff07218cd067e055ea73381ef8606d28c1b835e2b167d2a19f01e7352473",
+  "channel": "招标公告",
+  "date": "2021-07-23",
+  "numbers": [
+    "0002200000083263",
+    "00022000000832631"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "81.8"
+      },
+      "name": "南网总调通信网络改造（广东生产调度中心配套）项目"
+    }
+  ],
+  "published_at": "2021-07-23 15:38:10",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南网总调通信网络改造（广东生产调度中心配套）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200293108.jhtml"
+}

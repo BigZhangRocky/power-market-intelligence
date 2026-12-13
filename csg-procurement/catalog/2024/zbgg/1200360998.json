@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "a34d706d1e35533c62b8c6dd83b270601a33fc4be5f34a6e2a914e8448a72ac4",
+  "channel": "招标公告",
+  "date": "2024-06-18",
+  "numbers": [
+    "CG0300022001802195"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "1089.03"
+      },
+      "name": "河源供电局调度控制中心技术业务用房项目可研勘察设计"
+    }
+  ],
+  "published_at": "2024-06-18 18:36:01",
+  "stage": "招标",
+  "stage_group": "CG0300022001802195|招标",
+  "title": "河源供电局调度控制中心技术业务用房项目可研勘察设计招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200360998.jhtml"
+}

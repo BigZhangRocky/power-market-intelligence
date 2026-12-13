@@ -1,0 +1,25 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "059db4af3133df8d6a84cd1824a71200a7a17456a2f3d83fa51040c28d24233d",
+  "channel": "公示公告",
+  "date": "2026-07-22",
+  "numbers": [
+    "CG2100022002288706"
+  ],
+  "org": "南方电网数字电网集团（广东）有限公司",
+  "packages": [
+    {
+      "name": "标包1：信创域管系统框架采购子项"
+    },
+    {
+      "name": "标包1：终端三合一（准入、桌管、防病毒）软硬件框架采购子项"
+    }
+  ],
+  "published_at": "2026-07-22 17:41:14",
+  "stage": "中标",
+  "stage_group": "CG2100022002288706|中标",
+  "title": "2026年南方电网数字电网集团（广东）有限公司信创终端安全防护软硬件框架采购中标公示",
+  "url": "https://www.bidding.csg.cn/zbhxrgs/1200436817.jhtml"
+}

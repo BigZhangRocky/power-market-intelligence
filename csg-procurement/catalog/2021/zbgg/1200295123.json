@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "6b09d52c04779b05f7c544f88d04f6c92384659347555cd78a6c6ab953cd3432",
+  "channel": "招标公告",
+  "date": "2021-08-24",
+  "numbers": [
+    "0002200000082214"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "21.28"
+      },
+      "name": "南网总调网络安全渗透测试室建设（一期）初步设计"
+    }
+  ],
+  "published_at": "2021-08-24 16:57:33",
+  "stage": "招标",
+  "stage_group": "0002200000082214|招标",
+  "title": "南网总调网络安全渗透测试室建设（一期）初步设计招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200295123.jhtml"
+}

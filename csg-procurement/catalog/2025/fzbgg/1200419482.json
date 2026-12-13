@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "42ec4dea4e9671a560b2c03f83677b3abf5a2b8d8b92e4f015879f70995856e1",
+  "channel": "非招标公告",
+  "date": "2025-12-24",
+  "numbers": [
+    "CG2000022002122764"
+  ],
+  "org": "南方电网澜湄国际能源有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "详见报价表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "110.0000"
+      },
+      "name": "包2：南方电网澜湄国际能源有限责任公司2026-2027年翻译服务外包采购项目"
+    }
+  ],
+  "published_at": "2025-12-24 17:41:40",
+  "stage": "流标或终止",
+  "stage_group": "CG2000022002122764|流标或终止",
+  "title": "南方电网澜湄国际能源有限责任公司2026-2027年辅助服务外包框架采购项目（标1包2两次公开招标采购失败后转为公开谈判采购)采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200419482.jhtml"
+}

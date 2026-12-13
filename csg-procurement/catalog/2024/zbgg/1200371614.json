@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "e1a0af7ef11e0dd2487288ccf9b06b41de0245aaefed21d885dbbd135e16aec9",
+  "channel": "招标公告",
+  "date": "2024-09-19",
+  "numbers": [
+    "CG0900022001837356"
+  ],
+  "org": "深圳供电局有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "224.4206"
+      },
+      "name": "方式检修计划信息共享与智能交互功能建设"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "175.2277"
+      },
+      "name": "深圳电网OMS系统运行管理功能等智能化升级（运行检修管理与自愈运行管理功能加装与完善）"
+    }
+  ],
+  "published_at": "2024-09-19 11:16:22",
+  "stage": "招标",
+  "stage_group": "CG0900022001837356|招标",
+  "title": "深圳供电局有限公司2024年电力调度控制中心方式检修计划信息共享与智能交互功能建设等2个项目第二批次服务专项公开招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200371614.jhtml"
+}

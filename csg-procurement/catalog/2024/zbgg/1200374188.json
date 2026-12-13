@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "7d0c6e16cc3675a878a80d67f5889bd5648bc6d88aae10bae3dc4a4156be37cd",
+  "channel": "招标公告",
+  "date": "2024-10-14",
+  "numbers": [
+    "CG2100022001873707"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "461"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "461"
+      },
+      "name": "2024年南方电网数字集团网络安全运行调度控制中心灾备管理平台建设项目"
+    }
+  ],
+  "published_at": "2024-10-14 16:28:09",
+  "stage": "招标",
+  "stage_group": "CG2100022001873707|招标",
+  "title": "2024年南方电网数字集团网络安全运行调度控制中心灾备管理平台建设项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200374188.jhtml"
+}

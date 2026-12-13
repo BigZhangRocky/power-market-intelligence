@@ -1,0 +1,43 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "3493373af55d1eaf5795ff6b6a4118272b4dcbaddc6bfa5793d46e408c728559",
+  "channel": "招标公告",
+  "date": "2022-11-28",
+  "numbers": [
+    "CG0300022001550413"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "estimate": {
+        "column": "标的预计采购金额（万元）",
+        "value_text": "130"
+      },
+      "name": "中山供电局2023-2024年直饮水机租赁服务项目"
+    },
+    {
+      "estimate": {
+        "column": "标的预计采购金额（万元）",
+        "value_text": "16.8"
+      },
+      "name": "云浮供电局2023-2024年洗车设备租赁服务项目"
+    },
+    {
+      "estimate": {
+        "column": "标的预计采购金额（万元）",
+        "value_text": "291.36"
+      },
+      "name": "广东电网公司2023-2024年电力调度控制中心梅花路调度大楼供配电系统运行值守服务项目"
+    }
+  ],
+  "published_at": "2022-11-28 18:42:49",
+  "stage": "招标",
+  "stage_group": "CG0300022001550413|招标",
+  "title": "广东电网公司2023-2024年中山局直饮水机租赁服务、云浮局洗车设备租赁服务、电力调度控制中心梅花路调度大楼供配电系统运行值守服务项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200322998.jhtml"
+}

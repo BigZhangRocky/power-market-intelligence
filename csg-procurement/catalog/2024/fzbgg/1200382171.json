@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "9356119b46f14723c4318d84cd9e47f7c110ca005a553fb36280b0150e290f4c",
+  "channel": "非招标公告",
+  "date": "2024-12-13",
+  "numbers": [
+    "CG4900062001961255"
+  ],
+  "org": "南方电网有限责任公司北京分公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "46"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "46"
+      },
+      "name": "全国统一电力市场建设背景下防范发电企业价格串谋相关机制研究资源"
+    }
+  ],
+  "published_at": "2024-12-13 16:03:24",
+  "stage": "非招标采购",
+  "stage_group": "CG4900062001961255|非招标采购",
+  "title": "南方电网北京分公司全国统一电力市场建设背景下防范发电企业价格串谋相关机制研究资源服务项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200382171.jhtml"
+}

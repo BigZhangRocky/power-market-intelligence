@@ -1,0 +1,54 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "fb8bab2f4441d346e078c57649e9748160fbc5dc00f4f9122842c35da2824889",
+  "channel": "非招标公告",
+  "date": "2024-04-18",
+  "numbers": [
+    "CG0300062001737149"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "153.82"
+      },
+      "name": "110kV非晶合金立体卷铁心变压器的设计与仿真关键技术研究外委采购"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "652.19"
+      },
+      "name": "110kV非晶合金立体卷铁心变压器的关键制造技术研究外委采购"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "256.46"
+      },
+      "name": "252kV-63kA大容量组合电器设备研究外委采购"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "214.43"
+      },
+      "name": "输变电工程边坡生态土壤固化剂研究及应用外委采购"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "417.57"
+      },
+      "name": "新能源电力-电动汽车车网互动多维智慧管控关键技术研究外委采购"
+    }
+  ],
+  "published_at": "2024-04-18 18:48:15",
+  "stage": "非招标采购",
+  "stage_group": "CG0300062001737149|非招标采购",
+  "title": "广东电网有限责任公司江门供电局2024年“110kV非晶合金立体卷铁心变压器的设计与仿真关键技术研究”等项目外委服务采购采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200355774.jhtml"
+}

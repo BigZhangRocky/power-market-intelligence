@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "195a3dfc3b3d08ab2d328289bd0a94bd4519ebfec194b1f9daf43f98c464dad3",
+  "channel": "非招标公告",
+  "date": "2024-07-11",
+  "numbers": [
+    "CG0500062001779807"
+  ],
+  "org": "昆明电力交易中心有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "79.0000"
+      },
+      "name": "包01：新型电力系统下储能联合优化运行及参与电力市场平衡方式研究"
+    }
+  ],
+  "published_at": "2024-07-11 17:19:20",
+  "stage": "非招标采购",
+  "stage_group": "CG0500062001779807|非招标采购",
+  "title": "昆明电力交易中心有限责任公司2024年新型电力系统下储能联合优化运行及参与电力市场平衡方式研究专项采购（公开竞争性谈判）采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200363715.jhtml"
+}

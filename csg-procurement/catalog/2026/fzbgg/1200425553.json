@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "a42707e14a970e90fc0bedb81bf05d44a5ed4cb1c8776ba521bd79ebf83beafb",
+  "channel": "非招标公告",
+  "date": "2026-03-25",
+  "numbers": [
+    "CG3800062002257897"
+  ],
+  "org": "南方电网产业投资集团有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "89"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "89"
+      },
+      "name": "南网产业发展集团2026年品牌建设辅助服务项目"
+    }
+  ],
+  "published_at": "2026-03-25 08:40:30",
+  "stage": "非招标采购",
+  "stage_group": "CG3800062002257897|非招标采购",
+  "title": "南网产业发展集团2026年品牌建设辅助服务项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200425553.jhtml"
+}

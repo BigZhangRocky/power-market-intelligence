@@ -1,0 +1,63 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "5348892893496b9e3d0f873b1e552d9d4ef56e1f676a504654aa96d27921b9fa",
+  "channel": "招标公告",
+  "date": "2025-06-06",
+  "numbers": [
+    "CG0000022002045638"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "22"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "22"
+      },
+      "name": "2025-2027年总调地理信息服务系统专业定检及应急支持服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "300"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "300"
+      },
+      "name": "南网总调OCS系统专业定检及应急支持服务（2025-2028）"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "320"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "320"
+      },
+      "name": "南网总调OCS等系统硬件和数据库专业定检及应急支持服务（2025-2028）"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "65"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "65"
+      },
+      "name": "南网总调矩阵式KVM系统和IPKVM系统维护服务（2025-2027）"
+    }
+  ],
+  "published_at": "2025-06-06 16:18:33",
+  "stage": "招标",
+  "stage_group": "CG0000022002045638|招标",
+  "title": "南网总调OCS、地理信息服务、KVM等系统专业定检及应急支持服务招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200396290.jhtml"
+}

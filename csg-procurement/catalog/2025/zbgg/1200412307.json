@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "5d8b2a8de4d5b1824419c0232de39d178cf1ab923fa79081cd630f5a4ac21f1f",
+  "channel": "招标公告",
+  "date": "2025-11-03",
+  "numbers": [
+    "CG0000022002185481"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "188.64"
+      },
+      "name": "南方总调主干传输ASON网主备调设备扩容购置项目"
+    }
+  ],
+  "published_at": "2025-11-03 11:55:30",
+  "stage": "招标",
+  "stage_group": "CG0000022002185481|招标",
+  "title": "南方总调主干传输ASON网主备调设备扩容购置项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200412307.jhtml"
+}

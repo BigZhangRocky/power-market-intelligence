@@ -1,0 +1,41 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "5871430b274a53b561ecc80557bda1f09e00a9d3b6dc48d89c0e2ba033ba865c",
+  "channel": "招标公告",
+  "date": "2025-06-12",
+  "numbers": [
+    "CG0000022002068307"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "250"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "250"
+      },
+      "name": "南方总调现货市场技术支持系统辅助值守运维服务(2025-2026)"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "85"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "85"
+      },
+      "name": "南方电网火电厂节能环保监视和分析系统运维服务(2025-2028)"
+    }
+  ],
+  "published_at": "2025-06-12 16:03:10",
+  "stage": "招标",
+  "stage_group": "CG0000022002068307|招标",
+  "title": "南方总调现货市场技术支持系统辅助值守(2025-2026)、南方电网火电厂节能环保监视和分析系统运行维护服务(2025-2028)项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200396913.jhtml"
+}

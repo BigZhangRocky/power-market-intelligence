@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "aeec5fc45d340ff0323c56108c16cb55a1968f8693c1551204172653e2d768b8",
+  "channel": "招标公告",
+  "date": "2026-07-07",
+  "numbers": [
+    "CG2100022002352002"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "609.38"
+      },
+      "name": "标包1：电力人工智能创新平台（基础能力深化扩展）自主可控企业级知识服务应用软件采购"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "328.32"
+      },
+      "name": "标包2：电力人工智能创新平台（基础能力深化扩展）供应链域OCR大模型引擎采购"
+    }
+  ],
+  "published_at": "2026-07-07 18:04:44",
+  "stage": "招标",
+  "stage_group": "CG2100022002352002|招标",
+  "title": "2026年南方电网人工智能科技有限公司电力人工智能创新平台（基础能力深化扩展）自主可控企业级知识服务应用软件及供应链域OCR大模型引擎采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200435287.jhtml"
+}

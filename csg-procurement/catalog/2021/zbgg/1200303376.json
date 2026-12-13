@@ -1,0 +1,44 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "475c6821b8a4cff89b30fc72566d5782a0e152605da60e71000841ed84f355b4",
+  "channel": "招标公告",
+  "date": "2021-12-31",
+  "numbers": [
+    "0002200000085504"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "105"
+      },
+      "name": "湛江供电局变电站监控信息自动验收功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "5"
+      },
+      "name": "湛江供电局自动化机房监控系统信息功能完善"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "131"
+      },
+      "name": "中山供电局主、配调调度综合信息可视化系统改造加装"
+    }
+  ],
+  "published_at": "2021-12-31 16:23:53",
+  "stage": "招标",
+  "stage_group": "0002200000085504|招标",
+  "title": "2021年度广东电网有限责任公司调度自动化主站系统功能开发第二批公开招标(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200303376.jhtml"
+}

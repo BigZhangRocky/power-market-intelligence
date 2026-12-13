@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "d43cea23d4a96ed5185b45a18f014c13f0c7b97a719ed820e3b51a07013b0548",
+  "channel": "招标公告",
+  "date": "2026-06-29",
+  "numbers": [
+    "CG2100022002339121"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "详见报价表"
+      },
+      "name": "AI训练算力服务器集群（框架）[标包1]"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "详见报价表"
+      },
+      "name": "AI训练算力服务器集群（框架）[标包2]"
+    }
+  ],
+  "published_at": "2026-06-29 15:09:19",
+  "stage": "招标",
+  "stage_group": "CG2100022002339121|招标",
+  "title": "2026年广东电力人工智能试验研究院中试基础设施建设与服务（二期）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200434362.jhtml"
+}

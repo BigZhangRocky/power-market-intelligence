@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "7efac35a0169b7a7e3bf020c678e2d23966d1685a196d994854e63bcbd6eedbf",
+  "channel": "招标公告",
+  "date": "2024-11-21",
+  "numbers": [
+    "CG0000022001922184"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "45"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "45"
+      },
+      "name": "南网总调OCS发电自驾驶系统消缺、维护、定检及应急支持服务（2025）"
+    }
+  ],
+  "published_at": "2024-11-21 15:17:04",
+  "stage": "招标",
+  "stage_group": "CG0000022001922184|招标",
+  "title": "南网总调OCS发电自驾驶系统消缺、维护、定检及应急支持服务（2025）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200379205.jhtml"
+}

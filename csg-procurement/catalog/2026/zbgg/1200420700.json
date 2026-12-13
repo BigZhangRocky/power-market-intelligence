@@ -1,0 +1,32 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "49fe48bb6d746d7d689e726f285c37cf30743ef583f31a0662f8a32bd71fff8c",
+  "channel": "招标公告",
+  "date": "2026-01-08",
+  "numbers": [
+    "CG2800022002201785"
+  ],
+  "org": "南方电网能源发展研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "/"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "65"
+      },
+      "name": "广州电力设计院2026-2027年财务辅助服务项目"
+    }
+  ],
+  "published_at": "2026-01-08 18:20:48",
+  "stage": "招标",
+  "stage_group": "CG2800022002201785|招标",
+  "title": "广州电力设计院2026-2027年财务辅助服务项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200420700.jhtml"
+}

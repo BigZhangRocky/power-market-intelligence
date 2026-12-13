@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "44dcf081998cba9ebd2352fdb12298022ba3c26bd2c2b778acf2a2705082f5be",
+  "channel": "非招标公告",
+  "date": "2025-01-03",
+  "numbers": [
+    "CG1800062001908145"
+  ],
+  "org": "广州电力交易中心有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "46"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "46"
+      },
+      "name": "分布式新能源灵活聚合参与电力市场的机制研究(三次采购)"
+    }
+  ],
+  "published_at": "2025-01-03 17:18:35",
+  "stage": "非招标采购",
+  "stage_group": "CG1800062001908145|非招标采购",
+  "title": "分布式新能源灵活聚合参与电力市场的机制研究(三次采购)采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200384312.jhtml"
+}

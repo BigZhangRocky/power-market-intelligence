@@ -1,0 +1,60 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "4fa4252e704b14337cd889e1dcc61cbc0ae8a9da25b3211d852b53676040dbfa",
+  "channel": "招标公告",
+  "date": "2022-07-08",
+  "numbers": [
+    "CG0600022001526067",
+    "CG06000220015260672"
+  ],
+  "org": "贵州电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价",
+        "value_text": "详见需求明细限价表"
+      },
+      "name": "调度自动化系统配件【1】"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价",
+        "value_text": "详见需求明细限价表"
+      },
+      "name": "调度自动化系统配件【2】"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价",
+        "value_text": "详见需求明细限价表"
+      },
+      "name": "调度自动化系统配件【3】"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价",
+        "value_text": "详见需求明细限价表"
+      },
+      "name": "调度自动化系统配件【4】"
+    },
+    {
+      "name": "调度自动化系统配件【1】"
+    },
+    {
+      "name": "调度自动化系统配件【2】"
+    },
+    {
+      "name": "调度自动化系统配件【3】"
+    },
+    {
+      "name": "调度自动化系统配件【4】"
+    }
+  ],
+  "published_at": "2022-07-08 19:07:31",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "贵州电网有限责任公司2022年第一批招标领导小组办公室管控目录省级集中采购物资（调度自动化配件）批次招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200313404.jhtml"
+}

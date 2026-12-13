@@ -1,0 +1,47 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "3d9180822c5314a29f44e18d65d6eb5e9714ed8f78f20f3675469482491dbf6a",
+  "channel": "招标公告",
+  "date": "2024-04-18",
+  "numbers": [
+    "CG0900022001716290"
+  ],
+  "org": "深圳供电局有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "标包最高限价（万元）",
+        "value_text": "283.8425"
+      },
+      "name": "深圳电网配调集约化信息数据拓展应用交互与智能防误功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "标包最高限价（万元）",
+        "value_text": "366.854"
+      },
+      "name": "调度指挥控制系统的智能防误及自主巡航功能完善及加装"
+    },
+    {
+      "ceiling": {
+        "column": "标包最高限价（万元）",
+        "value_text": "441.5485"
+      },
+      "name": "配电网正常运行方式监测分析与智能辅助决策模块加装"
+    },
+    {
+      "ceiling": {
+        "column": "标包最高限价（万元）",
+        "value_text": "369.8796"
+      },
+      "name": "深圳节能发电调度技术支持系统适应南方电网区域现货市场配套功能加装改造"
+    }
+  ],
+  "published_at": "2024-04-18 16:54:04",
+  "stage": "招标",
+  "stage_group": "CG0900022001716290|招标",
+  "title": "深圳供电局有限公司2024年电力调度控制中心第一批次技改项目服务专项公开招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200355826.jhtml"
+}

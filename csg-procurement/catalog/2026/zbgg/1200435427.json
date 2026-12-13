@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "518cf03f2d0442d5a40427b58491caae031ffa8a112b0a1269d656640c05d7a9",
+  "channel": "招标公告",
+  "date": "2026-07-08",
+  "numbers": [
+    "CG2100022002351155"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "600"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "600"
+      },
+      "name": "2026年南方电网人工智能科技有限公司招采文件评审智能辅助工具软件（一期）采购"
+    }
+  ],
+  "published_at": "2026-07-08 18:28:15",
+  "stage": "招标",
+  "stage_group": "CG2100022002351155|招标",
+  "title": "2026年南方电网人工智能科技有限公司招采文件评审智能辅助工具软件（一期）公开招标项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200435427.jhtml"
+}

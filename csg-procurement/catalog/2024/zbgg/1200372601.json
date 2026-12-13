@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "d0540b90d0cad7d16d63a8f26cc72b2a53c2f8499edd9f68fbd363e4a04e67ce",
+  "channel": "招标公告",
+  "date": "2024-09-27",
+  "numbers": [
+    "CG0000022001759983"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "244.9136"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "244.9136"
+      },
+      "name": "南网总调OCS超短期母线负荷预测模块适应现货需求改造项目"
+    }
+  ],
+  "published_at": "2024-09-27 08:38:56",
+  "stage": "招标",
+  "stage_group": "CG0000022001759983|招标",
+  "title": "南网总调OCS超短期母线负荷预测模块适应现货需求改造项目(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200372601.jhtml"
+}

@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "79f5d9ebc8d8fbd4235915324531045e6f59c23b5a1b594789b976971a240f92",
+  "channel": "招标公告",
+  "date": "2024-09-30",
+  "numbers": [
+    "CG0700022001763899"
+  ],
+  "org": "海南电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "587.981300"
+      },
+      "name": "海南电网新一代省地一体化OCS建设工程-厂站接入调试部分"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": ""
+      },
+      "name": "合计"
+    }
+  ],
+  "published_at": "2024-09-30 11:30:58",
+  "stage": "招标",
+  "stage_group": "CG0700022001763899|招标",
+  "title": "海南电网有限责任公司2024年海南电网新一代省地一体化OCS建设工程（厂站接入调试部分）公开招标项目(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200372997.jhtml"
+}

@@ -1,0 +1,29 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "ccf670fc1029cc0986566605e13223e333570763a75c706d459be6354c15c95c",
+  "channel": "招标公告",
+  "date": "2022-11-28",
+  "numbers": [
+    "CG0300022001541418"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "54.75"
+      },
+      "name": "中山供电局OMS全量流程及数据迁移改造（2022）"
+    }
+  ],
+  "published_at": "2022-11-28 17:58:35",
+  "stage": "招标",
+  "stage_group": "CG0300022001541418|招标",
+  "title": "广东电网有限责任公司2022年-2023年调度自动化主站系统功能开发公开招标(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200322988.jhtml"
+}

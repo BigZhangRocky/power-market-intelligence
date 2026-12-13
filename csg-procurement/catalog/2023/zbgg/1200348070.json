@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "f314ce17b36f5c1907648741c61f2874671ba212a1d41559b2ecca20fdce1e83",
+  "channel": "招标公告",
+  "date": "2023-12-20",
+  "numbers": [
+    "CG07000220016222361"
+  ],
+  "org": "海南电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "海南电网有限责任公司2023年省级调度控制中心升级改造建设等项目EPC总承包"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": ""
+      },
+      "name": "合计"
+    }
+  ],
+  "published_at": "2023-12-20 17:34:49",
+  "stage": "招标",
+  "stage_group": "CG07000220016222361|招标",
+  "title": "海南电网有限责任公司2023年省级调度控制中心升级改造建设等项目EPC总承包(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200348070.jhtml"
+}

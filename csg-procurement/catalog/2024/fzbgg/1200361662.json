@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "55fc9c5ea6a4f4fb02ff3882319c1e7804ee37138d252d34614ee41e0cf97334",
+  "channel": "非招标公告",
+  "date": "2024-06-24",
+  "numbers": [
+    "CG1500062001789585"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "98"
+      },
+      "name": "南网科研院抽水蓄能机组水轮机及调速器精确建模研究"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "135"
+      },
+      "name": "南网科研院网络安全信息物理混合仿真平台实现技术研究"
+    }
+  ],
+  "published_at": "2024-06-24 15:21:22",
+  "stage": "非招标采购",
+  "stage_group": "CG1500062001789585|非招标采购",
+  "title": "南网科研院2024年6月仿真专业科技类公开竞争性谈判项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200361662.jhtml"
+}

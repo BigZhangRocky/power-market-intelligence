@@ -1,0 +1,49 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [
+    "history/procurement/2026.md"
+  ],
+  "attachment_labels": [],
+  "body_sha256": "d16eb809c4b7f8c43d6a7c39e2d74da5af98fe97791cb74e50076b29194e4318",
+  "channel": "招标公告",
+  "date": "2026-11-25",
+  "numbers": [
+    "CG0000022002395445"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "9293.1"
+      },
+      "name": "标包1：南方总调OCS2.0系统软硬件采购及实施"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "31.8"
+      },
+      "name": "标包2：南方总调OCS2.0系统建设工程监理技术服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "46.5"
+      },
+      "name": "标包3：南方总调OCS2.0系统功能及性能测试"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "360"
+      },
+      "name": "标包4：南方总调OCS2.0系统安防设备采购及实施"
+    }
+  ],
+  "published_at": "2026-11-25 15:42:07",
+  "stage": "招标",
+  "stage_group": "CG0000022002395445|招标",
+  "title": "南方总调OCS2.0系统建设项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200451603.jhtml"
+}

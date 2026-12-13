@@ -1,0 +1,32 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "c7ede7f1a7b14dd3b0bf046d4edb1e7cbe43a40f77e10494b76cb4b7f942b5f7",
+  "channel": "非招标公告",
+  "date": "2024-12-26",
+  "numbers": [
+    "CG0300062001973614"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "94"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "94"
+      },
+      "name": "广东电网能源投资有限公司虚拟电厂与售电业务融合的电力市场交易技术研究科技项目"
+    }
+  ],
+  "published_at": "2024-12-26 18:05:44",
+  "stage": "非招标采购",
+  "stage_group": "CG0300062001973614|非招标采购",
+  "title": "广东电网能源投资有限公司虚拟电厂与售电业务融合的电力市场交易技术研究科技项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200383593.jhtml"
+}

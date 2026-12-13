@@ -1,0 +1,61 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "0b9ad34a8dd753eb1e62e8523d87ff9c47897911f635b653f10fc3c628f7fd30",
+  "channel": "招标公告",
+  "date": "2026-06-11",
+  "numbers": [
+    "CG0200022002308785"
+  ],
+  "org": "南方电网储能股份有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "444.522540"
+      },
+      "name": "南网储能公司2026-2027年人工智能平台（开发模块）建设实施项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "南网储能公司2026-2027年云资源服务租赁"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "207.022600"
+      },
+      "name": "南网储能公司2026-2027年新一代南网云平台（经营管理节点）IaaS及PaaS集成实施项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "65.135400"
+      },
+      "name": "南网储能公司2026-2029年电网管理平台（数字党建应用）运营技术支持"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "50.608800"
+      },
+      "name": "南网储能公司2026-2029年南网e办运营技术支持"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "105.990000"
+      },
+      "name": "南网储能公司2026年信息化项目第三方测试"
+    }
+  ],
+  "published_at": "2026-06-11 14:32:02",
+  "stage": "招标",
+  "stage_group": "CG0200022002308785|招标",
+  "title": "南网储能公司人工智能平台建设实施、云资源服务租赁、云平台IaaS及PaaS集成实施、数字党建应用运营、南网e办运营、信息化项目第三方测试服务类公开招标项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200432575.jhtml"
+}

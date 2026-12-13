@@ -1,0 +1,41 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "0b79fb6d4a6bccbfff618d2e049ebd52ea9515fe0d4d45d3133ec34b97dcf099",
+  "channel": "招标公告",
+  "date": "2026-01-15",
+  "numbers": [
+    "CG0600022002232994"
+  ],
+  "org": "贵州电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价(万元)",
+        "value_text": "/"
+      },
+      "estimate": {
+        "column": "预计采购金额(万元)",
+        "value_text": "600"
+      },
+      "name": "【1-1】无人机三维激光建模及多工况分析"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价(万元)",
+        "value_text": "/"
+      },
+      "estimate": {
+        "column": "预计采购金额(万元)",
+        "value_text": "150"
+      },
+      "name": "【1-2】无人机零值检测及带电水冲洗作业"
+    }
+  ],
+  "published_at": "2026-01-15 15:28:03",
+  "stage": "招标",
+  "stage_group": "CG0600022002232994|招标",
+  "title": "贵州送变电有限责任公司服务类2025-2026年无人机作业辅助服务框架招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200421129.jhtml"
+}

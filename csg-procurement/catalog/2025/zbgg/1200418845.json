@@ -1,0 +1,41 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "c453df1b0addcec84aede9534eb511aa5b1cf968d623d0bb1f3f72c1dec8f6e5",
+  "channel": "招标公告",
+  "date": "2025-12-19",
+  "numbers": [
+    "CG0900022002188982"
+  ],
+  "org": "深圳供电局有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价",
+        "value_text": "详见报价明细表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "500"
+      },
+      "name": "电力智能巡检设备技术创新辅助服务1"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价",
+        "value_text": "详见报价明细表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "500"
+      },
+      "name": "电力智能巡检设备技术创新辅助服务2"
+    }
+  ],
+  "published_at": "2025-12-19 11:41:26",
+  "stage": "招标",
+  "stage_group": "CG0900022002188982|招标",
+  "title": "深圳电网智慧能源技术有限公司2025-2026年科技研发及技术创新辅助服务框架公开招标(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200418845.jhtml"
+}

@@ -1,0 +1,28 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "b8eac8a29e09668a5d123e69a7f376fefdc25f7ff5b3ed0f603c1b07995314f3",
+  "channel": "招标公告",
+  "date": "2021-07-30",
+  "numbers": [
+    "0002200000079657"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "95"
+      },
+      "name": "南网总调生产控制大区开发环境权限改造"
+    }
+  ],
+  "published_at": "2021-07-30 15:04:55",
+  "stage": "招标",
+  "stage_group": "0002200000079657|招标",
+  "title": "南网总调生产控制大区开发环境权限改造(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200293557.jhtml"
+}
