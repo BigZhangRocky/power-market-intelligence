@@ -1,0 +1,38 @@
+{
+  "amount_fields": [],
+  "attachment": {
+    "bytes": 38297,
+    "filename": "招标公告.zip",
+    "members": [
+      {
+        "bytes": 122368,
+        "file": "国家电网有限公司总部跨区电网输变电资产2020年技改工程和国调中心分区系统保护建设项目竣工决算审核招标采购招标公告.doc",
+        "sha256": "f026595aad36be0a66e8a61f8937b4db237a45597b50ede1765b124f83b6e39a",
+        "status": "unsupported_format"
+      }
+    ],
+    "sha256": "b8aeb3763eb040ae1d7b02b9f4b84e647219067d04bdcd22312e55c62626f5e4",
+    "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/downLoadBid?noticeId=2020060926724073&noticeDetId="
+  },
+  "attachment_notes": [],
+  "attachment_status": "partial_parse",
+  "awards": [],
+  "body_sha256": null,
+  "buyer": "国家电网有限公司",
+  "channel": "doci-bid",
+  "date": "2020-06-09",
+  "demand": [],
+  "lifecycle_key": "0711-20OTL08033048",
+  "notice_id": "2020060926724073",
+  "numbers": [
+    "0711-20OTL08033048"
+  ],
+  "org": "国家电网有限公司",
+  "packages": [],
+  "published_at": "2020-06-09",
+  "round": "未明示",
+  "source": "ecp",
+  "stage": "招标或采购",
+  "title": "国家电网有限公司总部跨区电网输变电资产2020年技改工程和国调中心分区系统保护建设项目竣工决算审核招标采购",
+  "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2020060926724073_2018032700291334"
+}

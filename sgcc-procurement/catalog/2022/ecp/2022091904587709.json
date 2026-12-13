@@ -1,0 +1,38 @@
+{
+  "amount_fields": [],
+  "attachment": {
+    "bytes": 21560,
+    "filename": "招标公告.zip",
+    "members": [
+      {
+        "bytes": 22879,
+        "file": "国家电网有限公司2022年国调中心调度大厅主屏更换改造招标采购招标公告.docx",
+        "sha256": "d90fe87dc7c5bd2d8f2ffa7751bd3bde150dae2afd232f78aa1145378dff5ea3",
+        "status": "parsed"
+      }
+    ],
+    "sha256": "8f968523a284d600a6c64e1c881b724d446c5e53e1182315a18a66fb5077293b",
+    "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/downLoadBid?noticeId=2022091904587709&noticeDetId="
+  },
+  "attachment_notes": [],
+  "attachment_status": "downloaded",
+  "awards": [],
+  "body_sha256": "96857179168f9dcbc42c6834e3b39d77790d37010ea2bae8b18c7775e710b08c",
+  "buyer": "国家电网有限公司",
+  "channel": "doci-bid",
+  "date": "2022-09-19",
+  "demand": [],
+  "lifecycle_key": "0711-22OTL13833063",
+  "notice_id": "2022091904587709",
+  "numbers": [
+    "0711-22OTL13833063"
+  ],
+  "org": "国家电网有限公司",
+  "packages": [],
+  "published_at": "2022-09-19",
+  "round": "未明示",
+  "source": "ecp",
+  "stage": "招标或采购",
+  "title": "国家电网有限公司2022年国调中心调度大厅主屏更换改造招标采购",
+  "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2022091904587709_2018032700291334"
+}
