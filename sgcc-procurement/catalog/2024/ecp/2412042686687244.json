@@ -1,0 +1,38 @@
+{
+  "amount_fields": [],
+  "attachment": {
+    "bytes": 43395,
+    "filename": "采购公告.zip",
+    "members": [
+      {
+        "bytes": 43303,
+        "file": "采购公告.zip",
+        "sha256": "975da9a950ad955ebe9211371523cf89a0a56c2e49eaaf3c93c30227a6a333ad",
+        "status": "unsupported_format"
+      }
+    ],
+    "sha256": "d61698fe9f1b086021ba07ed647ca178100e61ceda3e72c89be63b02ccfba883",
+    "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/downLoadBid?noticeId=2412042686687244&noticeDetId="
+  },
+  "attachment_notes": [],
+  "attachment_status": "partial_parse",
+  "awards": [],
+  "body_sha256": null,
+  "buyer": "四川电力交易中心有限公司",
+  "channel": "doci-bid",
+  "date": "2024-12-04",
+  "demand": [],
+  "lifecycle_key": "19DXAH-81",
+  "notice_id": "2412042686687244",
+  "numbers": [
+    "19DXAH-81"
+  ],
+  "org": "国网四川省电力公司超高压分公司",
+  "packages": [],
+  "published_at": "2024-12-04",
+  "round": "未明示",
+  "source": "ecp",
+  "stage": "招标或采购",
+  "title": "四川电力交易中心有限公司2024年第八次非物资竞争性谈判授权采购",
+  "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2412042686687244_2018032900295987"
+}

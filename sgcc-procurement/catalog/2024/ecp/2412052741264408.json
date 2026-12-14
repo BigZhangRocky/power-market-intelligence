@@ -1,0 +1,22 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "unsupported_public_control",
+  "awards": [],
+  "body_sha256": "42fd82365fe9d79336e22863da486eeb07849b5d6317e09cf95f8b9cb415faaa",
+  "buyer": "国网西藏电力有限公司林芝供电公司",
+  "channel": "doci-win",
+  "date": "2024-12-05",
+  "demand": [],
+  "notice_id": "2412052741264408",
+  "numbers": [],
+  "org": "国网西藏电力有限公司林芝供电公司",
+  "packages": [],
+  "published_at": "2024-12-05 16:46:45",
+  "round": "未明示",
+  "source": "ecp",
+  "stage": "候选",
+  "title": "国网西藏电力交易中心有限公司2024年第4次非物资竞争性谈判授权采购推荐的成交候选人公示",
+  "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2412052741264408_2018060501171107"
+}

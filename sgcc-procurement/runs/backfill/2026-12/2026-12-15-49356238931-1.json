@@ -1,0 +1,1061 @@
+{
+  "start": "2015-01-01",
+  "end": "2026-12-09",
+  "collected_date": "2026-12-15",
+  "mode": "backfill",
+  "coverage_complete": false,
+  "records": [
+    {
+      "source": "ecp",
+      "notice_id": "2608129660583402",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2608129660583402_2018060501171111",
+      "date": "2026-08-12",
+      "numbers": [],
+      "stage": "中标或成交"
+    },
+    {
+      "source": "ecp",
+      "notice_id": "2608109640210258",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2608109640210258_2018060501171107",
+      "date": "2026-08-10",
+      "numbers": [],
+      "stage": "候选"
+    },
+    {
+      "source": "ecp",
+      "notice_id": "2412052741264408",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2412052741264408_2018060501171107",
+      "date": "2024-12-05",
+      "numbers": [],
+      "stage": "候选"
+    },
+    {
+      "source": "ecp",
+      "notice_id": "2412052740011639",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2412052740011639_2018060501171107",
+      "date": "2024-12-05",
+      "numbers": [],
+      "stage": "候选"
+    },
+    {
+      "source": "ecp",
+      "notice_id": "2412042686687244",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2412042686687244_2018032900295987",
+      "date": "2024-12-04",
+      "numbers": [
+        "19DXAH-81"
+      ],
+      "stage": "招标或采购"
+    },
+    {
+      "source": "ecp",
+      "notice_id": "2411292502152827",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2411292502152827_2018060501171111",
+      "date": "2024-11-29",
+      "numbers": [],
+      "stage": "中标或成交"
+    },
+    {
+      "source": "ecp",
+      "notice_id": "2411252448807732",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2411252448807732_2018032900295987",
+      "date": "2024-11-25",
+      "numbers": [
+        "12DE06"
+      ],
+      "stage": "招标或采购"
+    },
+    {
+      "source": "ecp",
+      "notice_id": "2021121751828542",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2021121751828542_2018060501171111",
+      "date": "2021-12-17",
+      "numbers": [
+        "0711-21OTL17812028"
+      ],
+      "stage": "中标或成交"
+    },
+    {
+      "source": "ecp",
+      "notice_id": "2021121314748315",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2021121314748315_2018060501171107",
+      "date": "2021-12-13",
+      "numbers": [],
+      "stage": "候选"
+    }
+  ],
+  "coverage": [
+    {
+      "source": "ecp",
+      "keyword": "电网调度",
+      "robots": "no_response",
+      "list_status": "all_pages",
+      "outcomes": {},
+      "detail_errors": [
+        {
+          "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-spec/2022040245216192_2018032700291334",
+          "error": "详情栏目待验证：doc-spec",
+          "status": "unsupported"
+        },
+        {
+          "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2022051337427700_2018060501171111",
+          "error": "详情栏目待验证：doc-com",
+          "status": "unsupported"
+        },
+        {
+          "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-spec/2023041180224976_2018032900295987",
+          "error": "详情栏目待验证：doc-spec",
+          "status": "unsupported"
+        },
+        {
+          "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2023042435466260_2018060501171107",
+          "error": "详情栏目待验证：doc-com",
+          "status": "unsupported"
+        },
+        {
+          "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-spec/2023082432564152_2018032900295987",
+          "error": "详情栏目待验证：doc-spec",
+          "status": "unsupported"
+        }
+      ],
+      "detail_budget": true,
+      "unresolved_details": 13,
+      "unresolved_attachments": 0,
+      "pages": [
+        {
+          "first_day": "2022-04-02",
+          "last_day": "2025-12-12",
+          "notice_ids": [
+            "2512123803865513",
+            "2512083735825633",
+            "2510160974523845",
+            "2023121570788106",
+            "2023112446769993",
+            "2023102340629693",
+            "2023100815365784",
+            "2023091514579825",
+            "2023082432564152",
+            "2023042435466260",
+            "2023041180224976",
+            "2022051337427700",
+            "2022040245216192"
+          ],
+          "notices": [
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2512123803865513_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2512083735825633_2504180256157854",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-spec/2510160974523845_2018032700290425",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2023121570788106_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2023112446769993_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-spec/2023102340629693_2018032700290425",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-spec/2023100815365784_2018032700290425",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2023091514579825_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-spec/2023082432564152_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2023042435466260_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-spec/2023041180224976_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2022051337427700_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-spec/2022040245216192_2018032700291334"
+          ],
+          "page": 1,
+          "request": {
+            "json": {
+              "index": "1",
+              "keyWord": "电网调度",
+              "searchValue": "",
+              "size": 20
+            },
+            "method": "POST",
+            "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/searchList"
+          },
+          "rows": 13,
+          "signature": "592b2c171361c954f1a2e58ffcb02e0283034319dda16a23ca719ea870b3eca9",
+          "total": 13
+        }
+      ]
+    },
+    {
+      "source": "ecp",
+      "keyword": "电力交易中心",
+      "robots": "no_response",
+      "list_status": "page_budget",
+      "outcomes": {
+        "new": 5
+      },
+      "detail_errors": [],
+      "detail_budget": true,
+      "unresolved_details": 74,
+      "unresolved_attachments": 4,
+      "pages": [
+        {
+          "first_day": "2026-03-06",
+          "last_day": "2026-12-11",
+          "notice_ids": [
+            "2612113330151140",
+            "2612022866613844",
+            "2611262118377473",
+            "2611262015586470",
+            "2611241879879372",
+            "2611090948673499",
+            "2610120345498138",
+            "2609220209257827",
+            "2608279942012046",
+            "2608259926651124",
+            "2607289510984182",
+            "2607209401102025",
+            "2607079265518660",
+            "2607079265568703",
+            "2607039207643881",
+            "2607039203171663",
+            "2606128544990232",
+            "2603265035558222",
+            "2603245016639988",
+            "2603064765447093"
+          ],
+          "notices": [
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2612113330151140_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2612022866613844_2504180256157854",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2611262118377473_2018032700291334",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2611262015586470_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2611241879879372_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2611090948673499_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2610120345498138_2504180256157854",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2609220209257827_2504180256157854",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2608279942012046_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2608259926651124_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2607289510984182_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2607209401102025_2504180256157854",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2607079265518660_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2607079265568703_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2607039207643881_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2607039203171663_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2606128544990232_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2603265035558222_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2603245016639988_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2603064765447093_2018032900295987"
+          ],
+          "page": 1,
+          "request": {
+            "json": {
+              "index": "1",
+              "keyWord": "电力交易中心",
+              "searchValue": "",
+              "size": 20
+            },
+            "method": "POST",
+            "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/searchList"
+          },
+          "rows": 20,
+          "signature": "b548764bfd1021164f347f7eab80c4d067dd9cc384117921aab3f3880b0de478",
+          "total": 366
+        },
+        {
+          "first_day": "2025-08-13",
+          "last_day": "2025-12-31",
+          "notice_ids": [
+            "2512314062468186",
+            "2512294049691930",
+            "2512233968076993",
+            "2512173881860084",
+            "2512153853635282",
+            "2512033547725354",
+            "2512013518423376",
+            "2511182503231803",
+            "2511132027504258",
+            "2510221201260264",
+            "2510201177419264",
+            "2509230764936518",
+            "2509220748874744",
+            "2508260453996941",
+            "2508220340439158",
+            "2508220339886197",
+            "2508210329317206",
+            "2508190299160122",
+            "2508190298025350",
+            "2508130209484708"
+          ],
+          "notices": [
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2512314062468186_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2512294049691930_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2512233968076993_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2512173881860084_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2512153853635282_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2512033547725354_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2512013518423376_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2511182503231803_2018032700291334",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2511132027504258_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2510221201260264_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2510201177419264_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-change/2509230764936518_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2509220748874744_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2508260453996941_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2508220340439158_2504180256157442",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2508220339886197_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2508210329317206_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2508190299160122_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2508190298025350_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2508130209484708_2018060501171107"
+          ],
+          "page": 2,
+          "request": {
+            "json": {
+              "index": 2,
+              "keyWord": "电力交易中心",
+              "searchValue": "",
+              "size": 20
+            },
+            "method": "POST",
+            "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/searchList"
+          },
+          "rows": 20,
+          "signature": "e7b50d27d435f706332e056b7a03ac3a14e57c4c83081340cc3f40aa8b074db4",
+          "total": 366
+        },
+        {
+          "first_day": "2025-03-28",
+          "last_day": "2025-08-04",
+          "notice_ids": [
+            "2508040146924913",
+            "2508010132651197",
+            "2507109936878447",
+            "2507039885778327",
+            "2507019848074909",
+            "2506309663434096",
+            "2506309638323494",
+            "2506249496149512",
+            "2506249496114701",
+            "2506179379775862",
+            "2506099041473330",
+            "2506058597905201",
+            "2505216257150158",
+            "2505196233459429",
+            "2505196232309483",
+            "2505095988133622",
+            "2505095987907498",
+            "2505085969734993",
+            "2504014532559072",
+            "2503284091040053"
+          ],
+          "notices": [
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2508040146924913_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2508010132651197_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2507109936878447_2018032700291334",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2507039885778327_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2507019848074909_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2506309663434096_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2506309638323494_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2506249496149512_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2506249496114701_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2506179379775862_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2506099041473330_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2506058597905201_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2505216257150158_2020052000175277",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2505196233459429_2018032700291334",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2505196232309483_2018032700291334",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-change/2505095988133622_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-change/2505095987907498_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2505085969734993_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2504014532559072_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2503284091040053_2018060501171107"
+          ],
+          "page": 3,
+          "request": {
+            "json": {
+              "index": 3,
+              "keyWord": "电力交易中心",
+              "searchValue": "",
+              "size": 20
+            },
+            "method": "POST",
+            "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/searchList"
+          },
+          "rows": 20,
+          "signature": "120cc26991a2f98c234bf8d5bf495526454b06243cba35d5822e027ae6305e6c",
+          "total": 366
+        },
+        {
+          "first_day": "2024-11-25",
+          "last_day": "2025-02-26",
+          "notice_ids": [
+            "2502263744619522",
+            "2502143499213238",
+            "2502103480522096",
+            "2412313300129417",
+            "2412263279950719",
+            "2412203168639164",
+            "2412163075393051",
+            "2412163073683783",
+            "2412163065256414",
+            "2412132985762937",
+            "2412132985556741",
+            "2412112916529098",
+            "2412092869971532",
+            "2412092869916662",
+            "2412092868297454",
+            "2412052741264408",
+            "2412052740011639",
+            "2412042686687244",
+            "2411292502152827",
+            "2411252448807732"
+          ],
+          "notices": [
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2502263744619522_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2502143499213238_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2502103480522096_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2412313300129417_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2412263279950719_2018032700291334",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2412203168639164_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2412163075393051_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2412163073683783_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2412163065256414_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2412132985762937_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2412132985556741_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2412112916529098_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2412092869971532_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2412092869916662_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2412092868297454_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2412052741264408_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2412052740011639_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2412042686687244_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2411292502152827_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2411252448807732_2018032900295987"
+          ],
+          "page": 4,
+          "request": {
+            "json": {
+              "index": 4,
+              "keyWord": "电力交易中心",
+              "searchValue": "",
+              "size": 20
+            },
+            "method": "POST",
+            "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/searchList"
+          },
+          "rows": 20,
+          "signature": "d4e3bfeafdf4ec2cbb04df768efeae7aedfecb063a123cbeed91a3d9c26bf64c",
+          "total": 366
+        }
+      ]
+    },
+    {
+      "source": "ecp",
+      "keyword": "电科院",
+      "robots": "no_response",
+      "list_status": "page_budget",
+      "outcomes": {
+        "new": 2
+      },
+      "detail_errors": [
+        {
+          "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2608059596317597_2018060501171111",
+          "error": "详情栏目待验证：doc-com",
+          "status": "unsupported"
+        },
+        {
+          "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2608059599547125_2504180256157854",
+          "error": "详情栏目待验证：doc-com",
+          "status": "unsupported"
+        },
+        {
+          "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2608129661343823_2504180256157854",
+          "error": "详情栏目待验证：doc-com",
+          "status": "unsupported"
+        }
+      ],
+      "detail_budget": true,
+      "unresolved_details": 74,
+      "unresolved_attachments": 2,
+      "pages": [
+        {
+          "first_day": "2026-11-26",
+          "last_day": "2026-12-14",
+          "notice_ids": [
+            "2612143389871021",
+            "2612093238970795",
+            "2612083228849246",
+            "2612143389559591",
+            "2612113324963777",
+            "2612113324119807",
+            "2612143389241348",
+            "2612073131555901",
+            "2612073131541838",
+            "2612073129751991",
+            "2612073127184697",
+            "2612032939508313",
+            "2612032939444807",
+            "2612022870180087",
+            "2612022869954409",
+            "2611302825390684",
+            "2611302823535707",
+            "2611302823645894",
+            "2611272477618648",
+            "2612143389414225"
+          ],
+          "notices": [
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-change/2612143389871021_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-change/2612093238970795_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2612083228849246_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2612143389559591_2504180256157854",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2612113324963777_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2612113324119807_2504180256157442",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2612143389241348_2504180256157854",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2612073131555901_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2612073131541838_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2612073129751991_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2612073127184697_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2612032939508313_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2612032939444807_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2612022870180087_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2612022869954409_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2611302825390684_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2611302823535707_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2611302823645894_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2611272477618648_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2612143389414225_2504180256157854"
+          ],
+          "page": 1,
+          "request": {
+            "json": {
+              "index": "1",
+              "keyWord": "电科院",
+              "searchValue": "",
+              "size": 20
+            },
+            "method": "POST",
+            "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/searchList"
+          },
+          "rows": 20,
+          "signature": "d50ffefe1026744485171dace42bd8eca08b0adef7fef06a53ebf8982d7f1609",
+          "total": 944
+        },
+        {
+          "first_day": "2026-11-06",
+          "last_day": "2026-11-25",
+          "notice_ids": [
+            "2611251910913910",
+            "2611251910707448",
+            "2611251908101869",
+            "2611231649012460",
+            "2611231648929735",
+            "2611211456606350",
+            "2611201379804502",
+            "2611201379640449",
+            "2611201376502423",
+            "2611181172550990",
+            "2611181158596030",
+            "2611161105000696",
+            "2611161104830070",
+            "2611131033914056",
+            "2611121007405791",
+            "2611121007344842",
+            "2611100966547696",
+            "2611100966586998",
+            "2611090948024828",
+            "2611060919943186"
+          ],
+          "notices": [
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2611251910913910_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2611251910707448_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2611251908101869_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2611231649012460_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2611231648929735_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-change/2611211456606350_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2611201379804502_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2611201379640449_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2611201376502423_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2611181172550990_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2611181158596030_2504180256157854",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2611161105000696_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2611161104830070_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-change/2611131033914056_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2611121007405791_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2611121007344842_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2611100966547696_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2611100966586998_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-change/2611090948024828_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2611060919943186_2018032900295987"
+          ],
+          "page": 2,
+          "request": {
+            "json": {
+              "index": 2,
+              "keyWord": "电科院",
+              "searchValue": "",
+              "size": 20
+            },
+            "method": "POST",
+            "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/searchList"
+          },
+          "rows": 20,
+          "signature": "6ddfb8146473a0a3c24fcf166223c359cd8e58162917822be19a4e372db167a3",
+          "total": 944
+        },
+        {
+          "first_day": "2026-09-16",
+          "last_day": "2026-11-06",
+          "notice_ids": [
+            "2611060919933680",
+            "2611030887978350",
+            "2611030884467326",
+            "2611020878960557",
+            "2610280776103499",
+            "2610220692112067",
+            "2610220691218678",
+            "2610210656051855",
+            "2610200649197994",
+            "2610200649163468",
+            "2610190539902775",
+            "2610160498192817",
+            "2610160497881675",
+            "2610080302211985",
+            "2609230218646484",
+            "2609220213257952",
+            "2609220213244658",
+            "2609180178532120",
+            "2609180174178321",
+            "2609160153241699"
+          ],
+          "notices": [
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2611060919933680_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-change/2611030887978350_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2611030884467326_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2611020878960557_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2610280776103499_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2610220692112067_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2610220691218678_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2610210656051855_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2610200649197994_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2610200649163468_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2610190539902775_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2610160498192817_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2610160497881675_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2610080302211985_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2609230218646484_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2609220213257952_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2609220213244658_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-spec/2609180178532120_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2609180174178321_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2609160153241699_2504180256157442"
+          ],
+          "page": 3,
+          "request": {
+            "json": {
+              "index": 3,
+              "keyWord": "电科院",
+              "searchValue": "",
+              "size": 20
+            },
+            "method": "POST",
+            "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/searchList"
+          },
+          "rows": 20,
+          "signature": "30eba1427ec9b6728f6ad04f434963d099c0d8dd88003c7565ea2da73c03c554",
+          "total": 944
+        },
+        {
+          "first_day": "2026-08-05",
+          "last_day": "2026-09-16",
+          "notice_ids": [
+            "2609160153204184",
+            "2609110107382236",
+            "2609090080579045",
+            "2609090081082163",
+            "2609090081022182",
+            "2609070065699170",
+            "2609070065588843",
+            "2609030020686326",
+            "2609020015462871",
+            "2608319998779432",
+            "2608289971908274",
+            "2608209776018698",
+            "2608209776007916",
+            "2608169694323745",
+            "2608129660583402",
+            "2608129661351394",
+            "2608129661343823",
+            "2608109640210258",
+            "2608059599547125",
+            "2608059596317597"
+          ],
+          "notices": [
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2609160153204184_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-change/2609110107382236_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-change/2609090080579045_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2609090081082163_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2609090081022182_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2609070065699170_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2609070065588843_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2609030020686326_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2609020015462871_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2608319998779432_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2608289971908274_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2608209776018698_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2608209776007916_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2608169694323745_2018032900295987",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2608129660583402_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2608129661351394_2504180256157854",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2608129661343823_2504180256157854",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2608109640210258_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2608059599547125_2504180256157854",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2608059596317597_2018060501171111"
+          ],
+          "page": 4,
+          "request": {
+            "json": {
+              "index": 4,
+              "keyWord": "电科院",
+              "searchValue": "",
+              "size": 20
+            },
+            "method": "POST",
+            "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/searchList"
+          },
+          "rows": 20,
+          "signature": "7879bce05cbda5c8ed29afea9f3240a36804e28fcf728d791c4f4d579d690ab5",
+          "total": 944
+        }
+      ]
+    },
+    {
+      "source": "ecp",
+      "keyword": "数字化设备",
+      "robots": "no_response",
+      "list_status": "all_pages",
+      "outcomes": {
+        "new": 2
+      },
+      "detail_errors": [
+        {
+          "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2022052540677764_2504180256157854",
+          "error": "详情栏目待验证：doc-com",
+          "status": "unsupported"
+        },
+        {
+          "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2022080918971882_2504180256157854",
+          "error": "详情栏目待验证：doc-com",
+          "status": "unsupported"
+        },
+        {
+          "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2022081995091308_2504180256157854",
+          "error": "详情栏目待验证：doc-com",
+          "status": "unsupported"
+        }
+      ],
+      "detail_budget": true,
+      "unresolved_details": 35,
+      "unresolved_attachments": 0,
+      "pages": [
+        {
+          "first_day": "2024-07-02",
+          "last_day": "2026-12-10",
+          "notice_ids": [
+            "2612103279693830",
+            "2610090309759273",
+            "2609290257565583",
+            "2608119652738210",
+            "2608049592214096",
+            "2606108462228230",
+            "2606048354305824",
+            "2605298234771375",
+            "2603124868369121",
+            "2601134133994068",
+            "2601074099647798",
+            "2511212758990556",
+            "2511172446832585",
+            "2509120647042567",
+            "2509080556038236",
+            "2501203407840693",
+            "2411011954784613",
+            "2410281808078051",
+            "2407070186993184",
+            "2407020154459011"
+          ],
+          "notices": [
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2612103279693830_2504180256157854",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2610090309759273_2504180256157854",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2609290257565583_2504180256157854",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2608119652738210_2504180256157854",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2608049592214096_2504180256157854",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2606108462228230_2019071434441442",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2606048354305824_2019071434441442",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2605298234771375_2019071434441442",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2603124868369121_2019071434441442",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2601134133994068_2504180256157854",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2601074099647798_2504180256157854",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2511212758990556_2504180256157854",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2511172446832585_2504180256157854",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2509120647042567_2504180256157854",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2509080556038236_2504180256157854",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2501203407840693_2019071434441442",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2411011954784613_2504180256157854",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2410281808078051_2504180256157854",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2407070186993184_2504180256157854",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2407020154459011_2504180256157854"
+          ],
+          "page": 1,
+          "request": {
+            "json": {
+              "index": "1",
+              "keyWord": "数字化设备",
+              "searchValue": "",
+              "size": 20
+            },
+            "method": "POST",
+            "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/searchList"
+          },
+          "rows": 20,
+          "signature": "9acd9c718cbffc9903b8cbf1162960f928a0360b9affd68a3d91019395936c05",
+          "total": 38
+        },
+        {
+          "first_day": "2021-12-13",
+          "last_day": "2024-05-30",
+          "notice_ids": [
+            "2024053059371753",
+            "2024052722392421",
+            "2024021862926090",
+            "2024012487279819",
+            "2023112894167894",
+            "2023112331146689",
+            "2023101752290605",
+            "2023101367325515",
+            "2023062840306920",
+            "2023060508766571",
+            "2023011879751050",
+            "2022111456229141",
+            "2022111114921003",
+            "2022081995091308",
+            "2022080918971882",
+            "2022052540677764",
+            "2021121751828542",
+            "2021121314748315"
+          ],
+          "notices": [
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2024053059371753_2019071434441442",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2024052722392421_2019071434441442",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2024021862926090_2019071434441442",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2024012487279819_2019071434441442",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2023112894167894_2504180256157854",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2023112331146689_2504180256157854",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2023101752290605_2504180256157854",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2023101367325515_2504180256157854",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2023062840306920_2019071434441442",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2023060508766571_2019071434441442",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2023011879751050_2019071434441442",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2022111456229141_2504180256157854",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2022111114921003_2504180256157854",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2022081995091308_2504180256157854",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2022080918971882_2504180256157854",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2022052540677764_2504180256157854",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2021121751828542_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2021121314748315_2018060501171107"
+          ],
+          "page": 2,
+          "request": {
+            "json": {
+              "index": 2,
+              "keyWord": "数字化设备",
+              "searchValue": "",
+              "size": 20
+            },
+            "method": "POST",
+            "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/searchList"
+          },
+          "rows": 18,
+          "signature": "80642b2c1dcbfc49e233bf2a38f173ccd1a92074d3037170d75fa1837487c7a3",
+          "total": 38
+        }
+      ]
+    }
+  ],
+  "requests": [
+    {
+      "source": "ecp",
+      "method": "GET",
+      "url": "https://ecp.sgcc.com.cn/robots.txt",
+      "attempt": 1,
+      "error": "ConnectionError"
+    },
+    {
+      "source": "ecp",
+      "method": "POST",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/searchList",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "ecp",
+      "method": "POST",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/searchList",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "ecp",
+      "method": "POST",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/searchList",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "ecp",
+      "method": "POST",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/searchList",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "ecp",
+      "method": "POST",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/searchList",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "ecp",
+      "method": "POST",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/getNoticeBid",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "ecp",
+      "method": "GET",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/downLoadBid?noticeId=2411252448807732&noticeDetId=",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "APPLICATION/OCTET-STREAM"
+    },
+    {
+      "source": "ecp",
+      "method": "POST",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/getNoticeWin",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "ecp",
+      "method": "POST",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/getNoticeBid",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "ecp",
+      "method": "GET",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/downLoadBid?noticeId=2412042686687244&noticeDetId=",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "APPLICATION/OCTET-STREAM"
+    },
+    {
+      "source": "ecp",
+      "method": "POST",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/getNoticeWin",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "ecp",
+      "method": "POST",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/getNoticeWin",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "ecp",
+      "method": "POST",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/searchList",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "ecp",
+      "method": "POST",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/searchList",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "ecp",
+      "method": "POST",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/searchList",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "ecp",
+      "method": "POST",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/searchList",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "ecp",
+      "method": "POST",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/getNoticeWin",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "ecp",
+      "method": "POST",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/getNoticeWin",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "ecp",
+      "method": "POST",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/searchList",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "ecp",
+      "method": "POST",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/searchList",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "ecp",
+      "method": "POST",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/getNoticeWin",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "ecp",
+      "method": "POST",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/getNoticeWin",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    }
+  ],
+  "source_errors": [],
+  "uncovered_sources": [
+    "中国招标投标公共服务平台、旧平台迁移前缺少验证"
+  ],
+  "outcomes": {
+    "new": 9
+  }
+}
