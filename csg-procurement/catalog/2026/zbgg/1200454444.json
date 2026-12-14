@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "610a1ef901f3ddc13aa4b15c46d28f683773995f5f58558d112e1847ded495ee",
+  "channel": "招标公告",
+  "date": "2026-12-14",
+  "numbers": [
+    "CG2100022002455184"
+  ],
+  "org": "南方电网数字电网集团（广东）有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "111.04"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "111.04"
+      },
+      "name": "作业安全风险预警与防控技术研究辅助服务及代码开发专项采购子项"
+    }
+  ],
+  "published_at": "2026-12-14 17:52:49",
+  "stage": "招标",
+  "stage_group": "CG2100022002455184|招标",
+  "title": "2026年南方电网数字电网集团（广东）有限公司作业安全风险预警与防控技术研究辅助服务及代码开发专项公开招标采购招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200454444.jhtml"
+}

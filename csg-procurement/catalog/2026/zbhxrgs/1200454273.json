@@ -1,0 +1,29 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [
+    "daily/procurement/2026/12/2026-12-09.md",
+    "history/procurement/2026.md",
+    "indexes/2026/12/procurement.md"
+  ],
+  "attachment_labels": [],
+  "body_sha256": "08a5206feb8234b54ba6bdabd35c33560ffc65ac8d35985cd8334c6292fe07d2",
+  "channel": "公示公告",
+  "date": "2026-12-14",
+  "numbers": [
+    "CG0000022002424374"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "name": "标包1：抽水蓄能电站数据采集功能改造及双活部署"
+    },
+    {
+      "name": "标包2：抽水蓄能电站调度管理及运行分析高级应用"
+    }
+  ],
+  "published_at": "2026-12-14 10:22:07",
+  "stage": "中标",
+  "stage_group": "CG0000022002424374|中标",
+  "title": "南方总调水调系统抽水蓄能电站调度管理及运行分析模块功能加装项目中标公告",
+  "url": "https://www.bidding.csg.cn/zbhxrgs/1200454273.jhtml"
+}

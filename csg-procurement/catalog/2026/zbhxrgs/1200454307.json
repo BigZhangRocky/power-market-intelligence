@@ -1,0 +1,22 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "c10f45285739369f8a1503711f2753eaed9dbd7f8cf5a7c57fd5faf93bea66cf",
+  "channel": "公示公告",
+  "date": "2026-12-14",
+  "numbers": [
+    "CG0000022002387145"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "name": "标包1"
+    }
+  ],
+  "published_at": "2026-12-14 11:03:29",
+  "stage": "中标",
+  "stage_group": "CG0000022002387145|中标",
+  "title": "南方总调统一通信语音及消息智能服务功能加装项目中标公告",
+  "url": "https://www.bidding.csg.cn/zbhxrgs/1200454307.jhtml"
+}

@@ -1,0 +1,300 @@
+{
+  "archive_exact_count": 0,
+  "archive_review_count": 3,
+  "collected_date": "2026-12-15",
+  "coverage": [
+    {
+      "detail_failures": [
+        {
+          "error": "The read operation timed out",
+          "url": "https://www.bidding.csg.cn/zbhxrgs/1200454277.jhtml"
+        }
+      ],
+      "message": null,
+      "pages": [
+        {
+          "earliest": "2026-12-14",
+          "latest": "2026-12-14",
+          "next": "https://www.bidding.csg.cn/zbcg/index_2.jhtml",
+          "page": 1,
+          "pages": 7614,
+          "rows": 10,
+          "signature": "47e858e747541aacd2093d3b8d0cf089fd792d476993d721872a5e0a18590887",
+          "total": 76140,
+          "url": "https://www.bidding.csg.cn/zbcg/index.jhtml",
+          "urls": [
+            "https://www.bidding.csg.cn/zbhxrgs/1200454463.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454464.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454462.jhtml",
+            "https://www.bidding.csg.cn/fzbgg/1200454461.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454413.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454412.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454418.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454460.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454457.jhtml",
+            "https://www.bidding.csg.cn/zbgg/1200454456.jhtml"
+          ]
+        },
+        {
+          "earliest": "2026-12-14",
+          "latest": "2026-12-14",
+          "next": "https://www.bidding.csg.cn/zbcg/index_3.jhtml",
+          "page": 2,
+          "pages": 7614,
+          "rows": 10,
+          "signature": "8d23212766b61a8231dae1d44ae2fc9685c7777ec498cbb33d27e48198242f56",
+          "total": 76140,
+          "url": "https://www.bidding.csg.cn/zbcg/index_2.jhtml",
+          "urls": [
+            "https://www.bidding.csg.cn/fzbgg/1200454417.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454416.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454453.jhtml",
+            "https://www.bidding.csg.cn/zbgg/1200454452.jhtml",
+            "https://www.bidding.csg.cn/fzbgg/1200454449.jhtml",
+            "https://www.bidding.csg.cn/fzbgg/1200454448.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454447.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454414.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454446.jhtml",
+            "https://www.bidding.csg.cn/zbgg/1200454444.jhtml"
+          ]
+        },
+        {
+          "earliest": "2026-12-14",
+          "latest": "2026-12-14",
+          "next": "https://www.bidding.csg.cn/zbcg/index_4.jhtml",
+          "page": 3,
+          "pages": 7614,
+          "rows": 10,
+          "signature": "e35ef6e4debc2f95f2330569ee83d0228fb6508d42bd6a789e895698b017fea9",
+          "total": 76140,
+          "url": "https://www.bidding.csg.cn/zbcg/index_3.jhtml",
+          "urls": [
+            "https://www.bidding.csg.cn/zbhxrgs/1200454395.jhtml",
+            "https://www.bidding.csg.cn/fzbgg/1200454443.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454366.jhtml",
+            "https://www.bidding.csg.cn/fzbgg/1200454441.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454368.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454369.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454370.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454381.jhtml",
+            "https://www.bidding.csg.cn/zbgg/1200454440.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454392.jhtml"
+          ]
+        },
+        {
+          "earliest": "2026-12-14",
+          "latest": "2026-12-14",
+          "next": "https://www.bidding.csg.cn/zbcg/index_5.jhtml",
+          "page": 4,
+          "pages": 7614,
+          "rows": 10,
+          "signature": "72c11b4c6bbd227db57f050ba10bdc45da293d01613650722b35a92889f61c35",
+          "total": 76140,
+          "url": "https://www.bidding.csg.cn/zbcg/index_4.jhtml",
+          "urls": [
+            "https://www.bidding.csg.cn/zbhxrgs/1200454436.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454437.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454371.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454380.jhtml",
+            "https://www.bidding.csg.cn/fzbgg/1200454432.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454393.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454373.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454372.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454431.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454379.jhtml"
+          ]
+        },
+        {
+          "earliest": "2026-12-14",
+          "latest": "2026-12-14",
+          "next": "https://www.bidding.csg.cn/zbcg/index_6.jhtml",
+          "page": 5,
+          "pages": 7614,
+          "rows": 10,
+          "signature": "ca32a9b2f1d4422fa4eba34d08ee7fe956078dddccc2565f18f7acc85a0b30d7",
+          "total": 76140,
+          "url": "https://www.bidding.csg.cn/zbcg/index_5.jhtml",
+          "urls": [
+            "https://www.bidding.csg.cn/zbgg/1200454430.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454378.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454377.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454374.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454375.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454376.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454390.jhtml",
+            "https://www.bidding.csg.cn/fzbgg/1200454408.jhtml",
+            "https://www.bidding.csg.cn/fzbgg/1200454407.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454383.jhtml"
+          ]
+        },
+        {
+          "earliest": "2026-12-14",
+          "latest": "2026-12-14",
+          "next": "https://www.bidding.csg.cn/zbcg/index_7.jhtml",
+          "page": 6,
+          "pages": 7614,
+          "rows": 10,
+          "signature": "a809fe3f3c46804643807704ed785930be69ca311d57051b93ad703036cd4aa3",
+          "total": 76140,
+          "url": "https://www.bidding.csg.cn/zbcg/index_6.jhtml",
+          "urls": [
+            "https://www.bidding.csg.cn/zbhxrgs/1200454382.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454391.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454396.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454389.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454384.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454385.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454386.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454387.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454388.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454333.jhtml"
+          ]
+        },
+        {
+          "earliest": "2026-12-14",
+          "latest": "2026-12-14",
+          "next": "https://www.bidding.csg.cn/zbcg/index_8.jhtml",
+          "page": 7,
+          "pages": 7614,
+          "rows": 10,
+          "signature": "9988adf7f8d2133c64e8e2ebbb57dfc0c7e939b712dfc32109c0cf621db9f104",
+          "total": 76140,
+          "url": "https://www.bidding.csg.cn/zbcg/index_7.jhtml",
+          "urls": [
+            "https://www.bidding.csg.cn/zbhxrgs/1200454394.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454399.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454400.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454397.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454401.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454398.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454367.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454363.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454340.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454339.jhtml"
+          ]
+        },
+        {
+          "earliest": "2026-12-14",
+          "latest": "2026-12-14",
+          "next": "https://www.bidding.csg.cn/zbcg/index_9.jhtml",
+          "page": 8,
+          "pages": 7615,
+          "rows": 10,
+          "signature": "05875513f2453e556d485b77d556dc4501011d3c62f19dcf3ab3ead061389eb6",
+          "total": 76141,
+          "url": "https://www.bidding.csg.cn/zbcg/index_8.jhtml",
+          "urls": [
+            "https://www.bidding.csg.cn/zbhxrgs/1200454339.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454338.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454330.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454325.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454324.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454323.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454321.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454320.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454317.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454315.jhtml"
+          ]
+        },
+        {
+          "earliest": "2026-12-14",
+          "latest": "2026-12-14",
+          "next": "https://www.bidding.csg.cn/zbcg/index_10.jhtml",
+          "page": 9,
+          "pages": 7615,
+          "rows": 10,
+          "signature": "09bed994d38626aff83148c265bf0848b3790dab9509c16a94dfac0e1700c6c9",
+          "total": 76141,
+          "url": "https://www.bidding.csg.cn/zbcg/index_9.jhtml",
+          "urls": [
+            "https://www.bidding.csg.cn/zbhxrgs/1200454313.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454312.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454311.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454310.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454309.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454308.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454307.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454306.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454303.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454282.jhtml"
+          ]
+        },
+        {
+          "earliest": "2026-12-14",
+          "latest": "2026-12-14",
+          "next": "https://www.bidding.csg.cn/zbcg/index_11.jhtml",
+          "page": 10,
+          "pages": 7615,
+          "rows": 10,
+          "signature": "101088a46f01088ac41708742f284d56e9de6bcfb6872f459e2a6f6d3e714104",
+          "total": 76141,
+          "url": "https://www.bidding.csg.cn/zbcg/index_10.jhtml",
+          "urls": [
+            "https://www.bidding.csg.cn/zbhxrgs/1200454281.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454280.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454279.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454278.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454277.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454276.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454273.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454270.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454267.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454265.jhtml"
+          ]
+        },
+        {
+          "earliest": "2026-12-11",
+          "latest": "2026-12-14",
+          "next": "https://www.bidding.csg.cn/zbcg/index_12.jhtml",
+          "page": 11,
+          "pages": 7615,
+          "rows": 10,
+          "signature": "58cdb3a8aa023c57f2a15c5bbcfe7ff3ed3cda2a2b2dcd8091fa6e5322bd8a54",
+          "total": 76141,
+          "url": "https://www.bidding.csg.cn/zbcg/index_11.jhtml",
+          "urls": [
+            "https://www.bidding.csg.cn/zbhxrgs/1200454292.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454291.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454290.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454289.jhtml",
+            "https://www.bidding.csg.cn/zbgg/1200454246.jhtml",
+            "https://www.bidding.csg.cn/zbgg/1200454245.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454243.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454242.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454260.jhtml",
+            "https://www.bidding.csg.cn/zbhxrgs/1200454254.jhtml"
+          ]
+        }
+      ],
+      "source": "https://www.bidding.csg.cn/zbcg/index.jhtml",
+      "status": "partial_date_boundary"
+    }
+  ],
+  "coverage_complete": false,
+  "end": "2026-12-14",
+  "mode": "daily",
+  "outcomes": {
+    "new": 17
+  },
+  "records": [
+    "https://www.bidding.csg.cn/zbhxrgs/1200454416.jhtml",
+    "https://www.bidding.csg.cn/fzbgg/1200454449.jhtml",
+    "https://www.bidding.csg.cn/zbgg/1200454444.jhtml",
+    "https://www.bidding.csg.cn/zbhxrgs/1200454392.jhtml",
+    "https://www.bidding.csg.cn/zbhxrgs/1200454431.jhtml",
+    "https://www.bidding.csg.cn/zbhxrgs/1200454375.jhtml",
+    "https://www.bidding.csg.cn/zbhxrgs/1200454376.jhtml",
+    "https://www.bidding.csg.cn/zbhxrgs/1200454384.jhtml",
+    "https://www.bidding.csg.cn/zbhxrgs/1200454317.jhtml",
+    "https://www.bidding.csg.cn/zbhxrgs/1200454313.jhtml",
+    "https://www.bidding.csg.cn/zbhxrgs/1200454311.jhtml",
+    "https://www.bidding.csg.cn/zbhxrgs/1200454310.jhtml",
+    "https://www.bidding.csg.cn/zbhxrgs/1200454307.jhtml",
+    "https://www.bidding.csg.cn/zbhxrgs/1200454282.jhtml",
+    "https://www.bidding.csg.cn/zbhxrgs/1200454281.jhtml",
+    "https://www.bidding.csg.cn/zbhxrgs/1200454276.jhtml",
+    "https://www.bidding.csg.cn/zbhxrgs/1200454273.jhtml"
+  ],
+  "start": "2026-12-12",
+  "timezone": "Asia/Shanghai"
+}

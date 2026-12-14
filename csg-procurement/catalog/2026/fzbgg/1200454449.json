@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "c1cd46a21bd85ed47d4da09309b95a0b588a881f61a9ed424c4cb55de4b5eccf",
+  "channel": "非招标公告",
+  "date": "2026-12-14",
+  "numbers": [
+    "CG0300062002448483"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "44.83"
+      },
+      "estimate": {
+        "column": "预计采购金额(万元)",
+        "value_text": "44.83"
+      },
+      "name": "广东电力通信科技有限公司2026年度配网项目财务辅助服务专项采购"
+    }
+  ],
+  "published_at": "2026-12-14 18:09:34",
+  "stage": "非招标采购",
+  "stage_group": "CG0300062002448483|非招标采购",
+  "title": "广东电力通信科技有限公司2026年度配网项目财务辅助服务专项采购采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200454449.jhtml"
+}
