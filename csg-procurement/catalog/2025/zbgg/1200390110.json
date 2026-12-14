@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "28271f6825f3da197f411c9085497810e59ce78f2be8f505e378f2a543e731ec",
+  "channel": "招标公告",
+  "date": "2025-03-27",
+  "numbers": [
+    "CG0200022002022383"
+  ],
+  "org": "南方电网储能股份有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "修试公司2025-2028年集控中心自动化系统运维辅助服务"
+    }
+  ],
+  "published_at": "2025-03-27 14:37:58",
+  "stage": "招标",
+  "stage_group": "CG0200022002022383|招标",
+  "title": "南网储能公司修试公司2025-2028年集控中心自动化系统运维辅助服务招标项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200390110.jhtml"
+}

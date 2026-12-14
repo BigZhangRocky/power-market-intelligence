@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "7495ad18d40b87c4196f0646a513a272e9be3fd6753017deaf31612ec9bba393",
+  "channel": "非招标公告",
+  "date": "2025-04-16",
+  "numbers": [
+    "CG3800062002015193"
+  ],
+  "org": "南方电网产业投资集团有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "单价最高限价（万元）",
+        "value_text": "5.93"
+      },
+      "name": "南网电动2025年财务辅助服务项目"
+    },
+    {
+      "ceiling": {
+        "column": "单价最高限价（万元）",
+        "value_text": "0.84"
+      },
+      "name": "南网电动2025年税务辅助服务项目"
+    }
+  ],
+  "published_at": "2025-04-16 17:10:22",
+  "stage": "非招标采购",
+  "stage_group": "CG3800062002015193|非招标采购",
+  "title": "南方电网电动汽车服务有限公司2025年财税辅助服务公开竞争性谈判采购项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200391621.jhtml"
+}

@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "f8a826f0e2ce4776d872cece6c24b5618c96a483836fd22e7748e3116ac41abf",
+  "channel": "非招标公告",
+  "date": "2022-11-30",
+  "numbers": [
+    "CG1500062001552111",
+    "CG15000620015521111"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "72"
+      },
+      "name": "南网科研院电力系统网络安全仿真靶场建设方案专题研究项目"
+    }
+  ],
+  "published_at": "2022-11-30 16:03:51",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "南网科研院电力系统网络安全仿真靶场建设方案专题研究项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200323259.jhtml"
+}

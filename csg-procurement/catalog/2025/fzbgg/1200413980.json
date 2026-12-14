@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "f09e132aab7ea7eb04c54b0043bab0b9ee813753ade847bdc63544c65d82d35a",
+  "channel": "非招标公告",
+  "date": "2025-11-14",
+  "numbers": [
+    "CG0500062002196069"
+  ],
+  "org": "昆明电力交易中心",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "43"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "43"
+      },
+      "name": "包1：2026年云南电力市场交易员培训课程开发"
+    }
+  ],
+  "published_at": "2025-11-14 12:43:00",
+  "stage": "非招标采购",
+  "stage_group": "CG0500062002196069|非招标采购",
+  "title": "昆明电力交易中心有限责任公司2026年云南电力市场交易员培训课程开发服务类专项采购（公开询比）采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200413980.jhtml"
+}

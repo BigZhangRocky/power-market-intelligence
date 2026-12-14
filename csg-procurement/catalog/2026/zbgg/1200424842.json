@@ -1,0 +1,52 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "1112323a6e1ad1f2efc251066f7a4de56a163ee256053445e14ea126cdc0e487",
+  "channel": "招标公告",
+  "date": "2026-03-13",
+  "numbers": [
+    "CG2100022002272286"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "140"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "140"
+      },
+      "name": "调度监视大模型及综合推理模块软件开发"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "170"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "170"
+      },
+      "name": "方式业务应用适配改造非核心功能开发采购项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "39.85"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "39.85"
+      },
+      "name": "OMS1.0系统非核心功能现场运维技术支持服务采购项目"
+    }
+  ],
+  "published_at": "2026-03-13 18:23:43",
+  "stage": "招标",
+  "stage_group": "CG2100022002272286|招标",
+  "title": "2026年南方电网人工智能科技有限公司调度业务第二批服务类专项采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200424842.jhtml"
+}

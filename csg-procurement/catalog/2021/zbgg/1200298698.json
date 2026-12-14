@@ -1,0 +1,28 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "27687f88f17f069ab88e15e4a10cd05f466bfd496765cef8ece9f45834179c83",
+  "channel": "招标公告",
+  "date": "2021-10-25",
+  "numbers": [
+    "0002200000085778"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "45"
+      },
+      "name": "2021年南网总调电力监控系统网络安全等级测评服务"
+    }
+  ],
+  "published_at": "2021-10-25 09:54:15",
+  "stage": "招标",
+  "stage_group": "0002200000085778|招标",
+  "title": "2021年南网总调电力监控系统网络安全等级测评服务招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200298698.jhtml"
+}

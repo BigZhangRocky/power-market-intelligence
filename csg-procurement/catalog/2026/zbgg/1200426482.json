@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "670a82457854fc4004e00a4733d81cc5b8555e504dca52c2e6f24d102ec657ca",
+  "channel": "招标公告",
+  "date": "2026-04-03",
+  "numbers": [
+    "CG2100022002283353"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "35.00"
+      },
+      "name": "2026年南方电网人工智能科技有限公司智能台区融合终端相关硬件采购"
+    }
+  ],
+  "published_at": "2026-04-03 18:04:19",
+  "stage": "招标",
+  "stage_group": "CG2100022002283353|招标",
+  "title": "2026年南方电网人工智能科技有限公司智能台区融合终端相关硬件采购招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200426482.jhtml"
+}

@@ -1,0 +1,47 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "61e7d97d6c82befca18ace7eada093102d16a72f42ea00d0a9a86a9f733726ef",
+  "channel": "招标公告",
+  "date": "2023-07-05",
+  "numbers": [
+    "CG0900022001604955"
+  ],
+  "org": "深圳供电局有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "161.000000"
+      },
+      "name": "千兆纵向加密认证装置等"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "155.270000"
+      },
+      "name": "调度自动化系统KVM系统"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "140.070000"
+      },
+      "name": "液晶显示器"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "102.900000"
+      },
+      "name": "调制解调器"
+    }
+  ],
+  "published_at": "2023-07-05 16:31:04",
+  "stage": "招标",
+  "stage_group": "CG0900022001604955|招标",
+  "title": "深圳供电局有限公司2023年信息类硬件、厂站自动化及安防设备（千兆纵向加密认证装置等、调度自动化系统KVM系统、液晶显示器、调制解调器）第一批次物资专项公开招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200335868.jhtml"
+}

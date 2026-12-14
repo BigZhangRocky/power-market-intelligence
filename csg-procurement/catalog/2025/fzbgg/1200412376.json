@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "3c165e11d8c483a5f217cd206c352ee07902df712478e09305c9eea3151a5001",
+  "channel": "非招标公告",
+  "date": "2025-11-03",
+  "numbers": [
+    "CG3800062002167289"
+  ],
+  "org": "南方电网产业投资集团有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "详见报价明细表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "72"
+      },
+      "name": "南方电网通用航空服务有限公司2025-2027年财务决算辅助服务项目"
+    }
+  ],
+  "published_at": "2025-11-03 17:57:48",
+  "stage": "非招标采购",
+  "stage_group": "CG3800062002167289|非招标采购",
+  "title": "南方电网通用航空服务有限公司2025-2027年财务决算辅助服务项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200412376.jhtml"
+}

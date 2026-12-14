@@ -1,0 +1,52 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "45ecfb1e52cd66ac890a50985091f4544c6e78a11ae9e54b96514cc1452f317f",
+  "channel": "招标公告",
+  "date": "2026-11-16",
+  "numbers": [
+    "CG0900022002338890"
+  ],
+  "org": "深圳供电局有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "/"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "442.1121"
+      },
+      "name": "110kV东周站综合自动化系统改造、110kV塘边站自动化设备改造、110kV塘边站10kV所有保护测控装置更换及110kV新安站综合自动化改造工程4项工程设计施工总承包"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "/"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "471.4647"
+      },
+      "name": "110kV香蜜湖站综合自动化系统改造、110kV香蜜湖站10kV所有保护测控装置更换工程设计、物资、施工总承包"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "/"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "90"
+      },
+      "name": "110kV龙华I线、朗铁线、沙井站旁路1031、平安站旁路1030保护更换工程设计、物资、施工总承包"
+    }
+  ],
+  "published_at": "2026-11-16 17:46:33",
+  "stage": "招标",
+  "stage_group": "CG0900022002338890|招标",
+  "title": "深圳供电局有限公司2026年电力调度控制中心二次设备改造项目第二批次工程专项公开招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200450162.jhtml"
+}

@@ -1,0 +1,32 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "e6fff25a169327b9dae6e8e99bb8e973d0e660c947d67592a6a26ebea1202134",
+  "channel": "招标公告",
+  "date": "2026-07-22",
+  "numbers": [],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价(万元)",
+        "value_text": "19176.321579"
+      },
+      "estimate": {
+        "column": "标的预计采购金额（万元）",
+        "value_text": "19176.321579"
+      },
+      "name": "湛江供电局调度控制中心技术业务用房项目施工"
+    }
+  ],
+  "published_at": "2026-07-22 17:26:41",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "广东电网有限责任公司湛江供电局调度控制中心技术业务用房项目施工招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200436814.jhtml"
+}

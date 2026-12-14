@@ -1,0 +1,253 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "29127689080b61d8a2c280ecdc9bcb3708d2b0b22db1ddb422c41ea800b0f635",
+  "channel": "招标公告",
+  "date": "2024-10-28",
+  "numbers": [
+    "CG0300022001850753"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "234"
+      },
+      "name": "潮州供电局主调OCS系统主站值班告警监视等功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "270"
+      },
+      "name": "潮州供电局配网OCS系统一键运维等功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "232.593"
+      },
+      "name": "东莞供电局配网OCS系统功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "197.5"
+      },
+      "name": "东莞供电局主网OCS系统功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "439.1"
+      },
+      "name": "东莞供电局边缘集群平台功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "1278.5498"
+      },
+      "name": "佛山供电局主配网OCS系统及边缘集群地级侧功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "712.96"
+      },
+      "name": "佛山供电局刀闸操作风险自动分析等功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "480.314"
+      },
+      "name": "河源供电局主网OCS系统功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "151.28"
+      },
+      "name": "河源供电局四遥信息点表辅助校核等功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "85.095"
+      },
+      "name": "河源供电局主网调度运行操作效能分析功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "382"
+      },
+      "name": "惠州供电局主网OCS系统功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "265"
+      },
+      "name": "惠州供电局配网OCS系统功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "99"
+      },
+      "name": "江门供电局配网OCS系统功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "499"
+      },
+      "name": "揭阳供电局配网OCS功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "237.7937"
+      },
+      "name": "茂名供电局主配网OCS系统功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "300"
+      },
+      "name": "梅州供电局OCS系统源端维护等功能配套改造"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "1003.012"
+      },
+      "name": "梅州供电局配网OCS系统功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "581.4"
+      },
+      "name": "清远供电局配网调度自动化主站系统功能开发"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "362"
+      },
+      "name": "清远供电局主网调度自动化主站系统功能开发"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "317.377"
+      },
+      "name": "汕头供电局主网OCS系统功能改造"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "333"
+      },
+      "name": "汕头供电局配网OCS系统功能改造"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "363.072"
+      },
+      "name": "汕尾供电局主配网OCS系统遥控自动分析等功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "726.8"
+      },
+      "name": "韶关供电局调度自动化主站系统功能开发"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "521.4"
+      },
+      "name": "阳江供电局配网OCS系统功能技术开发"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "70"
+      },
+      "name": "湛江供电局主网OCS系统权限改造等功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "350.74"
+      },
+      "name": "湛江供电局配网OCS系统程序化控制2.0功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "158"
+      },
+      "name": "湛江供电局配网OMS系统调度预令票自动发布等功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "167.5"
+      },
+      "name": "肇庆供电局备调OCS系统设备更换"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "120"
+      },
+      "name": "肇庆供电局配网OCS系统功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "57.7"
+      },
+      "name": "中山供电局主网OCS系统商用密码合规性功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "453.12"
+      },
+      "name": "珠海供电局主、配网OCS功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "59"
+      },
+      "name": "珠海供电局电网运行管理系统（OMS）全量流程及数据迁移功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "200.6"
+      },
+      "name": "云浮供电局主网OCS系统超计划限电辅助决策等功能加装"
+    }
+  ],
+  "published_at": "2024-10-28 19:45:35",
+  "stage": "招标",
+  "stage_group": "CG0300022001850753|招标",
+  "title": "广东电网有限责任公司2024年系统运行服务类第四批专项招标（调度自动化主站系统功能开发）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200375894.jhtml"
+}

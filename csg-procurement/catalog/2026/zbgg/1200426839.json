@@ -1,0 +1,40 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "ec0e9d049c04af9c37167e85a02b1f158374ce724ca73024364f3d25dd016a5a",
+  "channel": "招标公告",
+  "date": "2026-04-09",
+  "numbers": [
+    "CG2100022002287103"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "100"
+      },
+      "name": "标包1：智能体与模型开发"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "142"
+      },
+      "name": "标包2：电网规划仿真分析应用与规划模型开发"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "150"
+      },
+      "name": "标包3：能源经济可视化应用开发与模型实施"
+    }
+  ],
+  "published_at": "2026-04-09 20:04:33",
+  "stage": "招标",
+  "stage_group": "CG2100022002287103|招标",
+  "title": "2026年南方电网人工智能科技有限公司规划仿真与能源消费智能体开发实施采购招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200426839.jhtml"
+}

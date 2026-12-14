@@ -1,0 +1,41 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "b2cb977ba8d4df07c5e3ac884bee83e76e61014ea4727a3848195eea26717824",
+  "channel": "非招标公告",
+  "date": "2026-04-28",
+  "numbers": [
+    "CG1600062002292473"
+  ],
+  "org": "南网党校（南网人才发展中心、南网领导力研修院、南网工匠研习院）",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "49"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "49"
+      },
+      "name": "AI技术与技能人才评价融合创新研究"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "17"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "17"
+      },
+      "name": "“一基三维”领导力创新成果扩大传播项目"
+    }
+  ],
+  "published_at": "2026-04-28 10:53:42",
+  "stage": "非招标采购",
+  "stage_group": "CG1600062002292473|非招标采购",
+  "title": "南网人才发展中心人工智能趋势下人的全面评估精准性探究项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200428368.jhtml"
+}

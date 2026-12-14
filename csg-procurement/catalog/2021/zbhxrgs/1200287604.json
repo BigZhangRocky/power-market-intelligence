@@ -1,0 +1,23 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "1de01a940005f02e30474ab7fdc22d0929f4cd312c795eb561e200d9797bf294",
+  "channel": "公示公告",
+  "date": "2021-04-29",
+  "numbers": [],
+  "org": "云南电网公司",
+  "packages": [
+    {
+      "name": "/"
+    },
+    {
+      "name": "包1"
+    }
+  ],
+  "published_at": "2021-04-29 11:56:53",
+  "stage": "变更",
+  "stage_group": null,
+  "title": "云南电力调度控制中心2021年科技项目第一批专项集中采购（公开招标部分）[0002200000081246]-变更文件-招标1",
+  "url": "https://www.bidding.csg.cn/zbhxrgs/1200287604.jhtml"
+}

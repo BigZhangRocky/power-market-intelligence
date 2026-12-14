@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "44cc492fc8194bd134483d5e289d33e0f8c21ba2eba48dccddfaed3fea0811a0",
+  "channel": "非招标公告",
+  "date": "2025-11-14",
+  "numbers": [
+    "CG0500062002190129"
+  ],
+  "org": "昆明电力交易中心",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "16"
+      },
+      "name": "包1：云南电力市场化改革十年历程与展望出版服务采购"
+    }
+  ],
+  "published_at": "2025-11-14 12:44:23",
+  "stage": "非招标采购",
+  "stage_group": "CG0500062002190129|非招标采购",
+  "title": "昆明电力交易中心有限责任公司2025年云南电力市场化改革十年历程与展望出版服务专项采购（公开询比）采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200413981.jhtml"
+}

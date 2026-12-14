@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "a1de7507b4477b098306eefd3928f52d84ad45f9bc879856b087224aa88871ef",
+  "channel": "招标公告",
+  "date": "2026-04-09",
+  "numbers": [
+    "CG2100022002287042"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "45.52"
+      },
+      "name": "2026年南方电网人工智能科技有限公司电力需求智能预测软件开发项目"
+    }
+  ],
+  "published_at": "2026-04-09 20:05:43",
+  "stage": "招标",
+  "stage_group": "CG2100022002287042|招标",
+  "title": "2026年南方电网人工智能科技有限公司电力需求智能预测软件开发项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200426840.jhtml"
+}

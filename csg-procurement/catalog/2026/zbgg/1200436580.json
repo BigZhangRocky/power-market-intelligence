@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "a8066b021bfb89285929dffd6c1262323abec2f42a4fc231588dae11de34299c",
+  "channel": "招标公告",
+  "date": "2026-07-21",
+  "numbers": [
+    "CG0700022002298131"
+  ],
+  "org": "海南电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "584.404741"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "584.404741"
+      },
+      "name": "2026年网络安全运行调度控制中心建设"
+    }
+  ],
+  "published_at": "2026-07-21 12:10:26",
+  "stage": "招标",
+  "stage_group": "CG0700022002298131|招标",
+  "title": "海南电网有限责任公司2026年网络安全运行调度控制中心建设专项公开招标项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200436580.jhtml"
+}

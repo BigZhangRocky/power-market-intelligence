@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "508882a28efee6220fda24d497926e36f713d2c00f02baba40709decbdd24e71",
+  "channel": "非招标公告",
+  "date": "2025-11-06",
+  "numbers": [
+    "CG1800062002172274"
+  ],
+  "org": "广州电力交易中心有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "45"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "45"
+      },
+      "name": "广州电力交易中心有限责任公司推动南方区域电力市场向港澳地区延伸研究公开谈判项目"
+    }
+  ],
+  "published_at": "2025-11-06 12:39:51",
+  "stage": "非招标采购",
+  "stage_group": "CG1800062002172274|非招标采购",
+  "title": "广州电力交易中心有限责任公司推动南方区域电力市场向港澳地区延伸研究公开谈判项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200412825.jhtml"
+}

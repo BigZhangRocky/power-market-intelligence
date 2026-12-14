@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "51dc7bc8025330d3480319c029785e866320e3f0364897473c14f9f7f5ba4029",
+  "channel": "非招标公告",
+  "date": "2026-03-26",
+  "numbers": [
+    "CG2100062002275359"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "单价限价，具体详见报价表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "10"
+      },
+      "name": "标包1"
+    }
+  ],
+  "published_at": "2026-03-26 17:47:50",
+  "stage": "非招标采购",
+  "stage_group": "CG2100062002275359|非招标采购",
+  "title": "2026年南网数字集团人工智能训练师职业技能等级认定服务采购项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200425799.jhtml"
+}

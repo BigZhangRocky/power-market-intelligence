@@ -1,0 +1,52 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "4a6db27368148c3a6afd3f383e5fb4e9d2db605bb9fc56516126f18d18956cd7",
+  "channel": "招标公告",
+  "date": "2026-02-27",
+  "numbers": [
+    "CG2100022002263604"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "214.6"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "214.6"
+      },
+      "name": "调度信息披露系统移动端应用、用户端智能工作台及数据采集接口开发等功能采购项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "106.3"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "106.3"
+      },
+      "name": "基于电力现货问题理解的调度服务、语义理解服务、业务识别及数据集成等功能采购项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "63.1"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "63.1"
+      },
+      "name": "电力现货市场智能化问答请求服务及系统集成功能采购项目"
+    }
+  ],
+  "published_at": "2026-02-27 11:26:07",
+  "stage": "招标",
+  "stage_group": "CG2100022002263604|招标",
+  "title": "2026年南方电网人工智能科技有限公司调度业务第一批服务类专项采购招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200423845.jhtml"
+}

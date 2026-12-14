@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "8eaeecf5e95499a64ec163c95c691ca5e819e56de8a06e0374a331f35a1ae4ac",
+  "channel": "招标公告",
+  "date": "2026-09-01",
+  "numbers": [
+    "CG0900022002357609"
+  ],
+  "org": "深圳供电局有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "2025.5742"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "2025.5742"
+      },
+      "name": "分布式新能源“四可”调控系统加装"
+    }
+  ],
+  "published_at": "2026-09-01 17:16:59",
+  "stage": "招标",
+  "stage_group": "CG0900022002357609|招标",
+  "title": "深圳供电局有限公司2026年电力调度控制中心分布式新能源“四可”调控系统加装项目服务专项公开招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200441041.jhtml"
+}

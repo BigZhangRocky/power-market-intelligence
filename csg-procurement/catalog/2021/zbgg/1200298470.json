@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "78603d1b3b03557dbad41b06ba076ecc7c222cc59b7a8349a575e0b97f5b4c55",
+  "channel": "招标公告",
+  "date": "2021-10-20",
+  "numbers": [
+    "0002200000081628",
+    "00022000000816281"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价(万元)",
+        "value_text": "264"
+      },
+      "name": "Web应用防护软件及服务器"
+    }
+  ],
+  "published_at": "2021-10-20 10:59:25",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南网总调III区Web应用安全防护系统改造(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200298470.jhtml"
+}

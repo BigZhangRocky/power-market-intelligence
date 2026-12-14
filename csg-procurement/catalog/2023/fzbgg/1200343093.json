@@ -1,0 +1,34 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "1fe5f398c7ab8fec47bc44084491e74e069e8744de974a4eaf17791fb9403727",
+  "channel": "非招标公告",
+  "date": "2023-10-26",
+  "numbers": [
+    "CG1500062001631556",
+    "CG15000620016315561"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "270"
+      },
+      "name": "新型电力系统暂态稳定分析仿真环境与控制系统架构设计"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "445.5"
+      },
+      "name": "基于人工智能的电力系统稳定状态评估和控制策略制定方法研究"
+    }
+  ],
+  "published_at": "2023-10-26 17:01:04",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "南网科研院2023年9月仿真专业科技类第一批公开竞争性谈判采购项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200343093.jhtml"
+}

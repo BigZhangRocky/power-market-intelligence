@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "894873cbf439db2aa499015d979f13a05505a44ee461540a5d0fb4e6da0544f9",
+  "channel": "非招标公告",
+  "date": "2025-06-09",
+  "numbers": [
+    "CG0500062002061102"
+  ],
+  "org": "昆明电力交易中心",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "49"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "49"
+      },
+      "name": "包1：面向全面绿色转型的绿色电力市场机制构建关键技术研究"
+    }
+  ],
+  "published_at": "2025-06-09 15:53:04",
+  "stage": "非招标采购",
+  "stage_group": "CG0500062002061102|非招标采购",
+  "title": "昆明电力交易中心有限责任公司2025年面向全面绿色转型的绿色电力市场机制构建关键技术研究服务类专项采购（公开竞争性谈判）采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200396431.jhtml"
+}

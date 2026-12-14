@@ -1,0 +1,41 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "88d7548923684f2a322423054a5642da41c2cb2b4e643d2a1d118c94d7ac7a46",
+  "channel": "非招标公告",
+  "date": "2023-10-24",
+  "numbers": [
+    "CG1500062001631567",
+    "CG15000620016315671"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "180"
+      },
+      "name": "风电机组气机电联合仿真建模技术研究"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "162"
+      },
+      "name": "新能源场站与直流的电压频率协调控制策略研究"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "61.2"
+      },
+      "name": "常规直流输电系统谐波传播及抑制机理研究"
+    }
+  ],
+  "published_at": "2023-10-24 15:41:50",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "南网科研院2023年9月仿真专业科技类第二批公开竞争性谈判采购项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200342864.jhtml"
+}

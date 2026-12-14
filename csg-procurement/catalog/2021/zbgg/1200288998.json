@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "da2067cebb2fef81aeba09d9c01a5bff93fad698adb8c17843a389d5e4a193ef",
+  "channel": "招标公告",
+  "date": "2021-05-21",
+  "numbers": [
+    "0002200000080347"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "详见报价表"
+      },
+      "name": "南网总调复印机及综合办公设备维修保养服务（2021-2024）"
+    }
+  ],
+  "published_at": "2021-05-21 08:30:48",
+  "stage": "招标",
+  "stage_group": "0002200000080347|招标",
+  "title": "南网总调复印机及综合办公设备维修保养服务（2021-2024）(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200288998.jhtml"
+}

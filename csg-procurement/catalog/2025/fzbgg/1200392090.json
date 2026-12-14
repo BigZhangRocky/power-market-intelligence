@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "dc181758b5d3188e8466c27f9f1d9e752b97ebc122f63661910df0b17eb00f75",
+  "channel": "非招标公告",
+  "date": "2025-04-23",
+  "numbers": [
+    "CG3800062001994481"
+  ],
+  "org": "南方电网产业投资集团有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "44"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "44"
+      },
+      "name": "南方电网产业投资集团有限责任公司创新要素品牌化模式与路径研究辅助服务"
+    }
+  ],
+  "published_at": "2025-04-23 10:13:02",
+  "stage": "非招标采购",
+  "stage_group": "CG3800062001994481|非招标采购",
+  "title": "南方电网产业投资集团有限责任公司创新要素品牌化模式与路径研究辅助服务采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200392090.jhtml"
+}

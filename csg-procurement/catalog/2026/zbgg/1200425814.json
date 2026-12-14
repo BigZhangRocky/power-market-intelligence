@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "408cdcd82dfd7d3ef0bed65a580c7c5f10eacf5d73bb52f16e85cb0478892d8a",
+  "channel": "招标公告",
+  "date": "2026-03-26",
+  "numbers": [
+    "CG2100022002283936"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "1432.00"
+      },
+      "name": "标包1：人工智能基础能力提升及场景建设服务（第一批）采购项目"
+    }
+  ],
+  "published_at": "2026-03-26 18:33:26",
+  "stage": "招标",
+  "stage_group": "CG2100022002283936|招标",
+  "title": "2026年南方电网人工智能科技有限公司人工智能基础能力提升及场景建设服务（第一批）采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200425814.jhtml"
+}

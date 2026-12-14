@@ -1,0 +1,41 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "b4e07be26c4883d09248de9dd448468cfa12bbbe66e3f48b4a113ea6a2a07b4d",
+  "channel": "招标公告",
+  "date": "2024-01-30",
+  "numbers": [
+    "CG0600022001683399",
+    "CG06000220016833992"
+  ],
+  "org": "贵州电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "51"
+      },
+      "name": "【1-1】调度自动化系统配件（数字证书）"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "29.75"
+      },
+      "name": "【1-2】调度自动化系统配件（物理安全）"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "28.7"
+      },
+      "name": "【1-3】调度自动化系统配件（电池室专用空调）"
+    }
+  ],
+  "published_at": "2024-01-30 18:32:27",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "贵州电网有限责任公司2024年招标领导小组办公室管控目录省级集中采购物资（调度自动化系统配件）专项招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200350962.jhtml"
+}

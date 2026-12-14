@@ -1,0 +1,34 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "b7bea9659d9d3433ba17c4402721e5a0e150aedb7bdc09c86c2d1610a39f0a2e",
+  "channel": "非招标公告",
+  "date": "2023-04-24",
+  "numbers": [
+    "CG1500062001582677",
+    "CG15000620015826771"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "34.2"
+      },
+      "name": "货架和屏柜采购"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "39.6"
+      },
+      "name": "塔式图形工作站采购"
+    }
+  ],
+  "published_at": "2023-04-24 16:52:16",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "南网科研院仿真所2023年实验室配套设备采购采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200331411.jhtml"
+}

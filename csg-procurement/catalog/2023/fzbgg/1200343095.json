@@ -1,0 +1,41 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "773712061e1df21b353aef5b97be27c1a4fa4282dfd9ad06979376a0a2269d83",
+  "channel": "非招标公告",
+  "date": "2023-10-26",
+  "numbers": [
+    "CG1500062001633297",
+    "CG15000620016332971"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "184.5"
+      },
+      "name": "新能源并网稳定性机理与评价方法研究"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "436.5"
+      },
+      "name": "基于新能源涉网参数协同优化的电力系统同步稳定性提升技术研究"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "189.9"
+      },
+      "name": "虑及新型电力系统转动惯量特性的频率控制方法研究"
+    }
+  ],
+  "published_at": "2023-10-26 17:03:16",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "南网科研院2023年9月仿真专业科技类第三批公开竞争性谈判采购项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200343095.jhtml"
+}

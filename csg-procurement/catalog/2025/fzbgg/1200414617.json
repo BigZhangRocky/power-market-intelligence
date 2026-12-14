@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "783904bc5b8946ab96e7e0e27430836395fc75fc1db4a21d2f4e2495d0521139",
+  "channel": "非招标公告",
+  "date": "2025-11-19",
+  "numbers": [
+    "CG0500062002188790"
+  ],
+  "org": "昆明电力交易中心",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "77"
+      },
+      "name": "包1：新型电力系统下日前电力市场机制研究与实践"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "18"
+      },
+      "name": "包1：出版服务"
+    }
+  ],
+  "published_at": "2025-11-19 11:21:35",
+  "stage": "非招标采购",
+  "stage_group": "CG0500062002188790|非招标采购",
+  "title": "昆明电力交易中心有限责任公司2025年新型电力系统下日前电力市场机制研究与实践服务专项采购（公开询比）采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200414617.jhtml"
+}

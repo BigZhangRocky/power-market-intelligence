@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "934220197b487521347434beda9dd64e45518cb86a54d7be191c760b02f8e66c",
+  "channel": "招标公告",
+  "date": "2025-03-28",
+  "numbers": [
+    "CG0900022001998003"
+  ],
+  "org": "深圳供电局有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "具体详见报价表"
+      },
+      "name": "不停电作业装备专区专业技术辅助服务(标包1）"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "具体详见报价表"
+      },
+      "name": "不停电作业装备专区专业技术辅助服务（标包2）"
+    }
+  ],
+  "published_at": "2025-03-28 11:12:32",
+  "stage": "招标",
+  "stage_group": "CG0900022001998003|招标",
+  "title": "深圳南方电网深港科技创新有限公司2025-2026年不停电作业装备专区专业技术辅助服务框架招标项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200390187.jhtml"
+}

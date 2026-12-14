@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "c77f0aa1c329d0d02a9e7af1e3d4f5d978ff56db131c3de413388c5203f2a8f3",
+  "channel": "招标公告",
+  "date": "2021-05-08",
+  "numbers": [
+    "0002200000081463",
+    "00022000000814631"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "180"
+      },
+      "name": "面向区域市场仿真模拟的电力市场与新能源数据管理系统开发"
+    }
+  ],
+  "published_at": "2021-05-08 10:39:53",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南网科研院面向区域市场仿真模拟的电力市场与新能源数据管理系统开发招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200288051.jhtml"
+}

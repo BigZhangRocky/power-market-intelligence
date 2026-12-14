@@ -1,0 +1,34 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "4356a5dac7bec4ff41091d211e39c1e51a32e43033baa6e8e67e09106c59b518",
+  "channel": "非招标公告",
+  "date": "2023-09-05",
+  "numbers": [
+    "CG2100062001622796",
+    "CG21000620016227961"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "80"
+      },
+      "name": "低碳园区运行调控关键技术研究"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "90"
+      },
+      "name": "综合能源系统硬件在环仿真测试技术研究"
+    }
+  ],
+  "published_at": "2023-09-05 10:05:12",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "2023年南网数研院低碳园区运行调控技术与综合能源系统硬件在环仿真测试技术研究项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200339675.jhtml"
+}

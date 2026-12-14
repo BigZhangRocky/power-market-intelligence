@@ -1,0 +1,32 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "ccdcded165748bc14da5c44a67504b9cf5399a701cbaa2cede1695a8edb333cb",
+  "channel": "招标公告",
+  "date": "2025-12-09",
+  "numbers": [
+    "CG0400022002026517"
+  ],
+  "org": "广西电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "有"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "455.26"
+      },
+      "name": "广西电网电力调度控制中心（五象）风冷精密空调加装工程总承包项目"
+    }
+  ],
+  "published_at": "2025-12-09 10:48:16",
+  "stage": "招标",
+  "stage_group": "CG0400022002026517|招标",
+  "title": "广西电网公司电力调度控制中心2025年第一批系统运行专业保护自动化装置原屏改造总承包等3个公开招标采购项目(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200417368.jhtml"
+}

@@ -1,0 +1,22 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "dc3c7e3687566240b6ac3a2063f018f009cae9d85b0f5682f383370f7dca3540",
+  "channel": "招标公告",
+  "date": "2023-10-20",
+  "numbers": [
+    "CG0300022001612919",
+    "CG03000220016129191"
+  ],
+  "org": "广东电网公司",
+  "packages": [],
+  "published_at": "2023-10-20 18:02:29",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "广东电网公司2023年第三批框架招标（调度自动化系统用交流不间断电源系统设备、微机式二次消谐装置等物资）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200342681.jhtml"
+}

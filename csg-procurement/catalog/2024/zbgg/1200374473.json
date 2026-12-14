@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "593e9d05305888b45c207a39f2b247bf273bb74e4ceb0ea4b6508647235d1d42",
+  "channel": "招标公告",
+  "date": "2024-10-16",
+  "numbers": [
+    "CG0600022001805129"
+  ],
+  "org": "贵州电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "38"
+      },
+      "name": "【14-1】网络流量控制分析系统"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "40"
+      },
+      "name": "【17-1】振荡解列屏"
+    }
+  ],
+  "published_at": "2024-10-16 17:47:16",
+  "stage": "招标",
+  "stage_group": "CG0600022001805129|招标",
+  "title": "贵州电网有限责任公司物资类2024-2025年安全审计系统、调度自动化系统设备等公开招标(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200374473.jhtml"
+}

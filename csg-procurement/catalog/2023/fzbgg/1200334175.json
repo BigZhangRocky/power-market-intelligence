@@ -1,0 +1,47 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "0a37c7aea7a0eed70ff718f1a0df8a48cf16f85babf30f5d4dc8328201dd3ac5",
+  "channel": "非招标公告",
+  "date": "2023-06-09",
+  "numbers": [
+    "CG0900062001598612"
+  ],
+  "org": "深圳供电局有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "73.90"
+      },
+      "name": "低压集抄智能仿真培训装置"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "录音成套设备"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "软交换机成套设备"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "7.5KW精密空调"
+    }
+  ],
+  "published_at": "2023-06-09 14:40:28",
+  "stage": "非招标采购",
+  "stage_group": "CG0900062001598612|非招标采购",
+  "title": "深圳供电局有限公司2023年计量产品、通信类设备材料（低压集抄智能仿真培训装置等、录音成套设备、软交换机成套设备、7.5KW精密空调）第一批次物资专项公开竞争性谈判采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200334175.jhtml"
+}

@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "7be93c3f203e8adb977e8e5a2bcaae542dab96b69636f08163ee3570c6487cea",
+  "channel": "招标公告",
+  "date": "2025-04-03",
+  "numbers": [
+    "CG3800022002008717"
+  ],
+  "org": "南方电网绿能科技（广东）有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "详见报价表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "200"
+      },
+      "name": "南方电网绿能科技（广东）有限公司2025-2026年劳务服务框架采购"
+    }
+  ],
+  "published_at": "2025-04-03 15:44:20",
+  "stage": "招标",
+  "stage_group": "CG3800022002008717|招标",
+  "title": "南方电网绿能科技（广东）有限公司2025-2026年产品研发及测试技术辅助服务框架采购招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200390663.jhtml"
+}

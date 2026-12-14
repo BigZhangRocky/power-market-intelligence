@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "28d6eae421889d5962d78ec98ab87d42c532d85c2d74fe207d2093a5a90587b0",
+  "channel": "非招标公告",
+  "date": "2022-12-26",
+  "numbers": [
+    "00062000000889311"
+  ],
+  "org": "海南电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "11.4701"
+      },
+      "name": "2022年海口供电局江东分局智能工具包试点建设"
+    }
+  ],
+  "published_at": "2022-12-26 12:28:14",
+  "stage": "非招标采购",
+  "stage_group": "00062000000889311|非招标采购",
+  "title": "海南电网有限责任公司2022年电能计量智能仿真培训设备等购置项目(五次采购)采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200325210.jhtml"
+}

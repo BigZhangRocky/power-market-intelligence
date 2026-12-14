@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "097f8e4a5baf630370c12c04935380674f404ea1c393f3739b09b260c371604b",
+  "channel": "非招标公告",
+  "date": "2025-05-19",
+  "numbers": [
+    "CG0500062002047095"
+  ],
+  "org": "昆明电力交易中心",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "48.5"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "48.5"
+      },
+      "name": "包1：基于澜湄区域共同电力市场的跨境电力交易中心建设路径研究"
+    }
+  ],
+  "published_at": "2025-05-19 17:15:15",
+  "stage": "非招标采购",
+  "stage_group": "CG0500062002047095|非招标采购",
+  "title": "昆明电力交易中心有限责任公司2025年基于澜湄区域共同电力市场的跨境电力交易中心建设路径研究服务类专项采购（公开竞争性谈判）采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200394327.jhtml"
+}

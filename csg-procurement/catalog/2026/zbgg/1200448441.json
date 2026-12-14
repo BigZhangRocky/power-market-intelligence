@@ -1,0 +1,65 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "e8629cce3780557ccdc3fc7fa222bfc573508b0af36971615437320710b67a1c",
+  "channel": "招标公告",
+  "date": "2026-11-03",
+  "numbers": [
+    "CG0400022002396734"
+  ],
+  "org": "广西电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "有"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "480.05"
+      },
+      "name": "崇左供电局220kV聚龙站全站综自系统改造项目原屏总包工程"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "有"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "532.71"
+      },
+      "name": "梧州供电局变电管理一、二所220kV保护、自动化更换项目原屏总包工程"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "有"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "698.9039"
+      },
+      "name": "北海供电局110kV乾江站继电保护及综自系统改造项目等2个原屏总包工程"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "有"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "571"
+      },
+      "name": "南宁供电局110kV石柱岭站继电保护及综自系统改造项目等2个原屏总包工程"
+    }
+  ],
+  "published_at": "2026-11-03 18:38:35",
+  "stage": "招标",
+  "stage_group": "CG0400022002396734|招标",
+  "title": "广西电网公司电力调度控制中心2026年第二批系统运行专业保护自动化装置原屏改造总承包等2个公开招标采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200448441.jhtml"
+}

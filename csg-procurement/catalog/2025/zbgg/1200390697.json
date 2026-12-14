@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "347182b4f09cf573a6e2a58fba14839caf93c7321a4ac3a98247d6a2f2343f64",
+  "channel": "招标公告",
+  "date": "2025-04-03",
+  "numbers": [],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价(万元)",
+        "value_text": "353.83"
+      },
+      "name": "阳江供电局调度控制中心技术业务用房项目监理"
+    }
+  ],
+  "published_at": "2025-04-03 19:04:22",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "广东电网有限责任公司阳江供电局调度控制中心技术业务用房项目监理招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200390697.jhtml"
+}

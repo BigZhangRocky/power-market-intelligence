@@ -1,0 +1,308 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "78fcefeb8bce016323e0eeb54bf12c5b2fafa6d8bbc6baca0e759b750bae09f0",
+  "channel": "招标公告",
+  "date": "2024-07-23",
+  "numbers": [
+    "CG0600022001805129"
+  ],
+  "org": "贵州电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "495.55"
+      },
+      "name": "【1-1】变电站自动化远程运维装置"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "39"
+      },
+      "name": "【2-1】变电站自动化安全运维终端"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "435.09"
+      },
+      "name": "【3-1】调度大屏系统"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "97"
+      },
+      "name": "【3-2】调度大屏系统"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "329"
+      },
+      "name": "【4-1】调度自动化系统设备"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "285.245"
+      },
+      "name": "【4-2】调度自动化系统设备"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "189.3"
+      },
+      "name": "【4-3】调度自动化系统设备"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "99"
+      },
+      "name": "【4-4】调度自动化系统设备"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "92.5"
+      },
+      "name": "【4-5】调度自动化系统设备"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "66"
+      },
+      "name": "【4-6】调度自动化系统设备"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "351"
+      },
+      "name": "【5-1】安全审计系统"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "351"
+      },
+      "name": "【5-2】安全审计系统"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "351"
+      },
+      "name": "【5-3】安全审计系统"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "230"
+      },
+      "name": "【5-4】安全审计系统"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "60"
+      },
+      "name": "【6-1】入侵防御系统"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "30"
+      },
+      "name": "【6-2】入侵防御系统"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "91"
+      },
+      "name": "【7-1】入侵检测系统"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "118"
+      },
+      "name": "【8-1】电力监控系统网络安全态势感知主站系统"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "10"
+      },
+      "name": "【9-1】电力专用横向单向安全隔离装置（反向型）"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "310"
+      },
+      "name": "【10-1】防病毒系统"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "83"
+      },
+      "name": "【11-1】加密认证装置管理中心系统"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "93"
+      },
+      "name": "【12-1】漏洞扫描装置"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "361.4"
+      },
+      "name": "【13-1】配置审计系统"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "38"
+      },
+      "name": "【14-1】网络流量控制分析系统"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "344.5"
+      },
+      "name": "【15-1】主站端二次安防其他装置"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "291"
+      },
+      "name": "【15-2】主站端二次安防其他装置"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "66.848"
+      },
+      "name": "【16-1】合并单元"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "40"
+      },
+      "name": "【17-1】振荡解列屏"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "54"
+      },
+      "name": "【18-1】频率电压紧急控制装置"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "269"
+      },
+      "name": "【19-1】安全稳定控制装置"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "177.49"
+      },
+      "name": "【19-2】安全稳定控制装置"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "134"
+      },
+      "name": "【19-3】安全稳定控制装置"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "111.35"
+      },
+      "name": "【20-1】视频会议终端设备"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "229.4"
+      },
+      "name": "【21-1】应急通信装备"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "98.4"
+      },
+      "name": "【22-1】通信网管及业务系统安全防护设备"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "98"
+      },
+      "name": "【23-1】通信综合监控系统设备"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "412.14"
+      },
+      "name": "【24-1】WAPI网络设备"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "352.5"
+      },
+      "name": "【24-2】WAPI网络设备"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "337.9"
+      },
+      "name": "【24-3】WAPI网络设备"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "211.69"
+      },
+      "name": "【24-4】WAPI网络设备"
+    },
+    {
+      "name": "【2-1】变电站自动化安全运维终端"
+    },
+    {
+      "name": "【4-2】调度自动化系统设备"
+    },
+    {
+      "name": "【4-5】调度自动化系统设备"
+    }
+  ],
+  "published_at": "2024-07-23 19:32:50",
+  "stage": "招标",
+  "stage_group": "CG0600022001805129|招标",
+  "title": "贵州电网有限责任公司物资类2024-2025年安全审计系统、调度自动化系统设备等公开招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200365123.jhtml"
+}

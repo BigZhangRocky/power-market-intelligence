@@ -1,0 +1,41 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "18c85818225d3e14c2a5cfde0c9851e392a2cf7d1e3e68436c58d077e955d789",
+  "channel": "招标公告",
+  "date": "2025-06-20",
+  "numbers": [
+    "CG0900022002064885"
+  ],
+  "org": "深圳供电局有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "572.2686"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "572.2686"
+      },
+      "name": "深圳电网调度人工智能边侧推理平台建设（一期）"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "1283.438011"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "1283.438011"
+      },
+      "name": "新型源荷调度运行管理系统"
+    }
+  ],
+  "published_at": "2025-06-20 15:41:23",
+  "stage": "招标",
+  "stage_group": "CG0900022002064885|招标",
+  "title": "深圳供电局有限公司2025年电力调度控制中心深圳电网调度人工智能边侧推理平台建设（一期）等2个项目第一批次服务专项公开招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200397807.jhtml"
+}

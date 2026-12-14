@@ -1,0 +1,28 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "a1088b933a2a2439fe6c5bd6ea2d96b17675b61c3a100f2b0d4e6389657eada4",
+  "channel": "招标公告",
+  "date": "2021-06-08",
+  "numbers": [
+    "0002200000076101"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "289.67"
+      },
+      "name": "南方电网智能变电站网级配置文件管控系统建设"
+    }
+  ],
+  "published_at": "2021-06-08 15:24:17",
+  "stage": "招标",
+  "stage_group": "0002200000076101|招标",
+  "title": "南网总调智能变电站网级配置文件管控系统建设招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200290138.jhtml"
+}

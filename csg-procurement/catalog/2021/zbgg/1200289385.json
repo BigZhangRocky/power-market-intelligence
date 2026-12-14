@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "2a544d82dadebeb6b7f78be30e57592ad79ca87e0b575e52dadc8f10f07fd73e",
+  "channel": "招标公告",
+  "date": "2021-05-27",
+  "numbers": [
+    "0002200000081587"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "184.93"
+      },
+      "name": "南网总调全景模型系统云化改造"
+    }
+  ],
+  "published_at": "2021-05-27 15:08:33",
+  "stage": "招标",
+  "stage_group": "0002200000081587|招标",
+  "title": "南网总调全景模型系统云化改造项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200289385.jhtml"
+}

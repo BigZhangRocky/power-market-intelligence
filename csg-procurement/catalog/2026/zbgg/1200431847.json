@@ -1,0 +1,32 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "977202daa709009a234b1572177632a3b26c0e40e36b4910138c482f2df18582",
+  "channel": "招标公告",
+  "date": "2026-06-04",
+  "numbers": [
+    "CG0300022002326654"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价(万元)",
+        "value_text": "57.59"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "57.59"
+      },
+      "name": "广东电网有限责任公司河源供电局调度控制中心项目施工图审图咨询服务"
+    }
+  ],
+  "published_at": "2026-06-04 19:00:45",
+  "stage": "招标",
+  "stage_group": "CG0300022002326654|招标",
+  "title": "广东电网有限责任公司河源供电局调度控制中心项目施工图审图咨询服务招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200431847.jhtml"
+}

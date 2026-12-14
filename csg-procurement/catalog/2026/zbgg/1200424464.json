@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "d608cebf72ed451d687e483a94c06cbb309ede1f9d85bd076b4a3a5f899fb981",
+  "channel": "招标公告",
+  "date": "2026-03-09",
+  "numbers": [
+    "CG3400022002244267"
+  ],
+  "org": "中国南方电网有限责任公司用户生态运营公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "409.4538"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "409.4538"
+      },
+      "name": "人工智能实验室基础设施改造及工程设计"
+    }
+  ],
+  "published_at": "2026-03-09 17:37:41",
+  "stage": "招标",
+  "stage_group": "CG3400022002244267|招标",
+  "title": "2026年南方电网用户生态运营公司人工智能实验室改造项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200424464.jhtml"
+}
