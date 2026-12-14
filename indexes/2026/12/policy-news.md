@@ -47,3 +47,15 @@
 - ID/规范化键：政策|国家能源局东北监管局、黑龙江省发展和改革委员会|东北监能市场〔2026〕63号|修订发布；发布日期：2026-12-04（官网页面标注；补查）；标题：黑龙江省电力中长期市场实施细则（试行）补充规定印发；文号：东北监能市场〔2026〕63号；阶段：修订发布；URL：https://dbj.nea.gov.cn/xxgk/zcfg/202612/t20261210_314114.html；归档路径：daily/policy-news/2026/12/2026-12-13.md
 - ID/规范化键：https://finance.sina.com.cn/roll/2026-12-11/doc-inkctzrk5992010.shtml；发布日期：2026-12-11（行业协会转载日）；标题：江苏2027年电力市场交易工作通知发布；文号：未披露；阶段：正式发布（行业协会报道，原文待核）；URL：https://finance.sina.com.cn/roll/2026-12-11/doc-inkctzrk5992010.shtml；归档路径：daily/policy-news/2026/12/2026-12-13.md
 - ID/规范化键：https://news.solarbe.com/202612/08/50040875.html；发布日期：2026-12-08（媒体转载日；官方日期待核）；标题：陕西省2027年电力市场化交易实施方案印发；文号：未披露；阶段：正式发布（转载，原文待核）；URL：https://news.solarbe.com/202612/08/50040875.html；归档路径：daily/policy-news/2026/12/2026-12-13.md
+
+## 2026-12-14
+
+- ID/规范化键：https://www.nea.gov.cn/20261211/f81022857be1425281f4e49bfb286d86/c.html；发布日期：2026-12-11（官网公告目录）；标题：国家能源局就128项行业标准拟废止公开征求意见；文号：未披露；阶段：征求意见；URL：https://www.nea.gov.cn/20261211/f81022857be1425281f4e49bfb286d86/c.html；归档路径：daily/policy-news/2026/12/2026-12-14.md
+- ID/规范化键：https://www.gzpec.cn/information/zxtz/202612/t20261211_37632.html；发布日期：2026-12-04（官网标注，URL目录为12月11日）；标题：广州电力交易中心发布绿证规则及平台功能培训通知；文号：未披露；阶段：新闻进展；URL：https://www.gzpec.cn/information/zxtz/202612/t20261211_37632.html；归档路径：daily/policy-news/2026/12/2026-12-14.md
+- ID/规范化键：政策|北京电力交易中心有限公司|京电交市〔2026〕86号|修订发布；发布日期：2026-11-24（行业协会转载公开日；12月11日首都电力交易中心转发线索，定向回溯；首次官方公开日待核）；标题：北京电力交易中心跨省跨区电力中长期交易实施细则修订印发；文号：京电交市〔2026〕86号；阶段：修订发布；URL：https://www.nxepta.com/epta/detail/1752；归档路径：daily/policy-news/2026/12/2026-12-14.md
+- ID/规范化键：https://www.nea.gov.cn/20261201/70c4b09e23d84cbba6f66ca2fd0c3385/c.html；发布日期：2026-12-01（能源局公开日，补录）；标题：东北区内省间D-3日绿电连续交易转入结算试运行；文号：未披露；阶段：新闻进展；URL：https://www.nea.gov.cn/20261201/70c4b09e23d84cbba6f66ca2fd0c3385/c.html；归档路径：daily/policy-news/2026/12/2026-12-14.md
+- ID/规范化键：https://news.mysteel.com/a/26121117/56791837C009F79B.html；发布日期：2026-12-11（媒体转载日及交易平台转发日期，首次正式公开日待核）；标题：京津唐电网电力中长期交易实施细则转发；文号：未披露；阶段：正式发布（转发报道，原文待核）；URL：https://news.mysteel.com/a/26121117/56791837C009F79B.html；归档路径：daily/policy-news/2026/12/2026-12-14.md
+- ID/规范化键：https://nyj.shandong.gov.cn/art/2026/12/10/art_59960_10315175.html；发布日期：2026-12-10（官网标注）；标题：山东部署2027年电力市场建设；文号：未披露；阶段：正式发布；URL：https://nyj.shandong.gov.cn/art/2026/12/10/art_59960_10315175.html；归档路径：daily/policy-news/2026/12/2026-12-14.md
+- ID/规范化键：https://xjdrc.xinjiang.gov.cn/xjfgw/c108299/202612/5312e9487a324af3a4b3b0ae05b54ff3.shtml；发布日期：2026-12-03（官网公开）；标题：新疆印发2027年电力中长期交易实施方案；文号：未披露；阶段：正式发布；URL：https://xjdrc.xinjiang.gov.cn/xjfgw/c108299/202612/5312e9487a324af3a4b3b0ae05b54ff3.shtml；归档路径：daily/policy-news/2026/12/2026-12-14.md
+- ID/规范化键：政策|国家能源局东北监管局、吉林省发展和改革委员会、吉林省能源局|东北监能市场〔2026〕62号|修订发布；发布日期：2026-12-04（官网标注）；标题：吉林省电力中长期市场实施细则补充规定印发；文号：东北监能市场〔2026〕62号；阶段：修订发布；URL：https://dbj.nea.gov.cn/xxgk/zcfg/202612/t20261208_313839.html；归档路径：daily/policy-news/2026/12/2026-12-14.md
+- ID/规范化键：https://dianli.mysteel.com/a/26121115/D81061A84B0C8BA1.html；发布日期：2026-12-11（媒体转载日）；标题：青海电力市场信用评价实施细则（试行）征求建议；文号：未披露；阶段：征求意见；URL：https://dianli.mysteel.com/a/26121115/D81061A84B0C8BA1.html；归档路径：daily/policy-news/2026/12/2026-12-14.md
