@@ -1,0 +1,25 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "not_offered",
+  "awards": [],
+  "body_sha256": "49df6bb2aa9bac987b5d749764f7589d4974e808d784956d4b9dacdef6e18e37",
+  "buyer": "国网(嘉兴)综合能源服务有限公司",
+  "channel": "doci-win",
+  "date": "2026-12-14",
+  "demand": [],
+  "lifecycle_key": "ZHNYJX20261101",
+  "notice_id": "2026121432318301",
+  "numbers": [
+    "ZHNYJX20261101"
+  ],
+  "org": "嘉兴恒创电力设计研究院有限公司",
+  "packages": [],
+  "published_at": "2026-12-14 15:17:07",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "候选",
+  "title": "国网（嘉兴）综合能源服务有限公司2026-2027年能耗监测辅助服务项目推荐的中标候选人公示",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2026121432318301_2018060501171107"
+}

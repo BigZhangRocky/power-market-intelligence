@@ -1,0 +1,25 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "unsupported_public_control",
+  "awards": [],
+  "body_sha256": null,
+  "buyer": "国网江苏省电力有限公司电力科学研究院",
+  "channel": "doci-change",
+  "date": "2026-12-14",
+  "demand": [],
+  "lifecycle_key": "10FW06",
+  "notice_id": "2612143389871021",
+  "numbers": [
+    "10FW06"
+  ],
+  "org": "国网江苏省电力有限公司电力科学研究院",
+  "packages": [],
+  "published_at": "2026-12-14",
+  "round": "未明示",
+  "source": "ecp",
+  "stage": "变更",
+  "title": "国网江苏电力电科院2026年第六次服务授权公开谈判采购变更公告1",
+  "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-change/2612143389871021_2018032900295987"
+}

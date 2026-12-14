@@ -1,0 +1,38 @@
+{
+  "amount_fields": [],
+  "attachment": {
+    "bytes": 38333,
+    "filename": "采购公告.zip",
+    "members": [
+      {
+        "bytes": 40216,
+        "file": "黑龙江省调在线安全稳定分析系统升级检测服务采购公告.docx",
+        "sha256": "a51d5703db22637b888da8bcae0036280b19017e3b367bd1c984bdb6644932da",
+        "status": "parsed"
+      }
+    ],
+    "sha256": "b6ed4fe74bf265442c4bd85324dc5df1bb49dd0edb39d2417422409149c972ac",
+    "url": "https://sgccetp.com.cn/ecpwcmcore/index/downLoadBid?noticeId=2026121432954935&noticeDetId="
+  },
+  "attachment_notes": [],
+  "attachment_status": "downloaded",
+  "awards": [],
+  "body_sha256": "f50bfefb1fd81d6bb65b29db40f4f1581752271399f4b1be707aef2a2102de6d",
+  "buyer": "南京南瑞信息通信科技有限公司",
+  "channel": "doci-bid",
+  "date": "2026-12-14",
+  "demand": [],
+  "lifecycle_key": "NARI-XTKJ-F30-202612024",
+  "notice_id": "2026121432954935",
+  "numbers": [
+    "NARI-XTKJ-F30-202612024"
+  ],
+  "org": "南京南瑞信息通信科技有限公司",
+  "packages": [],
+  "published_at": "2026-12-14",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "招标或采购",
+  "title": "黑龙江省调在线安全稳定分析系统升级检测服务",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-bid/2026121432954935_2018032900295987"
+}
