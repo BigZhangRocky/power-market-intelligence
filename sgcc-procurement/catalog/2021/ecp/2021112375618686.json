@@ -1,0 +1,25 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "not_offered",
+  "awards": [],
+  "body_sha256": "0ea6a3c3b05a482215dafa92c95d2c056e11d4a9e2140ee39b5b2b51d77f9c28",
+  "buyer": "国家电网有限公司",
+  "channel": "doci-win",
+  "date": "2021-11-23",
+  "demand": [],
+  "notice_id": "2021112375618686",
+  "numbers": [
+    "0711-21OTL13212019",
+    "0711-21OTL15412023"
+  ],
+  "org": "国家电网有限公司",
+  "packages": [],
+  "published_at": "2021-11-23 17:57:03",
+  "round": "未明示",
+  "source": "ecp",
+  "stage": "中标或成交",
+  "title": "国家电网有限公司2021年新增第十六批采购（2021年电网数字化服务项目竞争性谈判）成交结果公告",
+  "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2021112375618686_2018060501171111"
+}

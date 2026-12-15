@@ -1,0 +1,294 @@
+{
+  "start": "2015-01-01",
+  "end": "2026-12-09",
+  "collected_date": "2026-12-16",
+  "mode": "backfill",
+  "coverage_complete": false,
+  "records": [
+    {
+      "source": "ecp",
+      "notice_id": "2021112375618686",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2021112375618686_2018060501171111",
+      "date": "2021-11-23",
+      "numbers": [
+        "0711-21OTL13212019",
+        "0711-21OTL15412023"
+      ],
+      "stage": "中标或成交"
+    },
+    {
+      "source": "ecp",
+      "notice_id": "2021112375611037",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2021112375611037_2018060501171111",
+      "date": "2021-11-23",
+      "numbers": [
+        "0711-21OTL13112018"
+      ],
+      "stage": "中标或成交"
+    },
+    {
+      "source": "ecp",
+      "notice_id": "2021111841141474",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2021111841141474_2018060501171107",
+      "date": "2021-11-18",
+      "numbers": [],
+      "stage": "候选"
+    },
+    {
+      "source": "ecp",
+      "notice_id": "2021111841102787",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2021111841102787_2018060501171107",
+      "date": "2021-11-18",
+      "numbers": [],
+      "stage": "候选"
+    }
+  ],
+  "coverage": [
+    {
+      "source": "ecp",
+      "keyword": "数字化服务",
+      "robots": "no_response",
+      "list_status": "all_pages",
+      "outcomes": {
+        "new": 4
+      },
+      "detail_errors": [
+        {
+          "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-single/2021090698866304_2019102186483919",
+          "error": "详情栏目待验证：doci-single",
+          "status": "unsupported"
+        }
+      ],
+      "detail_budget": true,
+      "unresolved_details": 8,
+      "unresolved_attachments": 0,
+      "pages": [
+        {
+          "first_day": "2021-09-06",
+          "last_day": "2026-05-06",
+          "notice_ids": [
+            "2605066098753305",
+            "2601274297819268",
+            "2511263116120832",
+            "2509300833626092",
+            "2407300359648535",
+            "2407250315328914",
+            "2406240074336299",
+            "2021112375618686",
+            "2021112375611037",
+            "2021111841141474",
+            "2021111841102787",
+            "2021090698866304"
+          ],
+          "notices": [
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2605066098753305_2019071434439443",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2601274297819268_2019071434439443",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2511263116120832_2019071434439443",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doc-com/2509300833626092_2019071434439443",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2407300359648535_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2407250315328914_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2406240074336299_2018032700291334",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2021112375618686_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2021112375611037_2018060501171111",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2021111841141474_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2021111841102787_2018060501171107",
+            "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-single/2021090698866304_2019102186483919"
+          ],
+          "page": 1,
+          "request": {
+            "json": {
+              "index": "1",
+              "keyWord": "数字化服务",
+              "searchValue": "",
+              "size": 20
+            },
+            "method": "POST",
+            "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/searchList"
+          },
+          "rows": 12,
+          "signature": "53660c1b68196c24d5df974072f1e2d0468a8336a3ccadc31f286267e61b3213",
+          "total": 12
+        }
+      ]
+    },
+    {
+      "source": "ecp",
+      "keyword": "国网数字化",
+      "robots": "no_response",
+      "list_status": "all_pages",
+      "outcomes": {},
+      "detail_errors": [],
+      "detail_budget": false,
+      "unresolved_details": 0,
+      "unresolved_attachments": 0,
+      "pages": [
+        {
+          "first_day": null,
+          "last_day": null,
+          "notice_ids": [],
+          "notices": [],
+          "page": 1,
+          "request": {
+            "json": {
+              "index": "1",
+              "keyWord": "国网数字化",
+              "searchValue": "",
+              "size": 20
+            },
+            "method": "POST",
+            "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/searchList"
+          },
+          "rows": 0,
+          "signature": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "total": 0
+        }
+      ]
+    },
+    {
+      "source": "ecp",
+      "keyword": "数字化物资",
+      "robots": "no_response",
+      "list_status": "all_pages",
+      "outcomes": {},
+      "detail_errors": [],
+      "detail_budget": false,
+      "unresolved_details": 0,
+      "unresolved_attachments": 0,
+      "pages": [
+        {
+          "first_day": null,
+          "last_day": null,
+          "notice_ids": [],
+          "notices": [],
+          "page": 1,
+          "request": {
+            "json": {
+              "index": "1",
+              "keyWord": "数字化物资",
+              "searchValue": "",
+              "size": 20
+            },
+            "method": "POST",
+            "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/searchList"
+          },
+          "rows": 0,
+          "signature": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "total": 0
+        }
+      ]
+    },
+    {
+      "source": "ecp",
+      "keyword": "调度类硬件",
+      "robots": "no_response",
+      "list_status": "all_pages",
+      "outcomes": {},
+      "detail_errors": [],
+      "detail_budget": false,
+      "unresolved_details": 0,
+      "unresolved_attachments": 0,
+      "pages": [
+        {
+          "first_day": null,
+          "last_day": null,
+          "notice_ids": [],
+          "notices": [],
+          "page": 1,
+          "request": {
+            "json": {
+              "index": "1",
+              "keyWord": "调度类硬件",
+              "searchValue": "",
+              "size": 20
+            },
+            "method": "POST",
+            "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/searchList"
+          },
+          "rows": 0,
+          "signature": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "total": 0
+        }
+      ]
+    }
+  ],
+  "requests": [
+    {
+      "source": "ecp",
+      "method": "GET",
+      "url": "https://ecp.sgcc.com.cn/robots.txt",
+      "attempt": 1,
+      "error": "ConnectionError"
+    },
+    {
+      "source": "ecp",
+      "method": "POST",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/searchList",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "ecp",
+      "method": "POST",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/getNoticeWin",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "ecp",
+      "method": "POST",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/getNoticeWin",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "ecp",
+      "method": "POST",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/getNoticeWin",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "ecp",
+      "method": "POST",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/getNoticeWin",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "ecp",
+      "method": "POST",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/searchList",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "ecp",
+      "method": "POST",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/searchList",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "ecp",
+      "method": "POST",
+      "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/searchList",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    }
+  ],
+  "source_errors": [],
+  "uncovered_sources": [
+    "中国招标投标公共服务平台、旧平台迁移前缺少验证"
+  ],
+  "outcomes": {
+    "new": 4
+  }
+}
