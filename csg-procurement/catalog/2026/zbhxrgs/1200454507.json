@@ -1,0 +1,25 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [
+    "daily/procurement/2026/12/2026-12-14.md",
+    "indexes/2026/12/procurement.md"
+  ],
+  "attachment_labels": [],
+  "body_sha256": "58cdd4b9c7ce36f786f316b76f2cf2aabf1fd65d7394b789acff6ffcf28a3495",
+  "channel": "公示公告",
+  "date": "2026-12-15",
+  "numbers": [
+    "CG0000022002427997"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "name": "标包1：电网三年方式异构边界数据处理及智能化分析关键技术研究"
+    }
+  ],
+  "published_at": "2026-12-15 10:10:20",
+  "stage": "中标",
+  "stage_group": "CG0000022002427997|中标",
+  "title": "南方总调电网三年方式异构边界数据处理及智能化分析关键技术研究项目中标公告",
+  "url": "https://www.bidding.csg.cn/zbhxrgs/1200454507.jhtml"
+}

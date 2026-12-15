@@ -1,0 +1,25 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [
+    "daily/procurement/2026/12/2026-12-14.md",
+    "indexes/2026/12/procurement.md"
+  ],
+  "attachment_labels": [],
+  "body_sha256": "e55a784af8c2e58f259d06ca17f231e8ca750d6149453d5e91f481adbd8d27d3",
+  "channel": "公示公告",
+  "date": "2026-12-15",
+  "numbers": [
+    "CG0000022002446727"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "name": "南方总调基于大模型的新能源并网业务数字化监督技术研究项目"
+    }
+  ],
+  "published_at": "2026-12-15 11:05:23",
+  "stage": "中标",
+  "stage_group": "CG0000022002446727|中标",
+  "title": "南方总调基于大模型的新能源并网业务数字化监督技术研究项目中标公告",
+  "url": "https://www.bidding.csg.cn/zbhxrgs/1200454536.jhtml"
+}
