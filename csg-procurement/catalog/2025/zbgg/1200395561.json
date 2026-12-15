@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "49720d99b3e32fe0c54ed32168aef17ef2436abc4048b86c554e1ca7264b3cd6",
+  "channel": "招标公告",
+  "date": "2025-05-30",
+  "numbers": [
+    "CG2000022002039761"
+  ],
+  "org": "南方电网澜湄国际能源有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "3205.577279"
+      },
+      "name": "包1：南方电网澜湄国际能源有限责任公司2025年老挝调度自动化系统建设项目系统建设及厂站调试运维项目"
+    }
+  ],
+  "published_at": "2025-05-30 14:46:39",
+  "stage": "招标",
+  "stage_group": "CG2000022002039761|招标",
+  "title": "南方电网澜湄国际能源有限责任公司2025年老挝调度自动化系统建设项目系统建设及厂站调试运维项目工程类专项招标（公开招标）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200395561.jhtml"
+}

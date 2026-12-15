@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "dac553072c8a80e56d716f10ce9ba7756c6163ba61c694e74418ae05e69ed1e4",
+  "channel": "招标公告",
+  "date": "2023-11-13",
+  "numbers": [
+    "CG1800022001639677",
+    "CG18000220016396771"
+  ],
+  "org": "广州电力交易中心有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "156"
+      },
+      "name": "南方区域电力市场生态智能服务"
+    }
+  ],
+  "published_at": "2023-11-13 16:29:32",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南方区域电力市场生态智能服务招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200344531.jhtml"
+}

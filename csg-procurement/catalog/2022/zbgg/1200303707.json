@@ -1,0 +1,28 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "4091696efb91304cd2d4489ab244a71877f91fa3ee024dac0aebd9bb8c7ccbf4",
+  "channel": "招标公告",
+  "date": "2022-01-07",
+  "numbers": [
+    "0002200000086512"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "14.03"
+      },
+      "name": "南网总调科研基地自动化机房UPS扩容、精密空调双电源改造项目监理"
+    }
+  ],
+  "published_at": "2022-01-07 10:09:35",
+  "stage": "招标",
+  "stage_group": "0002200000086512|招标",
+  "title": "南网总调科研基地自动化机房UPS扩容、精密空调双电源改造项目监理招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200303707.jhtml"
+}

@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "b8c7b3ce4f8441854c13983adfd6fe84d98a447c70d8289b56b2291335598924",
+  "channel": "非招标公告",
+  "date": "2024-12-20",
+  "numbers": [
+    "CG0900062001965568"
+  ],
+  "org": "深圳供电局有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "5.46"
+      },
+      "name": "深圳南方电网深港科技创新有限公司2024年、2025年财务决算辅助服务项目"
+    }
+  ],
+  "published_at": "2024-12-20 16:49:19",
+  "stage": "非招标采购",
+  "stage_group": "CG0900062001965568|非招标采购",
+  "title": "深圳南方电网深港科技创新有限公司2024年、2025年财务决算辅助服务项目竞争性谈判(二次采购)采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200382896.jhtml"
+}

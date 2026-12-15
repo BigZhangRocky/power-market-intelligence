@@ -1,0 +1,229 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "2e20e19e15ef897ef633741e22a25937bfd3311b83bddbf811ea1b92c4067fcd",
+  "channel": "招标公告",
+  "date": "2026-04-24",
+  "numbers": [
+    "CG0600022002281204"
+  ],
+  "org": "贵州电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "416"
+      },
+      "name": "【1-1】安全稳定控制装置（毕节、安顺）"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "388"
+      },
+      "name": "【1-2】安全稳定控制装置（遵义）"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "356"
+      },
+      "name": "【1-3】安全稳定控制装置（都匀）"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "240"
+      },
+      "name": "【2-1】调度自动化系统设备（商用密码）"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "226.526"
+      },
+      "name": "【2-2】调度自动化系统设备（机房辅助设施）"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "21"
+      },
+      "name": "【2-3】调度自动化系统设备（权限管理）"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "149.171"
+      },
+      "name": "【3-1】通信网管及业务系统安全防护设备"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "138"
+      },
+      "name": "【4-1】WAPI网络设备（铜仁、贵阳、遵义）"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "50"
+      },
+      "name": "【5-1】语音交换及辅助设备"
+    },
+    {
+      "ceiling": {
+        "column": "明细最高限价（万元）",
+        "value_text": "143"
+      },
+      "name": "【1-1】安全稳定控制装置（毕节、安顺）"
+    },
+    {
+      "ceiling": {
+        "column": "明细最高限价（万元）",
+        "value_text": "73"
+      },
+      "name": "【1-1】安全稳定控制装置（毕节、安顺）"
+    },
+    {
+      "ceiling": {
+        "column": "明细最高限价（万元）",
+        "value_text": "70"
+      },
+      "name": "【1-1】安全稳定控制装置（毕节、安顺）"
+    },
+    {
+      "ceiling": {
+        "column": "明细最高限价（万元）",
+        "value_text": "60"
+      },
+      "name": "【1-1】安全稳定控制装置（毕节、安顺）"
+    },
+    {
+      "ceiling": {
+        "column": "明细最高限价（万元）",
+        "value_text": "88"
+      },
+      "name": "【1-2】安全稳定控制装置（遵义）"
+    },
+    {
+      "ceiling": {
+        "column": "明细最高限价（万元）",
+        "value_text": "60"
+      },
+      "name": "【1-2】安全稳定控制装置（遵义）"
+    },
+    {
+      "ceiling": {
+        "column": "明细最高限价（万元）",
+        "value_text": "240"
+      },
+      "name": "【1-2】安全稳定控制装置（遵义）"
+    },
+    {
+      "ceiling": {
+        "column": "明细最高限价（万元）",
+        "value_text": "70"
+      },
+      "name": "【1-3】安全稳定控制装置（都匀）"
+    },
+    {
+      "ceiling": {
+        "column": "明细最高限价（万元）",
+        "value_text": "76"
+      },
+      "name": "【1-3】安全稳定控制装置（都匀）"
+    },
+    {
+      "ceiling": {
+        "column": "明细最高限价（万元）",
+        "value_text": "65"
+      },
+      "name": "【2-1】调度自动化系统设备（商用密码）"
+    },
+    {
+      "ceiling": {
+        "column": "明细最高限价（万元）",
+        "value_text": "95"
+      },
+      "name": "【2-1】调度自动化系统设备（商用密码）"
+    },
+    {
+      "ceiling": {
+        "column": "明细最高限价（万元）",
+        "value_text": "80"
+      },
+      "name": "【2-1】调度自动化系统设备（商用密码）"
+    },
+    {
+      "ceiling": {
+        "column": "明细最高限价（万元）",
+        "value_text": "155.036"
+      },
+      "name": "【2-2】调度自动化系统设备（机房辅助设施）"
+    },
+    {
+      "ceiling": {
+        "column": "明细最高限价（万元）",
+        "value_text": "71.49"
+      },
+      "name": "【2-2】调度自动化系统设备（机房辅助设施）"
+    },
+    {
+      "ceiling": {
+        "column": "明细最高限价（万元）",
+        "value_text": "21"
+      },
+      "name": "【2-3】调度自动化系统设备（权限管理）"
+    },
+    {
+      "ceiling": {
+        "column": "明细最高限价（万元）",
+        "value_text": "149.171"
+      },
+      "name": "【3-1】通信网管及业务系统安全防护设备"
+    },
+    {
+      "ceiling": {
+        "column": "明细最高限价（万元）",
+        "value_text": "36"
+      },
+      "name": "【4-1】WAPI网络设备（铜仁、贵阳、遵义）"
+    },
+    {
+      "ceiling": {
+        "column": "明细最高限价（万元）",
+        "value_text": "54.4"
+      },
+      "name": "【4-1】WAPI网络设备（铜仁、贵阳、遵义）"
+    },
+    {
+      "ceiling": {
+        "column": "明细最高限价（万元）",
+        "value_text": "21.6"
+      },
+      "name": "【4-1】WAPI网络设备（铜仁、贵阳、遵义）"
+    },
+    {
+      "ceiling": {
+        "column": "明细最高限价（万元）",
+        "value_text": "26"
+      },
+      "name": "【4-1】WAPI网络设备（铜仁、贵阳、遵义）"
+    },
+    {
+      "ceiling": {
+        "column": "明细最高限价（万元）",
+        "value_text": "50"
+      },
+      "name": "【5-1】语音交换及辅助设备"
+    }
+  ],
+  "published_at": "2026-04-24 14:16:39",
+  "stage": "招标",
+  "stage_group": "CG0600022002281204|招标",
+  "title": "贵州电网有限责任公司物资类2026年（安全稳定控制装置、调度自动化系统设备等）公开招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200428084.jhtml"
+}

@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "fb1965d5a58d36e914d5dd0b6e9744c1e64effc4c5c0dfdf9ed6a5e5e23634e2",
+  "channel": "非招标公告",
+  "date": "2022-02-09",
+  "numbers": [
+    "0006200000087824",
+    "00062000000878241"
+  ],
+  "org": "南方电网数字电网研究院有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "61.9"
+      },
+      "name": "智慧能源硬件在环仿真测试辅助设备采购"
+    }
+  ],
+  "published_at": "2022-02-09 17:04:47",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "2022年南网数研院智慧能源硬件在环仿真测试辅助设备采购采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200305164.jhtml"
+}

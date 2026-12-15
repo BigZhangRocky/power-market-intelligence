@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "80a57e5aaf72d16a2aa1104b9f67dbf9811bf7bd1ae391a00678a3aa364a3489",
+  "channel": "招标公告",
+  "date": "2021-10-26",
+  "numbers": [
+    "0002200000085624"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "135"
+      },
+      "name": "南方电网电力市场交易及电力市场化改革关键问题研究"
+    }
+  ],
+  "published_at": "2021-10-26 17:02:04",
+  "stage": "招标",
+  "stage_group": "0002200000085624|招标",
+  "title": "南网科研院南方电网电力市场交易及电力市场化改革关键问题研究招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200298847.jhtml"
+}

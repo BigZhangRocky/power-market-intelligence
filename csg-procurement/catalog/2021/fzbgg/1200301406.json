@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "834560588be68543749036b66d1c24487f578172a7a2441b904f8e0ba87a0f11",
+  "channel": "非招标公告",
+  "date": "2021-12-03",
+  "numbers": [
+    "0006200000086090",
+    "00062000000860901"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "21"
+      },
+      "name": "智能输变电装备材料生产应用示范平台用仿真工作站采购"
+    }
+  ],
+  "published_at": "2021-12-03 09:23:48",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "南网科研院智能输变电装备材料生产应用示范平台用仿真工作站采购(二次采购)采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200301406.jhtml"
+}

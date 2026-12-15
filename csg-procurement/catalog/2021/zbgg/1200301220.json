@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "5fe92a8d4ed94240fcea08f83f94c659a7612d53f3c8964a9ade3d990ed8de40",
+  "channel": "招标公告",
+  "date": "2021-12-01",
+  "numbers": [
+    "0002200000085907",
+    "00022000000859071"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "12"
+      },
+      "name": "南网总调与调峰调频生产检修试验基地互联光通信设备改造"
+    }
+  ],
+  "published_at": "2021-12-01 10:10:37",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南网总调与调峰调频生产检修试验基地互联光通信设备改造招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200301220.jhtml"
+}

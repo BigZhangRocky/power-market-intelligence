@@ -1,0 +1,35 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [
+    "daily/procurement/2026/12/2026-12-14.md",
+    "indexes/2026/12/procurement.md"
+  ],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "9b13d0d70ea69ae8899a4cddc2554d747a896c0184dfac9405a9ebefd06712e7",
+  "channel": "招标公告",
+  "date": "2026-10-28",
+  "numbers": [
+    "CG0300022002409097"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标单价限价",
+        "value_text": "937元（人/天）"
+      },
+      "estimate": {
+        "column": "标的预计采购金额（万元）",
+        "value_text": "3539.854"
+      },
+      "name": "广东电网有限责任公司2027-2029年度调度自动化主站系统集成商维保（非原厂商）服务"
+    }
+  ],
+  "published_at": "2026-10-28 18:15:25",
+  "stage": "招标",
+  "stage_group": "CG0300022002409097|招标",
+  "title": "广东电网有限责任公司2027-2029年度系统运行服务类第八批框架招标（调度自动化主站系统集成商维保（非原厂商））招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200447611.jhtml"
+}

@@ -1,0 +1,79 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "4c5d1497b18cc5e3b0ea98677ffd5ab0e44c488bee9d727e507585c350613fa4",
+  "channel": "招标公告",
+  "date": "2025-04-02",
+  "numbers": [
+    "CG0600022001926293"
+  ],
+  "org": "贵州电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "16"
+      },
+      "name": "【2-4】入侵防御系统"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "95.4"
+      },
+      "name": "【7-2】调度自动化系统设备"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "179"
+      },
+      "name": "【8-1】防病毒系统"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "29.75"
+      },
+      "name": "【12-2】主站端二次安防其他装置"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "40"
+      },
+      "name": "【22-1】VPN装置"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "16.78"
+      },
+      "name": "【24-1】厂站自动化系统设备"
+    },
+    {
+      "name": "【2-4】入侵防御系统"
+    },
+    {
+      "name": "【7-2】调度自动化系统设备"
+    },
+    {
+      "name": "【8-1】防病毒系统"
+    },
+    {
+      "name": "【12-2】主站端二次安防其他装置"
+    },
+    {
+      "name": "【22-1】VPN装置"
+    },
+    {
+      "name": "【24-1】厂站自动化系统设备"
+    }
+  ],
+  "published_at": "2025-04-02 19:25:13",
+  "stage": "招标",
+  "stage_group": "CG0600022001926293|招标",
+  "title": "贵州电网有限责任公司物资类2025年安全隔离网闸、调度自动化系统设备等公开招标(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200390579.jhtml"
+}

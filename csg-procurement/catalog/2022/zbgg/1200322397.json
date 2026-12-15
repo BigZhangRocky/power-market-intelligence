@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "2e079e370d7b61249d04163ca14f1f5e72c46947f5c9458fd5ae0c47cb146a9b",
+  "channel": "招标公告",
+  "date": "2022-11-21",
+  "numbers": [
+    "0002200000091740",
+    "00022000000917401"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "841.5"
+      },
+      "name": "支撑虚拟电厂参与不同层级电力市场的市场机制及智能调控功能模块研究"
+    }
+  ],
+  "published_at": "2022-11-21 11:01:57",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南网科研院支撑虚拟电厂参与不同层级电力市场的市场机制及智能调控功能模块研究招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200322397.jhtml"
+}

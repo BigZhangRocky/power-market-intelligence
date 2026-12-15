@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "3be575af710e0509c84f47010f9593752eb70337c8ff2c48c790dc5fb4cbe91b",
+  "channel": "招标公告",
+  "date": "2022-03-25",
+  "numbers": [
+    "CG0300022001514914",
+    "CG03000220015149141"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "210"
+      },
+      "name": "电力市场交易数字化应用建设（现货及中长期交易应用升级）软硬件采购"
+    }
+  ],
+  "published_at": "2022-03-25 17:15:15",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "广东电网有限责任公司电力市场交易数字化应用建设（现货及中长期交易应用升级）软硬件采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200307411.jhtml"
+}

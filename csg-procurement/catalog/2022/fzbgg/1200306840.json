@@ -1,0 +1,138 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "f72aa724b6ea194b9dd81236c123496cbba567ec01733325842c9183fc7a0387",
+  "channel": "非招标公告",
+  "date": "2022-03-15",
+  "numbers": [
+    "0006200000088434"
+  ],
+  "org": "广州供电局有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "/"
+      },
+      "name": "SF6气体泄漏监测报警装置【1】"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "/"
+      },
+      "name": "电能质量监测装置【1】"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "/"
+      },
+      "name": "专用接地箱【1】"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "/"
+      },
+      "name": "10kV配网仿真智能培训系统【1】"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "/"
+      },
+      "name": "钢芯耐热铝合金绞线【1】"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "/"
+      },
+      "name": "火灾自动报警系统【1】"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "/"
+      },
+      "name": "1型声级计【1】"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "/"
+      },
+      "name": "X射线荧光光谱仪【1】"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "/"
+      },
+      "name": "便携式振动分析仪【1】"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "/"
+      },
+      "name": "电容式电压互感器【1】"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "/"
+      },
+      "name": "高纯氢发生器【1】"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "/"
+      },
+      "name": "涡流检测仪【1】"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "/"
+      },
+      "name": "无线电干扰测试仪【1】"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "/"
+      },
+      "name": "油浸式电流互感器【1】"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "/"
+      },
+      "name": "智能变压器综合参数测试仪【1】"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "/"
+      },
+      "name": "智能网关【1】"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "/"
+      },
+      "name": "综合检测仪【1】"
+    }
+  ],
+  "published_at": "2022-03-15 15:34:58",
+  "stage": "非招标采购",
+  "stage_group": "0006200000088434|非招标采购",
+  "title": "广州供电局2022年2月专项变电一次（智能网关等）、线路（专用接地箱）、仪器仪表（智能变压器综合参数测试仪等）、配网（10kV配网仿真智能培训系统）物资公开竞争性谈判采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200306840.jhtml"
+}

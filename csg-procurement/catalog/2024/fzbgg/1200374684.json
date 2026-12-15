@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "c9bd003ebe659756e3145a2bcbfb567bc980d745d87176e0d139a589eb41d008",
+  "channel": "非招标公告",
+  "date": "2024-10-17",
+  "numbers": [
+    "CG0300062001903957"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价(万元)",
+        "value_text": "45.80"
+      },
+      "estimate": {
+        "column": "预计采购金额(万元)",
+        "value_text": "45.80"
+      },
+      "name": "广东电力通信科技有限公司2024年度财务辅助服务项目"
+    }
+  ],
+  "published_at": "2024-10-17 18:52:19",
+  "stage": "非招标采购",
+  "stage_group": "CG0300062001903957|非招标采购",
+  "title": "广东电力通信科技有限公司2024年度财务辅助服务项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200374684.jhtml"
+}

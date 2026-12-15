@@ -1,0 +1,35 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "40543d9f052e64d946eac21604bf22c92d7ba6dc39091f3cc481462cad77d91a",
+  "channel": "招标公告",
+  "date": "2022-03-08",
+  "numbers": [
+    "0002200000087505"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "426"
+      },
+      "name": "南网总调电厂DMZ区资源池及网络安全设备加装（电厂DMZ区资源池部分）"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "322"
+      },
+      "name": "南网总调电厂DMZ区资源池及网络安全设备加装（DMZ区网络安全设备加装部分）"
+    }
+  ],
+  "published_at": "2022-03-08 11:45:56",
+  "stage": "招标",
+  "stage_group": "0002200000087505|招标",
+  "title": "南网总调电厂DMZ区资源池及网络安全设备加装项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200306478.jhtml"
+}

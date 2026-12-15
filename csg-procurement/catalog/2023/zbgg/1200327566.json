@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "961733c739bc2c036311ec8e68ecf43cf2ab0d17cc69dcb5705b6cf00ad1e847",
+  "channel": "招标公告",
+  "date": "2023-02-09",
+  "numbers": [
+    "CG4900022001563438",
+    "CG49000220015634381"
+  ],
+  "org": "中国南方电网有限责任公司北京分公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "60"
+      },
+      "name": "全国统一电力市场体系下南方电网经营区内地方电网与大电网协同规范发展的体制机制研究资源"
+    }
+  ],
+  "published_at": "2023-02-09 16:02:38",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "全国统一电力市场体系下南方电网经营区内地方电网与大电网协同规范发展的体制机制研究资源招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200327566.jhtml"
+}

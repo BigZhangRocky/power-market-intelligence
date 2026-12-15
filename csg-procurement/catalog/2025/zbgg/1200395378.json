@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "8aa5de2ee8e819542f44bc8c231adca1f7b2b0d2296921540fa6b20bd42438c2",
+  "channel": "招标公告",
+  "date": "2025-05-29",
+  "numbers": [
+    "CG2000022002061122"
+  ],
+  "org": "南方电网澜湄国际能源有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "1584.0239"
+      },
+      "name": "包1：南方电网澜湄国际能源有限责任公司2025年老挝调度自动化系统建设项目调度主站功能用房改造及辅助系统建设项目"
+    }
+  ],
+  "published_at": "2025-05-29 11:05:01",
+  "stage": "招标",
+  "stage_group": "CG2000022002061122|招标",
+  "title": "南方电网澜湄国际能源有限责任公司2025年老挝调度自动化系统建设项目调度主站功能用房改造及辅助系统建设专项工程招标（公开招标）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200395378.jhtml"
+}

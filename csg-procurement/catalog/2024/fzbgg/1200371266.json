@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "9cc9f5842a5dfe5f77d7abec95f05ef03729155b397668ca9dd8839565ffe7cc",
+  "channel": "非招标公告",
+  "date": "2024-09-14",
+  "numbers": [
+    "CG3800062001837456"
+  ],
+  "org": "南方电网产业投资集团有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "详见投标报价明细表"
+      },
+      "name": "广东南海电力设计院工程有限公司2024-2025年勘察技术辅助服务框架采购标包1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "详见投标报价明细表"
+      },
+      "name": "广东南海电力设计院工程有限公司2024-2025年勘察技术辅助服务框架采购标包2"
+    }
+  ],
+  "published_at": "2024-09-14 09:46:56",
+  "stage": "非招标采购",
+  "stage_group": "CG3800062001837456|非招标采购",
+  "title": "广东南海电力设计院工程有限公司2024-2025年勘察技术辅助服务框架采购采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200371266.jhtml"
+}

@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "952b8bb5af2fff476990a75a0e3053d8a26ca116f477b19b187a6a0148c99902",
+  "channel": "招标公告",
+  "date": "2022-01-26",
+  "numbers": [
+    "0002200000087577"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "41"
+      },
+      "name": "南方电网保底通信网建设工程（南网总调）施工"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "6.749"
+      },
+      "name": "南方电网保底通信网建设工程（南网总调）监理"
+    }
+  ],
+  "published_at": "2022-01-26 15:07:42",
+  "stage": "招标",
+  "stage_group": "0002200000087577|招标",
+  "title": "南方电网保底通信网建设工程（南网总调）施工及监理招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200304703.jhtml"
+}

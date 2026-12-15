@@ -1,0 +1,32 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "8e852d9fc33c08926f686fca62d6203c5a6228bc3024cb42ab6e8140014dba30",
+  "channel": "招标公告",
+  "date": "2026-08-17",
+  "numbers": [
+    "CG0300022002341885"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标单价限价",
+        "value_text": "964元/（人·天）"
+      },
+      "estimate": {
+        "column": "标的预计采购金额（万元）",
+        "value_text": "109.5686"
+      },
+      "name": "广东电网有限责任公司2026年度调度自动化主站系统集成商维保（非原厂商）服务"
+    }
+  ],
+  "published_at": "2026-08-17 17:54:07",
+  "stage": "招标",
+  "stage_group": "CG0300022002341885|招标",
+  "title": "广东电网有限责任公司2026年系统运行服务类第二批维保框架招标（调度自动化主站系统非原厂商功能维保）(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200439485.jhtml"
+}

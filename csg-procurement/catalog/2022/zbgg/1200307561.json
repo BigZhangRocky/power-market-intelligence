@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "32f874a95c5415166a02b8537c85eab7afe5a78761d5f5190f084653c8ea909d",
+  "channel": "招标公告",
+  "date": "2022-03-29",
+  "numbers": [
+    "0002200000087895"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "/"
+      },
+      "name": "标包1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "/"
+      },
+      "name": "标包2"
+    }
+  ],
+  "published_at": "2022-03-29 14:50:00",
+  "stage": "招标",
+  "stage_group": "0002200000087895|招标",
+  "title": "南网总调2022-2023年度生产技改项目可研编制及勘察设计框架采购招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200307561.jhtml"
+}

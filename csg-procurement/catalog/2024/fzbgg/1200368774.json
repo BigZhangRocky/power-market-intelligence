@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "a2f26e4390a68f4cb34b45ef8b13f8d91750b3c93ccfd8b288b5e9bde9db8928",
+  "channel": "非招标公告",
+  "date": "2024-08-23",
+  "numbers": [
+    "CG0500062001841145"
+  ],
+  "org": "云南电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "包1"
+    }
+  ],
+  "published_at": "2024-08-23 14:27:30",
+  "stage": "非招标采购",
+  "stage_group": "CG0500062001841145|非招标采购",
+  "title": "云南电网有限责任公司2024-2026年报销单据原始凭证影像扫描辅助服务类框架采购（公开竞争性谈判）采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200368774.jhtml"
+}

@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "429990dcdbd8aeaf85586c0820e1d885e615ec81b26cbddfff2833bf11ed6685",
+  "channel": "招标公告",
+  "date": "2021-09-10",
+  "numbers": [
+    "0002200000082117",
+    "00022000000821171"
+  ],
+  "org": "广州电力交易中心有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "290"
+      },
+      "name": "面向碳达峰碳中和的源网荷储一体化新型电力市场体系研究"
+    }
+  ],
+  "published_at": "2021-09-10 10:09:56",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "面向碳达峰碳中和的源网荷储一体化新型电力市场体系研究(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200296205.jhtml"
+}

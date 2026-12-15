@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "aa28be32141b6d441c81728a812d4716006343567803728dcf7c960b25207298",
+  "channel": "招标公告",
+  "date": "2022-04-07",
+  "numbers": [
+    "0002200000088672"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "27.86"
+      },
+      "name": "南网总调语音视频局域网改造（施工部分）"
+    }
+  ],
+  "published_at": "2022-04-07 12:05:55",
+  "stage": "招标",
+  "stage_group": "0002200000088672|招标",
+  "title": "南网总调语音视频局域网改造（施工部分）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200307940.jhtml"
+}

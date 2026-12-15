@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "cd1819c4adf7a1eca1b28a6281749a2bf5a0d8580cd94b1e57a79b68c8ea7917",
+  "channel": "非招标公告",
+  "date": "2024-12-30",
+  "numbers": [
+    "CG1500062001960848"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "96.72"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "96.72"
+      },
+      "name": "南网技术公司安自装置标准化测试辅助服务"
+    }
+  ],
+  "published_at": "2024-12-30 18:08:12",
+  "stage": "非招标采购",
+  "stage_group": "CG1500062001960848|非招标采购",
+  "title": "南网技术公司安自装置标准化测试辅助服务采购采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200383927.jhtml"
+}

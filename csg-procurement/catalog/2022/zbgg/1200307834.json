@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "accc2f35d8bbf30673e2bf112e58d907a6db1c816ea25bcaa43fd929123d730c",
+  "channel": "招标公告",
+  "date": "2022-04-02",
+  "numbers": [
+    "0002200000085583"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "73.8"
+      },
+      "name": "新型电力系统下南方区域电力市场关键机制适应性研究"
+    }
+  ],
+  "published_at": "2022-04-02 16:05:54",
+  "stage": "招标",
+  "stage_group": "0002200000085583|招标",
+  "title": "新型电力系统下南方区域电力市场关键机制适应性研究(三次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200307834.jhtml"
+}

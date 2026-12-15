@@ -1,0 +1,56 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "92524c2eda0ffb82636286252e829d4eb445b5103ed1273601ba480a09a2b502",
+  "channel": "招标公告",
+  "date": "2022-12-02",
+  "numbers": [
+    "CG0300022001551890"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "19.7"
+      },
+      "name": "制度合规性梳理法律服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "155.83"
+      },
+      "name": "交易服务费管理平台建设"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "106.77"
+      },
+      "name": "交易组织校核回溯数字化应用建设"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "168.85"
+      },
+      "name": "广东电力市场驾驶舱专项技术服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "182.36"
+      },
+      "name": "电力市场风险监控数字化业务应用建设"
+    }
+  ],
+  "published_at": "2022-12-02 19:08:29",
+  "stage": "招标",
+  "stage_group": "CG0300022001551890|招标",
+  "title": "2022-2023年广东电力交易中心制度合规性梳理法律服务、交易服务费管理平台建设、交易组织校核回溯数字化应用建设、广东电力市场驾驶舱专项技术服务、电力市场风险监控数字化业务应用建设项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200323538.jhtml"
+}
