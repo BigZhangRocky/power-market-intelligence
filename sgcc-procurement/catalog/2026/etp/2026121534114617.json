@@ -1,0 +1,31 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "not_offered",
+  "awards": [
+    {
+      "分包编号": "包1",
+      "分标名称": "平台数据治理辅助服务",
+      "分标编号": "标1"
+    }
+  ],
+  "body_sha256": "19790e0828c460afcce3c5712f13621545ef2ce85aec280f4fa2214dd04a1608",
+  "buyer": "国网电力科学研究院武汉南瑞有限责任公司",
+  "channel": "doci-win",
+  "date": "2026-12-15",
+  "demand": [],
+  "lifecycle_key": "NARI-WHNR-WHNR01-20260182",
+  "notice_id": "2026121534114617",
+  "numbers": [
+    "NARI-WHNR-WHNR01-20260182"
+  ],
+  "org": "武汉武咨招标代理有限公司",
+  "packages": [],
+  "published_at": "2026-12-15 10:38:12",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "候选",
+  "title": "平台数据治理辅助服务推荐的成交候选人公示 各相关应答人：",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2026121534114617_2018060501171107"
+}

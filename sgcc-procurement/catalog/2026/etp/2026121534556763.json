@@ -1,0 +1,38 @@
+{
+  "amount_fields": [],
+  "attachment": {
+    "bytes": 37867,
+    "filename": "采购公告.zip",
+    "members": [
+      {
+        "bytes": 42491,
+        "file": "国网上海电力电科院（华东电试院）2026年第十二次服务授权谈判采购采购公告.docx",
+        "sha256": "eae644afbc10aa42b1a7e32388e57bead4884ff6f1965da86b8de2d0b317e55b",
+        "status": "parsed"
+      }
+    ],
+    "sha256": "f5b6fcb7e42d9ee195dacfbf28f2a93af3fb0484dbd5a6d2d739f112beb5abe7",
+    "url": "https://sgccetp.com.cn/ecpwcmcore/index/downLoadBid?noticeId=2026121534556763&noticeDetId="
+  },
+  "attachment_notes": [],
+  "attachment_status": "downloaded",
+  "awards": [],
+  "body_sha256": "234b44eadae88d3b7693cf5cebd6e87db210c872be5f5b876b2b92aa166099c2",
+  "buyer": "国网上海市电力公司电力科学研究院",
+  "channel": "doci-bid",
+  "date": "2026-12-15",
+  "demand": [],
+  "lifecycle_key": "CY0926SDSF12",
+  "notice_id": "2026121534556763",
+  "numbers": [
+    "CY0926SDSF12"
+  ],
+  "org": "国网上海市电力公司电力科学研究院",
+  "packages": [],
+  "published_at": "2026-12-15",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "招标或采购",
+  "title": "国网上海电力电科院（华东电试院）2026年第十二次服务授权谈判采购",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-bid/2026121534556763_2018032900295987"
+}

@@ -1,0 +1,42 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "not_offered",
+  "awards": [
+    {
+      "分标编号": "标1",
+      "包号": "包1",
+      "成交人": "郑州三晖电气股份有限公司"
+    }
+  ],
+  "body_sha256": "d75c14869f359f7a662f2eefe7a8992ef59b134976e128a562201bcd3191f667",
+  "buyer": "国电南瑞南京控制系统有限公司",
+  "channel": "doci-win",
+  "date": "2026-12-16",
+  "demand": [],
+  "lifecycle_key": "NARI-YDGS-D80-20261203",
+  "notice_id": "2026121635905784",
+  "numbers": [
+    "NARI-YDGS-D80-20261203"
+  ],
+  "org": "国电南瑞用电分公司",
+  "packages": [
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "标1",
+      "package_name": "包1",
+      "package_numbers": [],
+      "project_units": []
+    }
+  ],
+  "published_at": "2026-12-16 00:12:55",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "中标或成交",
+  "title": "国网黑龙江营销服务中心2026年模块检测流水线运维及生产辅助项目-计量生产辅助服务成交公告",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2026121635905784_2018060501171111"
+}

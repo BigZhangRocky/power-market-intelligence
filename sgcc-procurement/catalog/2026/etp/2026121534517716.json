@@ -1,0 +1,38 @@
+{
+  "amount_fields": [],
+  "attachment": {
+    "bytes": 44947,
+    "filename": "采购公告.zip",
+    "members": [
+      {
+        "bytes": 47036,
+        "file": "国网上海电力电科院（璞能）2026年第十二次服务授权谈判采购采购公告.docx",
+        "sha256": "4e339d6c1bf7d1482b061d93204240eb4956aab8dba22ce47a4712a08d345786",
+        "status": "parsed"
+      }
+    ],
+    "sha256": "540bdbfdd9b085772d3d5545bfe2ad718010de04fd599ad72de8e507074b3213",
+    "url": "https://sgccetp.com.cn/ecpwcmcore/index/downLoadBid?noticeId=2026121534517716&noticeDetId="
+  },
+  "attachment_notes": [],
+  "attachment_status": "downloaded",
+  "awards": [],
+  "body_sha256": "faa26486228a14c8f034fcbfcc13cedccb67fe61f93a1e90b755d1b97377e14e",
+  "buyer": "国网上海市电力公司电力科学研究院",
+  "channel": "doci-bid",
+  "date": "2026-12-15",
+  "demand": [],
+  "lifecycle_key": "CY0926SPNF12",
+  "notice_id": "2026121534517716",
+  "numbers": [
+    "CY0926SPNF12"
+  ],
+  "org": "国网上海市电力公司电力科学研究院",
+  "packages": [],
+  "published_at": "2026-12-15",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "招标或采购",
+  "title": "国网上海电力电科院（璞能）2026年第十二次服务授权谈判采购",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-bid/2026121534517716_2018032900295987"
+}
