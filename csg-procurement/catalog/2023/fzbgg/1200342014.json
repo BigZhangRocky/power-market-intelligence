@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "2fd36697b815a7c504b03b4d87b28f4e67b5ebf2361b7196fddf18785010e60e",
+  "channel": "非招标公告",
+  "date": "2023-10-13",
+  "numbers": [
+    "CG3800062001592855",
+    "CG38000620015928551"
+  ],
+  "org": "南方电网产业投资集团有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "88"
+      },
+      "name": "南方电网产业投资集团有限责任公司2023至2025年财务辅助服务项目"
+    }
+  ],
+  "published_at": "2023-10-13 14:23:21",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "南方电网产业投资集团有限责任公司2023至2025年财务辅助服务采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200342014.jhtml"
+}

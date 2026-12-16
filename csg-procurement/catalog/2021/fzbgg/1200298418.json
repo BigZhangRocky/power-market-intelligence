@@ -1,0 +1,29 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "e77684f01385d0b3659892db88218dd25bb6868bab40dd6a1fef949e6e3e5ff2",
+  "channel": "非招标公告",
+  "date": "2021-10-19",
+  "numbers": [
+    "0006200000085160"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "18"
+      },
+      "name": "基于PSCAD/EMTDC的考虑饱和特性和结构特点的变压器仿真模块自定义开发采购"
+    }
+  ],
+  "published_at": "2021-10-19 16:59:49",
+  "stage": "非招标采购",
+  "stage_group": "0006200000085160|非招标采购",
+  "title": "南网科研院基于PSCAD/EMTDC的考虑饱和特性和结构特点的变压器仿真模块自定义开发采购采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200298418.jhtml"
+}

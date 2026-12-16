@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "28d66caabcf70661bce39aa7d80d0129def36a941f0431837d61cfeb46645d91",
+  "channel": "招标公告",
+  "date": "2026-09-24",
+  "numbers": [
+    "CG2100022002417115"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "163.577824"
+      },
+      "name": "2026年人工智能公司电力AI原生产业理论与场景生态研究技术咨询服务项目"
+    }
+  ],
+  "published_at": "2026-09-24 18:29:05",
+  "stage": "招标",
+  "stage_group": "CG2100022002417115|招标",
+  "title": "2026年人工智能公司电力AI原生产业理论与场景生态研究技术咨询服务项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200444129.jhtml"
+}

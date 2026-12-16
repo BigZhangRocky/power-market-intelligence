@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "afa0c92e786abecf347f820fe3b4750b890c6090970ffa07f25a13933627dcdb",
+  "channel": "招标公告",
+  "date": "2023-12-18",
+  "numbers": [
+    "CG0000022001616311"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "630"
+      },
+      "name": "考虑不确定性的多层次电力市场联合仿真系统研发及应用（课题1-4）"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "219"
+      },
+      "name": "考虑不确定性的多层次电力市场联合仿真系统研发及应用（课题5）"
+    }
+  ],
+  "published_at": "2023-12-18 13:52:17",
+  "stage": "招标",
+  "stage_group": "CG0000022001616311|招标",
+  "title": "考虑不确定性的多层次电力市场联合仿真系统研发及应用招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200347703.jhtml"
+}

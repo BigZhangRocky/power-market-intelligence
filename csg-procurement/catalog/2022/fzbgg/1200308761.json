@@ -1,0 +1,43 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "3fad62a9ca37507215878fc933c9e61b06c6c53b79b6aa07c2754f464fc12f1b",
+  "channel": "非招标公告",
+  "date": "2022-04-21",
+  "numbers": [
+    "0006200000088776"
+  ],
+  "org": "调峰调频发电公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "/"
+      },
+      "name": "调峰调频公司生产检修试验基地仿真教学区建设"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "/"
+      },
+      "name": "深圳宝清电池储能站监控系统改造"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "359.753879"
+      },
+      "name": "惠蓄公司2022-2025年建筑物日常维修"
+    }
+  ],
+  "published_at": "2022-04-21 09:57:31",
+  "stage": "非招标采购",
+  "stage_group": "0006200000088776|非招标采购",
+  "title": "调峰调频公司2022年4月工程施工类项目公开竞争性谈判（生产检修试验基地仿真教学区建设、宝清储能站监控系统改造、惠蓄2022-2025年建筑物日常维修）采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200308761.jhtml"
+}

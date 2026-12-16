@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "afe85c8f42d840bd50a44f214b705466b72bcde92f5624394416e08b6f18769e",
+  "channel": "招标公告",
+  "date": "2022-06-13",
+  "numbers": [
+    "0002200000089521"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "145"
+      },
+      "name": "南网总调提升故障快切可靠性的二次回路关键环节分析模块建设"
+    }
+  ],
+  "published_at": "2022-06-13 10:03:24",
+  "stage": "招标",
+  "stage_group": "0002200000089521|招标",
+  "title": "南网总调提升故障快切可靠性的二次回路关键环节分析模块建设招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200311700.jhtml"
+}

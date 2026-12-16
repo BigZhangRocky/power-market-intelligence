@@ -1,0 +1,28 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "2150b5b741097aa3fc638453694c134092ee20a272279e1875e78f8d2d927380",
+  "channel": "非招标公告",
+  "date": "2023-10-19",
+  "numbers": [
+    "CG0300062001627731"
+  ],
+  "org": "广东电力通信科技有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "42.6"
+      },
+      "name": "广东电力通信科技有限公司2023年度财务辅助服务项目"
+    }
+  ],
+  "published_at": "2023-10-19 18:21:18",
+  "stage": "非招标采购",
+  "stage_group": "CG0300062001627731|非招标采购",
+  "title": "广东电力通信科技有限公司2023年度财务辅助服务项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200342548.jhtml"
+}

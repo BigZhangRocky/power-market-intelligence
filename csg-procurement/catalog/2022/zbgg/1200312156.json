@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "3b7783e2fafd9e70dfdb1092c2bf56d4155035c0be0eda6d000efa3495159c90",
+  "channel": "招标公告",
+  "date": "2022-06-20",
+  "numbers": [
+    "0002200000088997"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "624.3"
+      },
+      "name": "南网总调调度大厅调度运行可视化展示系统升级改造"
+    }
+  ],
+  "published_at": "2022-06-20 15:03:19",
+  "stage": "招标",
+  "stage_group": "0002200000088997|招标",
+  "title": "南网总调调度大厅调度运行可视化展示系统升级改造项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200312156.jhtml"
+}

@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "76c85ca6d82bb0b3cfd003e1b395d616ef66e0fc0050259adf4bd6a8d19f3d59",
+  "channel": "招标公告",
+  "date": "2022-05-11",
+  "numbers": [
+    "0002200000089378"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "128.24"
+      },
+      "name": "南网总调基于移动互联网的调度运行信息快速传递与共享功能开发二期功能加装项目"
+    }
+  ],
+  "published_at": "2022-05-11 14:54:18",
+  "stage": "招标",
+  "stage_group": "0002200000089378|招标",
+  "title": "南网总调基于移动互联网的调度运行信息快速传递与共享功能开发二期功能加装项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200309849.jhtml"
+}

@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "c777aa715247d74b7bae5e4f31a76c5cf67ffc2a5de570f6638367c4509acbc2",
+  "channel": "招标公告",
+  "date": "2022-07-01",
+  "numbers": [
+    "CG0000022001524169",
+    "CG00000220015241691"
+  ],
+  "org": "中国南方电网有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "297.99"
+      },
+      "name": "网络安全蜜罐远程布防系统"
+    }
+  ],
+  "published_at": "2022-07-01 17:11:32",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南网总调网络安全蜜罐远程布防系统建设项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200312945.jhtml"
+}

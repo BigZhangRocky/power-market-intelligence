@@ -1,0 +1,25 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "2f46b06ce27ece0993bb754ae5b5b81dc79f04b0174e4f446c8fb7677bf394e3",
+  "channel": "公示公告",
+  "date": "2022-08-25",
+  "numbers": [
+    "CG0400022001528345"
+  ],
+  "org": "广西电网公司",
+  "packages": [
+    {
+      "name": "交流不间断电源系统（UPS）（不含变电站）（20kVA及以上）1"
+    },
+    {
+      "name": "交流不间断电源系统（UPS）（不含变电站）（20kVA及以上）2"
+    }
+  ],
+  "published_at": "2022-08-25 08:07:25",
+  "stage": "公示",
+  "stage_group": "CG0400022001528345|公示",
+  "title": "广西电网公司2022年省级物资集中采购第三批专项招标（电力调度控制中心项目）中止公告",
+  "url": "https://www.bidding.csg.cn/zbhxrgs/1200316508.jhtml"
+}

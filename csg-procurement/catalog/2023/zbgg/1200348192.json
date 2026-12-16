@@ -1,0 +1,28 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "5963012f1b91cb8aa9faa33907667392811e6116a0d51aeade0f2c1d9f011b79",
+  "channel": "招标公告",
+  "date": "2023-12-21",
+  "numbers": [
+    "CG0300022001658678"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元，含税)",
+        "value_text": "526.06"
+      },
+      "name": "2023年基于区块链的电力市场可再生能源绿电交易数字化应用建设"
+    }
+  ],
+  "published_at": "2023-12-21 18:31:30",
+  "stage": "招标",
+  "stage_group": "CG0300022001658678|招标",
+  "title": "2023年广东电力交易中心有限责任公司基于区块链的电力市场可再生能源绿电交易数字化应用建设项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200348192.jhtml"
+}

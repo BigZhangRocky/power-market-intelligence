@@ -1,0 +1,30 @@
+{
+  "archive_exact": [
+    "daily/procurement/2026/12/2026-12-14.md"
+  ],
+  "archive_number_candidates": [
+    "indexes/2026/12/procurement.md"
+  ],
+  "attachment_labels": [],
+  "body_sha256": "2255b279718b8c6fd9cd846e469a54e0e618046e0e01050d0e45a8ffbf63cde7",
+  "channel": "招标公告",
+  "date": "2026-11-09",
+  "numbers": [
+    "CG0000022002387829"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "321.9598"
+      },
+      "name": "南方总调调度指挥控制系统防误知识管理等8项防误功能加装"
+    }
+  ],
+  "published_at": "2026-11-09 11:55:45",
+  "stage": "招标",
+  "stage_group": "CG0000022002387829|招标",
+  "title": "南方总调调度指挥控制系统防误知识管理等8项防误功能加装项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200449098.jhtml"
+}

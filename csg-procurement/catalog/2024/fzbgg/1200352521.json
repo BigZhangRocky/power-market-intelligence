@@ -1,0 +1,43 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "5ec377fdc09de070afef75c127f3a52b90ba1b49aed713a344df8099c6d33aac",
+  "channel": "非招标公告",
+  "date": "2024-03-01",
+  "numbers": [
+    "CG0400062001697259"
+  ],
+  "org": "广西电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "有"
+      },
+      "name": "防城港供电局2024-2025年培训评价辅助服务项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "有"
+      },
+      "name": "防城港供电局2024年基建业主项目部技术咨询服务项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "有"
+      },
+      "name": "广西新电力集团上思供电公司2024年基建业主项目部技术咨询服务项目"
+    }
+  ],
+  "published_at": "2024-03-01 09:13:23",
+  "stage": "非招标采购",
+  "stage_group": "CG0400062001697259|非招标采购",
+  "title": "广西电网公司防城港供电局2024年第一批人力资源专业教育培训辅助服务（地市级）等2个公开竞争性谈判采购项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200352521.jhtml"
+}

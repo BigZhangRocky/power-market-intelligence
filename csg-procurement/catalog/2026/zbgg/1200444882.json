@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "5887f4a2488aa2265034d13d70c278a8cf8427c548fb03a7689533ce2c3583ae",
+  "channel": "招标公告",
+  "date": "2026-10-08",
+  "numbers": [
+    "CG2100022002421854"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "220.3"
+      },
+      "name": "面向输变配安业务的基于电鸿的AI边缘智能体平台研发项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "62.83"
+      },
+      "name": "AI智能体一体机采购项目"
+    }
+  ],
+  "published_at": "2026-10-08 19:22:16",
+  "stage": "招标",
+  "stage_group": "CG2100022002421854|招标",
+  "title": "2026年南方电网人工智能科技有限公司面向输变配安业务的边缘智能体平台研发及AI智能体一体机采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200444882.jhtml"
+}

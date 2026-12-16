@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "6d76f0a091a36ff1dd0e155296fc4a27cc9bdfa3565f9e04e88d53436ba7604a",
+  "channel": "招标公告",
+  "date": "2024-09-26",
+  "numbers": [
+    "CG1800022001867652"
+  ],
+  "org": "广州电力交易中心有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "188"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "188"
+      },
+      "name": "适应南方区域电力市场的程序化结算与智能分析关键技术研究与应用"
+    }
+  ],
+  "published_at": "2024-09-26 09:11:32",
+  "stage": "招标",
+  "stage_group": "CG1800022001867652|招标",
+  "title": "广州电力交易中心2024年-2026年适应南方区域电力市场的程序化结算与智能分析关键技术研究与应用招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200372393.jhtml"
+}

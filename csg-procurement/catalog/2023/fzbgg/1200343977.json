@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "a650c0e1fbbcb9fadb96833eb1729ef6cfe19ba5b8c524aa2013cde31eb125c0",
+  "channel": "非招标公告",
+  "date": "2023-11-07",
+  "numbers": [
+    "CG3800062001614818",
+    "CG38000620016148181"
+  ],
+  "org": "南方电网产业投资集团有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "详见单价的最高限价清单"
+      },
+      "name": "广东南海电力设计院工程有限公司2023-2025年项目档案整理及辅助服务项目标包1"
+    }
+  ],
+  "published_at": "2023-11-07 14:23:40",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "广东南海电力设计院工程有限公司2023-2025年项目档案整理及辅助服务采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200343977.jhtml"
+}

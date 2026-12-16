@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "50f6ec390ef3769978f0001d43c383835244c26b5987b600e6781b6a8f9f3136",
+  "channel": "非招标公告",
+  "date": "2023-12-19",
+  "numbers": [
+    "CG3800062001660400",
+    "CG38000620016604001"
+  ],
+  "org": "南方电网产业投资集团有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "26"
+      },
+      "name": "南方电网通用航空服务有限公司2023年财务决算辅助服务项目"
+    }
+  ],
+  "published_at": "2023-12-19 09:33:32",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "南方电网通用航空服务有限公司2023年财务决算辅助服务项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200347829.jhtml"
+}

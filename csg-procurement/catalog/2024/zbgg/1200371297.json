@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "4da5f40253a872d911f35f2d8985d2563df64e5c84f5a0402d629890e858bcd1",
+  "channel": "招标公告",
+  "date": "2024-09-14",
+  "numbers": [
+    "CG1800022001868792"
+  ],
+  "org": "广州电力交易中心有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "71"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "71"
+      },
+      "name": "基于南方区域统一电力市场体系的电力交易机构从业人员数字化监督机制研究"
+    }
+  ],
+  "published_at": "2024-09-14 16:33:37",
+  "stage": "招标",
+  "stage_group": "CG1800022001868792|招标",
+  "title": "基于南方区域统一电力市场体系的电力交易机构从业人员数字化监督机制研究招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200371297.jhtml"
+}

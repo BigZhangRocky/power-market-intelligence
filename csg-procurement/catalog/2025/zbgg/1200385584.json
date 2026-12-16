@@ -1,0 +1,32 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "fc2b1152c1773f4dba8725a77cda8b2ba700979daa7319821f72d3c43957e4d4",
+  "channel": "招标公告",
+  "date": "2025-01-20",
+  "numbers": [
+    "CG0300022001942892"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价(万元)",
+        "value_text": "121.024"
+      },
+      "estimate": {
+        "column": "标的预计采购金额（万元）",
+        "value_text": "121.024"
+      },
+      "name": "“数字电网建设（广东电力市场交易平台（升级版））”适应性改造规划设计咨询"
+    }
+  ],
+  "published_at": "2025-01-20 18:10:42",
+  "stage": "招标",
+  "stage_group": "CG0300022001942892|招标",
+  "title": "广东电网有限责任公司“数字电网建设（广东电力市场交易平台（升级版））”适应性改造规划设计咨询项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200385584.jhtml"
+}

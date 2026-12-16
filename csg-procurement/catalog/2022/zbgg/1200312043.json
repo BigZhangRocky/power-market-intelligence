@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "4563522daeace20d1a54b53d437d37661cc7b97eec784dccc7cf54d2325a90c9",
+  "channel": "招标公告",
+  "date": "2022-06-17",
+  "numbers": [
+    "0002200000089536"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "616.41"
+      },
+      "name": "南网总调保护监视与巡视驾驶舱建设项目"
+    }
+  ],
+  "published_at": "2022-06-17 15:32:21",
+  "stage": "招标",
+  "stage_group": "0002200000089536|招标",
+  "title": "南网总调保护监视与巡视驾驶舱建设项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200312043.jhtml"
+}

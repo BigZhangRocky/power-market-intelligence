@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "effd07ea860f6ae4288c348cc6ff7a9e4cd7b5fc3836205c7b04946bd18f3b15",
+  "channel": "招标公告",
+  "date": "2022-06-08",
+  "numbers": [
+    "0002200000089976"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "378.8"
+      },
+      "name": "南网总调继电保护整定计算全生命周期风险管控提升改造项目"
+    }
+  ],
+  "published_at": "2022-06-08 14:09:33",
+  "stage": "招标",
+  "stage_group": "0002200000089976|招标",
+  "title": "南网总调继电保护整定计算全生命周期风险管控提升改造项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200311452.jhtml"
+}

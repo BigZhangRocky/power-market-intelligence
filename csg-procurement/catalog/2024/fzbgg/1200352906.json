@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "b76665126cbc909a29035375e1cc5b14076f9ee31f25d5abb349698677d73244",
+  "channel": "非招标公告",
+  "date": "2024-03-06",
+  "numbers": [
+    "CG2400062001692526",
+    "CG24000620016925261"
+  ],
+  "org": "南方电网资本控股有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "21.23"
+      },
+      "name": "南网融资租赁有限公司2024年租后管理监理辅助服务框架采购项目"
+    }
+  ],
+  "published_at": "2024-03-06 11:35:47",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "南网融资租赁有限公司2024年租后管理监理辅助服务框架采购项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200352906.jhtml"
+}

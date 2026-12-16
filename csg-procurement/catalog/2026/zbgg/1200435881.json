@@ -1,0 +1,41 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "b53370a0d014800ea818a1bf78e6e19769b5dda7be8ef7519cdc228dc32b53e1",
+  "channel": "招标公告",
+  "date": "2026-07-14",
+  "numbers": [
+    "CG0000022002291883"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "52.28"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "52.28"
+      },
+      "name": "标包1：南方总调2026-2029年电力监控系统网络安全监控中心大屏幕系统修理"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "269.62"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "269.62"
+      },
+      "name": "标包2：南方总调2026-2029年态势感知系统软件专业定检及应急支持"
+    }
+  ],
+  "published_at": "2026-07-14 10:40:23",
+  "stage": "招标",
+  "stage_group": "CG0000022002291883|招标",
+  "title": "南方总调2026-2029年电力监控系统网络安全监控中心大屏幕系统修理、态势感知系统软件专业定检及应急支持服务招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200435881.jhtml"
+}

@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "8ab33b8b80ac160ce87610ac54c346a14577a16dc86b6ef8fce01db44cb91fd1",
+  "channel": "招标公告",
+  "date": "2026-07-03",
+  "numbers": [
+    "CG0000022002310786"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "84.43"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "84.43"
+      },
+      "name": "南方总调面向人机共生场景的调度机构新型安全监督管理模式研究项目"
+    }
+  ],
+  "published_at": "2026-07-03 17:36:26",
+  "stage": "招标",
+  "stage_group": "CG0000022002310786|招标",
+  "title": "南方总调面向人机共生场景的调度机构新型安全监督管理模式研究项目(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200434989.jhtml"
+}

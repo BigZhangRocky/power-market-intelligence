@@ -1,0 +1,28 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "bc1e0b05094e192eea75b1f1c0956065886fe7c3b85b9ce364dd8410a408441d",
+  "channel": "招标公告",
+  "date": "2024-09-30",
+  "numbers": [
+    "CG0300022001903970"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "485"
+      },
+      "name": "基于南方电网分布式源荷聚合服务平台参与多品种电力市场交易管理应用建设项目"
+    }
+  ],
+  "published_at": "2024-09-30 18:38:09",
+  "stage": "招标",
+  "stage_group": "CG0300022001903970|招标",
+  "title": "广东电网能源投资有限公司基于南方电网分布式源荷聚合服务平台参与多品种电力市场交易管理应用建设项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200373214.jhtml"
+}

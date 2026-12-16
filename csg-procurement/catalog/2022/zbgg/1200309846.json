@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "7d7e0e8d27824c2d48ba76a3541ba82ca11c53bb6855b0e500fb6f4648280365",
+  "channel": "招标公告",
+  "date": "2022-05-11",
+  "numbers": [
+    "0002200000089081",
+    "00022000000890811"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "77.69"
+      },
+      "name": "南网总调珠江新城备调通信电源改造（采购部分）"
+    }
+  ],
+  "published_at": "2022-05-11 14:15:24",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南网总调珠江新城备调通信电源改造（采购部分）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200309846.jhtml"
+}

@@ -1,0 +1,28 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "71362ef8b870d91c82b1fd8cb07c65baf05e93f241fdcdf9aff909d4ff65f215",
+  "channel": "招标公告",
+  "date": "2024-07-15",
+  "numbers": [
+    "CG0300022001815316"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "508.8717"
+      },
+      "name": "基于碳排放“双控”的电力市场与碳市场耦合模型及协同策略研究"
+    }
+  ],
+  "published_at": "2024-07-15 18:52:48",
+  "stage": "招标",
+  "stage_group": "CG0300022001815316|招标",
+  "title": "基于碳排放“双控”的电力市场与碳市场耦合模型及协同策略研究招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200364067.jhtml"
+}

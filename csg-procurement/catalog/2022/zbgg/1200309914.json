@@ -1,0 +1,28 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "69634a91cc89486bf3140483b8db7d8edc2ac723844997c224da05fbe44cdaab",
+  "channel": "招标公告",
+  "date": "2022-05-13",
+  "numbers": [
+    "0002200000089075"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "56"
+      },
+      "name": "南网总调主备调自动化机房动力环境监控系统安全加固升级改造项目"
+    }
+  ],
+  "published_at": "2022-05-13 09:34:19",
+  "stage": "招标",
+  "stage_group": "0002200000089075|招标",
+  "title": "南网总调主备调自动化机房动力环境监控系统安全加固升级改造项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200309914.jhtml"
+}

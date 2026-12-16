@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "c7afab35c6406bf96c4b7a5b0594a74e4471ee4e1e3530ad00caabd10b6b11a7",
+  "channel": "招标公告",
+  "date": "2024-09-19",
+  "numbers": [
+    "CG1800022001864954"
+  ],
+  "org": "广州电力交易中心有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "140"
+      },
+      "name": "南方区域电力市场交易组织运营分析体系与逐日盯市关键指标研究及应用项目"
+    }
+  ],
+  "published_at": "2024-09-19 18:38:21",
+  "stage": "招标",
+  "stage_group": "CG1800022001864954|招标",
+  "title": "南方区域电力市场交易组织运营分析体系与逐日盯市关键指标研究及应用招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200371766.jhtml"
+}

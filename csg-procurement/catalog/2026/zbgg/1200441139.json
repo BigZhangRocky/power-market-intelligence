@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "e3a288d12dc1aa6e4ed71313b1fd5b62dd0fa5a6618b15a1be9da80d7baca3c5",
+  "channel": "招标公告",
+  "date": "2026-09-02",
+  "numbers": [
+    "CG0000022002310932"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "40"
+      },
+      "name": "标包5：2026-2029年主干OTN网运行维护项目"
+    }
+  ],
+  "published_at": "2026-09-02 14:44:47",
+  "stage": "招标",
+  "stage_group": "CG0000022002310932|招标",
+  "title": "2026-2029年南方总调通信设备类运行维护项目(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200441139.jhtml"
+}

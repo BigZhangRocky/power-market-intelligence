@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "cd1a977efcabe1a013e6ced445e5fa0d36691b5426e8a9949fefefc9a682ffaa",
+  "channel": "非招标公告",
+  "date": "2021-01-27",
+  "numbers": [
+    "0006200000076621"
+  ],
+  "org": "广州供电局有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "/"
+      },
+      "name": "标包1"
+    }
+  ],
+  "published_at": "2021-01-27 14:52:55",
+  "stage": "非招标采购",
+  "stage_group": "0006200000076621|非招标采购",
+  "title": "广州供电局110kV厚德~上漖电缆线路工程高压电缆桥梁敷设应力应变仿真分析及伸缩装置优化研究项目（二次采购）采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200282684.jhtml"
+}

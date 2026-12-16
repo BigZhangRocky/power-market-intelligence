@@ -1,0 +1,35 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "22f9fe59085f28859b2f6ab67c282e29726f607210a1a6dc223772fdb39daeba",
+  "channel": "招标公告",
+  "date": "2026-11-10",
+  "numbers": [
+    "CG0300022002427700"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "/"
+      },
+      "name": "标包1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "/"
+      },
+      "name": "标包2"
+    }
+  ],
+  "published_at": "2026-11-10 14:53:46",
+  "stage": "招标",
+  "stage_group": "CG0300022002427700|招标",
+  "title": "广东电网公司2026年调度自动化系统用交流不间断电源系统设备框架招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200449319.jhtml"
+}

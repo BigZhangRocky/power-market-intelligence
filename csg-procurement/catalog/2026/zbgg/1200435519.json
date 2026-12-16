@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "4ed684ac40e2d16af39a37cea0ff8ec8ef90991faf3d68f4eca0b0d959f3fabc",
+  "channel": "招标公告",
+  "date": "2026-07-09",
+  "numbers": [
+    "CG0000022002324473"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "40.77"
+      },
+      "name": "南方总调新能源并网调度系统领域廉洁风险研究"
+    }
+  ],
+  "published_at": "2026-07-09 17:15:01",
+  "stage": "招标",
+  "stage_group": "CG0000022002324473|招标",
+  "title": "南方总调新能源并网调度系统领域廉洁风险研究招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200435519.jhtml"
+}

@@ -1,0 +1,85 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "b8c34bdcb76b5d88347a9cd8ebc29f0192daba88fa5c38de93108c4e2ca7d929",
+  "channel": "招标公告",
+  "date": "2026-09-28",
+  "numbers": [
+    "CG0900022002384384"
+  ],
+  "org": "深圳供电局有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "483.5739"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "483.5739"
+      },
+      "name": "深圳电网调度人工智能边侧推理平台算力扩容"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "184.8123"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "184.8123"
+      },
+      "name": "深圳电网调度人工智能边侧推理平台自动化设备异常日志分析等4项应用功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "186.137926"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "186.137926"
+      },
+      "name": "调度中心基于国产求解器优化分析功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "233.6786"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "233.6786"
+      },
+      "name": "调度中心自动化运行管控系统告警数据治理等6项功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "231.404"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "231.404"
+      },
+      "name": "调度中心OCS系统web安全可控改造及功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "87.3495"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "87.3495"
+      },
+      "name": "2026-2027年继保部图纸核查及更改专项技术服务项目技术服务"
+    }
+  ],
+  "published_at": "2026-09-28 10:39:48",
+  "stage": "招标",
+  "stage_group": "CG0900022002384384|招标",
+  "title": "深圳供电局有限公司2026年技改项目深圳电网调度人工智能边侧推理平台算力扩容等6个项目第二批次服务专项公开招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200444180.jhtml"
+}

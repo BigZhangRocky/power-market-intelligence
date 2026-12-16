@@ -1,0 +1,54 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "0095dc4bbb3a898b0e7b8e1bdecb549f1b80b31eac16699b0a881a4379d77c31",
+  "channel": "招标公告",
+  "date": "2026-10-20",
+  "numbers": [
+    "CG2100022002421777"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "1268"
+      },
+      "name": "电力具身智能中试验证资源设施购置"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "1178"
+      },
+      "name": "大模型推理引擎软件及微调大模型购置"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "700"
+      },
+      "name": "通算、智算资源虚拟化管理平台软件采购"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "333"
+      },
+      "name": "电力仿真优化软件采购项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "870"
+      },
+      "name": "数据资源购置"
+    }
+  ],
+  "published_at": "2026-10-20 18:02:11",
+  "stage": "招标",
+  "stage_group": "CG2100022002421777|招标",
+  "title": "2026年广东电力人工智能试验研究院有限公司中试基础资源购置项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200446399.jhtml"
+}

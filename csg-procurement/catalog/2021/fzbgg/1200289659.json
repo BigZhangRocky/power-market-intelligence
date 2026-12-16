@@ -1,0 +1,29 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "6318969c9e28ac9d346eeb98598aba30647aaa18be33e5156b947f84037c2843",
+  "channel": "非招标公告",
+  "date": "2021-06-01",
+  "numbers": [
+    "0006200000082660",
+    "00062000000826601"
+  ],
+  "org": "云南电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "90"
+      },
+      "name": "电力系统电磁暂态建模转换软件"
+    }
+  ],
+  "published_at": "2021-06-01 18:07:32",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "云南电网电磁暂态仿真实验室建设项目物资专项采购（公开竞谈）采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200289659.jhtml"
+}

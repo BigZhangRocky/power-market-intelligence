@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "1f8c411cc826e22fcddb67758d5654d40aa6050ddb227d39f620e5286c58a761",
+  "channel": "非招标公告",
+  "date": "2023-09-11",
+  "numbers": [
+    "CG2100062001621711",
+    "CG21000620016217111"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "详见报价表"
+      },
+      "name": "2023年南方电网数字企业科技（广东）有限公司年报决算辅助服务框架采购项目"
+    }
+  ],
+  "published_at": "2023-09-11 09:33:58",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "2023年南方电网数字企业科技（广东）有限公司年报决算辅助服务框架采购项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200339987.jhtml"
+}

@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "df924176429fa3e291daca06af42dcf289944695fff9c11846af74fefb140b32",
+  "channel": "招标公告",
+  "date": "2022-05-13",
+  "numbers": [
+    "0002200000089554",
+    "00022000000895541"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "93"
+      },
+      "name": "南网总调自动化监控室大屏幕显示系统改造"
+    }
+  ],
+  "published_at": "2022-05-13 10:14:50",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南网总调自动化监控室大屏幕显示系统改造项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200309922.jhtml"
+}

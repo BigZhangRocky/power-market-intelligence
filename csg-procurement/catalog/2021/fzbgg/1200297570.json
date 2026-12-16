@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "250e69928cea7176c8078891763e2539555aa4dede8b4b3525bf23c312aee860",
+  "channel": "非招标公告",
+  "date": "2021-09-30",
+  "numbers": [
+    "0006200000084897"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "86"
+      },
+      "name": "2021年仿真实验室宣传展示设备采购"
+    }
+  ],
+  "published_at": "2021-09-30 16:24:24",
+  "stage": "非招标采购",
+  "stage_group": "0006200000084897|非招标采购",
+  "title": "南网科研院2021年仿真实验室宣传展示设备采购采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200297570.jhtml"
+}

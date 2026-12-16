@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "10da1cafe1dbd91c65699f0444c2395809692b8dcdaa19fcd3a0d1f1bcc77511",
+  "channel": "非招标公告",
+  "date": "2021-05-10",
+  "numbers": [
+    "0006200000081213",
+    "00062000000812131"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "28"
+      },
+      "name": "储能PCS控制保护仿真装置采购和集成部署"
+    }
+  ],
+  "published_at": "2021-05-10 09:09:47",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "南网科研院仿真重点实验室储能PCS控制保护仿真装置采购和集成部署采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200288144.jhtml"
+}

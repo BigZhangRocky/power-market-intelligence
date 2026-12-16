@@ -1,0 +1,34 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接",
+    "已发现公开正文链接",
+    "已发现公开正文链接",
+    "已发现公开正文链接",
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "ac82c798aa9edf43690bf6c712b079250f1b9a5feb2129ca018361b2a731a9cd",
+  "channel": "非招标公告",
+  "date": "2021-08-10",
+  "numbers": [
+    "0006200000083404"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "10.4945（单项最高限价合计）"
+      },
+      "name": "职创成果B类推广加工费项目"
+    }
+  ],
+  "published_at": "2021-08-10 16:22:25",
+  "stage": "非招标采购",
+  "stage_group": "0006200000083404|非招标采购",
+  "title": "科技项目“低压集抄自主运维AI仿真平台技术研究”设备试制、职创成果B类推广加工费项目(二次采购)采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200294277.jhtml"
+}

@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "1ff3634df2fb266fe02c1a6e25f86e2643db5bd098849d4d9b7ce0b41e4f66b9",
+  "channel": "招标公告",
+  "date": "2026-07-21",
+  "numbers": [
+    "CG0000022002324624"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "528.88"
+      },
+      "name": "标包1：输电线路光纤传感测温及雷电定位关键技术研究及试点验证"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "64.49"
+      },
+      "name": "标包2：输电线路温度和热稳限流值关系模型研究"
+    }
+  ],
+  "published_at": "2026-07-21 16:29:05",
+  "stage": "招标",
+  "stage_group": "CG0000022002324624|招标",
+  "title": "南方总调基于通信光纤分布式传感的输电线路温度及雷电监测关键技术研究项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200436667.jhtml"
+}

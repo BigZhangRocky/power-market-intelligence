@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "6a9f16b9eb85f8b163394861af576cbfd83bedd011c45c1b1644b82d6a219b37",
+  "channel": "招标公告",
+  "date": "2024-03-26",
+  "numbers": [
+    "CG1800022001691800",
+    "CG18000220016918001"
+  ],
+  "org": "广州电力交易中心有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "388"
+      },
+      "name": "南方区域电力市场全景态势感知关键技术及应用"
+    }
+  ],
+  "published_at": "2024-03-26 16:27:42",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南方区域电力市场全景态势感知关键技术研究及应用招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200354131.jhtml"
+}

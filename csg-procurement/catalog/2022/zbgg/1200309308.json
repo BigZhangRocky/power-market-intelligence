@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "430e78550893af35a8a46ae1d1741f571bf69e7889f7d4690c06ed19c49650b6",
+  "channel": "招标公告",
+  "date": "2022-04-29",
+  "numbers": [
+    "0002200000088725"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "32.19"
+      },
+      "name": "南网总调生产科研基地自动化机房扩容改造项目（设计部分）"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "8.9"
+      },
+      "name": "南网总调生产科研基地自动化机房扩容改造项目（监理部分）"
+    }
+  ],
+  "published_at": "2022-04-29 11:28:15",
+  "stage": "招标",
+  "stage_group": "0002200000088725|招标",
+  "title": "南网总调生产科研基地自动化机房扩容改造项目（设计及监理）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200309308.jhtml"
+}

@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "599325b5213dc26fa17d159f1f3f85c5467104993b5b8a91cdf7dee1ed005a3b",
+  "channel": "非招标公告",
+  "date": "2024-04-10",
+  "numbers": [
+    "CG1500062001736489",
+    "CG15000620017364891"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "16.2"
+      },
+      "name": "南网科研院2024年档案规范化整理辅助服务"
+    }
+  ],
+  "published_at": "2024-04-10 14:25:47",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "南网科研院2024年档案规范化整理辅助服务采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200355227.jhtml"
+}

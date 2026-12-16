@@ -1,0 +1,31 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接",
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "7bb0325bba463dc49d02c4e92536434faa0f24336576eb94562fa3451a43d111",
+  "channel": "非招标公告",
+  "date": "2021-05-13",
+  "numbers": [
+    "0006200000081416"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "22.04"
+      },
+      "name": "继保仿真实验室RTDS及管理系统日常维修"
+    }
+  ],
+  "published_at": "2021-05-13 16:50:17",
+  "stage": "非招标采购",
+  "stage_group": "0006200000081416|非招标采购",
+  "title": "2021年广东电网有限责任公司服务类批次（继保仿真实验室RTDS及管理系统日常维修）公开竞争性谈判采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200288502.jhtml"
+}

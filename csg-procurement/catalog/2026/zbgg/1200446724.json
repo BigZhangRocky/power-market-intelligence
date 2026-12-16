@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "e7a6dc349177ac8131d06aa7561444376c577d3b9ea41255547eb0f973255b76",
+  "channel": "招标公告",
+  "date": "2026-10-22",
+  "numbers": [
+    "CG2800022002404650"
+  ],
+  "org": "南方电网能源发展研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "106.25"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "106.25"
+      },
+      "name": "基于人工智能的数字化项目需求检测关键技术研究与示范应用"
+    }
+  ],
+  "published_at": "2026-10-22 17:35:53",
+  "stage": "招标",
+  "stage_group": "CG2800022002404650|招标",
+  "title": "南网能源院2026年基于人工智能的数字化项目需求检测关键技术研究与示范应用研究项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200446724.jhtml"
+}
