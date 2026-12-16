@@ -247,3 +247,60 @@ test("browser-local favorites and exports respect edition, persist across tabs a
   assert.match(back.env.cell(' =1,"a"'),/^"' =1,""a"""$/);
   assert.equal(browser(p.html).env.exportRows().length,0);
 });
+
+const paper = (fields={},title="市场运行观察")=>({
+  title,stream:"policy-news",collected:"2026-12-16",
+  fields:{"类型":"新闻","发布机构":"人民日报","原文链接":"https://paper.people.com.cn/rmrb/pc/content/202611/25/content_30192958.html",
+    "发布日期":"2026-11-25","公开发布":"是","来源标识":"人民日报","报道属性":"市场运行","核验方式":"原文",
+    "核心内容":"private-body","技术影响":"private-note",...fields},
+});
+const attributed = ()=>paper({"发布机构":"南网50Hz","来源标识":"南网50Hz","核验方式":"署名转载",
+  "原文链接":"https://www.eesia.cn/contents/34/8549.html","发布日期":"2025-06-30（转载页日期）","报道属性":"深度解读"},"南方电改回访");
+test("reviewed news requires opt-in, attribution, a known article route and a matching stream",()=>{
+  const good=paper(), link=good.fields["原文链接"];
+  assert.equal(publicRecord(good).source,"人民日报");
+  assert.equal(publicRecord(attributed()).reprint,true);
+  assert.equal(publicRecord({...good,stream:"procurement"}),null);
+  for(const f of [{"类型":"政策"},{"公开发布":"否"},{"公开发布":""},{"来源标识":"中国能源报"},{"核验方式":"署名转载"},
+    {"报道属性":"私有分类"},{"发布机构":"待核实"},{"发布日期":"2026-11-25（待核）"}])
+    assert.equal(publicRecord(paper(f)),null);
+  delete good.fields["公开发布"];
+  assert.equal(publicRecord(good),null);
+  for(const address of [link+"?to=foo",link+"#x",link.replace("https:","http:"),link.replace("cn/","cn.evil.example/"),
+    link.replace("rmrb","zgnyb"),link.replace("rmrb","x/../rmrb"),"https://mp.weixin.qq.com/s/abc",
+    "https://radar.e2note.com/daily/archive","https://www.nea.gov.cn/news.html","https://www.bidding.csg.cn/zbgg/123.jhtml"])
+    assert.equal(publicRecord(paper({"原文链接":address})),null,address);
+  assert.equal(publicRecord(paper({"原文链接":link.replace("rmrb","zgnyb"),"来源标识":"中国能源报","发布机构":"中国能源报"})).source,"中国能源报");
+  const site=publicPage([paper(),attributed()],"2026-12-16");
+  assert.equal(site.policyCount,2);
+  for(const html of [site.html,site.policyHtml])assert.ok(!/private-body|private-note|核验方式|公开发布：/.test(html));
+});
+test("duplicate URLs and attributed republications collapse without hiding follow-up stories",()=>{
+  const story=attributed(), other="https://www.cpnn.com.cn/news/dianli2023/202506/t20250630_123456.html";
+  const copy=(url,title=story.title,date=story.fields["发布日期"])=>paper({...story.fields,"原文链接":url,"发布日期":date},title);
+  assert.equal(publicPage([story,copy(other),copy(other.replace("www.","")),story],"2026-12-16").count,1);
+  assert.equal(publicPage([story,copy(other,"独立专访"),copy(other.replace("www.",""),"独立专访")],"2026-12-16").count,2);
+  assert.equal(publicPage([story,copy(other,story.title,"2025-07-01")],"2026-12-16").count,2);
+});
+test("both editions filter, search and export attributed news with its public host and date",()=>{
+  const site=publicPage([paper(),attributed()],"2026-12-16");
+  for(const html of [site.html,site.policyHtml]){
+    assert.ok(html.includes('id="reportType"'));
+    const b=browser(html);
+    b.search("南网50hz");assert.match(b.feed(),/南网50Hz · 转载/);assert.doesNotMatch(b.feed(),/市场运行观察/);
+    b.click({clear:"all"});b.click({source:"人民日报"});assert.match(b.feed(),/市场运行观察/);
+    assert.doesNotMatch(b.feed(),/南方电改回访/);
+    b.click({clear:"all"});b.node("reportType").value="深度解读";b.more();
+    assert.match(b.feed(),/南方电改回访/);assert.doesNotMatch(b.feed(),/市场运行观察/);
+    b.click({star:"1"});
+    for(const fmt of ["md","csv"])for(const field of ["南网50Hz","转载页日期","深度解读","2025-06-30","www.eesia.cn"])assert.ok(b.export(fmt).includes(field),fmt+" "+field);
+  }
+});
+test("the signed East China rule exception is bound to the specific document",()=>{
+  const fields={"类型":"政策","发布机构":"国家能源局华东监管局","文号或项目编号":"华东监能市场〔2026〕96号",
+    "阶段":"正式发布","公开发布":"是","发布日期":"2026-11-11",
+    "原文链接":"https://hdj.nea.gov.cn/dtyw/tzgg/202611/P020261111312655248161.pdf"};
+  const row={stream:"policy-news",title:"关于印发《长三角电力市场短期互济交易实施细则（试行）》的通知",fields};
+  assert.equal(publicRecord(row).number,fields["文号或项目编号"]);
+  for(const k of Object.keys(fields))assert.equal(publicRecord({...row,fields:{...fields,[k]:fields[k]+"改"}}),null,k);
+});

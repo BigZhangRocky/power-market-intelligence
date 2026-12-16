@@ -145,8 +145,8 @@ const md=s=>String(s).replace(/([\\\[\]*_~|<>])/g,'\\$1').replace(/[\r\n]+/g,' '
 function formatFile(rows,format){
  const today=when(Date.now());
  if(format==='csv'){
-   const table=[['标题','分类','发布日期','文号','来源网站','原文链接','收录日期','收藏日期','日期说明']];
-   for(const r of rows)table.push([r.title,categoryOf(r),r.date,r.number,new URL(r.url).hostname,r.url,r.collected,when(r.added),r.dateNote]);
+   const table=[['标题','分类','发布日期','文号','来源网站','原文链接','收录日期','收藏日期','日期说明','来源','报道属性','转载标记']];
+   for(const r of rows)table.push([r.title,categoryOf(r),r.date,r.number,new URL(r.url).hostname,r.url,r.collected,when(r.added),r.dateNote||(r.reprint?'转载页日期':''),r.source,r.reportType,r.reprint?'转载':'']);
    return '\uFEFF'+table.map(row=>row.map(cell).join(',')).join('\r\n')+'\r\n';
  }
  const lines=['# '+title+' · 我的收藏','','导出于 '+today+' · 共 '+rows.length+' 条',''];
@@ -154,7 +154,7 @@ function formatFile(rows,format){
  for(const r of rows){
    if(year!==r.date.slice(0,4)){year=r.date.slice(0,4);lines.push('## '+year+' 年','')}
    lines.push('- ['+md(r.title)+'](<'+r.url+'>)',
-     '  - '+[categoryOf(r),'发布 '+r.date,r.number,new URL(r.url).hostname].filter(Boolean).map(md).join(' · '),
+     '  - '+[categoryOf(r),r.reportType,(r.reprint?'转载页日期 ':'发布 ')+r.date,r.number,r.source,r.source!==r.host?r.host:''].filter(Boolean).map(md).join(' · '),
      '  - '+[r.collected&&'收录 '+r.collected,'收藏 '+when(r.added)].filter(Boolean).join(' · '));
    if(r.dateNote)lines.push('  - '+md(r.dateNote));
    lines.push('');
@@ -163,7 +163,7 @@ function formatFile(rows,format){
 }
 
 let records=[],page=1,size=10,desc=true,mode=get('mode','standard'),tab='feed',cal=asOf.slice(0,7),timer;
-const defaults=()=>({q:'',cat:0,source:'',from:'',to:'',basis:'date',year:'',origin:'',topic:-1,shortcut:''});
+const defaults=()=>({q:'',cat:0,source:'',reportType:'',from:'',to:'',basis:'date',year:'',origin:'',topic:-1,shortcut:''});
 let filter=defaults();
 const categoryOf=x=>policyOnly?x.kind:x.category;
 const byTopic=(x,i)=>x.category==='政策新闻'&&topics[i][2].test(x.title+' '+x.aliases);
@@ -177,7 +177,7 @@ const matches=(x,keys)=>keys.every(k=>x.index.includes(k)||(Object.hasOwn(equiva
 function toast(s){clearTimeout(timer);$('toast').textContent=s;$('toast').hidden=false;timer=setTimeout(()=>$('toast').hidden=true,2100)}
 function listing(){
  const f=filter,words=f.q.trim().split(/\s+/).map(norm).filter(Boolean);
- return records.filter(x=>(tab!=='saved'||stars.has(x.url))&&(f.topic<0||byTopic(x,f.topic))&&(!f.source||f.source===x.source)&&(!f.year||x.date.startsWith(f.year))&&(!f.origin||x.history===(f.origin==='history'))&&matches(x,words));
+ return records.filter(x=>(tab!=='saved'||stars.has(x.url))&&(f.topic<0||byTopic(x,f.topic))&&(!f.source||f.source===x.source)&&(!f.reportType||f.reportType===x.reportType)&&(!f.year||x.date.startsWith(f.year))&&(!f.origin||x.history===(f.origin==='history'))&&matches(x,words));
 }
 function byDate(x){
  const f=filter,day=x[f.basis];
@@ -194,7 +194,8 @@ function article(x){
  const exact=filter.q.trim();if(exact)title=x.title.split(exact).map(esc).join('<mark>'+esc(exact)+'</mark>');
  return `<article>
  <div class="info"><h3 class="headline"><span class="tag ${category}">${esc(categoryOf(x))}</span><a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer" title="打开原文 · ${esc(x.host)}">${title}</a></h3>
- <div class="meta"><time datetime="${x.date}" title="发布日期 · 收录日期${x.collected?' '+x.collected:'未知'}">${icon('clock')}${x.date}</time><i></i><span class="source" title="${esc(x.host)}">${esc(x.source)}</span>
+ <div class="meta"><time datetime="${x.date}" title="${x.reprint?'转载页日期':'发布日期'} · 收录日期${x.collected?' '+x.collected:'未知'}">${icon('clock')}${x.date}</time><i></i><span class="source" title="${esc(x.host)}">${esc(x.source)}${x.reprint?' · 转载':''}</span>
+ ${x.reportType?'<em>'+esc(x.reportType)+'</em>':''}
  ${x.number?'<i class="sepNo"></i><span class="serial">'+esc(x.number)+'</span>':''}${x.history?'<em>历史补录</em>':''}
  ${filter.basis==='collected'?'<span>收录 '+(x.collected||'日期未知')+'</span>':''}</div>
  ${x.dateNote?'<div class="note">'+esc(x.dateNote)+'</div>':''}</div>
@@ -231,13 +232,13 @@ function pagination(n){
 }
 function chips(count){
  const f=filter,raw=f.from||f.to,range=f.from===f.to?f.to:(f.from||'不限')+' 至 '+(f.to||'不限');
- const opts={q:f.q?'“'+f.q+'”':'',topic:f.topic>=0?topics[f.topic][0]:'',source:f.source,year:f.year?f.year+' 年发布':'',range:raw?(f.basis==='date'?'发布':'收录')+' · '+range:'',basis:!raw&&f.basis==='collected'?'按收录日期筛选':'',origin:!f.origin?'':f.origin==='daily'?'每日归档':'历史补录'};
+ const opts={q:f.q?'“'+f.q+'”':'',topic:f.topic>=0?topics[f.topic][0]:'',source:f.source,reportType:f.reportType,year:f.year?f.year+' 年发布':'',range:raw?(f.basis==='date'?'发布':'收录')+' · '+range:'',basis:!raw&&f.basis==='collected'?'按收录日期筛选':'',origin:!f.origin?'':f.origin==='daily'?'每日归档':'历史补录'};
  const html=Object.entries(opts).filter(([,v])=>v).map(([k,v])=>`<button class="chip" data-clear="${k}" aria-label="移除筛选条件 ${esc(v)}"><span>${esc(v)}</span>${icon('x')}</button>`).join('');
  $('filters').hidden=!html;
  $('filters').innerHTML=html+'<span>'+count+' 条</span>'+(html?'<button class="link" data-clear="all">清空筛选</button>':'');
  $('dateLabel').textContent=f.shortcut||(raw?(f.from===f.to?f.from:'自定义时间'):'全部时间');$('dateBtn').classList.toggle('used',!!raw);
  $('sourceLabel').textContent=f.source||'全部来源';$('sourceBtn').classList.toggle('used',!!f.source);
- const n=[f.year,f.origin,f.basis==='collected'].filter(Boolean).length;
+ const n=[f.reportType,f.year,f.origin,f.basis==='collected'].filter(Boolean).length;
  $('filterCount').textContent=n||'';$('moreBtn').classList.toggle('used',!!n);
 }
 
@@ -268,7 +269,7 @@ function clear(k){
 function closeMenus(){
  all('.float').forEach(x=>x.hidden=true);all('[aria-expanded=true]').forEach(x=>x.setAttribute('aria-expanded','false'))
 }
-function fillMore(f){for(const k of ['basis','year','origin'])$(k).value=f[k]}
+function fillMore(f){for(const k of ['basis','year','origin','reportType'])$(k).value=f[k]}
 function menu(btn){
  const name=btn.getAttribute('aria-controls'),panel=$(name),start=panel.hidden;
  closeMenus();if(!start)return;
@@ -281,8 +282,9 @@ function menu(btn){
  }
  if(name==='sourcePanel'){
    const map=new Map();
-   for(const x of records.filter(channel))map.set(x.source,(map.get(x.source)||0)+1);
-   panel.innerHTML=[['',records.filter(channel).length],...Array.from(map).sort((a,b)=>b[1]-a[1])].map(([s,n])=>`<button data-source="${esc(s)}" class="${filter.source===s?'active':''}">${esc(s||'全部来源')}<small>${n}</small></button>`).join('');
+   const scope=records.filter(x=>channel(x)&&(tab!=='saved'||stars.has(x.url)));
+   for(const x of scope)map.set(x.source,(map.get(x.source)||0)+1);
+   panel.innerHTML=[['',scope.length],...Array.from(map).sort((a,b)=>b[1]-a[1])].map(([s,n])=>`<button data-source="${esc(s)}" class="${filter.source===s?'active':''}">${esc(s||'全部来源')}<small>${n}</small></button>`).join('');
  }
 }
 function setRange(a,b,shortcut=''){
@@ -297,6 +299,7 @@ function applyMode(dark){document.body.classList.toggle('dark',dark);$('theme').
 function changeCal(n){const date=new Date(cal+'-01T00:00:00Z');date.setUTCMonth(date.getUTCMonth()+n);cal=date.toISOString().slice(0,7);calendar(listing().filter(channel))}
 function selectMonth(){cal=$('cy').value+'-'+pad($('cm').value);if(cal>lastDay.slice(0,7))cal=lastDay.slice(0,7);changeCal(0)}
 function start(){
+ $('reportType').innerHTML='<option value="">全部类型</option>'+[...new Set(records.map(x=>x.reportType).filter(Boolean))].map(v=>'<option>'+esc(v)+'</option>').join('');
  const smallScreen=matchMedia('(max-width: 510px)');
  const updateHint=()=>{$('query').placeholder=smallScreen.matches?shortHint:hint};
  updateHint();smallScreen.addEventListener('change',updateHint);
@@ -310,7 +313,7 @@ function start(){
  $('query').oninput=e=>{if(!e.target.value)lookup('')};
  $('order').onclick=()=>{desc=!desc;render()};
  $('resetMore').onclick=()=>fillMore(defaults());
- $('morePanel').onsubmit=e=>{e.preventDefault();for(const k of ['basis','year','origin'])filter[k]=$(k).value;closeMenus();relevantMonth();render()};
+ $('morePanel').onsubmit=e=>{e.preventDefault();for(const k of ['basis','year','origin','reportType'])filter[k]=$(k).value;closeMenus();relevantMonth();render()};
  $('rangeForm').onsubmit=e=>{e.preventDefault();const a=$('from').value,b=$('until').value;if(a&&b&&a>b){$('rangeTip').textContent='开始日期不能晚于结束日期';$('rangeTip').className='invalid';return}setRange(a,b)};
  $('cy').onchange=$('cm').onchange=selectMonth;
  $('prevM').onclick=()=>changeCal(-1);$('nextM').onclick=()=>changeCal(1);$('today').onclick=()=>{cal=today.slice(0,7);changeCal(0)};
@@ -329,7 +332,7 @@ function start(){
      const x=records[+d.star],add=!stars.has(x.url);
      toggleStar(x.url,add);
      if(e.detail===0)document.querySelector('[data-star="'+d.star+'"]')?.focus({preventScroll:true})
-   }else if('cat' in d){filter.cat=+d.cat;if(filter.topic>=0&&!policyOnly&&filter.cat!==1){filter.topic=-1;tab='feed'}relevantMonth();render()}
+   }else if('cat' in d){filter.cat=+d.cat;if(filter.source&&!records.some(x=>channel(x)&&x.source===filter.source))filter.source='';if(filter.reportType&&!records.some(x=>channel(x)&&x.reportType===filter.reportType))filter.reportType='';if(filter.topic>=0&&!policyOnly&&filter.cat!==1){filter.topic=-1;tab='feed'}relevantMonth();render()}
    else if('topic' in d){
      const selected=filter.topic===+d.topic;reset();tab='topics';filter.topic=selected?-1:+d.topic;filter.cat=policyOnly?0:1;relevantMonth();render();
      if(window.innerWidth<741)$('columns').scrollIntoView();else if(!b.closest('#topicView'))$('topicView').scrollIntoView();
@@ -356,8 +359,8 @@ $('about').onclick=$('notes').onclick=()=>$('dialog').showModal();
 $('close').onclick=()=>$('dialog').close();
 
 records=items.map((x,id)=>{
- const host=new URL(x.url).hostname,source=hosts[host]||host;
- return {...x,id,host,source,index:norm([x.title,x.aliases,x.number,x.category,x.kind,x.date,x.collected,host,source].join(' '))}
+ const host=new URL(x.url).hostname,source=x.source||hosts[host]||host;
+ return {...x,id,host,source,index:norm([x.title,x.aliases,x.number,x.category,x.kind,x.date,x.collected,host,source,x.reportType,x.reprint?'转载':'',source==='中国电力企业联合会'?'中电联':'',source==='南方能源观察'?'解市':''].join(' '))}
 });
 readStars();
 setupProfile();
