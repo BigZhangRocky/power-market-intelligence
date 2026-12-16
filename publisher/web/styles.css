@@ -88,7 +88,9 @@ main.frame{margin-top:24px}
 #sourceLabel,#dateLabel{max-width:128px;text-overflow:ellipsis;overflow:hidden}
 
 .float{position:absolute;top:calc(100% + 8px);left:0;border-radius:10px;border:1px solid var(--edge);background:var(--paper);width:276px;z-index:5;padding:18px;box-shadow:0 8px 32px #0b264620,0 2px 6px #061c3309;max-height:min(72vh,480px);overflow:auto}
-.optionList{padding:6px;width:252px;max-height:330px}
+.optionList{padding:6px;width:284px;max-height:min(50vh,360px)}
+.optionList button{white-space:normal;text-align:left}.optionList small{margin-left:8px}
+.float.optionList small:not(:empty){margin:0 0 0 8px}
 .optionList button,#shortcuts button{display:flex;justify-content:space-between;width:100%;padding:8px 10px;border-radius:6px}
 .optionList button.active,#shortcuts button.active,.optionList button:hover,#shortcuts button:hover{background:var(--soft);color:var(--blue)}
 .optionList small{font-size:.8125rem}

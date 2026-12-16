@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import {pathToFileURL} from "node:url";
+import {reviewedNews,reportTypes} from "./news-sources.mjs";
 import {renderSite} from "./site.mjs";
 
 function parseArchive(raw, date, stream) {
@@ -61,7 +62,18 @@ function safeUrl(v, official=false){
 function esc(v){return String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
 
 function publicRecord(r){
- const f=r.fields, url=safeUrl(f["原文链接"]||"",true);
+ const f=r.fields, link=f["原文链接"]||"";
+ const approved=reviewedNews(r,safeUrl(link));
+ const publicLink=safeUrl(link,true);
+ const news=r.stream==="policy-news"&&f["类型"]==="新闻";
+ // Legacy government records need no new metadata. An explicit but invalid
+ // attribution never falls through to that legacy path.
+ if((Object.hasOwn(f,"来源标识")||Object.hasOwn(f,"核验方式"))&&!approved)return null;
+ const triangle="https://hdj.nea.gov.cn/dtyw/tzgg/202611/P020261111312655248161.pdf";
+ const officialPdf=link===triangle&&r.stream==="policy-news"&&f["类型"]==="政策"&&
+   f["公开发布"]==="是"&&f["文号或项目编号"]==="华东监能市场〔2026〕96号"&&
+   f["发布日期"]==="2026-11-11"&&f["发布机构"]==="国家能源局华东监管局"&&f["阶段"]==="正式发布";
+ const url=approved||officialPdf?link:publicLink;
  const title=r.title, rawDate=f["发布日期"]||"", date=rawDate.match(/^\d{4}-\d{2}-\d{2}/)?.[0];
  const uncertain=/待核|未核实|未取得|未确认|截图|第三方|非公开|内部|涉密|保密|密码[:：]|凭据|密钥|账号|令牌|token|password|secret|github\.com|https?:\/\/|@/i;
  const rawNo=f["文号或项目编号"]||"";
@@ -69,12 +81,17 @@ function publicRecord(r){
  // The original 2015 document scan is verified; its earliest public release date is not.
  const nine=url===NINE_PDF&&number==="中发〔2015〕9号"&&title==="关于进一步深化电力体制改革的若干意见"&&date==="2015-04-09"&&f["阶段"]==="正式发布"&&f["发布机构"]==="中共中央、国务院";
  if(url===NINE_PDF&&!nine)return null;
- if(!url||!date||!title||!["政策","新闻","采购"].includes(f["类型"])||title.length>180||uncertain.test(title)||(uncertain.test(rawDate)&&!nine)||uncertain.test(f["阶段"]||"")||uncertain.test(f["发布机构"]||"")||f["公开发布"]==="否"||/[\x00-\x1f<>]/.test(title))return null;
+ if(!url||!date||!title||!["政策","新闻","采购"].includes(f["类型"])||title.length>180||uncertain.test(title)||(uncertain.test(rawDate)&&!nine)||uncertain.test(f["阶段"]||"")||uncertain.test(f["发布机构"]||"")||(Object.hasOwn(f,"公开发布")&&f["公开发布"]!=="是")||/[\x00-\x1f<>]/.test(title))return null;
  const aliases=number&&Object.hasOwn(POLICY_ALIASES,number)?POLICY_ALIASES[number]:url===REGIONAL_DETAILS?"南方区域电力市场现货电能量交易实施细则 南方区域电力市场现货结算实施细则 信息披露实施细则 注册实施细则 2025年V1.0版 连续结算试运行":"";
  const dateNote=nine?"公开印发消息日期；文件落款2015-03-15，最早公开日未确定":"";
 
  // Only these public metadata fields ever leave the private repo; no original body, analysis or free-text log.
- return {title,date,url,number,aliases,dateNote,kind:f["类型"],collected:validDate(r.collected)?r.collected:"",history:!!r.history,category:{"policy-news":"政策新闻","procurement":"南网采购","sgcc-procurement":"国网采购"}[r.stream]};
+ const attributes=approved||(news&&reportTypes.includes(f["报道属性"])?{reportType:f["报道属性"]}:{});
+ // The NEA portal also publishes dispatches from its regional offices.
+ if(news&&!approved&&new URL(url).hostname==="www.nea.gov.cn"&&
+    ["东北能源监管局","华北能源监管局","山西能源监管办","江苏能源监管办","西北能源监管局"].includes(f["发布机构"]))
+    attributes.source=f["发布机构"];
+ return {...attributes,title,date,url,number,aliases,dateNote,kind:f["类型"],collected:validDate(r.collected)?r.collected:"",history:!!r.history,category:{"policy-news":"政策新闻","procurement":"南网采购","sgcc-procurement":"国网采购"}[r.stream]};
 }
 
 function validDate(v){if(!/^\d{4}-\d{2}-\d{2}$/.test(v||""))return false;const d=new Date(v+"T00:00:00Z");return Number.isFinite(d.valueOf())&&d.toISOString().slice(0,10)===v;}
@@ -100,13 +117,23 @@ function parseHistory(raw,year,stream,asOf){
 
 function publicPage(records,date){
  if(!validDate(date))throw Error("无效的发布日期");
- const seen=new Set();
+ const seen=new Set(), publishedTitles=new Set();
  const items=records.map(publicRecord).filter(Boolean).filter(x=>validDate(x.date)&&x.date>="2015-01-01"&&x.date<=date)
  .sort((a,b)=>Number(a.history)-Number(b.history)||b.collected.localeCompare(a.collected)||b.date.localeCompare(a.date))
- .filter(x=>{const u=new URL(x.url);const key=(["www.bidding.csg.cn","bidding.csg.cn"].includes(u.hostname)?"bidding.csg.cn":u.hostname)+u.pathname+u.search;if(seen.has(key))return false;seen.add(key);return true;})
+ .filter(x=>{
+   const u=new URL(x.url);
+   const host=["www.bidding.csg.cn","bidding.csg.cn"].includes(u.hostname)?"bidding.csg.cn":
+     u.hostname.replace(/^www\.(cpnn\.com\.cn|chinapower\.org\.cn)$/,"$1");
+   const key=host+u.pathname+u.search;
+   const titleKey=x.kind==="新闻"&&x.source?x.source+"|"+x.date+"|"+x.title.normalize("NFKC").replace(/\s/g,""):"";
+   if(seen.has(key)||(titleKey&&publishedTitles.has(titleKey)))return false;
+   seen.add(key);
+   if(titleKey)publishedTitles.add(titleKey);
+   return true;
+ })
  .sort((a,b)=>b.date.localeCompare(a.date)||a.title.localeCompare(b.title,"zh-CN"));
  const policyItems=items.filter(x=>x.category==="政策新闻"&&["政策","新闻"].includes(x.kind)
-   &&!/(^|\.)(?:csg\.cn|sgcc\.com\.cn|sgccetp\.com\.cn)$/.test(new URL(x.url).hostname));
+   &&(x.source||!/(^|\.)(?:csg\.cn|sgcc\.com\.cn|sgccetp\.com\.cn)$/.test(new URL(x.url).hostname)));
  return {items,count:items.length,html:renderSite(items,date,false),
    policyCount:policyItems.length,policyHtml:renderSite(policyItems,date,true)};
 }

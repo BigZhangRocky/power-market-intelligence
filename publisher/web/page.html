@@ -49,6 +49,7 @@
 <div class="tool"><button class="drop" id="moreBtn" aria-expanded="false" aria-controls="morePanel"><span data-icon="filter"></span>筛选<span id="filterCount"></span></button>
 <form class="float" id="morePanel" hidden>
 <label>发布年份<select id="year"></select></label><label>时间范围依据<select id="basis"><option value="date">发布日期</option><option value="collected">收录日期</option></select></label>
+<label>新闻类别<select id="reportType"></select></label>
 <label>归档类型<select id="origin"><option value="">全部归档</option><option value="daily">每日归档</option><option value="history">历史补录</option></select></label>
 <small>时间范围只影响筛选，列表始终按发布日期排列。</small>
 <div class="duo"><button id="resetMore" type="button" class="plain">重置</button><button class="go">应用筛选</button></div></form></div>
@@ -70,10 +71,10 @@
 </section>
 </aside></div>
 </main>
-<footer class="frame">仅展示公开选录，内容以原文为准。<button class="link" id="notes">使用说明</button></footer>
+<footer class="frame">仅展示公开选录。转载按所链接页面日期排列。<button class="link" id="notes">使用说明</button></footer>
 <dialog id="dialog" aria-labelledby="helpTitle"><div class="dialogHead"><h2 id="helpTitle">使用说明</h2><button class="icon" id="close" aria-label="关闭" data-icon="x"></button></div>
 <ul class="howList">
-<li><span data-icon="search"></span><span>搜索标题或文号，多词用空格分隔。</span></li>
+<li><span data-icon="search"></span><span>搜索标题、文号或来源，多词用空格分隔。</span></li>
 <li><span data-icon="calendar"></span><span>点日历查当天，结果按发布日期排列。</span></li>
 <li><span data-icon="bookmark"></span><span>点标题看原文，点书签加入个人收藏。</span></li>
 <li><span data-icon="download"></span><span>在“我的收藏”导出 Markdown 或 CSV。</span></li>
