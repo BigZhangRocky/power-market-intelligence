@@ -2,15 +2,9 @@
   "amount_fields": [],
   "attachment": null,
   "attachment_notes": [],
-  "attachment_status": "unsupported_public_control",
-  "awards": [
-    {
-      "分包编号": "包1",
-      "分标名称": "计量器具周转分选清洁等辅助服务",
-      "分标编号": "标1"
-    }
-  ],
-  "body_sha256": "00ddc2546077f58f5e201f5d0a7c74ca40b4e4be159ae2e26c095a89dfe7d3f0",
+  "attachment_status": "not_offered",
+  "awards": [],
+  "body_sha256": "f46241224853b8a7e266b288f0aaa9dd7d71b2e29befd0eaa38cd2211d488aa2",
   "buyer": "国电南瑞科技股份有限公司",
   "channel": "doci-win",
   "date": "2026-12-14",

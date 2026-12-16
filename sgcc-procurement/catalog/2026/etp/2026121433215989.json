@@ -3,14 +3,8 @@
   "attachment": null,
   "attachment_notes": [],
   "attachment_status": "not_offered",
-  "awards": [
-    {
-      "分包编号": "包1",
-      "分标名称": "业务研判数据服务模块",
-      "分标编号": "标1"
-    }
-  ],
-  "body_sha256": "4b7d531a6dbf4a9d2b3e19ebb8c2918aca406f39efd0b4300df690d8cce09588",
+  "awards": [],
+  "body_sha256": "f46241224853b8a7e266b288f0aaa9dd7d71b2e29befd0eaa38cd2211d488aa2",
   "buyer": "国电南瑞南京控制系统有限公司",
   "channel": "doci-win",
   "date": "2026-12-14",

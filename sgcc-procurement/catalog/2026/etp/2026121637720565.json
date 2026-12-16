@@ -1,0 +1,38 @@
+{
+  "amount_fields": [],
+  "attachment": {
+    "bytes": 36173,
+    "filename": "采购公告.zip",
+    "members": [
+      {
+        "bytes": 37974,
+        "file": "调控云IaaS平台采购采购公告.docx",
+        "sha256": "76482ef63b33b5c01081853cdcb060a94b5485565e9c6de6bf28d57abf9b26f7",
+        "status": "parsed"
+      }
+    ],
+    "sha256": "ceefcfd550d1f30bc1c4d8be1c157edd34038f84a9ff40fd60c8945ebde7b9a4",
+    "url": "https://sgccetp.com.cn/ecpwcmcore/index/downLoadBid?noticeId=2026121637720565&noticeDetId="
+  },
+  "attachment_notes": [],
+  "attachment_status": "downloaded",
+  "awards": [],
+  "body_sha256": "1bd02572bee7ea4670109c228e2a03bd87b133a0a68939e9eda5cad6b9110b70",
+  "buyer": "南京南瑞信息通信科技有限公司",
+  "channel": "doci-bid",
+  "date": "2026-12-16",
+  "demand": [],
+  "lifecycle_key": "NARI-XTKJ-F29-202612028",
+  "notice_id": "2026121637720565",
+  "numbers": [
+    "NARI-XTKJ-F29-202612028"
+  ],
+  "org": "南京南瑞信息通信科技有限公司",
+  "packages": [],
+  "published_at": "2026-12-16",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "招标或采购",
+  "title": "调控云IaaS平台采购",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-bid/2026121637720565_2018032900295987"
+}

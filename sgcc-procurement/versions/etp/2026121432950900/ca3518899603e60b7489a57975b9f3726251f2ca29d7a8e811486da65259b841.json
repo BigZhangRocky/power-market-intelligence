@@ -1,0 +1,31 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "unsupported_public_control",
+  "awards": [
+    {
+      "分包编号": "包1",
+      "分标名称": "计量器具周转分选清洁等辅助服务",
+      "分标编号": "标1"
+    }
+  ],
+  "body_sha256": "00ddc2546077f58f5e201f5d0a7c74ca40b4e4be159ae2e26c095a89dfe7d3f0",
+  "buyer": "国电南瑞科技股份有限公司",
+  "channel": "doci-win",
+  "date": "2026-12-14",
+  "demand": [],
+  "lifecycle_key": "NARI-S2-3-2026468",
+  "notice_id": "2026121432950900",
+  "numbers": [
+    "NARI-S2-3-2026468"
+  ],
+  "org": "国电南瑞科技股份有限公司",
+  "packages": [],
+  "published_at": "2026-12-14 18:26:56",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "候选",
+  "title": "计量器具周转分选清洁等辅助服务推荐的成交候选人公示",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2026121432950900_2018060501171107"
+}
