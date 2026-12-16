@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<link rel="icon" href="data:image/svg+xml,{{icon}}">
+<style>{{css}}</style>
+</head>
+<body>
+<header><div class="frame head">
+<a class="brand" href="./" aria-label="{{title}}首页">
+<svg width="39" height="40" viewBox="0 0 42 44" aria-hidden="true"><path fill="#0280df" d="M19 1q2-1.2 4 0l13 7.4-6.7 4L21 8 8 15.5v13L2 32V14q0-2.2 2-3.4Z"/><path fill="#00b5ac" d="M40 12v18q0 2.2-2 3.4L23 43q-2 1.2-4 0L6 35.5l6.6-4 8.4 4.7 13-7.7V15.6Z"/><path fill="#066acb" d="m24 10-14 15h9.5L17 34l15-15H22Z"/></svg>
+{{title}}</a>
+<nav aria-label="主导航">
+<button data-nav="feed" class="active">{{home}}</button><button data-nav="topics">专题追踪</button><button data-nav="saved">我的收藏<span id="favCount"></span></button>
+</nav>
+<div class="utility"><span id="stamp"><i></i>{{stamp}}</span>
+<button class="icon" id="theme" aria-label="切换深色模式" title="切换深色模式" data-icon="moon"></button>
+<button class="icon" id="about" aria-label="使用说明" title="使用说明" data-icon="help"></button>
+<button id="profile" title="本地设置" aria-label="本地设置"><span class="avatar" data-icon="person"></span><span id="myNick">本地设置</span></button></div>
+</div></header>
+<section class="banner" aria-label="全库检索">
+<div class="art"><svg aria-hidden="true" id="terrain" viewBox="0 0 1100 226" width="1100" height="226"></svg></div>
+<div class="frame inner">
+<div class="cap"><h1>{{search}}</h1><span><span class="intro">{{intro}}</span><b id="total">{{count}}</b> 条</span></div>
+<form id="search" role="search"><span data-icon="search"></span><input type="search" id="query" placeholder="{{hint}}" aria-label="{{search}}" autocomplete="off"><kbd>/</kbd><button class="go" type="submit">搜索</button></form>
+<div id="hot"><span>快捷搜索</span><button>新能源入市</button><button>南方区域</button><button>省间现货</button><button>辅助服务</button><button>电改9号文</button></div>
+</div>
+</section>
+<main class="frame">
+<section id="personalBar" class="panel" hidden>
+<div class="ownerName"><span data-icon="bookmark"></span><h2>我的收藏</h2><span id="privateInfo"></span></div>
+<div class="outlet"><button class="go" id="exportOpen"><span data-icon="download"></span>导出收藏</button></div></section>
+<section id="topicView" hidden></section>
+<div id="columns">
+<section class="panel results" aria-label="检索结果">
+<div class="tabs"><div id="channels" role="group" aria-label="信息分类"></div>
+<div id="density" role="group" aria-label="布局"><button data-mode="standard" class="active" title="标准列表" aria-label="标准列表" data-icon="standard"></button><button data-mode="compact" title="紧凑列表" aria-label="紧凑列表" data-icon="compact"></button></div></div>
+<div class="toolbar">
+<div class="tool"><button class="drop" id="dateBtn" aria-expanded="false" aria-controls="datePanel"><span data-icon="calendar"></span><span id="dateLabel">全部时间</span><span data-icon="down"></span></button>
+<div id="datePanel" class="float dates" hidden>
+<div id="shortcuts"></div>
+<form id="rangeForm"><div class="duo"><label>开始日期<input type="date" id="from" min="2015-01-01"></label><label>结束日期<input type="date" id="until" min="2015-01-01"></label></div>
+<small id="rangeTip"></small><button class="go">应用日期</button></form></div></div>
+<div class="tool"><button class="drop" id="sourceBtn" aria-expanded="false" aria-controls="sourcePanel"><span data-icon="building"></span><span id="sourceLabel">全部来源</span><span data-icon="down"></span></button>
+<div id="sourcePanel" class="float optionList" hidden></div></div>
+<div class="tool"><button class="drop" id="moreBtn" aria-expanded="false" aria-controls="morePanel"><span data-icon="filter"></span>筛选<span id="filterCount"></span></button>
+<form class="float" id="morePanel" hidden>
+<label>发布年份<select id="year"></select></label><label>时间范围依据<select id="basis"><option value="date">发布日期</option><option value="collected">收录日期</option></select></label>
+<label>归档类型<select id="origin"><option value="">全部归档</option><option value="daily">每日归档</option><option value="history">历史补录</option></select></label>
+<small>时间范围只影响筛选，列表始终按发布日期排列。</small>
+<div class="duo"><button id="resetMore" type="button" class="plain">重置</button><button class="go">应用筛选</button></div></form></div>
+<span id="how">点标题看原文，点书签收藏</span><button id="order" class="textAction" title="切换发布日期排序"></button>
+</div>
+<div id="filters" hidden></div><span id="summary" class="sr" aria-live="polite"></span>
+<div id="feed"><div class="empty">正在载入情报…</div></div><div id="pager"></div>
+</section>
+<aside>
+<section class="panel cal">
+<div class="sectionTop"><h2><span data-icon="calendar"></span>发布日历</h2><button id="today" title="回到本月">本月</button></div>
+<div class="calbar"><button id="prevM" class="icon" aria-label="上个月" data-icon="left"></button><div class="month"><select id="cy" aria-label="日历年份"></select><select id="cm" aria-label="日历月份"></select></div><button id="nextM" class="icon" aria-label="下个月" data-icon="right"></button></div>
+<div class="weeks" id="week"></div><div id="monthgrid"></div>
+<div class="legend"><span><i></i>有情报发布</span><span id="monthCount"></span></div>
+</section>
+<section class="panel topicPanel">
+<div class="sectionTop"><h2><span data-icon="layers"></span>重点专题</h2><button class="link" data-nav="topics">查看全部</button></div>
+<div id="topTopics"></div>
+</section>
+</aside></div>
+</main>
+<footer class="frame">仅展示公开选录，内容以原文为准。<button class="link" id="notes">使用说明</button></footer>
+<dialog id="dialog" aria-labelledby="helpTitle"><div class="dialogHead"><h2 id="helpTitle">使用说明</h2><button class="icon" id="close" aria-label="关闭" data-icon="x"></button></div>
+<ul class="howList">
+<li><span data-icon="search"></span><span>搜索标题或文号，多词用空格分隔。</span></li>
+<li><span data-icon="calendar"></span><span>点日历查当天，结果按发布日期排列。</span></li>
+<li><span data-icon="bookmark"></span><span>点标题看原文，点书签加入个人收藏。</span></li>
+<li><span data-icon="download"></span><span>在“我的收藏”导出 Markdown 或 CSV。</span></li>
+</ul><small>收藏仅保存在当前浏览器，清除网站数据会移除收藏。</small></dialog>
+<dialog id="account" aria-labelledby="accountHeading">
+<div class="dialogHead"><h2 id="accountHeading">本地设置</h2><button class="icon" data-dismiss="account" aria-label="关闭本地设置" data-icon="x"></button></div>
+<form id="rename"><label for="nick">昵称</label><input id="nick" type="text" placeholder="选填，最多 16 个字" autocomplete="off">
+<small>昵称仅用于显示。共用浏览器时，其他人也能看到收藏。</small>
+<div id="nickError" role="alert" hidden></div>
+<div class="profileActions"><button type="button" class="link" id="clearNick">清除昵称</button><button class="go" id="commitNick">保存昵称</button></div></form>
+</dialog>
+<dialog id="export" aria-labelledby="exportHeading">
+<div class="dialogHead"><h2 id="exportHeading">导出收藏</h2><button class="icon" data-dismiss="export" aria-label="关闭导出" data-icon="x"></button></div>
+<p id="exportCount"></p>
+<button class="filekind" data-format="md"><span class="th" data-icon="file"></span><span><b>Markdown</b><small>按发布年份分组 · 适合 Obsidian</small></span><span data-icon="download"></span></button>
+<button class="filekind" data-format="csv"><span class="th t1" data-icon="grid"></span><span><b>CSV</b><small>每行一条 · 适合 Excel</small></span><span data-icon="download"></span></button>
+</dialog>
+<div id="toast" role="status" hidden></div>
+<noscript>请启用 JavaScript 查看和检索公开资料。</noscript>
+<script type="application/json" id="catalog">{{catalog}}</script>
+<script>{{sky}}</script>
+<script>{{app}}</script>
+</body></html>

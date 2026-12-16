@@ -1,6 +1,8 @@
 import fs from "node:fs";
 import path from "node:path";
 import {pathToFileURL} from "node:url";
+import {renderSite} from "./site.mjs";
+
 function parseArchive(raw, date, stream) {
  const m=raw.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n/);
  if(!m) throw Error("缺少归档元数据");
@@ -72,7 +74,7 @@ function publicRecord(r){
  const dateNote=nine?"公开印发消息日期；文件落款2015-03-15，最早公开日未确定":"";
 
  // Only these public metadata fields ever leave the private repo; no original body, analysis or free-text log.
- return {title,date,url,number,aliases,dateNote,collected:validDate(r.collected)?r.collected:"",history:!!r.history,category:{"policy-news":"政策新闻","procurement":"南网采购","sgcc-procurement":"国网采购"}[r.stream]};
+ return {title,date,url,number,aliases,dateNote,kind:f["类型"],collected:validDate(r.collected)?r.collected:"",history:!!r.history,category:{"policy-news":"政策新闻","procurement":"南网采购","sgcc-procurement":"国网采购"}[r.stream]};
 }
 
 function validDate(v){if(!/^\d{4}-\d{2}-\d{2}$/.test(v||""))return false;const d=new Date(v+"T00:00:00Z");return Number.isFinite(d.valueOf())&&d.toISOString().slice(0,10)===v;}
@@ -97,21 +99,16 @@ function parseHistory(raw,year,stream,asOf){
 }
 
 function publicPage(records,date){
+ if(!validDate(date))throw Error("无效的发布日期");
  const seen=new Set();
  const items=records.map(publicRecord).filter(Boolean).filter(x=>validDate(x.date)&&x.date>="2015-01-01"&&x.date<=date)
  .sort((a,b)=>Number(a.history)-Number(b.history)||b.collected.localeCompare(a.collected)||b.date.localeCompare(a.date))
  .filter(x=>{const u=new URL(x.url);const key=(["www.bidding.csg.cn","bidding.csg.cn"].includes(u.hostname)?"bidding.csg.cn":u.hostname)+u.pathname+u.search;if(seen.has(key))return false;seen.add(key);return true;})
  .sort((a,b)=>b.date.localeCompare(a.date)||a.title.localeCompare(b.title,"zh-CN"));
- const cards=items.map(x=>'<article data-category="'+esc(x.category)+'" data-published="'+esc(x.date)+'" data-collected="'+esc(x.collected)+'" data-origin="'+(x.history?"history":"daily")+'"><div class="meta"><span class="pill">'+esc(x.category)+'</span>　发布 '+esc(x.date)+'　收录 '+esc(x.collected||"未知")+'　'+(x.history?"历史归档":"每日归档")+'</div><h2><a rel="noopener noreferrer" target="_blank" href="'+esc(x.url)+'">'+esc(x.title)+'</a></h2><span class="source">'+esc(new URL(x.url).hostname)+'</span>'+(x.number?'<div class="meta">文号：'+esc(x.number)+'</div>':'')+(x.aliases?'<div class="meta">检索别名：'+esc(x.aliases)+'</div>':'')+(x.dateNote?'<div class="note">'+esc(x.dateNote)+'</div>':'')+'</article>').join("");
- const years=[...new Set(items.map(x=>x.date.slice(0,4)))].sort().reverse();
- const options=years.map(y=>'<option value="'+esc(y)+'">'+esc(y)+'年</option>').join("");
- const bounds=items.length?items.at(-1).date+" 至 "+items[0].date:"暂无公开记录";
- const html='<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><title>电力市场情报中心</title><style>body{margin:0;background:#f2f5f8;color:#243547;font:15px/1.7 system-ui,-apple-system,sans-serif}header{background:#14334e;color:white;padding:34px 20px}main,.wrap{max-width:1080px;margin:auto}main{padding:24px 18px 48px}h1{font-size:30px;margin:0 0 8px}.note{color:#596b7d;font-size:13px}.panel{background:white;border:1px solid #dfe7ee;border-radius:12px;padding:16px;margin:18px 0}.controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.dates{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:12px}label{display:flex;flex-direction:column;gap:5px;font-size:13px;color:#52677b}input,select,button{box-sizing:border-box;min-width:0;padding:10px;border:1px solid #bacbd8;border-radius:7px;background:white;font:inherit;color:inherit}button{cursor:pointer}button:disabled{opacity:.45;cursor:default}.quick,.pager{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:14px}.quick button,.pager button{padding:6px 12px}.primary{background:#174a73;color:white;border-color:#174a73}.pill{display:inline-block;background:#eaf1f6;color:#345771;padding:1px 7px;border-radius:4px}article{background:white;border:1px solid #dfe7ee;border-radius:10px;padding:18px;margin:0 0 12px}h2{font-size:18px;margin:6px 0}a{color:#174a73;text-decoration:none}a:hover{text-decoration:underline}.meta,.source{font-size:12px;color:#596b7d}.source{word-break:break-all}footer{border-top:1px solid #d7e0e8;padding-top:16px;margin-top:20px}.empty{padding:20px}.error{color:#9d2828}[hidden]{display:none!important}@media(max-width:640px){.controls,.dates{grid-template-columns:repeat(2,minmax(0,1fr))}h1{font-size:24px}main{padding:15px 12px}.panel{padding:12px}.meta{line-height:1.9}article{padding:14px}}</style></head><body><header><div class="wrap"><h1>电力市场情报中心</h1><div>公开政策 · 市场动态 · 电网采购</div></div></header><main><p class="note">归档截至 '+esc(date)+'（北京时间）。历史检索目标范围为2015年以来；实际公开选录日期：'+esc(bounds)+'。只展示符合规则的公开官方来源标题及原文链接，未收录不代表无信息。</p><div class="panel"><div class="controls"><label>关键词<input id="q" type="search" placeholder="搜索标题、文号、简称或日期"></label><label>信息分类<select id="cat"><option value="">全部分类</option><option>政策新闻</option><option>南网采购</option><option>国网采购</option></select></label></div><div class="dates"><label>日期口径<select id="basis"><option value="published">发布日期</option><option value="collected">收录日期</option></select></label><label>开始日期<input id="from" type="date" min="2015-01-01" max="'+esc(date)+'"></label><label>结束日期<input id="to" type="date" min="2015-01-01" max="'+esc(date)+'"></label><label>按发布年份<select id="year"><option value="">全部年份</option>'+options+'</select></label></div><div class="quick"><button type="button" data-days="1">当天</button><button type="button" data-days="7">近7天</button><button type="button" data-days="30">近30天</button><button type="button" id="all">全部历史</button><button type="button" id="reset">重置筛选</button><label style="margin-left:auto">排序<select id="sort"><option value="desc">日期从新到旧</option><option value="asc">日期从旧到新</option></select></label></div><p class="note" style="margin:10px 0 0">起止日期均包含当天；部分历史资料没有可靠的逐条收录日期，此类资料仍可按发布日期检索。</p><p id="error" class="error" role="alert" hidden>开始日期不能晚于结束日期。</p></div><p id="count" class="note" aria-live="polite">'+items.length+' 条选录</p><section id="items">'+cards+'</section><p id="empty" class="empty" hidden>没有匹配记录，请放宽日期或关键词。</p><div class="pager" id="pager"><button id="prev" type="button">上一页</button><span id="pageinfo"></span><button id="next" type="button">下一页</button><label style="margin-left:auto">每页<select id="size"><option>25</option><option selected>50</option><option>100</option></select></label></div><footer class="note">以原发布机构公告为准。收录日不等于公告发布日；中标候选人不等于最终中标人。历史资料持续补录。</footer></main><script>'+validDate.toString()+'\n'+dateMatches.toString()+'\n'+`const $=id=>document.getElementById(id), q=$("q"), cat=$("cat"), basis=$("basis"), from=$("from"), to=$("to"), year=$("year"), sort=$("sort"), size=$("size"), container=$("items"), rows=[...container.querySelectorAll("article")];let page=1, maxPage=1;
-function render(reset=false){if(reset)page=1;const invalid=!!(from.value&&to.value&&from.value>to.value);$("error").hidden=!invalid;const words=q.value.trim().toLowerCase().split(/\\s+/).filter(Boolean);const key=basis.value;const matched=invalid?[]:rows.filter(r=>words.every(w=>r.textContent.toLowerCase().includes(w))&&(!cat.value||r.dataset.category===cat.value)&&(!year.value||r.dataset.published.startsWith(year.value+"-"))&&dateMatches(r.dataset[key],from.value,to.value));matched.sort((a,b)=>{const av=a.dataset[key],bv=b.dataset[key];if(!av||!bv)return av? -1:bv?1:0;return (sort.value==="asc"?1:-1)*av.localeCompare(bv)||b.dataset.published.localeCompare(a.dataset.published)});const per=Number(size.value);maxPage=Math.max(1,Math.ceil(matched.length/per));page=Math.min(page,maxPage);rows.forEach(r=>r.hidden=true);const visible=matched.slice((page-1)*per,page*per);for(const r of visible){r.hidden=false;container.appendChild(r)}$("count").textContent="匹配 "+matched.length+" / "+rows.length+" 条公开选录"+(matched.length?" · 当前 "+((page-1)*per+1)+"–"+Math.min(page*per,matched.length)+" 条":"");$("empty").hidden=matched.length!==0||invalid;$("pager").hidden=matched.length===0;$("pageinfo").textContent="第 "+page+" / "+maxPage+" 页";$("prev").disabled=page===1;$("next").disabled=page===maxPage;}
-q.addEventListener("input",()=>render(true));for(const el of [cat,basis,from,to,year,sort,size])el.addEventListener("change",()=>render(true));
-$("prev").addEventListener("click",()=>{if(page>1){page--;render();}});$("next").addEventListener("click",()=>{if(page<maxPage){page++;render();}});
-const today=`+JSON.stringify(date)+`;document.querySelectorAll("[data-days]").forEach(b=>b.addEventListener("click",()=>{const d=new Date(today+"T00:00:00Z");d.setUTCDate(d.getUTCDate()-Number(b.dataset.days)+1);from.value=d.toISOString().slice(0,10);to.value=today;year.value="";render(true)}));$("all").addEventListener("click",()=>{from.value=to.value=year.value="";render(true)});$("reset").addEventListener("click",()=>{q.value=cat.value=from.value=to.value=year.value="";basis.value="published";sort.value="desc";size.value="50";render(true)});render();`+'</script></body></html>';
- return {count:items.length,items,html};
+ const policyItems=items.filter(x=>x.category==="政策新闻"&&["政策","新闻"].includes(x.kind)
+   &&!/(^|\.)(?:csg\.cn|sgcc\.com\.cn|sgccetp\.com\.cn)$/.test(new URL(x.url).hostname));
+ return {items,count:items.length,html:renderSite(items,date,false),
+   policyCount:policyItems.length,policyHtml:renderSite(policyItems,date,true)};
 }
 
 function renderMail(archives,date){
@@ -182,6 +179,8 @@ const pub=publicPage(all,date);
 const out=path.join(root,"publisher-build");
 fs.rmSync(out,{recursive:true,force:true});fs.mkdirSync(path.join(out,"site"),{recursive:true});fs.mkdirSync(path.join(out,"mail"),{recursive:true});
 fs.writeFileSync(path.join(out,"site","index.html"),pub.html);
+fs.mkdirSync(path.join(out,"site","policy"));
+fs.writeFileSync(path.join(out,"site","policy","index.html"),pub.policyHtml);
 const messages=[];
 if(archives[0].status!=="missing"&&archives[0].status!=="failed"&&(late||archives.every(a=>!["missing","failed"].includes(a.status))))messages.push(renderMail(archives,date));
 // Send due reports as separate private emails; recent 7-day catch-up, never mail old historical reports in bulk.
@@ -201,7 +200,7 @@ for(let i=0;i<7;i++){
  }
 }
 fs.writeFileSync(path.join(out,"mail","messages.json"),JSON.stringify(messages));
-console.log(JSON.stringify({date,public_records:pub.count,history_files:historyFiles,daily_files:dailyFiles,skipped_files:skippedFiles,email_messages:messages.length,streams:archives.map(a=>({stream:a.stream,status:a.status,count:a.records.length}))}));
+console.log(JSON.stringify({date,public_records:pub.count,policy_records:pub.policyCount,history_files:historyFiles,daily_files:dailyFiles,skipped_files:skippedFiles,email_messages:messages.length,streams:archives.map(a=>({stream:a.stream,status:a.status,count:a.records.length}))}));
 if(process.env.GITHUB_OUTPUT)fs.appendFileSync(process.env.GITHUB_OUTPUT,"public_count="+pub.count+"\n");
 }
 if(process.argv[1] && import.meta.url===pathToFileURL(process.argv[1]).href)main();
