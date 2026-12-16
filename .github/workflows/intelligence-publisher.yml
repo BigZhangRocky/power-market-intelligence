@@ -4,6 +4,8 @@ on:
     branches: [main]
     paths:
       - 'publisher/render.mjs'
+      - 'publisher/site.mjs'
+      - 'publisher/web/**'
       - '.github/workflows/intelligence-publisher.yml'
   pull_request:
     paths:
@@ -74,12 +76,14 @@ jobs:
         run: |
           node publisher/render.mjs "$BUSINESS_DATE" $([[ "$LATE" == true ]] && echo --allow-missing || true)
           test -f publisher-build/site/index.html
-          test "$(find publisher-build/site -type f | wc -l)" -eq 1
+          test -s publisher-build/site/policy/index.html
+          test "$(find publisher-build/site -type f | wc -l)" -eq 2
+          test -z "$(find publisher-build/site -type l -print -quit)"
       - name: Public-only preview
         uses: actions/upload-artifact@v4
         with:
           name: intelligence-public-preview
-          path: publisher-build/site/index.html
+          path: publisher-build/site/
           retention-days: 7
       - name: Upload public Pages artifact
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && (github.event_name == 'schedule' || github.event_name == 'push' || inputs.mode == 'pages-only' || inputs.mode == 'publish') && vars.PAGES_ENABLED == 'true' && steps.build.outputs.public_count != '0'
