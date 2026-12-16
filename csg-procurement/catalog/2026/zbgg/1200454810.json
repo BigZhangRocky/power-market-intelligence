@@ -1,0 +1,54 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "46f6e6fbeea261235869215e727ea714cb06ecf58a5200940b0cb89735424c8c",
+  "channel": "招标公告",
+  "date": "2026-12-16",
+  "numbers": [
+    "CG0400022002458622"
+  ],
+  "org": "广西电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "1800"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "1800"
+      },
+      "name": "品控辅助服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "1600"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "1600"
+      },
+      "name": "物资质量检测服务1"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "600"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "600"
+      },
+      "name": "物资质量检测服务2"
+    }
+  ],
+  "published_at": "2026-12-16 16:45:55",
+  "stage": "招标",
+  "stage_group": "CG0400022002458622|招标",
+  "title": "广西电网公司2026年第三批供应链专业品控辅助服务等2个公开框架招标采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200454810.jhtml"
+}
