@@ -67,7 +67,7 @@ function catalog(html) {
 }
 
 // Exercise the actual embedded client, including its event handlers, without external packages.
-function browser(html, storage=new Map()) {
+function browser(html, storage=new Map(),runtime={}) {
   const nodes = new Map(), handlers = {};
   function node(id) {
     if (!nodes.has(id)) nodes.set(id,{
@@ -89,7 +89,7 @@ function browser(html, storage=new Map()) {
       getItem:k=>storage.get(k)??null,setItem:(k,v)=>storage.set(k,v), removeItem:k=>storage.delete(k),
     },
     window:{addEventListener(){},scrollTo(){}},
-    matchMedia:()=>({matches:false,addEventListener(){}}), URL, setTimeout(){}, clearTimeout(){},
+    matchMedia:()=>({matches:false,addEventListener(){}}), URL, setTimeout(){}, clearTimeout(){}, ...runtime,
   };
   const scripts=[...html.matchAll(/<script>([\s\S]*?)<\/script>/g)];
   assert.equal(scripts.length,2);
@@ -187,7 +187,9 @@ test("policy HTML has an independent catalog, controls and calendar, with no pur
   assert.deepEqual(visible.items,publicPage(p,date).items);
   assert.doesNotMatch(page.policyHtml,/采购|bidding\.csg|sgccetp|ecp\.sgcc|技术影响|机器证据|mysteel|检索覆盖与限制/);
   for (const html of [page.html,page.policyHtml]) {
-    assert.doesNotMatch(html,/登录|ChatGPT|fetch\(|\/api\/|<script src|静态预览|github\.com/);
+    assert.deepEqual(html.match(/\bfetch\([^,]+/g),["fetch(finderEndpoint+path"]);
+    assert.ok(html.includes("credentials:'omit'")&&html.includes("redirect:'error'"));
+    assert.doesNotMatch(html,/登录|ChatGPT|\/api\/|<script src|静态预览|github\.com/);
   }
   const b=browser(page.policyHtml);
   b.click({cat:"1"});
@@ -303,4 +305,114 @@ test("the signed East China rule exception is bound to the specific document",()
   const row={stream:"policy-news",title:"关于印发《长三角电力市场短期互济交易实施细则（试行）》的通知",fields};
   assert.equal(publicRecord(row).number,fields["文号或项目编号"]);
   for(const k of Object.keys(fields))assert.equal(publicRecord({...row,fields:{...fields,[k]:fields[k]+"改"}}),null,k);
+});
+
+test("manual lookup on both editions keeps link and date, deduplicates, reviews and archives only the chosen row",async()=>{
+ const p=publicPage([paper(),...procurement().records],"2026-12-17");
+ const candidate={title:"关于加快推进虚拟电厂发展的指导意见",date:"2025-04-11",url:"https://www.ndrc.gov.cn/xxgk/zcfb/tz/202504/t20250411_1397162.html",kind:"政策",source:"国家发展改革委",proof:"a".repeat(64),expires:Date.now()+600000};
+ for(const html of [p.html,p.policyHtml]){
+   const storage=new Map(),payloads=[],paths=[];
+   const endpoint="https://power-market-finder-zr17.endearingpuppy.chatgpt.site/v1/";
+   const fetch=async(url,opts)=>{
+     paths.push(url);
+     if(opts.method==="POST"){
+       const data=JSON.parse(opts.body);payloads.push(data);
+       if(data.password==="wrong")return {ok:false,json:async()=>({error:"归档口令不正确。"})};
+       return {ok:true,json:async()=>({added:1,items:[{...candidate,collected:"2026-12-17",unexpected:"不应显示"}]})};
+     }
+     return {ok:true,json:async()=>url===endpoint+"archive"?{items:[],next:null}:
+       {loaded:5,total:14,items:[candidate,candidate,{...candidate,url:"javascript:alert(1)"},
+        {...candidate,url:"https://www.nea.gov.cn.bad.invalid/news.html"},{...candidate,...publicRecord(paper())}]}};
+   };
+   const b=browser(html,storage,{fetch,AbortController});
+   const flush=()=>new Promise(resolve=>setImmediate(resolve));
+   await flush();
+   b.node("query").value="虚拟电厂";b.node("onlyNew").checked=true;b.node("discover").onclick();
+   await flush();
+   assert.ok(paths.includes(endpoint+"search?q="+encodeURIComponent("虚拟电厂")));
+   const list=b.node("findRows");
+   assert.equal((list.innerHTML.match(/data-pick=/g)||[]).length,1);
+   assert.ok(list.innerHTML.includes(candidate.url));assert.ok(list.innerHTML.includes('target="_blank"'));
+   assert.ok(!/bad\.invalid|javascript:|市场运行观察/.test(list.innerHTML));
+   b.node("onlyNew").checked=false;b.node("onlyNew").onchange();
+   assert.ok(list.innerHTML.includes("已归档"));
+   list.onchange({target:{dataset:{pick:"0"},checked:true}});
+   b.node("review").onclick();assert.equal(b.node("commitForm").hidden,false);
+   b.node("archiveKey").value="wrong";b.submit("commitForm");await flush();assert.equal(payloads.length,0);
+   b.node("confirmed").checked=true;b.submit("commitForm");await flush();assert.equal(b.node("archiveKey").value,"");
+   assert.equal(b.node("commitError").textContent,"归档口令不正确。");
+   b.node("archiveKey").value="test-only";b.submit("commitForm");await flush();
+   assert.deepEqual(payloads[1].items,[candidate]);
+   assert.ok(paths.every(x=>x.startsWith(endpoint)&&!x.includes("test-only")));
+   assert.ok(!JSON.stringify([...storage]).includes("test-only"));
+   assert.ok(b.feed().includes(candidate.title)&&b.feed().includes("手动归档"));
+   assert.ok(!b.feed().includes("不应显示"));
+   b.env.mergeManual([{...candidate,collected:"2026-12-17"}]);b.click({clear:"all"});
+   b.search("虚拟电厂");
+   assert.equal((b.feed().match(/<article>/g)||[]).length,1);
+ }
+});
+
+test("public discovery source and date validation, with a read-only channel check on pull requests",async()=>{
+ const {lookup,extract,sections,discover}=await import("./discovery/sources.mjs");
+ const base="https://hzj.nea.gov.cn/dtyw/jgdt/";
+ const sample='<li><a href="./202611/t20261115_312022.html">电力市场建设工作进展</a><span>2026-11-10</span></li>';
+ const batch=extract(sample,base);
+ assert.equal(batch.length,1);assert.equal(batch[0].date,"2026-11-10");
+ assert.equal(lookup(batch,"电力市场 监管局").length,1);
+ assert.equal(extract(sample.replace("2026-11-10",""),base).length,0);
+ assert.equal(extract(sample.replace("./202611","https://other.invalid/202611"),base).length,0);
+ const read=await discover("电力市场",async(url,opts)=>{
+    assert.equal(opts.redirect,"manual");
+    if(url===base)return new Response(sample);
+    return new Response(null,{status:302,headers:{Location:"https://external.invalid/"}});
+ });
+ assert.equal(read.loaded,1);
+ assert.ok(read.items.some(x=>x.url===batch[0].url));
+ const hist=await discover("省间现货",async()=>new Response("offline",{status:503}));
+ assert.equal(hist.loaded,0);assert.ok(hist.items.length>=2);
+ // No archive writes, keywords or credentials are sent to the public sites.
+ if(process.env.GITHUB_ACTIONS!=="true"||process.env.GITHUB_EVENT_NAME!=="pull_request")return;
+ const counts={};
+ const scan=await discover('电力',async(url,opts)=>{
+    const host=new URL(url).hostname;
+    assert.ok(sections.includes(url));
+    try{
+     const res=await fetch(url,opts);
+     const size=res.ok?extract(await res.clone().text(),url).length:0;
+     counts[host]=(counts[host]||0)+size;
+     return res
+    }catch(err){counts[host]??=0;throw err}
+ });
+ console.log("live_sources",JSON.stringify({sections_ok:scan.loaded,total:scan.total,candidates:counts}));
+});
+
+// Deployment probe. Uses only public data and submits an empty request with no credentials.
+test("anonymous Pages clients can read the service, while unauthenticated archives are rejected",async t=>{
+ const origin="https://bigzhangrocky.github.io";
+ const base="https://power-market-finder-zr17.endearingpuppy.chatgpt.site/v1/";
+ assert.ok(fs.readFileSync("publisher/web/finder.js","utf8").includes("const finderEndpoint='"+base+"'"));
+ if(process.env.CHECK_FINDER!=="1"&&!(process.env.GITHUB_ACTIONS==="true"&&process.env.GITHUB_EVENT_NAME==="pull_request"))return;
+ const probe=async(path,post=false)=>{
+   const response=await fetch(base+path,{method:post?"POST":"GET",headers:{Origin:origin},redirect:"manual",
+     body:post?"{}":undefined,signal:AbortSignal.timeout(20000)});
+   const json=/application\/json/.test(response.headers.get("content-type")||"");
+   const data=json?await response.json():{};
+   const cors=response.headers.get("access-control-allow-origin");
+   console.log("finder_check",JSON.stringify({path:path.split("?")[0],post,status:response.status,json,cors,
+     loaded:data.loaded,total:data.total,rows:data.items?.length,requiresPassword:data.error==="请输入归档口令。"}));
+   return {status:response.status,validCors:cors===origin||cors==="*",data};
+ };
+ let rows;
+ try{rows=await Promise.all([probe("archive"),probe("archive",true),probe("search?q="+encodeURIComponent("现货"))])}
+ catch(e){if(process.env.CHECK_FINDER==="1")throw e;t.skip("finder_check network unavailable: "+e.name);return}
+ const [list,denied,search]=rows;
+ assert.ok(denied.status>=400,"an anonymous request must not be accepted");
+ if(rows.some(r=>r.status>=500)&&process.env.CHECK_FINDER!=="1"){t.skip("finder_check upstream unavailable");return}
+ assert.ok(rows.every(r=>r.validCors));
+ assert.equal(list.status,200);assert.ok(Array.isArray(list.data.items));
+ assert.equal(denied.status,400);assert.equal(denied.data.error,"请输入归档口令。");
+ assert.equal(search.status,200);assert.ok(search.data.items?.length);
+ if(process.env.CHECK_FINDER==="1")assert.ok(search.data.loaded>0,"no live source responded");
+ assert.ok(search.data.items.every(x=>x.url.startsWith("https://")&&/^[a-f0-9]{64}$/.test(x.proof)));
 });

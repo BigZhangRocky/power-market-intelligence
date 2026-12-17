@@ -1,0 +1,39 @@
+#search{width:min(68%,764px);gap:9px}
+#search .go{letter-spacing:0;min-width:94px;padding:0 13px}
+#discover{height:43px;padding:0 14px;color:#0759b3;background:#eaf3ff;border-radius:6px;font-weight:550}
+#discover svg{width:17px}
+#discover:hover{background:#dbeaff}
+#finder{width:min(760px,94%);max-width:94%;max-height:92dvh;padding:0}
+.finderBody{display:flex;flex-direction:column;max-height:90dvh;padding:23px 26px 18px}
+#findHeading{display:flex;gap:10px;align-items:center;font-size:1.22rem}
+#findHeading svg{color:var(--blue)}
+#findForm,.findActions,#findFooter,.findTools,#finder label:not(.sr){display:flex;align-items:center;gap:9px}
+#findForm{margin:18px 0 12px}
+#findForm button{height:42px;min-width:84px}
+#terms,#archiveKey{height:42px;min-width:0;flex:1;width:100%;padding:0 13px;border:1px solid var(--edge);border-radius:7px;background:var(--tint)}
+#finder input[type=checkbox]{height:17px;width:17px;accent-color:var(--blue);cursor:pointer;flex:none;margin:3px 0}
+#finder input:disabled{cursor:default}
+#finder label:not(.sr){cursor:pointer;align-items:flex-start}
+.findTools,#findFooter{justify-content:space-between;color:var(--muted);font-size:.9rem}
+.findTools{font-size:.84rem;margin:0 0 10px;gap:15px}
+.findTools label{flex:none;color:var(--coal)}
+#findRows{border-block:1px solid var(--line);overflow:auto;overscroll-behavior:contain;min-height:85px;max-height:52dvh;scrollbar-width:thin}
+#findRows .row{display:flex;align-items:flex-start;gap:12px;padding:14px 8px 14px 4px}
+#findRows .row+.row{border-top:1px solid var(--line)}
+#findRows .row:has(input:checked){background:var(--soft)}
+#findRows .row>div{flex:1;min-width:0}
+#findRows .row a{font-weight:550;line-height:1.5;overflow-wrap:anywhere}
+#findRows .row a:after{content:" ↗";color:var(--blue);font-size:.82rem}
+#findRows .row small{font-size:.81rem;margin:5px 0 0;word-break:break-word}
+#findRows .row .was{color:var(--jade);font-size:.8rem;flex:none}
+.findBlank{padding:30px 12px;text-align:center;color:var(--muted);font-size:.94rem}
+#findFooter{padding-top:16px}
+#commitForm{margin-top:13px}
+#commitForm label{font-size:.9rem}
+#archiveKey{margin-top:12px}
+.findActions{justify-content:flex-end;margin-top:14px}
+#commitError{color:#cb4c35;margin-top:9px;font-size:.9rem}
+body:has(#finder[open]){overflow:hidden}
+@media(max-width:940px){#search{width:88%}}
+@media(max-width:740px){#search{width:100%;gap:5px}#search .go,#discover{height:38px;min-width:0;width:auto;font-size:.875rem;padding:0 10px}#discover span{display:none}.finderBody{padding:16px}.findTools{align-items:flex-start}#findRows .row{gap:8px}}
+@media(max-width:480px){#search>span{display:none}#search .go,#discover{padding:0 7px;font-size:.82rem}#terms{font-size:1rem}#findForm button{min-width:63px}.findTools{font-size:.8rem}#findRows .row .was{font-size:.75rem}#findRows .row a{font-size:.95rem}}

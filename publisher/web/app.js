@@ -177,7 +177,7 @@ const matches=(x,keys)=>keys.every(k=>x.index.includes(k)||(Object.hasOwn(equiva
 function toast(s){clearTimeout(timer);$('toast').textContent=s;$('toast').hidden=false;timer=setTimeout(()=>$('toast').hidden=true,2100)}
 function listing(){
  const f=filter,words=f.q.trim().split(/\s+/).map(norm).filter(Boolean);
- return records.filter(x=>(tab!=='saved'||stars.has(x.url))&&(f.topic<0||byTopic(x,f.topic))&&(!f.source||f.source===x.source)&&(!f.reportType||f.reportType===x.reportType)&&(!f.year||x.date.startsWith(f.year))&&(!f.origin||x.history===(f.origin==='history'))&&matches(x,words));
+ return records.filter(x=>(tab!=='saved'||stars.has(x.url))&&(f.topic<0||byTopic(x,f.topic))&&(!f.source||f.source===x.source)&&(!f.reportType||f.reportType===x.reportType)&&(!f.year||x.date.startsWith(f.year))&&(!f.origin||f.origin===(x.manual?'manual':x.history?'history':'daily'))&&matches(x,words));
 }
 function byDate(x){
  const f=filter,day=x[f.basis];
@@ -196,7 +196,7 @@ function article(x){
  <div class="info"><h3 class="headline"><span class="tag ${category}">${esc(categoryOf(x))}</span><a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer" title="打开原文 · ${esc(x.host)}">${title}</a></h3>
  <div class="meta"><time datetime="${x.date}" title="${x.reprint?'转载页日期':'发布日期'} · 收录日期${x.collected?' '+x.collected:'未知'}">${icon('clock')}${x.date}</time><i></i><span class="source" title="${esc(x.host)}">${esc(x.source)}${x.reprint?' · 转载':''}</span>
  ${x.reportType?'<em>'+esc(x.reportType)+'</em>':''}
- ${x.number?'<i class="sepNo"></i><span class="serial">'+esc(x.number)+'</span>':''}${x.history?'<em>历史补录</em>':''}
+ ${x.number?'<i class="sepNo"></i><span class="serial">'+esc(x.number)+'</span>':''}${x.manual?'<em>手动归档</em>':''}${x.history?'<em>历史补录</em>':''}
  ${filter.basis==='collected'?'<span>收录 '+(x.collected||'日期未知')+'</span>':''}</div>
  ${x.dateNote?'<div class="note">'+esc(x.dateNote)+'</div>':''}</div>
  <button data-star="${x.id}" class="icon save${on?' on':''}" aria-pressed="${on}" aria-label="${on?'取消收藏':'收藏'} · ${esc(x.title)}" title="${on?'取消收藏':'收藏'}">${icon('bookmark')}</button>
@@ -232,7 +232,7 @@ function pagination(n){
 }
 function chips(count){
  const f=filter,raw=f.from||f.to,range=f.from===f.to?f.to:(f.from||'不限')+' 至 '+(f.to||'不限');
- const opts={q:f.q?'“'+f.q+'”':'',topic:f.topic>=0?topics[f.topic][0]:'',source:f.source,reportType:f.reportType,year:f.year?f.year+' 年发布':'',range:raw?(f.basis==='date'?'发布':'收录')+' · '+range:'',basis:!raw&&f.basis==='collected'?'按收录日期筛选':'',origin:!f.origin?'':f.origin==='daily'?'每日归档':'历史补录'};
+ const opts={q:f.q?'“'+f.q+'”':'',topic:f.topic>=0?topics[f.topic][0]:'',source:f.source,reportType:f.reportType,year:f.year?f.year+' 年发布':'',range:raw?(f.basis==='date'?'发布':'收录')+' · '+range:'',basis:!raw&&f.basis==='collected'?'按收录日期筛选':'',origin:!f.origin?'':f.origin==='manual'?'手动归档':f.origin==='daily'?'每日归档':'历史补录'};
  const html=Object.entries(opts).filter(([,v])=>v).map(([k,v])=>`<button class="chip" data-clear="${k}" aria-label="移除筛选条件 ${esc(v)}"><span>${esc(v)}</span>${icon('x')}</button>`).join('');
  $('filters').hidden=!html;
  $('filters').innerHTML=html+'<span>'+count+' 条</span>'+(html?'<button class="link" data-clear="all">清空筛选</button>':'');
@@ -358,10 +358,11 @@ applyMode(get('theme',false));
 $('about').onclick=$('notes').onclick=()=>$('dialog').showModal();
 $('close').onclick=()=>$('dialog').close();
 
-records=items.map((x,id)=>{
+function publicItem(x,id){
  const host=new URL(x.url).hostname,source=x.source||hosts[host]||host;
  return {...x,id,host,source,index:norm([x.title,x.aliases,x.number,x.category,x.kind,x.date,x.collected,host,source,x.reportType,x.reprint?'转载':'',source==='中国电力企业联合会'?'中电联':'',source==='南方能源观察'?'解市':''].join(' '))}
-});
+}
+records=items.map(publicItem);
 readStars();
 setupProfile();
 start();
