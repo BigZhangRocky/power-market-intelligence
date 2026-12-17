@@ -379,3 +379,32 @@ test("public discovery source and date validation, with a read-only channel chec
  });
  console.log("live_sources",JSON.stringify({sections_ok:scan.loaded,total:scan.total,candidates:counts}));
 });
+
+// Deployment probe. Uses only public data and submits an empty request with no credentials.
+test("anonymous Pages clients can read the service, while unauthenticated archives are rejected",async t=>{
+ const origin="https://bigzhangrocky.github.io";
+ const base="https://power-market-finder-zr17.endearingpuppy.chatgpt.site/v1/";
+ assert.ok(fs.readFileSync("publisher/web/finder.js","utf8").includes("const finderEndpoint='"+base+"'"));
+ if(process.env.CHECK_FINDER!=="1"&&!(process.env.GITHUB_ACTIONS==="true"&&process.env.GITHUB_EVENT_NAME==="pull_request"))return;
+ const probe=async(path,post=false)=>{
+   const response=await fetch(base+path,{method:post?"POST":"GET",headers:{Origin:origin},redirect:"manual",
+     body:post?"{}":undefined,signal:AbortSignal.timeout(20000)});
+   const json=/application\/json/.test(response.headers.get("content-type")||"");
+   const data=json?await response.json():{};
+   const cors=response.headers.get("access-control-allow-origin");
+   console.log("finder_check",JSON.stringify({path:path.split("?")[0],post,status:response.status,json,cors,
+     loaded:data.loaded,total:data.total,rows:data.items?.length,requiresPassword:data.error==="请输入归档口令。"}));
+   return {status:response.status,validCors:cors===origin||cors==="*",data};
+ };
+ let rows;
+ try{rows=await Promise.all([probe("archive"),probe("archive",true),probe("search?q="+encodeURIComponent("现货"))])}
+ catch(e){t.diagnostic("finder_check network unavailable: "+e.name);return}
+ const [list,denied,search]=rows;
+ assert.ok(denied.status>=400,"an anonymous request must not be accepted");
+ if(rows.some(r=>r.status>=500)){t.diagnostic("finder_check upstream unavailable");return}
+ assert.ok(rows.every(r=>r.validCors));
+ assert.equal(list.status,200);assert.ok(Array.isArray(list.data.items));
+ assert.equal(denied.status,400);assert.equal(denied.data.error,"请输入归档口令。");
+ assert.equal(search.status,200);assert.ok(search.data.items?.length);
+ assert.ok(search.data.items.every(x=>x.url.startsWith("https://")&&/^[a-f0-9]{64}$/.test(x.proof)));
+});
