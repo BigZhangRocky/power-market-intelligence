@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "b05e4b0b4afadb1da25e8a3f89432b362422b4d8a71383265ab694b1afccd279",
+  "channel": "招标公告",
+  "date": "2022-09-22",
+  "numbers": [
+    "CG0000022001528008"
+  ],
+  "org": "中国南方电网有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "42.6"
+      },
+      "name": "南网总调网络安全设备检修与应急响应技术服务"
+    }
+  ],
+  "published_at": "2022-09-22 10:43:49",
+  "stage": "招标",
+  "stage_group": "CG0000022001528008|招标",
+  "title": "南网总调网络安全设备检修与应急响应技术服务项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200318270.jhtml"
+}

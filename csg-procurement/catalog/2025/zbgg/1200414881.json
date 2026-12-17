@@ -1,0 +1,40 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "eade32aa1e68e7fde674779c706042fd6c5900ac9219d57e96a79fb04abaf587",
+  "channel": "招标公告",
+  "date": "2025-11-21",
+  "numbers": [
+    "CG0000022002170358"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "600"
+      },
+      "name": "标包1：量子通信网络异构组网技术和统一管理技术研究"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "183.4"
+      },
+      "name": "标包2：量子安全能力开放平台技术研究"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "440"
+      },
+      "name": "标包3：集成式量子密钥分发技术研究及装备研制"
+    }
+  ],
+  "published_at": "2025-11-21 10:30:45",
+  "stage": "招标",
+  "stage_group": "CG0000022002170358|招标",
+  "title": "南方总调量子通信网络异构组网技术和统一管理及安全能力开放平台研究项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200414881.jhtml"
+}

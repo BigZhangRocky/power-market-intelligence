@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "835afcbd62a6646562f5b1c04a63bbf1668527042ed9004c17af75a8ccdaba26",
+  "channel": "非招标公告",
+  "date": "2022-12-13",
+  "numbers": [
+    "0006200000091916",
+    "00062000000919161"
+  ],
+  "org": "南方电网数字电网研究院有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "67.5"
+      },
+      "name": "2022年南网数研院机巡系统广西本地化辅助服务采购"
+    }
+  ],
+  "published_at": "2022-12-13 15:05:24",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "2022年南网数研院机巡系统广西本地化辅助服务采购(二次采购)采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200324286.jhtml"
+}

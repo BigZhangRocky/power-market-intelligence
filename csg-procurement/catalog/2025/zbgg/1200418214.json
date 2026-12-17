@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "b202cfe033183fa6732a6de048685c122e0f9e287661311f88e31bbc6b4f701a",
+  "channel": "招标公告",
+  "date": "2025-12-15",
+  "numbers": [
+    "CG0000022002152247"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "103"
+      },
+      "name": "数值天气预报模式安全可靠改造"
+    }
+  ],
+  "published_at": "2025-12-15 17:26:33",
+  "stage": "招标",
+  "stage_group": "CG0000022002152247|招标",
+  "title": "南方总调南方电网气象信息应用决策支持系统安全可靠改造及应用功能加装项目(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200418214.jhtml"
+}

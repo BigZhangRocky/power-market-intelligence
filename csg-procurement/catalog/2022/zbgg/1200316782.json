@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "c79ffe900bd3ee6273edb908e984974695b3bed744146f487a8967896d6a355f",
+  "channel": "招标公告",
+  "date": "2022-08-29",
+  "numbers": [
+    "CG0000022001534360"
+  ],
+  "org": "中国南方电网有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "75.00"
+      },
+      "name": "南网总调无纸化办公会议系统运维项目（2022-2025）"
+    }
+  ],
+  "published_at": "2022-08-29 16:54:21",
+  "stage": "招标",
+  "stage_group": "CG0000022001534360|招标",
+  "title": "南网总调无纸化办公会议系统运维项目（2022-2025）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200316782.jhtml"
+}

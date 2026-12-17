@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "4a685d2e791c3f71e86b447dd918e6e80a6457da6c260077f3d9e16ddad3d02f",
+  "channel": "招标公告",
+  "date": "2026-07-17",
+  "numbers": [
+    "CG2100022002344714"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "113"
+      },
+      "name": "基于多模态Agent的主动视觉感知与推理技术研究"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "272.85"
+      },
+      "name": "基于多模态大模型的多业务场景异常行为识别技术研究"
+    }
+  ],
+  "published_at": "2026-07-17 20:58:55",
+  "stage": "招标",
+  "stage_group": "CG2100022002344714|招标",
+  "title": "2026年南方电网人工智能科技有限公司基于多模态大模型的电网智能诊断与安全监测技术研究服务招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200436376.jhtml"
+}

@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "8b1cce433df97a565b6e4672e0e6c264997e4c2b65e72f5293fba97eb7952fd8",
+  "channel": "非招标公告",
+  "date": "2023-12-26",
+  "numbers": [
+    "CG1500062001650489",
+    "CG15000620016504891"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "378"
+      },
+      "name": "基于一二次混合仿真的网络安全风险评估技术研究项目"
+    }
+  ],
+  "published_at": "2023-12-26 17:04:22",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "南网科研院2023年基于一二次混合仿真的网络安全风险评估技术研究项目(二次采购)采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200348575.jhtml"
+}

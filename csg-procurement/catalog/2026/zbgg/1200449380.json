@@ -1,0 +1,28 @@
+{
+  "archive_exact": [
+    "history/procurement/2026.md"
+  ],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "bf995a0cff5a1c52c5226199810bd9607ed49ad02e0829ca7a2dda460f88c39a",
+  "channel": "招标公告",
+  "date": "2026-11-10",
+  "numbers": [
+    "CG0000022002407368"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "341.7665"
+      },
+      "name": "南方总调源网荷储实时调度系统未来态断面调控智能辅助决策功能加装"
+    }
+  ],
+  "published_at": "2026-11-10 16:43:34",
+  "stage": "招标",
+  "stage_group": "CG0000022002407368|招标",
+  "title": "南方总调源网荷储实时调度系统未来态断面调控智能辅助决策功能加装项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200449380.jhtml"
+}

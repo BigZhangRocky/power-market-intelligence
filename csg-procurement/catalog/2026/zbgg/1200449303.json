@@ -1,0 +1,29 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [
+    "daily/procurement/2026/12/2026-12-14.md",
+    "indexes/2026/12/procurement.md"
+  ],
+  "attachment_labels": [],
+  "body_sha256": "82b1278d6706234d1b5091a9a8ea0e8e73cc289c1de0e2e817dc356f494b7493",
+  "channel": "招标公告",
+  "date": "2026-11-10",
+  "numbers": [
+    "CG0000022002427997"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "356.8"
+      },
+      "name": "电网三年方式异构边界数据处理及智能化分析关键技术研究"
+    }
+  ],
+  "published_at": "2026-11-10 11:45:12",
+  "stage": "招标",
+  "stage_group": "CG0000022002427997|招标",
+  "title": "南方总调电网三年方式异构边界数据处理及智能化分析关键技术研究项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200449303.jhtml"
+}

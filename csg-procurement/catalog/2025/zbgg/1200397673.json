@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "a93a271cd3b1a39736e7b0b628f40b3e594198439504d065e5a5d9c94f326bac",
+  "channel": "招标公告",
+  "date": "2025-06-19",
+  "numbers": [
+    "CG0500022002036965"
+  ],
+  "org": "昆明电力交易中心",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "299"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "299"
+      },
+      "name": "包1：昆明电力交易中心有限责任公司2025年至2028年云南电力市场服务坐席人员外委"
+    }
+  ],
+  "published_at": "2025-06-19 15:16:14",
+  "stage": "招标",
+  "stage_group": "CG0500022002036965|招标",
+  "title": "昆明电力交易中心有限责任公司2025-2028年云南电力市场服务坐席人员外委服务类专项采购（公开招标）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200397673.jhtml"
+}

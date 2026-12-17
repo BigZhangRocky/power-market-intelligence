@@ -1,0 +1,75 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "13046859d8e82dfb11d1bfc265afc3e8797e719117bd844cb9b1575b41085014",
+  "channel": "非招标公告",
+  "date": "2023-11-10",
+  "numbers": [
+    "CG2700062001641816"
+  ],
+  "org": "广州供电局",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "电缆故障测试车1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "发电车1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "充电站场视频监控设备1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "计量错误接线培训装置1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "低压计量培训装置1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "低压集抄运维仿真系统1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "工业用内窥镜1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "开关柜电缆参数检验仪1"
+    }
+  ],
+  "published_at": "2023-11-10 12:03:48",
+  "stage": "非招标采购",
+  "stage_group": "CG2700062001641816|非招标采购",
+  "title": "广州供电局2023年第10批专项车辆（电缆故障测试车等）、仪器仪表（开关柜电缆参数检验仪）、营销（低压集抄运维仿真系统等）物资竞争性谈判采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200344297.jhtml"
+}

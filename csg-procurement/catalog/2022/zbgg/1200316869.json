@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "61289396edd4fdbffc63af274d57694bac9cfcff795683e7c96d614570fe5723",
+  "channel": "招标公告",
+  "date": "2022-08-30",
+  "numbers": [
+    "CG0000022001527931",
+    "CG00000220015279311"
+  ],
+  "org": "中国南方电网有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "224.79"
+      },
+      "name": "南网总调通信网管统一安全管控系统扩容改造项目"
+    }
+  ],
+  "published_at": "2022-08-30 16:27:20",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南网总调通信网管统一安全管控系统扩容改造项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200316869.jhtml"
+}

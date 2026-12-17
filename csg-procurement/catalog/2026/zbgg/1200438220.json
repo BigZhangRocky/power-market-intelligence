@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "ba55790a8824a2a7e9b27a4ebc49fff7643682203ce467e94ace6fafa36349fb",
+  "channel": "招标公告",
+  "date": "2026-08-04",
+  "numbers": [
+    "CG2100022002368056"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "25"
+      },
+      "name": "2026年面向园区级示范应用的主动配电网电气热储多能协同运行智能调控系统采购"
+    }
+  ],
+  "published_at": "2026-08-04 19:17:40",
+  "stage": "招标",
+  "stage_group": "CG2100022002368056|招标",
+  "title": "2026年南方电网人工智能科技有限公司面向园区级示范应用的主动配电网电气热储多能协同运行智能调控系统货物类专项采购招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200438220.jhtml"
+}

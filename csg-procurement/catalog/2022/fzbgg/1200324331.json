@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "5d5ae109daafbc309dd624c381f96637ed5788083c1875fb163d76b3f05e1c1f",
+  "channel": "非招标公告",
+  "date": "2022-12-13",
+  "numbers": [
+    "CG3800062001553720",
+    "CG38000620015537201"
+  ],
+  "org": "南方电网互联网服务有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "45.0"
+      },
+      "name": "南方电网互联网服务有限公司2023年度财务辅助服务"
+    }
+  ],
+  "published_at": "2022-12-13 16:58:06",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "南方电网互联网服务有限公司2023年度财务辅助服务采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200324331.jhtml"
+}

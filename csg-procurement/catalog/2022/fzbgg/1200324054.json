@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "45eb93c80809b67c9862abed655800f34d0921eeed88be564e74679a55a4d071",
+  "channel": "非招标公告",
+  "date": "2022-12-09",
+  "numbers": [
+    "0006200000092328",
+    "00062000000923281"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "81"
+      },
+      "name": "新产品入网及知识产权咨询技术辅助服务"
+    }
+  ],
+  "published_at": "2022-12-09 16:45:59",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "南方电网产业投资集团新产品入网及知识产权咨询技术辅助服务项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200324054.jhtml"
+}

@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "1f423b038595481531b1bcda16d25f7a85be7a596c80ce45e513485b3e7c3c65",
+  "channel": "非招标公告",
+  "date": "2022-12-05",
+  "numbers": [
+    "0006200000092096",
+    "00062000000920961"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "82"
+      },
+      "name": "南方电网产业投资集团有限责任公司2022年财务决算辅助服务项目"
+    }
+  ],
+  "published_at": "2022-12-05 12:11:43",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "南方电网产业投资集团有限责任公司2022年财务决算辅助服务项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200323567.jhtml"
+}

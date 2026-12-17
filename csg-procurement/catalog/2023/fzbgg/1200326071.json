@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "da010a92dde31d43395178ff2de71dcd192a489372501259240e78b370d9eccf",
+  "channel": "非招标公告",
+  "date": "2023-01-09",
+  "numbers": [
+    "CG3800062001559733",
+    "CG38000620015597331"
+  ],
+  "org": "南方电网通用航空服务有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "1200元/台班"
+      },
+      "name": "海缆路由无人机巡视及应急处置辅助服务-标包1"
+    }
+  ],
+  "published_at": "2023-01-09 15:05:05",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "南方电网通用航空服务有限公司海缆路由无人机巡视及应急处置辅助服务项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200326071.jhtml"
+}

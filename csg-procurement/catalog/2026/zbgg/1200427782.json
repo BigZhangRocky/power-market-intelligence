@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "73a3a422b7a192e304ffde4115b12b59c59e357450c40ee349b6e8f70c62caf9",
+  "channel": "招标公告",
+  "date": "2026-04-22",
+  "numbers": [
+    "CG1800022002270077"
+  ],
+  "org": "广州电力交易中心有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "361.3744"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "361.3744"
+      },
+      "name": "南方区域电力市场交易运行分析及辅助校验系统建设"
+    }
+  ],
+  "published_at": "2026-04-22 14:17:54",
+  "stage": "招标",
+  "stage_group": "CG1800022002270077|招标",
+  "title": "南方区域电力市场交易运行分析及辅助校验系统建设招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200427782.jhtml"
+}

@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "baa6bb7c57e249dda8c69d0ed8c8b68d86b03e13c748c779aa6a5275d880b764",
+  "channel": "招标公告",
+  "date": "2026-07-15",
+  "numbers": [
+    "CG0300022002343038"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价(万元)",
+        "value_text": "139"
+      },
+      "estimate": {
+        "column": "预计采购金额(万元)",
+        "value_text": "139"
+      },
+      "name": "2026年广东电网有限责任公司供电服务中心新形势下电力市场发展路径及营销机制变更研究项目专项招标"
+    }
+  ],
+  "published_at": "2026-07-15 20:34:27",
+  "stage": "变更",
+  "stage_group": "CG0300022002343038|变更",
+  "title": "2026年广东电网有限责任公司供电服务中心新形势下电力市场发展路径及营销机制变更研究项目专项招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200436143.jhtml"
+}

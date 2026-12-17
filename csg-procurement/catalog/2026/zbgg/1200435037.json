@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "18d0f37d889c530661567ed1023cb696043210c61858520d83f9bb6eacbf6100",
+  "channel": "招标公告",
+  "date": "2026-07-06",
+  "numbers": [
+    "CG1800022002335220"
+  ],
+  "org": "广州电力交易中心有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "69.7"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "69.7"
+      },
+      "name": "区外大电源参与南方区域电力市场机制研究"
+    }
+  ],
+  "published_at": "2026-07-06 14:09:41",
+  "stage": "招标",
+  "stage_group": "CG1800022002335220|招标",
+  "title": "广州电力交易中心有限责任公司2026年区外大电源参与南方区域电力市场机制研究公开招标项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200435037.jhtml"
+}

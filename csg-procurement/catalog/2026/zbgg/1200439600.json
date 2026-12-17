@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "bf51ae0856e5fb4d84eeefb72b72e239b31761eb3c35a090ddc9d6f523d43c67",
+  "channel": "招标公告",
+  "date": "2026-08-18",
+  "numbers": [
+    "CG2100022002377819"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "430"
+      },
+      "name": "电力营销多模态智能辅助作业应用建设项目"
+    }
+  ],
+  "published_at": "2026-08-18 18:38:19",
+  "stage": "招标",
+  "stage_group": "CG2100022002377819|招标",
+  "title": "2026年南方电网人工智能科技有限公司电力营销多模态智能辅助作业应用建设项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200439600.jhtml"
+}

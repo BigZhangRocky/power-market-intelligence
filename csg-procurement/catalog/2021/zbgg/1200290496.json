@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "2ebe9aac61f772bc3ed14f9fc36ad0233e2e235b4f07e1ac20841ddba66dc61c",
+  "channel": "招标公告",
+  "date": "2021-06-15",
+  "numbers": [
+    "0002200000082087",
+    "00022000000820871"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "152"
+      },
+      "name": "低压配电台区电气参数测量、地理信息建模及数字孪生仿真技术研究"
+    }
+  ],
+  "published_at": "2021-06-15 10:30:12",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南网科研院低压配电台区电气参数测量、地理信息建模及数字孪生仿真技术研究招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200290496.jhtml"
+}

@@ -1,0 +1,44 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [
+    "daily/procurement/2026/12/2026-12-10.md",
+    "indexes/2026/12/procurement.md"
+  ],
+  "attachment_labels": [],
+  "body_sha256": "88a53bb1fefbafd6cedb547e3d33d48f9e0fc6cb5b1e0d8817e422d6e5db89ee",
+  "channel": "招标公告",
+  "date": "2026-11-10",
+  "numbers": [
+    "CG0000022002421547"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "280.8"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "280.8"
+      },
+      "name": "基于深度强化学习的多源多目标协调自动控制技术研究（课题1：基于深度强化学习的电网实时控制仿真训练环境研究）"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "215.8"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "215.8"
+      },
+      "name": "复杂环境下的新型电力系统调度控制系统本质安全技术研究与应用（课题1：IT与OT融合的系统本质安全体系设计及关键技术研究）"
+    }
+  ],
+  "published_at": "2026-11-10 10:08:10",
+  "stage": "招标",
+  "stage_group": "CG0000022002421547|招标",
+  "title": "南方总调基于深度强化学习的多源多目标协调自动控制技术研究（课题1）及复杂环境下的新型电力系统调度控制系统本质安全技术研究与应用（课题1）2个项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200449235.jhtml"
+}

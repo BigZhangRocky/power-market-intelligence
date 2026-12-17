@@ -1,0 +1,47 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "b4cd85e72ae71a96f22a753c50b8c8b5c5c43bc72929c125100fb4d434bc6b77",
+  "channel": "招标公告",
+  "date": "2025-11-21",
+  "numbers": [
+    "CG0000022002183098"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "248.00"
+      },
+      "name": "标包1：5G-A电力无线专网频率应用技术研究及仿真平台研制"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "2235.00"
+      },
+      "name": "标包2：5G-A电力无线专网天线、通感一体、基站轻量化关键技术研究、设备研制及购置"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "305.00"
+      },
+      "name": "标包3：5G-A电力无线专网通信终端、模块关键技术研究、设备研制及购置"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "100.00"
+      },
+      "name": "标包4：5G-A电力无线专网通信测试关键技术研究"
+    }
+  ],
+  "published_at": "2025-11-21 11:25:58",
+  "stage": "招标",
+  "stage_group": "CG0000022002183098|招标",
+  "title": "南方总调融合通感一体的5G-A电力无线通信网络关键技术研究、系统研制与试验示范项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200414894.jhtml"
+}

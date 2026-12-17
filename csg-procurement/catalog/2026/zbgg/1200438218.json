@@ -1,0 +1,52 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "16eaa23bc181749df298865ea7176e17a36f40c8cb30ac39ccf4ca1b8f2d10e8",
+  "channel": "招标公告",
+  "date": "2026-08-04",
+  "numbers": [
+    "CG2100022002352016"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "详见报价表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "396.90"
+      },
+      "name": "标包1：年度宣传推广服务框架采购项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "详见报价表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "238.14"
+      },
+      "name": "标包2：年度宣传推广服务框架采购项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "详见报价表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "158.76"
+      },
+      "name": "标包3：年度宣传推广服务框架采购项目"
+    }
+  ],
+  "published_at": "2026-08-04 19:18:56",
+  "stage": "招标",
+  "stage_group": "CG2100022002352016|招标",
+  "title": "2026年南方电网人工智能科技有限公司年度宣传推广服务框架采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200438218.jhtml"
+}

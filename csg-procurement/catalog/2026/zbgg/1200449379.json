@@ -1,0 +1,32 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [
+    "daily/procurement/2026/12/2026-12-09.md",
+    "indexes/2026/12/procurement.md"
+  ],
+  "attachment_labels": [],
+  "body_sha256": "28a43b90dbeae693f563328bc45212bde23bbccb5fd014d4f52409e1b5608f73",
+  "channel": "招标公告",
+  "date": "2026-11-10",
+  "numbers": [
+    "CG0000022002404559"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "207"
+      },
+      "name": "课题1：基于认知大模型驱动的调度运行控制决策多智能体协同架构研究"
+    },
+    {
+      "name": "课题1：基于认知大模型驱动的调度运行控制决策多智能体协同架构研究"
+    }
+  ],
+  "published_at": "2026-11-10 16:40:08",
+  "stage": "招标",
+  "stage_group": "CG0000022002404559|招标",
+  "title": "南方总调基于多模态大模型的调度指挥控制决策集成智能体关键技术研究（课题1：基于认知大模型驱动的调度运行控制决策多智能体协同架构研究）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200449379.jhtml"
+}

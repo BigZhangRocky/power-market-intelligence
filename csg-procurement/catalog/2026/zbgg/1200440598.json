@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "0b548c5e99f858c5e8c9fd558b21081450094b81e0517758f348835890984ef9",
+  "channel": "招标公告",
+  "date": "2026-08-28",
+  "numbers": [
+    "CG0200022002373305"
+  ],
+  "org": "南方电网储能股份有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "268.09"
+      },
+      "name": "储能科研院2026年电力市场交易决策辅助功能模块升级改造开发实施"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "193.85"
+      },
+      "name": "运行公司2026-2027年深蓄电站多模态感知智能巡检系统建设"
+    }
+  ],
+  "published_at": "2026-08-28 08:58:45",
+  "stage": "招标",
+  "stage_group": "CG0200022002373305|招标",
+  "title": "南网储能储能科研院电力市场交易决策辅助功能模块升级改造，运行公司深蓄电站多模态感知智能巡检系统建设公开招标项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200440598.jhtml"
+}

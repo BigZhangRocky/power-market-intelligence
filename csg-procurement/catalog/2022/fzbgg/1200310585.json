@@ -1,0 +1,34 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "4b3655a68547d3d0a9d77ba54dab2146be3333e7ab1f49d9a6381b6e93d06e84",
+  "channel": "非招标公告",
+  "date": "2022-05-24",
+  "numbers": [
+    "0006200000089726",
+    "00062000000897261"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "52.2"
+      },
+      "name": "适用于电力物联网场景的软件无线电通信仿真集成测试开发板采购"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "18.9"
+      },
+      "name": "南网科研院优化COS集成测试验证开发板采购"
+    }
+  ],
+  "published_at": "2022-05-24 16:06:52",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "南网科研院软件无线电通信仿真及优化COS集成测试开发板采购采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200310585.jhtml"
+}

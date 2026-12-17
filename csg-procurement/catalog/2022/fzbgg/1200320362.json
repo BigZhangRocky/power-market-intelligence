@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "7a0ca0a24b26a7c68671ee9b9068171d5592d4e929a48c861d3067090bab14c9",
+  "channel": "非招标公告",
+  "date": "2022-10-25",
+  "numbers": [
+    "CG0500062001536512",
+    "CG05000620015365121"
+  ],
+  "org": "云南电力试验研究院（集团）有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "详见报价明细表"
+      },
+      "name": "云南电力试验研究院（集团）有限公司2022年-2023年电缆（含附件）维修及电缆台账数据库建立辅助服务框架采购（公开竞争性谈判）"
+    }
+  ],
+  "published_at": "2022-10-25 17:41:30",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "云南电力试验研究院（集团）有限公司2022年-2023年电缆（含附件）维修及电缆台账数据库建立辅助服务框架采购（公开竞争性谈判）采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200320362.jhtml"
+}

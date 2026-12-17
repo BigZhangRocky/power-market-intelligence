@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "8b8fd46c88a98629ac398bf8d1be06acdc1210513712b796c640da088d38c075",
+  "channel": "招标公告",
+  "date": "2026-07-09",
+  "numbers": [
+    "CG1800022002322710"
+  ],
+  "org": "广州电力交易中心有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "194.9"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "194.9"
+      },
+      "name": "面向全国统一电力市场的南方区域下一代交易平台技术框架研究"
+    }
+  ],
+  "published_at": "2026-07-09 14:28:28",
+  "stage": "招标",
+  "stage_group": "CG1800022002322710|招标",
+  "title": "面向全国统一电力市场的南方区域下一代交易平台技术框架研究招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200435484.jhtml"
+}

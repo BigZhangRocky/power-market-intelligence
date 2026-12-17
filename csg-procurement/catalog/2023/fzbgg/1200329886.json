@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "6a2fa6a17c7114df914b48c312700f4b2dcfb72a9e92221e5d51beeb04f823b0",
+  "channel": "非招标公告",
+  "date": "2023-03-27",
+  "numbers": [
+    "CG2100062001572314",
+    "CG21000620015723141"
+  ],
+  "org": "南方电网数字电网科技（广东）有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "60"
+      },
+      "name": "2023年南方电网数字电网科技（广东）有限公司机巡系统海南本地化辅助服务采购"
+    }
+  ],
+  "published_at": "2023-03-27 16:34:53",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "2023年南方电网数字电网科技（广东）有限公司机巡系统海南本地化辅助服务采购采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200329886.jhtml"
+}

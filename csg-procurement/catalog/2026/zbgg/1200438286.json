@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "be792c453acc28c1ae549e4ca81857a36659ddee120b399aac047be4ba537905",
+  "channel": "招标公告",
+  "date": "2026-08-05",
+  "numbers": [
+    "CG2600022002360412"
+  ],
+  "org": "南方电网用户生态运营有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "353.0442"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "353.0442"
+      },
+      "name": "人工智能实验室轻量化数智分析工具购置"
+    }
+  ],
+  "published_at": "2026-08-05 11:23:19",
+  "stage": "招标",
+  "stage_group": "CG2600022002360412|招标",
+  "title": "南网用户生态运营公司人工智能实验室轻量化数智分析工具购置招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200438286.jhtml"
+}

@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "bd89b69e8d2b3850284b719bfe7b58886780ab56c454c6e2a575d9b0fcd1c3cc",
+  "channel": "招标公告",
+  "date": "2025-12-03",
+  "numbers": [
+    "CG0000022002197202"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "74.02"
+      },
+      "name": "南方总调电力安全风险管控工作保密措施提升改造项目"
+    }
+  ],
+  "published_at": "2025-12-03 10:35:26",
+  "stage": "招标",
+  "stage_group": "CG0000022002197202|招标",
+  "title": "南方总调电力安全风险管控工作保密措施提升改造项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200416588.jhtml"
+}

@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "d673a2dbe64f1d6e0fe0161ca55494ad5cd63b17bd006fd764189e290656e76a",
+  "channel": "非招标公告",
+  "date": "2023-03-10",
+  "numbers": [
+    "CG3800062001560387"
+  ],
+  "org": "南方电网电动汽车服务有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "7.70"
+      },
+      "name": "项目申报辅助服务"
+    }
+  ],
+  "published_at": "2023-03-10 13:49:41",
+  "stage": "非招标采购",
+  "stage_group": "CG3800062001560387|非招标采购",
+  "title": "南方电网电动汽车服务有限公司2023-2024年创新载体、科技资助、奖励认证等项目申报辅助服务单位框架项目竞争性谈判采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200329083.jhtml"
+}

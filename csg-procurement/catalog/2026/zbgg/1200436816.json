@@ -1,0 +1,74 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "44f8f28c1193dbea726536eb337ced0f2804f6e1d76cced609bb999e50b0c303",
+  "channel": "招标公告",
+  "date": "2026-07-22",
+  "numbers": [
+    "CG1200022002351469"
+  ],
+  "org": "鼎和财产保险股份有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "198.2659"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "198.2659"
+      },
+      "name": "2026年智能体平台采购项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "182.1227"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "182.1227"
+      },
+      "name": "2026年智算平台采购项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "73.8033"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "73.8033"
+      },
+      "name": "2026年高速交换机采购项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "74.9169"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "74.9169"
+      },
+      "name": "2026年AI车险报价助手建设项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "132.1746"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "132.1746"
+      },
+      "name": "2026年AI理赔（理赔未决智能跟踪助手、小额人伤智能闪赔助手）建设项目"
+    }
+  ],
+  "published_at": "2026-07-22 17:37:52",
+  "stage": "招标",
+  "stage_group": "CG1200022002351469|招标",
+  "title": "鼎和财产保险股份有限公司2026年人工智能创新项目公开招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200436816.jhtml"
+}

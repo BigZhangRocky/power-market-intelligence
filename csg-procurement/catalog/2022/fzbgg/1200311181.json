@@ -1,0 +1,29 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "1ff0fc8b103c76a3bcd4bec9203fdc0851f2cb21b0ae83bd1f51c3d5e5c09be1",
+  "channel": "非招标公告",
+  "date": "2022-06-02",
+  "numbers": [
+    "0006200000088835"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "76"
+      },
+      "name": "电力电子设备实时仿真建模技术服务"
+    }
+  ],
+  "published_at": "2022-06-02 16:35:44",
+  "stage": "非招标采购",
+  "stage_group": "0006200000088835|非招标采购",
+  "title": "南网科研院电力电子设备实时仿真建模技术服务(二次采购)采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200311181.jhtml"
+}

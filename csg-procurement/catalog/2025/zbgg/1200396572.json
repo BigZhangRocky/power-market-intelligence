@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "769d007b586e5246beb63596f1b34cfa37aae45ed4e643509e33d18b2451a674",
+  "channel": "招标公告",
+  "date": "2025-06-10",
+  "numbers": [
+    "CG1800022002058849"
+  ],
+  "org": "广州电力交易中心有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "253.19"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "253.19"
+      },
+      "name": "南方区域电力市场生态智能服务"
+    }
+  ],
+  "published_at": "2025-06-10 15:20:36",
+  "stage": "招标",
+  "stage_group": "CG1800022002058849|招标",
+  "title": "广州电力交易中心2025年南方区域电力市场生态智能服务项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200396572.jhtml"
+}

@@ -1,0 +1,54 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "590aef46735e5a16298193feb0e2954f077d58c7dc76a1134d0eaf3efebb0c6f",
+  "channel": "非招标公告",
+  "date": "2023-12-13",
+  "numbers": [
+    "CG2700062001652178"
+  ],
+  "org": "广州供电局",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "二次交流屏1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "试验电源屏1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "网荷智能互动控制终端1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "计量错误接线培训装置1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "低压集抄自主运维仿真培训装置1"
+    }
+  ],
+  "published_at": "2023-12-13 16:02:18",
+  "stage": "非招标采购",
+  "stage_group": "CG2700062001652178|非招标采购",
+  "title": "广州供电局2023年第11批专项二次（试验电源屏等）、配网（网荷智能互动控制终端）、营销（低压集抄自主运维仿真培训装置）物资竞争性谈判采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200347365.jhtml"
+}

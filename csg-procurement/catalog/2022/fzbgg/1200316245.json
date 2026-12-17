@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "29f359564885bda01a4ca34e3adb7f8000124008ebe05e0fc5c588b4083c2516",
+  "channel": "非招标公告",
+  "date": "2022-08-22",
+  "numbers": [
+    "0006200000091194",
+    "00062000000911941"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "45"
+      },
+      "name": "南网互联网公司改革能力提升辅助服务项目"
+    }
+  ],
+  "published_at": "2022-08-22 09:22:10",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "南网互联网公司改革能力提升辅助服务项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200316245.jhtml"
+}

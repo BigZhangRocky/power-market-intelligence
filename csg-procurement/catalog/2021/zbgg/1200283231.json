@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "03112097d58c04b9435821cc3c3b348480d253ff0c305dc380aa15123918108c",
+  "channel": "招标公告",
+  "date": "2021-02-04",
+  "numbers": [
+    "0002200000077866",
+    "00022000000778661"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "93"
+      },
+      "name": "南网科研院基于直流送出的海上风电场及耗能装置仿真建模研究"
+    }
+  ],
+  "published_at": "2021-02-04 13:42:09",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南网科研院基于直流送出的海上风电场及耗能装置仿真建模研究(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200283231.jhtml"
+}

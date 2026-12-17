@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "3bfdaa887d83a3c4a1e0932ba1830ade26fdaefbd61b07f512eae75d3f712e48",
+  "channel": "招标公告",
+  "date": "2026-07-02",
+  "numbers": [
+    "CG1800022002335546"
+  ],
+  "org": "广州电力交易中心有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "48.3"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "48.3"
+      },
+      "name": "南方区域电力市场及跨经营区输电权交易机制研究"
+    }
+  ],
+  "published_at": "2026-07-02 16:28:56",
+  "stage": "招标",
+  "stage_group": "CG1800022002335546|招标",
+  "title": "南方区域电力市场及跨经营区输电权交易机制研究招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200434798.jhtml"
+}

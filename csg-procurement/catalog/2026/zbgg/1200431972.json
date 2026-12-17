@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "61d9f67cd3fca8ab388d05aec5d1312d3d04e55721ad540a5d5f2e425aaac901",
+  "channel": "招标公告",
+  "date": "2026-06-05",
+  "numbers": [
+    "CG1800022002249381"
+  ],
+  "org": "广州电力交易中心有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "248.79"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "248.79"
+      },
+      "name": "广州电力交易中心2026年南方区域电力市场生态协同平台（交易Wink）租赁项目"
+    }
+  ],
+  "published_at": "2026-06-05 17:14:17",
+  "stage": "招标",
+  "stage_group": "CG1800022002249381|招标",
+  "title": "广州电力交易中心2026年南方区域电力市场生态协同平台（交易Wink）租赁项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200431972.jhtml"
+}

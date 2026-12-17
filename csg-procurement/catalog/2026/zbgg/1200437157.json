@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "fb4fdbd9d735c0657268713a67da66449addcd5ff61b2c0b73c27e3f2c7cb898",
+  "channel": "招标公告",
+  "date": "2026-07-24",
+  "numbers": [
+    "CG2100022002318802"
+  ],
+  "org": "广东电力人工智能试验研究院有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "73"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "73"
+      },
+      "name": "广东电力人工智能试验研究院CNAS实验室资质认可咨询项目"
+    }
+  ],
+  "published_at": "2026-07-24 18:45:24",
+  "stage": "招标",
+  "stage_group": "CG2100022002318802|招标",
+  "title": "广东电力人工智能试验研究院CNAS实验室资质认可咨询项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200437157.jhtml"
+}

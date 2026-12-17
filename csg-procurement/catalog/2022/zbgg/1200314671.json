@@ -1,0 +1,34 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "db386577ed6f547fcd6946672979aacc90ce8f293321c4fe76659150c766a02f",
+  "channel": "招标公告",
+  "date": "2022-07-29",
+  "numbers": [
+    "CG0000022001525068",
+    "CG00000220015250681"
+  ],
+  "org": "中国南方电网电力调度控制中心",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "44.5"
+      },
+      "name": "南网总调科研基地自动化机房精密空调双电源改造项目物资采购部分"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "175.82"
+      },
+      "name": "南网总调科研基地自动化机房精密空调双电源改造项目实施部分"
+    }
+  ],
+  "published_at": "2022-07-29 08:29:09",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南网总调科研基地自动化机房精密空调双电源改造项目物资采购及实施招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200314671.jhtml"
+}

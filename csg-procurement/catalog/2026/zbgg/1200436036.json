@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "b7f3d41256481bd2f2005e05c40cdca4669407e8040838bfd9fc3d9a88043ccd",
+  "channel": "招标公告",
+  "date": "2026-07-15",
+  "numbers": [
+    "CG0200022002335696"
+  ],
+  "org": "南方电网储能股份有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "414.3056（含单项限价，详见报价明细表。）"
+      },
+      "name": "南网储能公司低代码开发工具应用建设框架采购"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "123.7104（含单项限价，详见报价明细表。）"
+      },
+      "name": "南网储能公司人工智能数据标注框架采购"
+    }
+  ],
+  "published_at": "2026-07-15 10:46:28",
+  "stage": "招标",
+  "stage_group": "CG0200022002335696|招标",
+  "title": "南网储能公司低代码开发工具应用建设、人工智能数据标注框架服务公开招标项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200436036.jhtml"
+}

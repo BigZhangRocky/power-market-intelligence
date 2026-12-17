@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "36506587078a567b8ae4d7f6f8ca266cb4caed783d96d9f50bff74798fdc566e",
+  "channel": "招标公告",
+  "date": "2022-09-02",
+  "numbers": [
+    "CG0000022001525964"
+  ],
+  "org": "中国南方电网有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "462.00"
+      },
+      "name": "南网总调二次设备运维管控平台（网络安全模块）加装项目"
+    }
+  ],
+  "published_at": "2022-09-02 16:58:37",
+  "stage": "招标",
+  "stage_group": "CG0000022001525964|招标",
+  "title": "南网总调二次设备运维管控平台（网络安全模块）加装项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200317165.jhtml"
+}

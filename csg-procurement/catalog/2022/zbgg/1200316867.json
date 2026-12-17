@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "aecf914b843402a9d32bb17ca63ba7becdd13231416c810db84c5fec11cb729f",
+  "channel": "招标公告",
+  "date": "2022-08-30",
+  "numbers": [
+    "CG0000022001532899",
+    "CG00000220015328991"
+  ],
+  "org": "中国南方电网有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "155"
+      },
+      "name": "南方电网主干调度数据网B平面整网改造项目（南网总调）（流量分析设备采购部分）"
+    }
+  ],
+  "published_at": "2022-08-30 16:24:01",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南方电网主干调度数据网B平面整网改造项目（南网总调）（流量探针设备采购部分）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200316867.jhtml"
+}
