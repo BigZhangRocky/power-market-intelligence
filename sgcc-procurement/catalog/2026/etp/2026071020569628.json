@@ -1,0 +1,25 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "not_offered",
+  "awards": [],
+  "body_sha256": "9764f6dfdff920df6da5a2ae18e6f1afb9275ab8d52a195c99156f19ab5f59e7",
+  "buyer": "南京南瑞新能源科技有限公司",
+  "channel": "doci-win",
+  "date": "2026-07-10",
+  "demand": [],
+  "lifecycle_key": "NARI-NRXNY-H63-20260602",
+  "notice_id": "2026071020569628",
+  "numbers": [
+    "NARI-NRXNY-H63-20260602"
+  ],
+  "org": "南京南瑞新能源科技有限公司",
+  "packages": [],
+  "published_at": "2026-07-10 10:53:43",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "候选",
+  "title": "河北建投五花坪风电场一期、二期次同步谐振治理项目-阻抗检测辅助服务推荐的成交候选人公示",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2026071020569628_2018060501171107"
+}

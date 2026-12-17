@@ -1,0 +1,25 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "unsupported_public_control",
+  "awards": [],
+  "body_sha256": "02fc2a840411c615a220337aa09d711b52c9f9b9dd01db543477941aac4547b4",
+  "buyer": "国网浙江省电力有限公司温州供电公司",
+  "channel": "doci-win",
+  "date": "2025-09-11",
+  "demand": [],
+  "lifecycle_key": "CY1125JN04",
+  "notice_id": "2025091187302331",
+  "numbers": [
+    "CY1125JN04"
+  ],
+  "org": "温州电力设计有限公司普华招标咨询分公司",
+  "packages": [],
+  "published_at": "2025-09-11 14:10:41",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "中标或成交",
+  "title": "国网浙江电力市场化项目第六次物资框架公开竞争性谈判采购（温州）成交人结果公告",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2025091187302331_2018060501171111"
+}

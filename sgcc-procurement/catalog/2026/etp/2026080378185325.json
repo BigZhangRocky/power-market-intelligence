@@ -1,0 +1,38 @@
+{
+  "amount_fields": [],
+  "attachment": {
+    "bytes": 604022,
+    "filename": "采购公告.zip",
+    "members": [
+      {
+        "bytes": 622530,
+        "file": "网络安全评价配套辅助服务采购公告.docx",
+        "sha256": "a968c0005bd408fdf13609ab7c02e841de75a53c70ced6aaa87d9c12c777e4b7",
+        "status": "parsed"
+      }
+    ],
+    "sha256": "ca5003aa381f5ec183f745280a8debaf2f22f003419c9ef236a22c117ce52310",
+    "url": "https://sgccetp.com.cn/ecpwcmcore/index/downLoadBid?noticeId=2026080378185325&noticeDetId="
+  },
+  "attachment_notes": [],
+  "attachment_status": "downloaded",
+  "awards": [],
+  "body_sha256": "a0662cfa4d60b9c5abce0de70078d23a46386d42665a9572cec8a003665d1246",
+  "buyer": "南京南瑞信息通信科技有限公司",
+  "channel": "doci-bid",
+  "date": "2026-08-03",
+  "demand": [],
+  "lifecycle_key": "NARI-XTKJ-F21-202608005",
+  "notice_id": "2026080378185325",
+  "numbers": [
+    "NARI-XTKJ-F21-202608005"
+  ],
+  "org": "南京南瑞信息通信科技有限公司",
+  "packages": [],
+  "published_at": "2026-08-03",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "招标或采购",
+  "title": "网络安全评价配套辅助服务",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-bid/2026080378185325_2018032900295987"
+}

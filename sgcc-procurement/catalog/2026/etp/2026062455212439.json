@@ -1,0 +1,38 @@
+{
+  "amount_fields": [],
+  "attachment": {
+    "bytes": 39246,
+    "filename": "采购公告.zip",
+    "members": [
+      {
+        "bytes": 44594,
+        "file": "河北建投五花坪风电场一期、二期次同步谐振治理项目-阻抗检测辅助服务采购公告.docx",
+        "sha256": "9e3b0b978cb9ac0819cdb6289d53e0a8e0b0b25ef4df5a077ff3c91db538348d",
+        "status": "parsed"
+      }
+    ],
+    "sha256": "c9c4dffcd00a2faf216327fbe10dd678b200b2025865191c0ac5f6435733cc00",
+    "url": "https://sgccetp.com.cn/ecpwcmcore/index/downLoadBid?noticeId=2026062455212439&noticeDetId="
+  },
+  "attachment_notes": [],
+  "attachment_status": "downloaded",
+  "awards": [],
+  "body_sha256": "85cb9562e3eee593939da0d57ce79100ba4ba9c5359900f55c560214d37e7781",
+  "buyer": "南京南瑞新能源科技有限公司",
+  "channel": "doci-bid",
+  "date": "2026-06-24",
+  "demand": [],
+  "lifecycle_key": "NARI-NRXNY-H63-20260602",
+  "notice_id": "2026062455212439",
+  "numbers": [
+    "NARI-NRXNY-H63-20260602"
+  ],
+  "org": "南京南瑞新能源科技有限公司",
+  "packages": [],
+  "published_at": "2026-06-24",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "招标或采购",
+  "title": "河北建投五花坪风电场一期、二期次同步谐振治理项目-阻抗检测辅助服务",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-bid/2026062455212439_2018032900295987"
+}

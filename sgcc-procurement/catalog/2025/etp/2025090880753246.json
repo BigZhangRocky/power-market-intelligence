@@ -1,0 +1,25 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "not_offered",
+  "awards": [],
+  "body_sha256": "12246bfa581881a4da592550bd78846031b350dcfa4dae879ef7345ee58b3fff",
+  "buyer": "国网浙江省电力有限公司温州供电公司",
+  "channel": "doci-win",
+  "date": "2025-09-08",
+  "demand": [],
+  "lifecycle_key": "CY1125JN01",
+  "notice_id": "2025090880753246",
+  "numbers": [
+    "CY1125JN01"
+  ],
+  "org": "温州电力设计有限公司普华招标咨询分公司",
+  "packages": [],
+  "published_at": "2025-09-08 17:23:56",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "候选",
+  "title": "国网浙江电力市场化项目第六次物资框架公开招标采购（温州）中标候选人公示及否决原因公示",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2025090880753246_2018060501171107"
+}

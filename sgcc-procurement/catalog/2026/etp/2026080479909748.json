@@ -1,0 +1,38 @@
+{
+  "amount_fields": [],
+  "attachment": {
+    "bytes": 37410,
+    "filename": "采购公告.zip",
+    "members": [
+      {
+        "bytes": 39439,
+        "file": "科普基地建设推广辅助服务采购公告.docx",
+        "sha256": "5b24173a0118d30cfd8b11dd2596657cbdcfe9a15368f2ec73df7e2acd510f38",
+        "status": "parsed"
+      }
+    ],
+    "sha256": "c91d1d396cf5e72766cca136f5b7ba016863f9951476adb6d1f843b905d80cb0",
+    "url": "https://sgccetp.com.cn/ecpwcmcore/index/downLoadBid?noticeId=2026080479909748&noticeDetId="
+  },
+  "attachment_notes": [],
+  "attachment_status": "downloaded",
+  "awards": [],
+  "body_sha256": "068b7077f47fb1786f55cfe4edd6a10a057634a4705b93077b9d8056f4777f9b",
+  "buyer": "国电南瑞南京控制系统有限公司",
+  "channel": "doci-bid",
+  "date": "2026-08-04",
+  "demand": [],
+  "lifecycle_key": "NARI-YDGS-D81-20260723",
+  "notice_id": "2026080479909748",
+  "numbers": [
+    "NARI-YDGS-D81-20260723"
+  ],
+  "org": "国电南瑞用电分公司",
+  "packages": [],
+  "published_at": "2026-08-04",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "招标或采购",
+  "title": "国网河北营销中心负荷管理室2026年智慧用电科普服务费项目-科普基地建设推广辅助服务",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-bid/2026080479909748_2018032900295987"
+}
