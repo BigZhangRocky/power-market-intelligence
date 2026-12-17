@@ -25,7 +25,7 @@
 <div class="art"><svg aria-hidden="true" id="terrain" viewBox="0 0 1100 226" width="1100" height="226"></svg></div>
 <div class="frame inner">
 <div class="cap"><h1>{{search}}</h1><span><span class="intro">{{intro}}</span><b id="total">{{count}}</b> 条</span></div>
-<form id="search" role="search"><span data-icon="search"></span><input type="search" id="query" placeholder="{{hint}}" aria-label="{{search}}" autocomplete="off"><kbd>/</kbd><button class="go" type="submit">搜索</button></form>
+<form id="search" role="search"><span data-icon="search"></span><input type="search" id="query" placeholder="{{hint}}" aria-label="{{search}}" autocomplete="off"><kbd>/</kbd><button class="go" type="submit">站内搜索</button><button type="button" id="discover" aria-haspopup="dialog"><span data-icon="globe"></span>站外检索</button></form>
 <div id="hot"><span>快捷搜索</span><button>新能源入市</button><button>南方区域</button><button>省间现货</button><button>辅助服务</button><button>电改9号文</button></div>
 </div>
 </section>
@@ -50,7 +50,7 @@
 <form class="float" id="morePanel" hidden>
 <label>发布年份<select id="year"></select></label><label>时间范围依据<select id="basis"><option value="date">发布日期</option><option value="collected">收录日期</option></select></label>
 <label>新闻类别<select id="reportType"></select></label>
-<label>归档类型<select id="origin"><option value="">全部归档</option><option value="daily">每日归档</option><option value="history">历史补录</option></select></label>
+<label>归档类型<select id="origin"><option value="">全部归档</option><option value="daily">每日归档</option><option value="history">历史补录</option><option value="manual">手动归档</option></select></label>
 <small>时间范围只影响筛选，列表始终按发布日期排列。</small>
 <div class="duo"><button id="resetMore" type="button" class="plain">重置</button><button class="go">应用筛选</button></div></form></div>
 <span id="how">点标题看原文，点书签收藏</span><button id="order" class="textAction" title="切换发布日期排序"></button>
@@ -72,9 +72,11 @@
 </aside></div>
 </main>
 <footer class="frame">仅展示公开选录。转载按所链接页面日期排列。<button class="link" id="notes">使用说明</button></footer>
+{{finder}}
 <dialog id="dialog" aria-labelledby="helpTitle"><div class="dialogHead"><h2 id="helpTitle">使用说明</h2><button class="icon" id="close" aria-label="关闭" data-icon="x"></button></div>
 <ul class="howList">
 <li><span data-icon="search"></span><span>搜索标题、文号或来源，多词用空格分隔。</span></li>
+<li><span data-icon="globe"></span><span>站外检索可勾选新资料，核对后输入口令共享归档。</span></li>
 <li><span data-icon="calendar"></span><span>点日历查当天，结果按发布日期排列。</span></li>
 <li><span data-icon="bookmark"></span><span>点标题看原文，点书签加入个人收藏。</span></li>
 <li><span data-icon="download"></span><span>在“我的收藏”导出 Markdown 或 CSV。</span></li>

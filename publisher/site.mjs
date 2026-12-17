@@ -4,9 +4,10 @@ const read = name => readFileSync(new URL("./web/" + name, import.meta.url), "ut
 const template = read("page.html");
 const assets = {
   icon: encodeURIComponent(read("favicon.svg")),
-  css: read("styles.css"),
+  finder: read("finder.html"),
+  css: read("styles.css")+"\n"+read("finder.css"),
   sky: read("sky.js"),
-  app: read("app.js"),
+  app: read("app.js")+"\n"+read("finder.js"),
 };
 const sourceNames = {
   "www.bidding.csg.cn":"南方电网供应链统一服务平台",
@@ -48,7 +49,7 @@ const policy = {
   groups:["全部","政策","新闻"],
 };
 
-// Only pass deduplicated, publicRecord-approved rows. No external assets or API calls.
+// Only pass deduplicated, publicRecord-approved rows. The embedded finder talks only to the shared public archive service.
 export function renderSite(items, asOf, policyOnly) {
   const edition = policyOnly ? policy : full;
   const hosts = {};

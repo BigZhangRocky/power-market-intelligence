@@ -1,0 +1,25 @@
+<dialog id="finder" aria-labelledby="findHeading">
+ <div class="finderBody">
+  <div class="dialogHead"><h2 id="findHeading"><span data-icon="globe"></span>站外检索</h2><button class="icon" id="findClose" type="button" aria-label="关闭站外检索" data-icon="x"></button></div>
+  <div id="findSearch">
+   <form id="findForm">
+    <label for="terms" class="sr">站外政策新闻关键词</label>
+    <input id="terms" type="search" required maxlength="80" placeholder="输入关键词，如 省间现货、虚拟电厂" autocomplete="off">
+    <button class="go" id="findGo">检索</button>
+   </form>
+   <div class="findTools">
+    <span id="findStatus" role="status">从公开栏目和历史资料中检索政策新闻</span>
+    <label><input type="checkbox" id="onlyNew" checked>仅看未归档</label>
+   </div>
+  </div>
+  <div id="findRows" tabindex="0" aria-label="站外检索结果"></div>
+  <div id="findFooter"><span id="chosen">已选 0 条</span><button id="review" class="go" disabled>核对并归档</button></div>
+  <form id="commitForm" hidden>
+   <label class="checkedNotice"><input id="confirmed" type="checkbox" required>已核对原文、来源和日期，同意在两个网站公开所选条目</label>
+   <label for="archiveKey" class="sr">共享归档口令</label>
+   <input type="password" required id="archiveKey" autocomplete="off" placeholder="输入共享归档口令" maxlength="120">
+   <div id="commitError" role="alert" hidden></div>
+   <div class="findActions"><button type="button" class="plain" id="changeSelection">返回修改</button><button class="go" id="commitRows">确认归档</button></div>
+  </form>
+ </div>
+</dialog>
