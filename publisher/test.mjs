@@ -352,3 +352,30 @@ test("manual lookup on both editions keeps link and date, deduplicates, reviews 
    assert.equal((b.feed().match(/<article>/g)||[]).length,1);
  }
 });
+
+test("public discovery source and date validation, with a read-only channel check on pull requests",async()=>{
+ const {lookup,extract,sections,discover}=await import("./discovery/sources.mjs");
+ const base="https://hzj.nea.gov.cn/dtyw/jgdt/";
+ const sample='<li><a href="./202611/t20261115_312022.html">电力市场建设工作进展</a><span>2026-11-10</span></li>';
+ const batch=extract(sample,base);
+ assert.equal(batch.length,1);assert.equal(batch[0].date,"2026-11-10");
+ assert.equal(lookup(batch,"电力市场 监管局").length,1);
+ assert.equal(extract(sample.replace("2026-11-10",""),base).length,0);
+ assert.equal(extract(sample.replace("./202611","https://other.invalid/202611"),base).length,0);
+ const hist=await discover("省间现货",async()=>new Response("offline",{status:503}));
+ assert.equal(hist.loaded,0);assert.ok(hist.items.length>=2);
+ // No archive writes, keywords or credentials are sent to the public sites.
+ if(process.env.GITHUB_ACTIONS!=="true"||process.env.GITHUB_EVENT_NAME!=="pull_request")return;
+ const counts={};
+ const scan=await discover('电力',async(url,opts)=>{
+    const host=new URL(url).hostname;
+    assert.ok(sections.includes(url));
+    try{
+     const res=await fetch(url,opts);
+     const size=res.ok?extract(await res.clone().text(),url).length:0;
+     counts[host]=(counts[host]||0)+size;
+     return res
+    }catch(err){counts[host]??=0;throw err}
+ });
+ console.log("live_sources",JSON.stringify({sections_ok:scan.loaded,total:scan.total,candidates:counts}));
+});
