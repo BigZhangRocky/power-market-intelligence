@@ -92,3 +92,9 @@
 - ID/规范化键：https://www.eesia.cn/contents/34/8549.html；发布日期：2025-06-30（转载页日期）；标题：南方电改十年回访，从广东线下竞价到五省区统一出清；文号：未披露；阶段：新闻进展；URL：https://www.eesia.cn/contents/34/8549.html；归档路径：daily/policy-news/2026/12/2026-12-16.md
 - ID/规范化键：https://www.cpnn.com.cn/news/dianli2023/202410/t20241031_1747424.html；发布日期：2024-10-31（转载页日期）；标题：国网河北电力通过省间电力现货交易促进新能源消纳；文号：未披露；阶段：新闻进展；URL：https://www.cpnn.com.cn/news/dianli2023/202410/t20241031_1747424.html；归档路径：daily/policy-news/2026/12/2026-12-16.md
 - ID/规范化键：https://www.cpnn.com.cn/news/zngc/202401/t20240103_1665994.html；发布日期：2024-01-03（转载页日期）；标题：省间交易灵活性专访，省间现货如何弥补尖峰电力缺口；文号：未披露；阶段：新闻进展；URL：https://www.cpnn.com.cn/news/zngc/202401/t20240103_1665994.html；归档路径：daily/policy-news/2026/12/2026-12-16.md
+
+## 2026-12-17
+
+- ID/规范化键：https://paper.people.com.cn/rmrb/pc/content/202612/14/content_30196156.html；发布日期：2026-12-14；标题：人民日报专题采访全国统一电力市场：省间互济、分时电价与南方调频服务；文号：未披露；阶段：新闻进展；URL：https://paper.people.com.cn/rmrb/pc/content/202612/14/content_30196156.html；归档路径：daily/policy-news/2026/12/2026-12-17.md
+- ID/规范化键：https://www.cpnn.com.cn/news/dianli2023/202612/t20261214_1933139.html；发布日期：2026-12-14（转载页日期）；标题：河北南网6000万千瓦新能源装机全量参与现货交易；文号：未披露；阶段：新闻进展；URL：https://www.cpnn.com.cn/news/dianli2023/202612/t20261214_1933139.html；归档路径：daily/policy-news/2026/12/2026-12-17.md
+- ID/规范化键：https://ynb.nea.gov.cn/dtyw/gzdt/202612/t20261215_314339.html；发布日期：2026-12-14（页面标注，URL路径为15日）；标题：云南能源监管办调研电力保供与市场运行，关注机组灵活性和发电偏差；文号：未披露；阶段：新闻进展；URL：https://ynb.nea.gov.cn/dtyw/gzdt/202612/t20261215_314339.html；归档路径：daily/policy-news/2026/12/2026-12-17.md
