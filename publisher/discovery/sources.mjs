@@ -78,8 +78,8 @@ async function readSection(url,fetcher) {
  const ctl=new AbortController();
  const timer=setTimeout(()=>ctl.abort(),5300);
  try {
-  const r=await fetcher(url,{signal:ctl.signal,redirect:'error',headers:{accept:'text/html'},cf:{cacheTtl:600,cacheEverything:true}});
-  if(!r.ok||!r.body||Number(r.headers.get('content-length'))>1200000)throw Error('unavailable');
+  const r=await fetcher(url,{signal:ctl.signal,redirect:'manual',headers:{accept:'text/html'},cf:{cacheTtl:600,cacheEverything:true}});
+  if(!r.ok||!r.body||Number(r.headers.get('content-length'))>1200000)throw Error('HTTP '+r.status);
   const reader=r.body.getReader(),decoder=new TextDecoder('utf-8');
   let html='',count=0;
   while(true){
@@ -106,8 +106,19 @@ export function lookup(rows,q){
  }
  return [...result.values()].sort((a,b)=>b.date.localeCompare(a.date)).slice(0,100)
 }
-export async function discover(q,fetcher=fetch){
+export async function discover(q,fetcher=(url,options)=>globalThis.fetch(url,options)){
  const states=await Promise.allSettled(sections.map(u=>readSection(u,fetcher)));
+ // Only log summary counts from fixed source URLs. No keywords, visitors or article data.
+ if(arguments.length===1){
+   const counts={};
+   for(const state of states){
+     const msg=state.reason?.message||'unknown';
+     const code=state.status==='fulfilled'?'ok':/^(HTTP [0-9]{3}|not a section|too large)$/.test(msg)?msg:
+      /timed out|abort/i.test(msg)?'timeout':/redirect/i.test(msg)?'redirect':/blocked|access denied|disallowed|not allowed/i.test(msg)?'denied':state.reason?.name||'error';
+     counts[code]=(counts[code]||0)+1;
+   }
+   console.log('section_reads',JSON.stringify(counts));
+ }
  const ok=states.filter(s=>s.status==='fulfilled');
  return {items:lookup([...reviewed,...ok.flatMap(s=>s.value)],q),loaded:ok.length,total:states.length};
 }

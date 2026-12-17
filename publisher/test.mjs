@@ -362,6 +362,13 @@ test("public discovery source and date validation, with a read-only channel chec
  assert.equal(lookup(batch,"电力市场 监管局").length,1);
  assert.equal(extract(sample.replace("2026-11-10",""),base).length,0);
  assert.equal(extract(sample.replace("./202611","https://other.invalid/202611"),base).length,0);
+ const read=await discover("电力市场",async(url,opts)=>{
+    assert.equal(opts.redirect,"manual");
+    if(url===base)return new Response(sample);
+    return new Response(null,{status:302,headers:{Location:"https://external.invalid/"}});
+ });
+ assert.equal(read.loaded,1);
+ assert.ok(read.items.some(x=>x.url===batch[0].url));
  const hist=await discover("省间现货",async()=>new Response("offline",{status:503}));
  assert.equal(hist.loaded,0);assert.ok(hist.items.length>=2);
  // No archive writes, keywords or credentials are sent to the public sites.
@@ -398,13 +405,14 @@ test("anonymous Pages clients can read the service, while unauthenticated archiv
  };
  let rows;
  try{rows=await Promise.all([probe("archive"),probe("archive",true),probe("search?q="+encodeURIComponent("现货"))])}
- catch(e){t.diagnostic("finder_check network unavailable: "+e.name);return}
+ catch(e){if(process.env.CHECK_FINDER==="1")throw e;t.skip("finder_check network unavailable: "+e.name);return}
  const [list,denied,search]=rows;
  assert.ok(denied.status>=400,"an anonymous request must not be accepted");
- if(rows.some(r=>r.status>=500)){t.diagnostic("finder_check upstream unavailable");return}
+ if(rows.some(r=>r.status>=500)&&process.env.CHECK_FINDER!=="1"){t.skip("finder_check upstream unavailable");return}
  assert.ok(rows.every(r=>r.validCors));
  assert.equal(list.status,200);assert.ok(Array.isArray(list.data.items));
  assert.equal(denied.status,400);assert.equal(denied.data.error,"请输入归档口令。");
  assert.equal(search.status,200);assert.ok(search.data.items?.length);
+ if(process.env.CHECK_FINDER==="1")assert.ok(search.data.loaded>0,"no live source responded");
  assert.ok(search.data.items.every(x=>x.url.startsWith("https://")&&/^[a-f0-9]{64}$/.test(x.proof)));
 });
