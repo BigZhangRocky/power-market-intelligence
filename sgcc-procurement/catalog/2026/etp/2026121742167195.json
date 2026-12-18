@@ -1,0 +1,25 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "unsupported_public_control",
+  "awards": [],
+  "body_sha256": "f627c4bf4dfea8e8908c2e9abe35f52e5b6944d0fb08b1b3547693359b794e43",
+  "buyer": "中电普瑞电力工程有限公司",
+  "channel": "doci-change",
+  "date": "2026-12-17",
+  "demand": [],
+  "lifecycle_key": "NARI-S1-3-2026428",
+  "notice_id": "2026121742167195",
+  "numbers": [
+    "NARI-S1-3-2026428"
+  ],
+  "org": "中电普瑞电力工程有限公司",
+  "packages": [],
+  "published_at": "2026-12-17",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "变更",
+  "title": "中电普瑞2026年换流阀工程化辅助服务框架变更公告1",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-change/2026121742167195_2018032900295987"
+}

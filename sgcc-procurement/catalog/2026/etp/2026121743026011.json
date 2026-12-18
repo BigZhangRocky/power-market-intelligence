@@ -1,0 +1,38 @@
+{
+  "amount_fields": [],
+  "attachment": {
+    "bytes": 38098,
+    "filename": "采购公告.zip",
+    "members": [
+      {
+        "bytes": 39976,
+        "file": "吉林省调调控云B节点模型及应用功能部署调试服务采购公告.docx",
+        "sha256": "f37db70b9a311e99aa3ddf6c847b7143eeef5be2339ed91fb8ea194931946678",
+        "status": "parsed"
+      }
+    ],
+    "sha256": "ef04626a4f079c4d5c356a7ff11e137301db33cb30e4e0f5871ef9d3223042f4",
+    "url": "https://sgccetp.com.cn/ecpwcmcore/index/downLoadBid?noticeId=2026121743026011&noticeDetId="
+  },
+  "attachment_notes": [],
+  "attachment_status": "downloaded",
+  "awards": [],
+  "body_sha256": "79ab9613524136491df24f4dea781b75d30b98cd0514e1ccd13cdf018e7fae71",
+  "buyer": "南京南瑞信息通信科技有限公司",
+  "channel": "doci-bid",
+  "date": "2026-12-17",
+  "demand": [],
+  "lifecycle_key": "NARI-XTKJ-F23-202612031",
+  "notice_id": "2026121743026011",
+  "numbers": [
+    "NARI-XTKJ-F23-202612031"
+  ],
+  "org": "南京南瑞信息通信科技有限公司",
+  "packages": [],
+  "published_at": "2026-12-17",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "招标或采购",
+  "title": "吉林省调调控云B节点模型及应用功能部署调试服务",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-bid/2026121743026011_2018032900295987"
+}
