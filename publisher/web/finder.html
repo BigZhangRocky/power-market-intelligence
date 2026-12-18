@@ -7,12 +7,25 @@
     <input id="terms" type="search" required maxlength="80" placeholder="输入关键词，如 省间现货、虚拟电厂" autocomplete="off">
     <button class="go" id="findGo">检索</button>
    </form>
+   <div class="finderFilters">
+    <select id="seekScope" aria-label="检索范围">
+     <option value="all">全部资料</option><option value="history">历史索引</option><option value="live">最新栏目</option>
+    </select>
+    <select id="seekSource" aria-label="检索来源"><option value="">全部来源</option></select>
+    <div class="finderDates"><span>发布日期</span><input type="date" id="seekStart" min="2015-01-01" aria-label="发布起始日期"><span>至</span><input type="date" id="seekEnd" min="2015-01-01" aria-label="发布结束日期"></div>
+    <button type="button" id="seekReset" class="plain">重置</button>
+   </div>
    <div class="findTools">
     <span id="findStatus" role="status">从公开栏目和历史资料中检索政策新闻</span>
-    <label><input type="checkbox" id="onlyNew" checked>仅看未归档</label>
+    <div class="seekToggles"><label><input type="checkbox" id="withEvents" checked>关联同一事件</label>
+    <label><input type="checkbox" id="onlyNew" checked>仅看未归档</label></div>
    </div>
   </div>
   <div id="findRows" tabindex="0" aria-label="站外检索结果"></div>
+  <div id="seekNav" hidden>
+   <button type="button" id="seekOlder" class="plain">继续查历史栏目</button>
+   <div><button type="button" id="seekBack">上一页</button><span id="seekNumber"></span><button type="button" id="seekForward">下一页</button></div>
+  </div>
   <div id="findFooter"><span id="chosen">已选 0 条</span><button id="review" class="go" disabled>核对并归档</button></div>
   <form id="commitForm" hidden>
    <label class="checkedNotice"><input id="confirmed" type="checkbox" required>已核对原文、来源和日期，同意在两个网站公开所选条目</label>

@@ -1,3 +1,4 @@
+import {facets} from './discovery/sources.mjs';
 import {readFileSync} from "node:fs";
 
 const read = name => readFileSync(new URL("./web/" + name, import.meta.url), "utf8");
@@ -59,7 +60,7 @@ export function renderSite(items, asOf, policyOnly) {
     if (Object.hasOwn(sourceNames,host)) hosts[host] = sourceNames[host];
     if (x.collected > latest) latest = x.collected;
   }
-  const data = { ...edition, items, hosts, asOf, policyOnly };
+  const data = { ...edition, items, hosts, asOf, policyOnly, discoverySources:facets };
   const catalog = JSON.stringify(data).replace(/[<>&]/g, c => ({
     "<":"\\u003c", ">":"\\u003e", "&":"\\u0026",
   })[c]);
