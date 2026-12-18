@@ -15,9 +15,40 @@ export const sections = [
  'https://xbj.nea.gov.cn/dtyw/jgdt/',
  'https://ynb.nea.gov.cn/dtyw/gzdt/',
  'https://www.cpnn.com.cn/news/dianli2023/',
- 'https://www.cpnn.com.cn/news/dfny/'
+ 'https://www.cpnn.com.cn/news/dfny/',
+ 'https://www.cpnn.com.cn/news/kj/',
+ 'https://www.cpnn.com.cn/news/baogao2023/',
+ 'https://www.cpnn.com.cn/news/zngc/',
+ 'https://www.news.cn/energy/',
+ 'https://finance.people.com.cn/GB/70846/index.html',
+ 'https://www.sasac.gov.cn/n2588025/n2588124/index.html',
+ 'https://sxb.nea.gov.cn/dtyw/jgdt/',
+ 'https://sdb.nea.gov.cn/dtyw/jgdt/',
+ 'https://hbj.nea.gov.cn/dtyw/jgdt/',
+ 'https://sdb.nea.gov.cn/dtyw/tzgg/',
+ 'https://hdj.nea.gov.cn/dtyw/jgdt/',
+ 'https://gzb.nea.gov.cn/dtyw/jgdt/',
+ 'https://zjb.nea.gov.cn/dtyw/jgdt/',
+ 'https://xnj.nea.gov.cn/dtyw/jgdt/',
+ 'https://jsb.nea.gov.cn/dtyw/jgdt/',
+ 'https://www.ndrc.gov.cn/xxgk/jd/jd/',
+ 'https://www.gzpec.cn/news/gsdt/'
 ];
+export function sectionPage(base,page=0){
+ if(!sections.includes(base)||!Number.isInteger(page)||page<0||page>15)return null;
+ if(page===0)return base;
+ const u=new URL(base);
+ if(u.hostname==='www.news.cn')return null;
+ if(u.hostname==='www.nea.gov.cn')return page<=13?new URL('zjgx_'+(page+1)+'.htm',base).href:null;
+ if(u.hostname==='finance.people.com.cn')return new URL('index'+(page+1)+'.html',base).href;
+ if(u.hostname==='www.sasac.gov.cn')return null;
+ return new URL('index_'+page+'.html',base).href;
+}
 const names={
+ "sxb.nea.gov.cn":"山西能源监管办","sdb.nea.gov.cn":"山东能源监管办","hbj.nea.gov.cn":"华北能源监管局",
+ "gzb.nea.gov.cn":"贵州能源监管办","zjb.nea.gov.cn":"浙江能源监管办","xnj.nea.gov.cn":"西南能源监管局","jsb.nea.gov.cn":"江苏能源监管办",
+ "zfxxgk.nea.gov.cn":"国家能源局","finance.people.com.cn":"人民网","www.news.cn":"新华网","www.sasac.gov.cn":"国务院国资委","wap.sasac.gov.cn":"国务院国资委","news.cctv.com":"央视网","www.eesia.cn":"南网50Hz","www.chinapower.org.cn":"中国电力网","www.ccpitep.org.cn":"南方电网报","www.cpem.org.cn":"电网头条",
+
  "www.nea.gov.cn":"国家能源局", "www.ndrc.gov.cn":"国家发展改革委",
  "nfj.nea.gov.cn":"南方能源监管局", "hdj.nea.gov.cn":"华东能源监管局",
  "dbj.nea.gov.cn":"东北能源监管局", "hzj.nea.gov.cn":"华中能源监管局",
@@ -28,13 +59,17 @@ export function sourceOf(url){
  try {
   const u=new URL(url),p=u.pathname,h=u.hostname;
   if(u.protocol!=='https:'||u.host!==h||u.href!==url||u.username||u.password||/[?#%]/.test(url)||url.length>290) return '';
+  if(h==='finance.people.com.cn')return /^\/n2?\/\d{4}\/\d{4}\/c\d+-\d+\.html$/.test(p)?names[h]:'';
+  if(h==='www.sasac.gov.cn'||h==='wap.sasac.gov.cn')return /^\/n2588025\/n2588124\/c\d+\/content\.html$/.test(p)?names[h]:'';
+  if(h==='news.cctv.com')return /^\/\d{4}\/\d\d\/\d\d\/ARTI[A-Za-z0-9]+\.shtml$/.test(p)?names[h]:'';
+  if(h==='www.news.cn'&&/^\/energy\/\d{8}\/[a-f0-9]{32}\/c\.html$/.test(p))return names[h];
   if(h==='www.news.cn')return /^\/\d{8}\/[a-f0-9]{32}\/c\.html$/.test(p)&&reviewed.some(x=>x.url===url&&x.kind==='新闻')?'新华网':'';
   if(h==='paper.people.com.cn' && /^\/(?:rmrb|zgnyb)\/(?:pc|pad)\/content\/\d{6}\/\d\d\/content_\d+\.html$/.test(p))
     return p.startsWith('/rmrb/')?'人民日报':'中国能源报';
   if(!Object.hasOwn(names,h))return '';
-  if(h==='www.nea.gov.cn')return /^\/(?:\d{8}\/[0-9a-f]{32}\/c\.html|\d{4}-\d\d\/\d\d\/c_\d+\.htm)$/.test(p)?names[h]:'';
-  if(h==='www.gzpec.cn'&&!/^\/(?:news\/scyj|information\/zxtz)\//.test(p))return '';
-  if(h==='www.cpnn.com.cn'&&!/^\/news\/(?:dianli2023|dfny)\//.test(p))return '';
+  if(h==='www.nea.gov.cn'||h==='zfxxgk.nea.gov.cn')return /^\/(?:\d{8}\/[0-9a-f]{32}\/c\.html|\d{4}-\d\d\/\d\d\/c_\d+\.htm)$/.test(p)?names[h]:'';
+  if(h==='www.gzpec.cn'&&!/^\/(?:news\/(?:scyj|gsdt)|information\/zxtz)\//.test(p))return '';
+  if(h==='www.cpnn.com.cn'&&!/^\/news\/(?:dianli2023|dfny|kj|baogao2023|zngc)\//.test(p))return '';
   return /^\/(?:[a-z0-9_]+\/){1,5}\d{6}\/t\d{8}_\d+(?:_ext)?\.html$/.test(p)?names[h]:'';
  }catch{return ''}
 }
@@ -59,7 +94,7 @@ export function extract(html,base){
  for(const [i,m] of matches.entries()){
   const href=/\bhref\s*=\s*["']([^"']{1,350})["']/i.exec(m[1])?.[1];
   if(!href)continue;
-  let url;try{url=new URL(href,base);if(url.hostname!==new URL(base).hostname)continue;url.protocol='https:'}catch{continue}
+  let url;try{url=new URL(href,base);if(url.hostname!==new URL(base).hostname&&!(url.hostname==='zfxxgk.nea.gov.cn'&&new URL(base).hostname==='www.nea.gov.cn'))continue;url.protocol='https:'}catch{continue}
   const source=sourceOf(url.href);
   if(!source)continue;
   const label=clean(m[2]),full=clean(/\btitle\s*=\s*["']([^"']{5,210})["']/i.exec(m[1])?.[1]||'');
@@ -76,13 +111,13 @@ export function extract(html,base){
  }
  return out;
 }
-async function readSection(url,fetcher) {
+export async function readSection(url,fetcher,timeout) {
  const ctl=new AbortController();
- const timer=setTimeout(()=>ctl.abort(),5300);
+ const timer=setTimeout(()=>ctl.abort(),timeout);
  try {
-  const r=await fetcher(url,{signal:ctl.signal,redirect:'manual',headers:{accept:'text/html'},cf:{cacheTtl:600,cacheEverything:true}});
+  const r=await fetcher(url,{signal:ctl.signal,redirect:'manual',headers:{accept:'text/html'}});
   if(!r.ok||!r.body||Number(r.headers.get('content-length'))>1200000)throw Error('HTTP '+r.status);
-  const reader=r.body.getReader(),decoder=new TextDecoder('utf-8');
+  const reader=r.body.getReader(),decoder=new TextDecoder(/gbk|gb2312/i.test(r.headers.get('content-type')||'')?'gb18030':'utf-8');
   let html='',count=0;
   while(true){
     const part=await reader.read();if(part.done)break;
@@ -90,7 +125,7 @@ async function readSection(url,fetcher) {
     html+=decoder.decode(part.value,{stream:true});
   }
   html+=decoder.decode();
-  if(!/<a\b/i.test(html)||!/电力|能源/.test(html))throw Error('not a section');
+  if(!/<a\b/i.test(html)||!/电力|能源|人民网|国资委/.test(html))throw Error('not a section');
   return extract(html,url);
  }finally{clearTimeout(timer)}
 }
@@ -109,11 +144,45 @@ export function lookup(rows,q){
  }
  return [...result.values()].sort((a,b)=>b.date.localeCompare(a.date)).slice(0,100)
 }
-export async function discover(q,fetcher=(url,options)=>globalThis.fetch(url,options)){
- const states=await Promise.allSettled(sections.map(u=>readSection(u,fetcher)));
+// Shared across locations. Never cache a visitor's query, signature, credentials or unfiltered HTML.
+const ttl=600000;
+async function recent(db,now){
+ const entries=new Map();
+ if(!db)return entries;
+ try {
+  const {results}=await db.prepare('SELECT url,fetched,rows_json FROM public_sections WHERE fetched>? AND fetched<=?').bind(now-ttl,now).all();
+  for(const x of results){
+   if(!sections.includes(x.url))continue;
+   try{
+    const rows=JSON.parse(x.rows_json);
+    if(Array.isArray(rows)&&rows.every(row=>eligible(row)&&(new URL(row.url).host===new URL(x.url).host||new URL(row.url).host==='zfxxgk.nea.gov.cn'&&new URL(x.url).host==='www.nea.gov.cn')))entries.set(x.url,rows);
+   }catch{}
+  }
+ }catch{console.warn('section_cache_read_failed')}
+ return entries;
+}
+async function remember(db,now,states,cache){
+ if(!db)return;
+ const sql='INSERT INTO public_sections(url,fetched,rows_json) VALUES (?,?,?) ON CONFLICT(url) DO UPDATE SET fetched=excluded.fetched,rows_json=excluded.rows_json WHERE excluded.fetched>public_sections.fetched';
+ try{
+  const changes=[];
+  for(const [index,state] of states.entries()){
+   const url=sections[index];
+   if(state.status!=='fulfilled'||cache.has(url))continue;
+   const data=JSON.stringify(state.value);
+   if(data.length<80000)changes.push(db.prepare(sql).bind(url,now,data));
+  }
+  if(changes.length)await db.batch(changes);
+ }catch{console.warn('section_cache_write_failed')}
+}
+export async function discover(q,fetcher=(url,options)=>globalThis.fetch(url,options),db){
+ const now=Date.now(),cache=await recent(db,now);
+ const timeout=cache.size>=10?3500:8500;
+ const states=await Promise.allSettled(sections.map(u=>cache.get(u)??readSection(u,fetcher,timeout)));
+ await remember(db,now,states,cache);
  // Only log summary counts from fixed source URLs. No keywords, visitors or article data.
- if(arguments.length===1){
-   const counts={};
+ if(db){
+   const counts={cached:cache.size};
    for(const state of states){
      const msg=state.reason?.message||'unknown';
      const code=state.status==='fulfilled'?'ok':/^(HTTP [0-9]{3}|not a section|too large)$/.test(msg)?msg:
@@ -123,5 +192,5 @@ export async function discover(q,fetcher=(url,options)=>globalThis.fetch(url,opt
    console.log('section_reads',JSON.stringify(counts));
  }
  const ok=states.filter(s=>s.status==='fulfilled');
- return {items:lookup([...reviewed,...ok.flatMap(s=>s.value)],q),loaded:ok.length,total:states.length};
+ return {items:lookup([...reviewed,...ok.flatMap(s=>s.value)],q),loaded:ok.length,total:states.length,cached:cache.size};
 }

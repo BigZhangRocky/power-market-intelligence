@@ -452,3 +452,13 @@ test("linked public headlines stay searchable in both versions without duplicati
   assert.ok(b.node("review").disabled);
  }
 });
+
+// One-off validation of live historical listings, removed once captured.
+if(process.env.GITHUB_ACTIONS==="true"&&process.env.GITHUB_EVENT_NAME==="pull_request"){
+ test("validate paginated public sources for backfill",async()=>{
+ const {collect}=await import("./discovery/backfill.mjs");
+ const {coverage,rows}=await collect();
+ console.log("catalog_coverage",JSON.stringify(coverage),rows.length);
+ for(const row of rows)console.log("public_candidate",JSON.stringify(row));
+ });
+}
