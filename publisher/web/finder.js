@@ -8,8 +8,9 @@ function validResult(x) {
     !new Date(x.date).toISOString().startsWith(x.date))return false;
  try {
    const u=new URL(x.url);
+   if(u.hostname==='www.news.cn'&&!(x.kind==='新闻'&&x.source==='新华网'&&/^\/\d{8}\/[a-f0-9]{32}\/c\.html$/.test(u.pathname)))return false;
    return u.protocol==='https:'&&!u.username&&!u.password&&!u.port&&u.href===x.url&&!/[?#%]/.test(x.url)&&
-     /^(?:(?:www|dbj|nfj|hzj|hdj|xbj|ynb)\.nea\.gov\.cn|www\.ndrc\.gov\.cn|paper\.people\.com\.cn|www\.(?:gzpec\.cn|cpnn\.com\.cn))$/.test(u.hostname)&&
+     /^(?:(?:www|dbj|nfj|hzj|hdj|xbj|ynb)\.nea\.gov\.cn|www\.ndrc\.gov\.cn|www\.news\.cn|paper\.people\.com\.cn|www\.(?:gzpec\.cn|cpnn\.com\.cn))$/.test(u.hostname)&&
      /^\/[a-zA-Z0-9/_-]+\.html?$/.test(u.pathname)&&
      (x.kind==='新闻'||u.hostname.endsWith('.gov.cn'));
  }catch{return false}
@@ -18,6 +19,7 @@ function articleKey(url){return url.replace('://cpnn.com.cn/', '://www.cpnn.com.
 function knownNews() {
  const links=new Set(),titles=new Set();
  for(const x of records)if(x.category==='政策新闻'){
+   for(const other of x.linked||[])links.add(articleKey(other.url));
    links.add(articleKey(x.url));titles.add(x.date+'|'+norm(x.title));
  }
  return x=>links.has(articleKey(x.url))||titles.has(x.date+'|'+norm(x.title));
@@ -64,7 +66,7 @@ async function refreshArchive(){
 }
 function connectFinder(){
  const modal=$('finder'),choices=new Map(),list=$('findRows'),input=$('terms'),password=$('archiveKey');
- let result=[],attempt,reviewing=false,pending=false,caption='',hasArchive=true;
+ let result=[],attempt,reviewing=false,pending=false,caption='',hasArchive=true,autoReveal=false;
  const blank=t=>{list.innerHTML='<div class="findBlank">'+esc(t)+'</div>'};
  const error=t=>{$('commitError').textContent=t;$('commitError').hidden=!t};
  const summary=()=>{
@@ -107,6 +109,11 @@ function connectFinder(){
        unique.add(articleKey(x.url));return true
      });
      const known=knownNews(),n=result.filter(x=>!known(x)).length;
+     // Keep explicit choices. Reveal archived hits if the filter would hide the exact headline or all results.
+     if(autoReveal){$('onlyNew').checked=true;autoReveal=false}
+     if($('onlyNew').checked&&result.length&&(!n||result.some(x=>known(x)&&norm(x.title)===norm(q)))){
+       $('onlyNew').checked=false;autoReveal=true;
+     }
      caption='匹配 '+result.length+' 条 · 新资料 '+n+' 条 · '+(data.loaded?'已读取 '+data.loaded+'/'+data.total+' 个栏目':'栏目暂不可用，仅历史资料');
      showRows()
    } catch(e) {
@@ -123,7 +130,7 @@ function connectFinder(){
  modal.oncancel=e=>{if(pending)e.preventDefault()};
  modal.onclose=()=>{attempt?.abort();attempt=undefined;password.value='';choices.clear();result=[];list.innerHTML='';$('findGo').disabled=false};
  $('findForm').onsubmit=e=>{e.preventDefault();search()};
- $('onlyNew').onchange=()=>{if(result.length)showRows()};
+ $('onlyNew').onchange=()=>{autoReveal=false;if(result.length)showRows()};
  list.onchange=e=>{
    const box=e.target,x=result[Number(box.dataset.pick)];
    if(!x||reviewing||knownNews()(x)){box.checked=false;return}

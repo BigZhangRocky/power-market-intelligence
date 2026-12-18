@@ -37,7 +37,7 @@ const topics=[
  ['绿电与绿证','leaf',/绿电|绿色电力|绿证/]
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const norm=t=>t.toLowerCase().replace(/[\s、，（）()《》〔〕\[\]—·]/g,'');
+const norm=t=>t.normalize('NFKC').toLowerCase().replace(/[“”‘’*"\s、，（）()《》〔〕\[\]—·]/g,'');
 const pad=n=>String(n).padStart(2,'0');
 const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Shanghai'}).format(new Date());
 const lastDay=asOf>today?asOf:today;
@@ -173,11 +173,12 @@ const equivalents={
  '南方区域现货':/南方区域(?:电力市场|电力)?现货/,
  '全国统一市场':/全国统一电力市场/
 };
+const fromSource=(x,source)=>x.source===source||x.linked?.some(a=>a.source===source);
 const matches=(x,keys)=>keys.every(k=>x.index.includes(k)||(Object.hasOwn(equivalents,k)&&equivalents[k].test(x.index)));
 function toast(s){clearTimeout(timer);$('toast').textContent=s;$('toast').hidden=false;timer=setTimeout(()=>$('toast').hidden=true,2100)}
 function listing(){
  const f=filter,words=f.q.trim().split(/\s+/).map(norm).filter(Boolean);
- return records.filter(x=>(tab!=='saved'||stars.has(x.url))&&(f.topic<0||byTopic(x,f.topic))&&(!f.source||f.source===x.source)&&(!f.reportType||f.reportType===x.reportType)&&(!f.year||x.date.startsWith(f.year))&&(!f.origin||f.origin===(x.manual?'manual':x.history?'history':'daily'))&&matches(x,words));
+ return records.filter(x=>(tab!=='saved'||stars.has(x.url))&&(f.topic<0||byTopic(x,f.topic))&&(!f.source||fromSource(x,f.source))&&(!f.reportType||f.reportType===x.reportType)&&(!f.year||x.date.startsWith(f.year))&&(!f.origin||f.origin===(x.manual?'manual':x.history?'history':'daily'))&&matches(x,words));
 }
 function byDate(x){
  const f=filter,day=x[f.basis];
@@ -198,6 +199,7 @@ function article(x){
  ${x.reportType?'<em>'+esc(x.reportType)+'</em>':''}
  ${x.number?'<i class="sepNo"></i><span class="serial">'+esc(x.number)+'</span>':''}${x.manual?'<em>手动归档</em>':''}${x.history?'<em>历史补录</em>':''}
  ${filter.basis==='collected'?'<span>收录 '+(x.collected||'日期未知')+'</span>':''}</div>
+ ${(x.linked||[]).map(a=>`<a class="linkedNews" href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">${esc(a.source)} · ${esc(a.title)} ↗</a>`).join('')}
  ${x.dateNote?'<div class="note">'+esc(x.dateNote)+'</div>':''}</div>
  <button data-star="${x.id}" class="icon save${on?' on':''}" aria-pressed="${on}" aria-label="${on?'取消收藏':'收藏'} · ${esc(x.title)}" title="${on?'取消收藏':'收藏'}">${icon('bookmark')}</button>
  </article>`
@@ -283,7 +285,7 @@ function menu(btn){
  if(name==='sourcePanel'){
    const map=new Map();
    const scope=records.filter(x=>channel(x)&&(tab!=='saved'||stars.has(x.url)));
-   for(const x of scope)map.set(x.source,(map.get(x.source)||0)+1);
+   for(const x of scope)for(const s of new Set([x.source,...(x.linked||[]).map(a=>a.source)]))map.set(s,(map.get(s)||0)+1);
    panel.innerHTML=[['',scope.length],...Array.from(map).sort((a,b)=>b[1]-a[1])].map(([s,n])=>`<button data-source="${esc(s)}" class="${filter.source===s?'active':''}">${esc(s||'全部来源')}<small>${n}</small></button>`).join('');
  }
 }
@@ -332,7 +334,7 @@ function start(){
      const x=records[+d.star],add=!stars.has(x.url);
      toggleStar(x.url,add);
      if(e.detail===0)document.querySelector('[data-star="'+d.star+'"]')?.focus({preventScroll:true})
-   }else if('cat' in d){filter.cat=+d.cat;if(filter.source&&!records.some(x=>channel(x)&&x.source===filter.source))filter.source='';if(filter.reportType&&!records.some(x=>channel(x)&&x.reportType===filter.reportType))filter.reportType='';if(filter.topic>=0&&!policyOnly&&filter.cat!==1){filter.topic=-1;tab='feed'}relevantMonth();render()}
+   }else if('cat' in d){filter.cat=+d.cat;if(filter.source&&!records.some(x=>channel(x)&&fromSource(x,filter.source)))filter.source='';if(filter.reportType&&!records.some(x=>channel(x)&&x.reportType===filter.reportType))filter.reportType='';if(filter.topic>=0&&!policyOnly&&filter.cat!==1){filter.topic=-1;tab='feed'}relevantMonth();render()}
    else if('topic' in d){
      const selected=filter.topic===+d.topic;reset();tab='topics';filter.topic=selected?-1:+d.topic;filter.cat=policyOnly?0:1;relevantMonth();render();
      if(window.innerWidth<741)$('columns').scrollIntoView();else if(!b.closest('#topicView'))$('topicView').scrollIntoView();
