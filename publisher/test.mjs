@@ -400,7 +400,7 @@ test("anonymous Pages clients can read the service, while unauthenticated archiv
    const data=json?await response.json():{};
    const cors=response.headers.get("access-control-allow-origin");
    console.log("finder_check",JSON.stringify({path:path.split("?")[0],post,status:response.status,json,cors,
-     loaded:data.loaded,total:data.total,rows:data.items?.length,requiresPassword:data.error==="请输入归档口令。"}));
+     loaded:data.loaded,total:data.total,indexed:data.indexed,rows:data.items?.length,requiresPassword:data.error==="请输入归档口令。"}));
    return {status:response.status,validCors:cors===origin||cors==="*",data};
  };
  let rows;
@@ -516,4 +516,17 @@ test("both discovery dialogs filter linked headlines, paginate large histories a
    n("review").onclick();assert.equal(n("commitForm").hidden,false);
    assert.equal(n("seekNav").hidden,true);assert.equal((rows.innerHTML.match(/<a /g)||[]).length,1);
  }
+});
+
+test('worker startup without a request clock cannot empty the historical index',async()=>{
+ const originalNow=Date.now;
+ let service;
+ try{
+  Date.now=()=>0;
+  service=await import('./discovery/sources.mjs?startup');
+ }finally{Date.now=originalNow}
+ const history=await service.discover('我国首个区域电力市场正式运行',undefined,null,{scope:'history'});
+ assert.equal(history.indexed,service.library.length);
+ assert.equal(history.items.length,5);
+ assert.ok(service.facets.includes('央视网'));
 });

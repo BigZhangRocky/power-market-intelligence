@@ -140,8 +140,15 @@ export async function readSection(url,fetcher,timeout) {
  }finally{clearTimeout(timer)}
 }
 export const usable = row=>eligible({...row,source:sourceOf(row.url)});
-const catalog=library.filter(usable);
-export const facets=[...new Set([...catalog.map(x=>sourceOf(x.url)),...sections.map(x=>names[new URL(x).hostname])].filter(Boolean))].sort((a,b)=>a.localeCompare(b,'zh-CN'));
+// Some worker runtimes use an epoch clock while evaluating modules.
+// Validate publication dates with the request clock and renew on the next Beijing day.
+let indexedOn,checkedLibrary;
+function forToday(){
+ const day=today();
+ if(indexedOn!==day){checkedLibrary=library.filter(usable);indexedOn=day}
+ return checkedLibrary;
+}
+export const facets=[...new Set([...library.map(x=>sourceOf(x.url)),...sections.map(x=>names[new URL(x).hostname])].filter(Boolean))].sort((a,b)=>a.localeCompare(b,'zh-CN'));
 export function lookup(rows,q,opts={}){
  return matchReports(rows.filter(usable),q,opts,sourceOf,linkedReport);
 }
@@ -201,6 +208,7 @@ export async function discover(q,fetcher=(url,options)=>globalThis.fetch(url,opt
  await remember(db,now,states,cache,urls);
  const ok=states.filter(s=>s.status==='fulfilled');
  const live=ok.flatMap(s=>s.value);
+ const catalog=forToday();
  const pool=scope==='live'?live:[...catalog,...older,...live];
  const matches=matchReports(pool,q,opts,sourceOf,linkedReport);
  const limit=80,items=matches.slice(offset,offset+limit);
