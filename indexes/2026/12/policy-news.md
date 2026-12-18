@@ -98,3 +98,13 @@
 - ID/规范化键：https://paper.people.com.cn/rmrb/pc/content/202612/14/content_30196156.html；发布日期：2026-12-14；标题：人民日报专题采访全国统一电力市场：省间互济、分时电价与南方调频服务；文号：未披露；阶段：新闻进展；URL：https://paper.people.com.cn/rmrb/pc/content/202612/14/content_30196156.html；归档路径：daily/policy-news/2026/12/2026-12-17.md
 - ID/规范化键：https://www.cpnn.com.cn/news/dianli2023/202612/t20261214_1933139.html；发布日期：2026-12-14（转载页日期）；标题：河北南网6000万千瓦新能源装机全量参与现货交易；文号：未披露；阶段：新闻进展；URL：https://www.cpnn.com.cn/news/dianli2023/202612/t20261214_1933139.html；归档路径：daily/policy-news/2026/12/2026-12-17.md
 - ID/规范化键：https://ynb.nea.gov.cn/dtyw/gzdt/202612/t20261215_314339.html；发布日期：2026-12-14（页面标注，URL路径为15日）；标题：云南能源监管办调研电力保供与市场运行，关注机组灵活性和发电偏差；文号：未披露；阶段：新闻进展；URL：https://ynb.nea.gov.cn/dtyw/gzdt/202612/t20261215_314339.html；归档路径：daily/policy-news/2026/12/2026-12-17.md
+
+## 2026-12-18
+
+- ID/规范化键：政策|国家发展改革委、国家能源局|发改能源〔2026〕1770号|正式发布；发布日期：2026-12-17（发改委公开目录）；标题：国家建立核电零碳电力证书核发制度；文号：发改能源〔2026〕1770号；阶段：正式发布；URL：https://gbdy.ndrc.gov.cn/gbdyzcjd/202612/t20261217_1410680.html；归档路径：daily/policy-news/2026/12/2026-12-18.md
+- ID/规范化键：政策|福建省发展和改革委员会、国家能源局福建监管办公室|闽发改规〔2026〕9号|正式发布；发布日期：2026-12-15（印发日；17日官网解读及公开报道，首次上网日期未单列）；标题：2027年福建省电力中长期市场交易方案印发；文号：闽发改规〔2026〕9号；阶段：正式发布；URL：https://fgw.fujian.gov.cn/zfxxgkzl/zfxxgkml/bwgfxwj/202612/t20261217_7268036.htm；归档路径：daily/policy-news/2026/12/2026-12-18.md
+- ID/规范化键：政策|国家发展改革委办公厅、国家能源局综合司|发改办能源〔2026〕841号|正式发布；发布日期：未知（官网仅标制发日；2026-12-16已有公开转载）；标题：明确2026年及2030年可再生能源电力消纳责任权重并扩大绿电消费考核范围；文号：发改办能源〔2026〕841号；阶段：正式发布；URL：https://zfxxgk.ndrc.gov.cn/web/iteminfo.jsp?id=20685；归档路径：daily/policy-news/2026/12/2026-12-18.md
+- ID/规范化键：https://hzj.nea.gov.cn/dtyw/jgdt/202612/t20261217_314611.html；发布日期：2026-12-17；标题：江西监管局披露5.0版规则的实时出清与新型主体机制调整；文号：未披露；阶段：新闻进展；URL：https://hzj.nea.gov.cn/dtyw/jgdt/202612/t20261217_314611.html；归档路径：daily/policy-news/2026/12/2026-12-18.md
+- ID/规范化键：https://www.cpnn.com.cn/news/dfny/202612/t20261217_1933836.html；发布日期：2026-12-17；标题：广东年度交易提示规范线上合同及场外返利；文号：未披露；阶段：新闻进展；URL：https://www.cpnn.com.cn/news/dfny/202612/t20261217_1933836.html；归档路径：daily/policy-news/2026/12/2026-12-18.md
+- ID/规范化键：https://www.escn.com.cn/news/show-2345306.html；发布日期：2026-12-16（转载日期；另有15日转载，首发日待核）；标题：西北至东北首次中长期跨区购电交易完成；文号：未披露；阶段：新闻进展；URL：https://www.escn.com.cn/news/show-2345306.html；归档路径：daily/policy-news/2026/12/2026-12-18.md
+- ID/规范化键：https://cpnn.com.cn/news/kj/202612/t20261211_1932642.html；发布日期：2026-12-11（署名转载页日期）；标题：南方电网投运电力行业首套全国产化超算集群；文号：未披露；阶段：新闻进展；URL：https://cpnn.com.cn/news/kj/202612/t20261211_1932642.html；归档路径：daily/policy-news/2026/12/2026-12-18.md
