@@ -400,19 +400,24 @@ test("anonymous Pages clients can read the service, while unauthenticated archiv
    const data=json?await response.json():{};
    const cors=response.headers.get("access-control-allow-origin");
    console.log("finder_check",JSON.stringify({path:path.split("?")[0],post,status:response.status,json,cors,
-     loaded:data.loaded,total:data.total,rows:data.items?.length,requiresPassword:data.error==="请输入归档口令。"}));
+     loaded:data.loaded,total:data.total,indexed:data.indexed,rows:data.items?.length,requiresPassword:data.error==="请输入归档口令。"}));
    return {status:response.status,validCors:cors===origin||cors==="*",data};
  };
  let rows;
- try{rows=await Promise.all([probe("archive"),probe("archive",true),probe("search?q="+encodeURIComponent("现货"))])}
+ try{rows=await Promise.all([probe("archive"),probe("archive",true),probe("search?q="+encodeURIComponent("现货")),
+   probe("search?q="+encodeURIComponent("我国首个区域电力市场正式运行")+"&scope=history")])}
  catch(e){if(process.env.CHECK_FINDER==="1")throw e;t.skip("finder_check network unavailable: "+e.name);return}
- const [list,denied,search]=rows;
+ const [list,denied,search,history]=rows;
  assert.ok(denied.status>=400,"an anonymous request must not be accepted");
  if(rows.some(r=>r.status>=500)&&process.env.CHECK_FINDER!=="1"){t.skip("finder_check upstream unavailable");return}
  assert.ok(rows.every(r=>r.validCors));
  assert.equal(list.status,200);assert.ok(Array.isArray(list.data.items));
  assert.equal(denied.status,400);assert.equal(denied.data.error,"请输入归档口令。");
  assert.equal(search.status,200);assert.ok(search.data.items?.length);
+ assert.equal(history.status,200);assert.ok(history.data.indexed>=346);
+ assert.equal(history.data.total,0);
+ assert.ok(history.data.items.some(x=>x.source==="新华网"&&x.archived));
+ assert.ok(history.data.items.some(x=>x.source==="央视网"&&x.related));
  if(process.env.CHECK_FINDER==="1")assert.ok(search.data.loaded>0,"no live source responded");
  assert.ok(search.data.items.every(x=>x.url.startsWith("https://")&&/^[a-f0-9]{64}$/.test(x.proof)));
 });
@@ -431,7 +436,8 @@ test("linked public headlines stay searchable in both versions without duplicati
  assert.ok(!publicRecord({...original,fields:{...original.fields,"发布日期":"2026-10-25"}}).linked);
  const {discover}=await import("./discovery/sources.mjs");
  const result=await discover("“**"+headline+"**”",async()=>{throw Error("offline")});
- assert.equal(result.items.length,1);assert.equal(result.items[0].url,story.url);
+ assert.equal(result.items.length,5);assert.ok(result.items.some(x=>x.url===story.url));
+ assert.equal(new Set(result.items.map(x=>x.event)).size,1);
  for(const html of [p.html,p.policyHtml]){
   const fetch=async url=>({ok:true,json:async()=>url.endsWith("archive")?{items:[]}:
    {...result,items:result.items.map(x=>({...x,proof:"e".repeat(64),expires:Date.now()+60000}))}});
@@ -448,7 +454,79 @@ test("linked public headlines stay searchable in both versions without duplicati
   await new Promise(resolve=>setImmediate(resolve));
   assert.equal(b.node("onlyNew").checked,false);
   assert.ok(b.node("findRows").innerHTML.includes(story.url));
+  assert.equal((b.node("findRows").innerHTML.match(/data-pick=/g)||[]).length,5);
+  assert.match(b.node("findRows").innerHTML,/关联报道.*央视网|央视网.*关联报道/);
   assert.match(b.node("findRows").innerHTML,/disabled.*已归档/);
   assert.ok(b.node("review").disabled);
  }
+});
+test("both discovery dialogs filter linked headlines, paginate large histories and retain explicit selections",async()=>{
+ const {library,lookup,discover,options,sections,sectionPage,facets}=await import("./discovery/sources.mjs");
+ const p=publicPage([paper()],"2026-12-18");
+ assert.ok(sections.length>=32);
+ assert.equal(sectionPage(sections[0],16),null);
+ assert.throws(()=>options(new URLSearchParams("from=2021-02-29")));
+ assert.throws(()=>options(new URLSearchParams("depth=1&scope=live")));
+ assert.throws(()=>options(new URLSearchParams("source=unlisted")));
+ assert.equal(lookup(library,"南网50Hz",{source:"南网50Hz"})[0].reprint,true);
+ const related=lookup(library,"省间现货转正");
+ assert.equal(related.length,3);
+ assert.ok(related.every(x=>x.date.startsWith('2024')&&!x.title.includes('试运行')));
+ const headline="我国首个区域电力市场正式运行";
+ const day=lookup(library,headline,{from:'2026-10-24',to:'2026-10-24'});
+ assert.ok(day.length>1&&day.every(x=>x.date==='2026-10-24'));
+ assert.ok(lookup(library,headline).every(x=>!/试运行/.test(x.title)));
+ for(const html of [p.html,p.policyHtml]){
+   const seen=[],read=[];
+   const fetch=async url=>{
+     if(url.endsWith('archive'))return {ok:true,json:async()=>({items:[]})};
+     const u=new URL(url),opts=options(u.searchParams);seen.push(opts);
+     const data=await discover(u.searchParams.get("q"),async target=>{read.push(target);throw Error("offline")},null,opts);
+     return {ok:true,json:async()=>({...data,items:data.items.map(x=>({...x,proof:"1".repeat(64),expires:Date.now()+60000}))})};
+   };
+   const b=browser(html,new Map(),{fetch,AbortController}),n=b.node,rows=n("findRows");
+   n("discover").onclick();
+   for(const name of facets)assert.ok(n("seekSource").innerHTML.includes(name));
+   for(const x of lookup(library,'').filter(x=>!x.archived))assert.ok(b.env.validResult(x),x.url);
+   n("seekScope").value="history";n("terms").value=headline;
+   await n("seekScope").onchange();
+   assert.match(rows.innerHTML,/人民日报/);assert.match(rows.innerHTML,/关联报道/);
+   n("withEvents").checked=false;await n("withEvents").onchange();
+   assert.doesNotMatch(rows.innerHTML,/人民日报|关联报道/);
+   n("seekSource").value="新华网";await n("seekSource").onchange();
+   assert.equal((rows.innerHTML.match(/data-pick=/g)||[]).length,1);assert.match(rows.innerHTML,/已归档/);
+   n("seekReset").onclick();n("seekScope").value="history";n("terms").value="电力";
+   n("seekStart").value="2021-01-01";n("seekEnd").value="2021-12-31";
+   await b.submit("findForm");
+   assert.match(rows.innerHTML,/2021-/);assert.doesNotMatch(rows.innerHTML,/2026-/);
+   n("seekStart").value="2022-01-01";await b.submit("findForm");
+   assert.match(rows.innerHTML,/开始日期不能晚于/);
+   n("seekStart").value=n("seekEnd").value="";n("onlyNew").checked=false;n("onlyNew").onchange();
+   await b.submit("findForm");
+   assert.equal(read.length,0);
+   assert.equal((rows.innerHTML.match(/data-pick=/g)||[]).length,10);
+   const item=rows.innerHTML.match(/data-pick="(\d+)" >/)?.[1];assert.ok(item);
+   rows.onchange({target:{dataset:{pick:item},checked:true}});
+   for(let i=0;i<8;i++)await n("seekForward").onclick();
+   assert.equal(seen.at(-1).offset,80);assert.match(n("seekNumber").textContent,/第 9 /);
+   assert.equal(n("chosen").textContent,"已选 1 条");
+   await n("seekOlder").onclick();
+   assert.equal(seen.at(-1).depth,1);assert.ok(read.length>10);
+   assert.ok(read.every(url=>sections.some(base=>sectionPage(base,1)===url)));
+   n("review").onclick();assert.equal(n("commitForm").hidden,false);
+   assert.equal(n("seekNav").hidden,true);assert.equal((rows.innerHTML.match(/<a /g)||[]).length,1);
+ }
+});
+
+test('worker startup without a request clock cannot empty the historical index',async()=>{
+ const originalNow=Date.now;
+ let service;
+ try{
+  Date.now=()=>0;
+  service=await import('./discovery/sources.mjs?startup');
+ }finally{Date.now=originalNow}
+ const history=await service.discover('我国首个区域电力市场正式运行',undefined,null,{scope:'history'});
+ assert.equal(history.indexed,service.library.length);
+ assert.equal(history.items.length,5);
+ assert.ok(service.facets.includes('央视网'));
 });

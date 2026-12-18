@@ -1,228 +1,34 @@
 [
- {
-  "date": "2025-11-10",
-  "title": "关于促进新能源消纳和调控的指导意见（发改能源〔2025〕1360号）",
-  "tags": "新能源入市 电力市场 调度",
-  "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202511/t20251110_1401469.html",
-  "kind": "政策"
- },
- {
-  "date": "2026-02-11",
-  "title": "国家发展改革委就《关于完善全国统一电力市场体系的实施意见》接受访谈",
-  "tags": "电改 统一电力市场",
-  "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202602/t20260211_1403695_ext.html",
-  "kind": "新闻"
- },
- {
-  "date": "2025-12-11",
-  "title": "关于优化集中式新能源发电企业市场报价的通知（试行）",
-  "tags": "电力市场 新能源入市 报量报价",
-  "url": "https://www.ndrc.gov.cn/xwdt/tzgg/202512/t20251211_1402341_ext.html",
-  "kind": "政策"
- },
- {
-  "date": "2024-01-09",
-  "title": "南方能源监管局以“全过程监管”保障南方区域电力市场全域结算试运行",
-  "tags": "南方现货 南方区域电力现货市场",
-  "url": "https://www.nea.gov.cn/2024-01/09/c_1310759404.htm",
-  "kind": "新闻"
- },
- {
-  "date": "2023-11-29",
-  "title": "南方能源监管局推动区域现货市场完成首次结算试运行",
-  "tags": "南方现货 南方区域电力现货市场 南方区域电力市场",
-  "url": "https://nfj.nea.gov.cn/xwzx/jgdt/202401/t20240131_235379.html",
-  "kind": "新闻"
- },
- {
-  "date": "2026-11-26",
-  "title": "西北—华东绿电联合交易启动会在北京召开",
-  "tags": "省间交易 跨省",
-  "url": "https://www.nea.gov.cn/20261126/360ee5ebdd0c4789b285e252407a069b/c.html",
-  "kind": "新闻"
- },
- {
-  "date": "2024-10-18",
-  "title": "省间现货市场正式运行，我国电力体制改革再上新台阶",
-  "tags": "电力现货市场 省间电力现货市场 国网",
-  "url": "https://www.nea.gov.cn/2024-10/18/c_1310786781.htm",
-  "kind": "新闻"
- },
- {
-  "date": "2025-04-11",
-  "title": "关于加快推进虚拟电厂发展的指导意见（发改能源〔2025〕357号）",
-  "tags": "电力市场 需求响应",
-  "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202504/t20250411_1397162.html",
-  "kind": "政策"
- },
- {
-  "date": "2026-12-01",
-  "title": "国家能源局就《虚拟电厂参与电力市场交易工作指引》答记者问",
-  "tags": "虚拟电厂",
-  "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202612/t20261201_1409188.html",
-  "kind": "新闻"
- },
- {
-  "date": "2024-06-18",
-  "title": "山东首批虚拟电厂注册入市",
-  "tags": "电力市场 需求响应",
-  "url": "https://www.nea.gov.cn/2024-06/18/c_1310778775.htm",
-  "kind": "新闻"
- },
- {
-  "date": "2026-11-02",
-  "title": "新能源配储全面迎现货“大考”",
-  "tags": "储能 电力现货市场 新能源入市",
-  "url": "https://paper.people.com.cn/zgnyb/pc/content/202611/02/content_30189417.html",
-  "kind": "新闻"
- },
- {
-  "date": "2026-06-15",
-  "title": "全国统一电力市场体系向基本建成迈进",
-  "tags": "电改",
-  "url": "https://paper.people.com.cn/zgnyb/pc/content/202606/15/content_30163607.html",
-  "kind": "新闻"
- },
- {
-  "date": "2026-02-23",
-  "title": "全国统一电力市场体系建设再迎政策东风",
-  "tags": "电改",
-  "url": "https://paper.people.com.cn/zgnyb/pc/content/202602/23/content_30141979.html",
-  "kind": "新闻"
- },
- {
-  "date": "2024-10-21",
-  "title": "省间电力现货市场转入正式运行",
-  "tags": "国网 省间现货",
-  "url": "https://paper.people.com.cn/zgnyb/pc/content/202410/21/content_30028703.html",
-  "kind": "新闻"
- },
- {
-  "date": "2025-09-16",
-  "title": "国家能源局就《电力现货连续运行地区市场建设指引》答记者问",
-  "tags": "现货市场",
-  "url": "https://www.nea.gov.cn/20250916/42ad648c308b45df8d31078249b5ea62/c.html",
-  "kind": "新闻"
- },
- {
-  "date": "2024-06-21",
-  "title": "电力现货市场加速“转正”",
-  "tags": "正式运行 结算试运行",
-  "url": "https://www.nea.gov.cn/2024-06/21/c_1310779169.htm",
-  "kind": "新闻"
- },
- {
-  "date": "2023-09-25",
-  "title": "首个电力现货市场基本规则出台",
-  "tags": "现货规则 电改",
-  "url": "https://www.nea.gov.cn/2023-09/25/c_1310742956.htm",
-  "kind": "新闻"
- },
- {
-  "date": "2026-01-30",
-  "title": "国家发展改革委、国家能源局完善发电侧容量电价机制",
-  "tags": "电力市场 储能",
-  "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202601/t20260130_1403521.html",
-  "kind": "新闻"
- },
- {
-  "date": "2024-08-09",
-  "title": "提升需求侧协同能力，加快构建新型电力系统",
-  "tags": "需求响应 电力市场",
-  "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202408/t20240809_1392335.html",
-  "kind": "新闻"
- },
- {
-  "date": "2026-01-30",
-  "title": "关于完善发电侧容量电价机制的通知",
-  "tags": "电力市场 储能",
-  "url": "https://www.ndrc.gov.cn/xwdt/tzgg/202601/t20260130_1403525_ext.html",
-  "kind": "政策"
- },
- {
-  "date": "2024-09-05",
-  "title": "国家能源局就《可再生能源绿色电力证书核发和交易规则》答记者问",
-  "tags": "绿证 绿电交易",
-  "url": "https://www.nea.gov.cn/2024-09/05/c_1310785828.htm",
-  "kind": "新闻"
- },
- {
-  "date": "2026-09-07",
-  "title": "南方电网经营区实现全域中长期电力交易按自然日连续开市",
-  "tags": "南方区域电力市场 南网",
-  "url": "https://paper.people.com.cn/zgnyb/pad/content/202609/07/content_30180170.html",
-  "kind": "新闻"
- },
- {
-  "date": "2026-11-28",
-  "title": "全球交易规模最大的绿电大市场开市",
-  "tags": "绿电交易",
-  "url": "https://paper.people.com.cn/rmrb/pc/content/202611/28/content_30193550.html",
-  "kind": "新闻"
- },
- {
-  "date": "2026-05-18",
-  "title": "广东数据中心集群首次用上跨省“点对点”绿电",
-  "tags": "南方区域 绿电交易 南网",
-  "url": "https://paper.people.com.cn/zgnyb/pad/content/202605/18/content_30158184.html",
-  "kind": "新闻"
- },
- {
-  "date": "2026-07-06",
-  "title": "“西光东风”接力送京",
-  "tags": "绿电交易 跨省 北京",
-  "url": "https://paper.people.com.cn/zgnyb/pad/content/202607/06/content_30167520.html",
-  "kind": "新闻"
- },
- {
-  "date": "2026-11-30",
-  "title": "把阳光存起来，把风送出去",
-  "tags": "储能 新能源",
-  "url": "https://paper.people.com.cn/zgnyb/pc/content/202611/30/content_30194347.html",
-  "kind": "新闻"
- },
- {
-  "date": "2026-05-12",
-  "title": "江苏能源监管办指导调度中心发布调频辅助服务市场工作指引",
-  "tags": "电力市场",
-  "url": "https://www.nea.gov.cn/20260512/2bf511a8f54c47dba165ef6e8e00a697/c.html",
-  "kind": "新闻"
- },
- {
-  "date": "2026-04-24",
-  "title": "国家能源局召开长三角电力市场建设专题推进会",
-  "tags": "区域市场 互济",
-  "url": "https://www.nea.gov.cn/20260424/05f5cfe1ff89490495ae1db8fb1c4932/c.html",
-  "kind": "新闻"
- },
- {
-  "date": "2026-04-21",
-  "title": "南方区域电力现货市场每周行情一览（4月13日至19日）",
-  "tags": "南方区域电力市场 日前 实时 南方现货",
-  "url": "https://www.gzpec.cn/news/scyj/202604/t20260421_36060.html",
-  "kind": "新闻"
- },
- {
-  "date": "2026-11-20",
-  "title": "南方区域电力现货市场每周行情一览（11月9日至15日）",
-  "tags": "南方区域电力市场 日前 实时 南方现货",
-  "url": "https://www.gzpec.cn/news/scyj/202611/t20261120_37443.html",
-  "kind": "新闻"
- },
- {
-  "date": "2026-10-24",
-  "title": "我国首个区域电力市场正式运行",
-  "tags": "新华社 全国首个区域电力市场正式运行 南方区域电力市场转入正式运行 南方区域电力市场正式运行 南方区域电力现货市场转入正式运行 南方区域现货市场正式运行 南网 五省区",
-  "url": "https://www.news.cn/20261024/c5e04816df524b2ebc1f8e53f32ac4c9/c.html",
-  "kind": "新闻",
-  "eventUrl": "https://www.nea.gov.cn/20261024/5507e2777ede4b7e97ae56de1d275d46/c.html"
- },
- {
-  "date": "2026-10-24",
-  "title": "南方区域电力市场转入正式运行暨高质量发展推进会在广州召开",
-  "tags": "南方区域电力市场转入正式运行 南方区域电力市场正式运行 南方区域电力现货市场转入正式运行 南方区域现货市场正式运行 南网 五省区",
-  "url": "https://www.nea.gov.cn/20261024/5507e2777ede4b7e97ae56de1d275d46/c.html",
-  "kind": "新闻",
-  "eventUrl": "https://www.nea.gov.cn/20261024/5507e2777ede4b7e97ae56de1d275d46/c.html"
- }
+{"date":"2025-11-10","title":"关于促进新能源消纳和调控的指导意见（发改能源〔2025〕1360号）","tags":"新能源入市 电力市场 调度","url":"https://www.ndrc.gov.cn/xxgk/zcfb/tz/202511/t20251110_1401469.html","kind":"政策"},
+{"date":"2026-02-11","title":"国家发展改革委就《关于完善全国统一电力市场体系的实施意见》接受访谈","tags":"电改 统一电力市场 关于完善全国统一电力市场体系的实施意见","url":"https://www.ndrc.gov.cn/xxgk/jd/jd/202602/t20260211_1403695_ext.html","kind":"新闻","event":"全国统一电力市场体系实施意见"},
+{"date":"2025-12-11","title":"关于优化集中式新能源发电企业市场报价的通知（试行）","tags":"电力市场 新能源入市 报量报价","url":"https://www.ndrc.gov.cn/xwdt/tzgg/202512/t20251211_1402341_ext.html","kind":"政策"},
+{"date":"2024-01-09","title":"南方能源监管局以“全过程监管”保障南方区域电力市场全域结算试运行","tags":"南方现货 南方区域电力现货市场","url":"https://www.nea.gov.cn/2024-01/09/c_1310759404.htm","kind":"新闻"},
+{"date":"2023-11-29","title":"南方能源监管局推动区域现货市场完成首次结算试运行","tags":"南方现货 南方区域电力现货市场 南方区域电力市场 南方区域现货市场完成首次部分省份结算试运行","url":"https://nfj.nea.gov.cn/xwzx/jgdt/202401/t20240131_235379.html","kind":"新闻"},
+{"date":"2026-11-26","title":"西北—华东绿电联合交易启动会在北京召开","tags":"省间交易 跨省","url":"https://www.nea.gov.cn/20261126/360ee5ebdd0c4789b285e252407a069b/c.html","kind":"新闻"},
+{"date":"2024-10-18","title":"省间现货市场正式运行，我国电力体制改革再上新台阶","tags":"电力现货市场 省间电力现货市场 国网 国家电网 省间电力现货市场正式运行 省间现货转正","url":"https://www.nea.gov.cn/2024-10/18/c_1310786781.htm","kind":"新闻","event":"省间电力现货正式运行"},
+{"date":"2025-04-11","title":"关于加快推进虚拟电厂发展的指导意见（发改能源〔2025〕357号）","tags":"电力市场 需求响应","url":"https://www.ndrc.gov.cn/xxgk/zcfb/tz/202504/t20250411_1397162.html","kind":"政策"},
+{"date":"2026-12-01","title":"国家能源局就《虚拟电厂参与电力市场交易工作指引》答记者问","tags":"虚拟电厂 虚拟电厂 参与电力市场","url":"https://www.ndrc.gov.cn/xxgk/jd/jd/202612/t20261201_1409188.html","kind":"新闻","event":"虚拟电厂参与电力市场交易工作指引"},
+{"date":"2024-06-18","title":"山东首批虚拟电厂注册入市","tags":"电力市场 需求响应","url":"https://www.nea.gov.cn/2024-06/18/c_1310778775.htm","kind":"新闻"},
+{"date":"2026-11-02","title":"新能源配储全面迎现货“大考”","tags":"储能 电力现货市场 新能源入市","url":"https://paper.people.com.cn/zgnyb/pc/content/202611/02/content_30189417.html","kind":"新闻"},
+{"date":"2026-06-15","title":"全国统一电力市场体系向基本建成迈进","tags":"电改","url":"https://paper.people.com.cn/zgnyb/pc/content/202606/15/content_30163607.html","kind":"新闻"},
+{"date":"2026-02-23","title":"全国统一电力市场体系建设再迎政策东风","tags":"电改","url":"https://paper.people.com.cn/zgnyb/pc/content/202602/23/content_30141979.html","kind":"新闻"},
+{"date":"2024-10-21","title":"省间电力现货市场转入正式运行","tags":"国网 省间现货 国家电网 省间电力现货市场正式运行 省间现货转正","url":"https://paper.people.com.cn/zgnyb/pc/content/202410/21/content_30028703.html","kind":"新闻","event":"省间电力现货正式运行"},
+{"date":"2025-09-16","title":"国家能源局就《电力现货连续运行地区市场建设指引》答记者问","tags":"现货市场","url":"https://www.nea.gov.cn/20250916/42ad648c308b45df8d31078249b5ea62/c.html","kind":"新闻"},
+{"date":"2024-06-21","title":"电力现货市场加速“转正”","tags":"正式运行 结算试运行","url":"https://www.nea.gov.cn/2024-06/21/c_1310779169.htm","kind":"新闻"},
+{"date":"2023-09-25","title":"首个电力现货市场基本规则出台","tags":"现货规则 电改 电力现货市场基本规则 1217号文","url":"https://www.nea.gov.cn/2023-09/25/c_1310742956.htm","kind":"新闻","event":"电力现货市场基本规则发布"},
+{"date":"2026-01-30","title":"国家发展改革委、国家能源局完善发电侧容量电价机制","tags":"电力市场 储能","url":"https://www.ndrc.gov.cn/xxgk/jd/jd/202601/t20260130_1403521.html","kind":"新闻"},
+{"date":"2024-08-09","title":"提升需求侧协同能力，加快构建新型电力系统","tags":"需求响应 电力市场","url":"https://www.ndrc.gov.cn/xxgk/jd/jd/202408/t20240809_1392335.html","kind":"新闻"},
+{"date":"2026-01-30","title":"关于完善发电侧容量电价机制的通知","tags":"电力市场 储能","url":"https://www.ndrc.gov.cn/xwdt/tzgg/202601/t20260130_1403525_ext.html","kind":"政策"},
+{"date":"2024-09-05","title":"国家能源局就《可再生能源绿色电力证书核发和交易规则》答记者问","tags":"绿证 绿电交易","url":"https://www.nea.gov.cn/2024-09/05/c_1310785828.htm","kind":"新闻"},
+{"date":"2026-09-07","title":"南方电网经营区实现全域中长期电力交易按自然日连续开市","tags":"南方区域电力市场 南网","url":"https://paper.people.com.cn/zgnyb/pad/content/202609/07/content_30180170.html","kind":"新闻"},
+{"date":"2026-11-28","title":"全球交易规模最大的绿电大市场开市","tags":"绿电交易","url":"https://paper.people.com.cn/rmrb/pc/content/202611/28/content_30193550.html","kind":"新闻"},
+{"date":"2026-05-18","title":"广东数据中心集群首次用上跨省“点对点”绿电","tags":"南方区域 绿电交易 南网","url":"https://paper.people.com.cn/zgnyb/pad/content/202605/18/content_30158184.html","kind":"新闻"},
+{"date":"2026-07-06","title":"“西光东风”接力送京","tags":"绿电交易 跨省 北京","url":"https://paper.people.com.cn/zgnyb/pad/content/202607/06/content_30167520.html","kind":"新闻"},
+{"date":"2026-11-30","title":"把阳光存起来，把风送出去","tags":"储能 新能源","url":"https://paper.people.com.cn/zgnyb/pc/content/202611/30/content_30194347.html","kind":"新闻"},
+{"date":"2026-05-12","title":"江苏能源监管办指导调度中心发布调频辅助服务市场工作指引","tags":"电力市场","url":"https://www.nea.gov.cn/20260512/2bf511a8f54c47dba165ef6e8e00a697/c.html","kind":"新闻"},
+{"date":"2026-04-24","title":"国家能源局召开长三角电力市场建设专题推进会","tags":"区域市场 互济","url":"https://www.nea.gov.cn/20260424/05f5cfe1ff89490495ae1db8fb1c4932/c.html","kind":"新闻"},
+{"date":"2026-04-21","title":"南方区域电力现货市场每周行情一览（4月13日至19日）","tags":"南方区域电力市场 日前 实时 南方现货","url":"https://www.gzpec.cn/news/scyj/202604/t20260421_36060.html","kind":"新闻"},
+{"date":"2026-11-20","title":"南方区域电力现货市场每周行情一览（11月9日至15日）","tags":"南方区域电力市场 日前 实时 南方现货","url":"https://www.gzpec.cn/news/scyj/202611/t20261120_37443.html","kind":"新闻"},
+{"date":"2026-10-24","title":"我国首个区域电力市场正式运行","tags":"新华社 全国首个区域电力市场正式运行 南方区域电力市场转入正式运行 南方区域电力市场正式运行 南方区域电力现货市场转入正式运行 南方区域现货市场正式运行 南网 五省区 南方区域现货转正 南方区域电力现货市场正式运行 南方电网 南方现货市场转入正式运行","url":"https://www.news.cn/20261024/c5e04816df524b2ebc1f8e53f32ac4c9/c.html","kind":"新闻","eventUrl":"https://www.nea.gov.cn/20261024/5507e2777ede4b7e97ae56de1d275d46/c.html","event":"南方区域电力市场正式运行"},
+{"date":"2026-10-24","title":"南方区域电力市场转入正式运行暨高质量发展推进会在广州召开","tags":"南方区域电力市场转入正式运行 南方区域电力市场正式运行 南方区域电力现货市场转入正式运行 南方区域现货市场正式运行 南网 五省区 南方区域现货转正 南方区域电力现货市场正式运行 南方电网 南方现货市场转入正式运行","url":"https://www.nea.gov.cn/20261024/5507e2777ede4b7e97ae56de1d275d46/c.html","kind":"新闻","eventUrl":"https://www.nea.gov.cn/20261024/5507e2777ede4b7e97ae56de1d275d46/c.html","event":"南方区域电力市场正式运行"}
 ]
