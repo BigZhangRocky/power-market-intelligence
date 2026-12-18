@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "42ce584ebb4493d5c2e4986509f23d0e07387d34b3df99a958d53bd8a034e899",
+  "channel": "非招标公告",
+  "date": "2026-12-17",
+  "numbers": [
+    "CG0200062002473532"
+  ],
+  "org": "南方电网储能股份有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "80"
+      },
+      "name": "储能科研院2027-2028年电池检测实验室试验检测辅助服务"
+    }
+  ],
+  "published_at": "2026-12-17 15:46:47",
+  "stage": "非招标采购",
+  "stage_group": "CG0200062002473532|非招标采购",
+  "title": "南网储能科研院2027-2028年电池检测实验室试验检测辅助服务公开谈判采购项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200454937.jhtml"
+}
