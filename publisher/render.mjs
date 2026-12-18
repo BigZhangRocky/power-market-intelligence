@@ -3,6 +3,8 @@ import path from "node:path";
 import {pathToFileURL} from "node:url";
 import {reviewedNews,reportTypes} from "./news-sources.mjs";
 import {renderSite} from "./site.mjs";
+import reviewedArticles from "./discovery/selected.json" with {type:"json"};
+import {eligible,sourceOf} from "./discovery/sources.mjs";
 
 function parseArchive(raw, date, stream) {
  const m=raw.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n/);
@@ -61,6 +63,17 @@ function safeUrl(v, official=false){
 
 function esc(v){return String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
 
+// Link only explicitly verified reports to their event, never publish raw "other sources".
+const linkedArticles=new Map();
+for(const row of reviewedArticles){
+ if(!row.eventUrl)continue;
+ const {url,title,kind,date}=row,source=sourceOf(url);
+ if(kind!=="新闻"||!eligible({title,url,kind,date,source})||!safeUrl(row.eventUrl,true))
+   throw Error("Invalid verified event link");
+ if(!linkedArticles.has(row.eventUrl))linkedArticles.set(row.eventUrl,[]);
+ linkedArticles.get(row.eventUrl).push({title,url,source,date,tags:row.tags||""});
+}
+
 function publicRecord(r){
  const f=r.fields, link=f["原文链接"]||"";
  const approved=reviewedNews(r,safeUrl(link));
@@ -82,11 +95,17 @@ function publicRecord(r){
  const nine=url===NINE_PDF&&number==="中发〔2015〕9号"&&title==="关于进一步深化电力体制改革的若干意见"&&date==="2015-04-09"&&f["阶段"]==="正式发布"&&f["发布机构"]==="中共中央、国务院";
  if(url===NINE_PDF&&!nine)return null;
  if(!url||!date||!title||!["政策","新闻","采购"].includes(f["类型"])||title.length>180||uncertain.test(title)||(uncertain.test(rawDate)&&!nine)||uncertain.test(f["阶段"]||"")||uncertain.test(f["发布机构"]||"")||(Object.hasOwn(f,"公开发布")&&f["公开发布"]!=="是")||/[\x00-\x1f<>]/.test(title))return null;
- const aliases=number&&Object.hasOwn(POLICY_ALIASES,number)?POLICY_ALIASES[number]:url===REGIONAL_DETAILS?"南方区域电力市场现货电能量交易实施细则 南方区域电力市场现货结算实施细则 信息披露实施细则 注册实施细则 2025年V1.0版 连续结算试运行":"";
+ let aliases=number&&Object.hasOwn(POLICY_ALIASES,number)?POLICY_ALIASES[number]:url===REGIONAL_DETAILS?"南方区域电力市场现货电能量交易实施细则 南方区域电力市场现货结算实施细则 信息披露实施细则 注册实施细则 2025年V1.0版 连续结算试运行":"";
  const dateNote=nine?"公开印发消息日期；文件落款2015-03-15，最早公开日未确定":"";
 
  // Only these public metadata fields ever leave the private repo; no original body, analysis or free-text log.
  const attributes=approved||(news&&reportTypes.includes(f["报道属性"])?{reportType:f["报道属性"]}:{});
+ if(news&&linkedArticles.has(url)){
+  const reports=linkedArticles.get(url).filter(a=>a.date===date);
+  aliases=reports.flatMap(a=>[a.title,a.source,a.tags]).join(" ");
+  const linked=reports.filter(a=>a.url!==url).map(({title,url,source})=>({title,url,source}));
+  if(linked.length)attributes.linked=linked;
+ }
  // The NEA portal also publishes dispatches from its regional offices.
  if(news&&!approved&&new URL(url).hostname==="www.nea.gov.cn"&&
     ["东北能源监管局","华北能源监管局","山西能源监管办","江苏能源监管办","西北能源监管局"].includes(f["发布机构"]))

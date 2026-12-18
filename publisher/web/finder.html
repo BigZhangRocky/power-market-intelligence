@@ -17,7 +17,7 @@
   <form id="commitForm" hidden>
    <label class="checkedNotice"><input id="confirmed" type="checkbox" required>已核对原文、来源和日期，同意在两个网站公开所选条目</label>
    <label for="archiveKey" class="sr">共享归档口令</label>
-   <input type="password" required id="archiveKey" autocomplete="off" placeholder="输入共享归档口令" maxlength="120">
+   <input type="password" required id="archiveKey" minlength="4" autocomplete="off" placeholder="输入共享归档口令" maxlength="120">
    <div id="commitError" role="alert" hidden></div>
    <div class="findActions"><button type="button" class="plain" id="changeSelection">返回修改</button><button class="go" id="commitRows">确认归档</button></div>
   </form>

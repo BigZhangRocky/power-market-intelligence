@@ -416,3 +416,39 @@ test("anonymous Pages clients can read the service, while unauthenticated archiv
  if(process.env.CHECK_FINDER==="1")assert.ok(search.data.loaded>0,"no live source responded");
  assert.ok(search.data.items.every(x=>x.url.startsWith("https://")&&/^[a-f0-9]{64}$/.test(x.proof)));
 });
+
+test("linked public headlines stay searchable in both versions without duplicating an archived event",async()=>{
+ const asOf="2026-12-18",headline="我国首个区域电力市场正式运行";
+ const archive=parseHistory(fs.readFileSync("history/policy-news/2026.md","utf8"),2026,"policy-news",asOf);
+ const original=archive.find(x=>x.title==="南方区域电力市场转入正式运行");
+ assert.ok(original);
+ const p=publicPage([original],asOf);
+ assert.equal(p.count,1);assert.equal(p.policyCount,1);
+ const story=p.items[0].linked[0];
+ assert.equal(story.source,"新华网");assert.equal(story.title,headline);
+ assert.equal(story.url,"https://www.news.cn/20261024/c5e04816df524b2ebc1f8e53f32ac4c9/c.html");
+ assert.equal(publicRecord({...original,fields:{...original.fields,"公开发布":"否"}}),null);
+ assert.ok(!publicRecord({...original,fields:{...original.fields,"发布日期":"2026-10-25"}}).linked);
+ const {discover}=await import("./discovery/sources.mjs");
+ const result=await discover("“**"+headline+"**”",async()=>{throw Error("offline")});
+ assert.equal(result.items.length,1);assert.equal(result.items[0].url,story.url);
+ for(const html of [p.html,p.policyHtml]){
+  const fetch=async url=>({ok:true,json:async()=>url.endsWith("archive")?{items:[]}:
+   {...result,items:result.items.map(x=>({...x,proof:"e".repeat(64),expires:Date.now()+60000}))}});
+  const b=browser(html,new Map(),{fetch,AbortController});
+  for(const q of [headline,"“**"+headline+"**”","首个区域电力市场","新华社 正式运行","国家能源局 南方区域电力市场正式运行","南方区域电力市场转入正式运行暨高质量发展推进会在广州召开"]){
+   b.search(q);
+   assert.equal((b.feed().match(/<article>/g)||[]).length,1,q);
+   assert.ok(b.feed().includes(story.url)&&b.feed().includes(original.fields["原文链接"]));
+  }
+  b.click({source:'新华网'});assert.ok(b.feed().includes(story.url));
+  b.range('2026-10-25','2026-10-25');assert.ok(!b.feed().includes(story.url));
+  b.range('2026-10-24','2026-10-24');assert.ok(b.feed().includes(story.url));
+  b.node("query").value=headline;b.node("onlyNew").checked=true;b.node("discover").onclick();
+  await new Promise(resolve=>setImmediate(resolve));
+  assert.equal(b.node("onlyNew").checked,false);
+  assert.ok(b.node("findRows").innerHTML.includes(story.url));
+  assert.match(b.node("findRows").innerHTML,/disabled.*已归档/);
+  assert.ok(b.node("review").disabled);
+ }
+});

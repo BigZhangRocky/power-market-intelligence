@@ -129,6 +129,10 @@ article:hover{background:var(--tint)}
 .meta svg{width:15px;height:15px}
 .meta>i{height:12px;width:1px;background:var(--edge)}
 .meta em{font-style:normal;font-size:.8125rem;border-radius:4px;background:var(--base);padding:0 6px}
+.linkedNews{display:block;width:fit-content;position:relative;color:var(--blue);font-size:.875rem;margin-top:7px;overflow-wrap:anywhere}
+.linkedNews:hover{text-decoration:underline}
+.compact .info:has(.linkedNews){flex-wrap:wrap}
+.compact .linkedNews{flex-basis:100%;margin-top:0}
 .save{color:var(--dye);margin-top:-2px;position:relative}
 .save.on{color:var(--blue)}
 .save.on svg{fill:currentColor}

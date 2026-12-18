@@ -28,6 +28,7 @@ export function sourceOf(url){
  try {
   const u=new URL(url),p=u.pathname,h=u.hostname;
   if(u.protocol!=='https:'||u.host!==h||u.href!==url||u.username||u.password||/[?#%]/.test(url)||url.length>290) return '';
+  if(h==='www.news.cn')return /^\/\d{8}\/[a-f0-9]{32}\/c\.html$/.test(p)&&reviewed.some(x=>x.url===url&&x.kind==='新闻')?'新华网':'';
   if(h==='paper.people.com.cn' && /^\/(?:rmrb|zgnyb)\/(?:pc|pad)\/content\/\d{6}\/\d\d\/content_\d+\.html$/.test(p))
     return p.startsWith('/rmrb/')?'人民日报':'中国能源报';
   if(!Object.hasOwn(names,h))return '';
@@ -37,6 +38,7 @@ export function sourceOf(url){
   return /^\/(?:[a-z0-9_]+\/){1,5}\d{6}\/t\d{8}_\d+(?:_ext)?\.html$/.test(p)?names[h]:'';
  }catch{return ''}
 }
+export const linkedReport=url=>reviewed.some(x=>x.url===url&&x.eventUrl);
 export const today=()=>new Date(Date.now()+28800000).toISOString().slice(0,10);
 const dayPattern=/(20\d\d)[年.\/-](\d{1,2})[月.\/-](\d{1,2})日?/;
 const market=/电力市场|电力现货|现货市场|电力交易|交易电量|电能量|市场化交易|售电|出清|电改|绿电|绿证|绿色电力|调频|电力辅助|辅助服务|电价|电力中长期|新能源|储能|虚拟电厂|源网荷储|省间互济|电力互济|电力体制改革|需求响应|需求侧|电网调度|交易平台|区域电力|电力系统/;
@@ -94,8 +96,9 @@ async function readSection(url,fetcher) {
 }
 export function lookup(rows,q){
  const aliases={'省间现货':'省间电力现货','南方现货':'南方区域电力现货','南方区域现货':'南方区域电力现货','电力现货':'电力现货市场','新能源全量入市':'新能源入市','南网':'南方电网','绿证':'绿色电力证书'};
- const norm=s=>s.normalize('NFKC').toLowerCase().replace(/[\s“”《》、，·]/g,'');
+ const norm=s=>s.normalize('NFKC').toLowerCase().replace(/[\s“”《》、，·*"‘’]/g,'');
  const words=q.trim().split(/\s+/).map(norm).filter(Boolean);
+ if(!words.length&&q.trim())return [];
  const result=new Map();
  for(const row of rows){
    const {url,title,kind,date}=row,source=sourceOf(url),entry={url,title,date,source,kind};
