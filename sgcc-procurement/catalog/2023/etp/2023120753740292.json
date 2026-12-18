@@ -1,0 +1,38 @@
+{
+  "amount_fields": [],
+  "attachment": {
+    "bytes": 23201,
+    "filename": "采购公告.zip",
+    "members": [
+      {
+        "bytes": 24905,
+        "file": "采购公告.docx",
+        "sha256": "623168d087b537ffbb6004f3a1bef67c6c4601e34ac873b79b1d100700b649e5",
+        "status": "parsed"
+      }
+    ],
+    "sha256": "fea7a6db2d20e4f69c33ccd33c8fdfec5cc3a04ea41b213aa60a55e769df5159",
+    "url": "https://sgccetp.com.cn/ecpwcmcore/index/downLoadBid?noticeId=2023120753740292&noticeDetId="
+  },
+  "attachment_notes": [],
+  "attachment_status": "downloaded",
+  "awards": [],
+  "body_sha256": "f6ef6f6d0acdb6d273842ac5c0c989519063029a164b114b7ebaf3ca7d992176",
+  "buyer": "安徽南瑞继远电网技术有限公司",
+  "channel": "doci-bid",
+  "date": "2023-12-07",
+  "demand": [],
+  "lifecycle_key": "NARI-JYDW-D01-202312021",
+  "notice_id": "2023120753740292",
+  "numbers": [
+    "NARI-JYDW-D01-202312021"
+  ],
+  "org": "安徽南瑞继远电网技术有限公司",
+  "packages": [],
+  "published_at": "2023-12-07",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "招标或采购",
+  "title": "分布式灵活资源规模化并网智能调度控制示范项目",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023120753740292_2018032900295987"
+}

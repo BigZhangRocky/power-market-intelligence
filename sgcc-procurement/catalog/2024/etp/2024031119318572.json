@@ -1,0 +1,38 @@
+{
+  "amount_fields": [],
+  "attachment": {
+    "bytes": 10091513,
+    "filename": "采购公告.zip",
+    "members": [
+      {
+        "bytes": 10111965,
+        "file": "2024年第1次竞谈服务公告-调度.docx",
+        "sha256": "2107e0c31436ca4cdaa5eda2b09e0181beb371ba2d67f9b37116e4110c751a83",
+        "status": "parsed"
+      }
+    ],
+    "sha256": "ef125756f02b2b65f01298c03bf68c8d075e8e7d9c71cdb189e9852a0e91dc02",
+    "url": "https://sgccetp.com.cn/ecpwcmcore/index/downLoadBid?noticeId=2024031119318572&noticeDetId="
+  },
+  "attachment_notes": [],
+  "attachment_status": "downloaded",
+  "awards": [],
+  "body_sha256": "f278529d037dea7612b1e18c5267edacd69ef4b0a831237578a938d2a0e09225",
+  "buyer": "黑龙江电力调度实业有限公司",
+  "channel": "doci-bid",
+  "date": "2024-03-11",
+  "demand": [],
+  "lifecycle_key": "DD-FW-2024-J01",
+  "notice_id": "2024031119318572",
+  "numbers": [
+    "DD-FW-2024-J01"
+  ],
+  "org": "黑龙江电力调度实业有限公司",
+  "packages": [],
+  "published_at": "2024-03-11",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "招标或采购",
+  "title": "黑龙江电力调度实业有限公司2024年第一次服务公开竞争性谈判采购",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-bid/2024031119318572_2018032900295987"
+}

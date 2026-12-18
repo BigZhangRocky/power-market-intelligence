@@ -1,0 +1,25 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "unsupported_public_control",
+  "awards": [],
+  "body_sha256": "787d6b631913345ff5039129e80909f2757f3e668ba734c33c9e7d0befdff411",
+  "buyer": "南瑞集团有限公司",
+  "channel": "doci-change",
+  "date": "2023-11-29",
+  "demand": [],
+  "lifecycle_key": "NARI-S2-3-2023488",
+  "notice_id": "2023112831669388",
+  "numbers": [
+    "NARI-S2-3-2023488"
+  ],
+  "org": "南瑞集团有限公司",
+  "packages": [],
+  "published_at": "2023-11-29",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "变更",
+  "title": "国网河北电力雄安新区电网调度控制系统建设工程-配套物资采购项目变更公告1",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-change/2023112831669388_2018032900295987"
+}

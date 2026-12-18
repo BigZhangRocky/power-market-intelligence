@@ -1,0 +1,31 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "not_offered",
+  "awards": [
+    {
+      "分包编号": "包1",
+      "分标名称": "调度坐席管理系统",
+      "分标编号": "标1"
+    }
+  ],
+  "body_sha256": "69729020e25b0479c71c4e845444ce317b40d611d2deee7fa9ebe1434c59ad27",
+  "buyer": "国网电力科学研究院有限公司",
+  "channel": "doci-win",
+  "date": "2023-12-19",
+  "demand": [],
+  "lifecycle_key": "NARI-S2-3-2023488L1",
+  "notice_id": "2023121991802738",
+  "numbers": [
+    "NARI-S2-3-2023488L1"
+  ],
+  "org": "南瑞集团有限公司",
+  "packages": [],
+  "published_at": "2023-12-19 10:36:24",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "候选",
+  "title": "国网河北电力雄安新区电网调度控制系统建设工程-配套物资采购推荐的成交候选人公示",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2023121991802738_2018060501171107"
+}

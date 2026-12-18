@@ -1,0 +1,38 @@
+{
+  "amount_fields": [],
+  "attachment": {
+    "bytes": 22982,
+    "filename": "采购公告.zip",
+    "members": [
+      {
+        "bytes": 24667,
+        "file": "采购公告.docx",
+        "sha256": "03ae396f309ea1fcb7b83aa11961e0e9c0439c7d9487092acb56a08304310038",
+        "status": "parsed"
+      }
+    ],
+    "sha256": "18550ab3334100d5ee63bc4b9982e5bca0196ce6bc5e54177abe85157eb248c4",
+    "url": "https://sgccetp.com.cn/ecpwcmcore/index/downLoadBid?noticeId=2023121164626727&noticeDetId="
+  },
+  "attachment_notes": [],
+  "attachment_status": "downloaded",
+  "awards": [],
+  "body_sha256": "abffabced46642482102f8c32030c37224a6ad3bc03439c2865c0016be046133",
+  "buyer": "安徽南瑞继远电网技术有限公司",
+  "channel": "doci-bid",
+  "date": "2023-12-11",
+  "demand": [],
+  "lifecycle_key": "NARI-JYDW-D01-202312022",
+  "notice_id": "2023121164626727",
+  "numbers": [
+    "NARI-JYDW-D01-202312022"
+  ],
+  "org": "安徽南瑞继远电网技术有限公司",
+  "packages": [],
+  "published_at": "2023-12-11",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "招标或采购",
+  "title": "抽水蓄能电站调度自动化设备购置-智能运维系统",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023121164626727_2018032900295987"
+}

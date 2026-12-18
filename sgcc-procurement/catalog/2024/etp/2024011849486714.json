@@ -1,0 +1,25 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "not_offered",
+  "awards": [],
+  "body_sha256": "ae5a7bb1f3192a9f15b64976a53b786550331f9ac91521a751600fab28a111f4",
+  "buyer": "国电南瑞南京控制系统有限公司",
+  "channel": "doci-win",
+  "date": "2024-01-18",
+  "demand": [],
+  "lifecycle_key": "NARL-YDGS-D81-20231163",
+  "notice_id": "2024011849486714",
+  "numbers": [
+    "NARL-YDGS-D81-20231163"
+  ],
+  "org": "国电南瑞用电分公司",
+  "packages": [],
+  "published_at": "2024-01-18 16:24:54",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "候选",
+  "title": "雄安新区供电公司电力调度生产运维中心零碳近零能耗建筑智慧柔性-能耗监测装置组件成交候选人公示",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2024011849486714_2018060501171107"
+}

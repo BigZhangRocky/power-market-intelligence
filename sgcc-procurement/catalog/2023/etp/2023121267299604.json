@@ -1,0 +1,25 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "unsupported_public_control",
+  "awards": [],
+  "body_sha256": "81784601565b2de238c13069c5fd28bad578524495825a426c573f96ca6df48d",
+  "buyer": "",
+  "channel": "doci-win",
+  "date": "2023-12-12",
+  "demand": [],
+  "lifecycle_key": "NARI-BJKD-N21-202311010",
+  "notice_id": "2023121267299604",
+  "numbers": [
+    "NARI-BJKD-N21-202311010"
+  ],
+  "org": "北京科东电力控制系统有限责任公司",
+  "packages": [],
+  "published_at": "2023-12-12",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "中标或成交",
+  "title": "国网浙江电力调度自动化仿真测试中心深化建设-机房及辅助设施集成服务",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2023121267299604_2018060501171111"
+}

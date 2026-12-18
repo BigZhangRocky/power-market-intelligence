@@ -1,0 +1,42 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "not_offered",
+  "awards": [
+    {
+      "分标编号": "标1",
+      "包号": "包1",
+      "成交人": "安新县康泽电力安装工程有限公司"
+    }
+  ],
+  "body_sha256": "29db4929665ca5c0e2cef414581f64192ff2693fe067db154daa13ae306198b8",
+  "buyer": "国电南瑞南京控制系统有限公司",
+  "channel": "doci-win",
+  "date": "2024-01-23",
+  "demand": [],
+  "lifecycle_key": "NARL-YDGS-D81-20231163",
+  "notice_id": "2024012357427964",
+  "numbers": [
+    "NARL-YDGS-D81-20231163"
+  ],
+  "org": "国电南瑞用电分公司",
+  "packages": [
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "标1",
+      "package_name": "包1",
+      "package_numbers": [],
+      "project_units": []
+    }
+  ],
+  "published_at": "2024-01-23 15:44:48",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "中标或成交",
+  "title": "雄安新区供电公司电力调度生产运维中心零碳近零能耗建筑智慧柔性-能耗监测装置组件成交公告",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2024012357427964_2018060501171111"
+}

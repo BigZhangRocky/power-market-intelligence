@@ -1,0 +1,38 @@
+{
+  "amount_fields": [],
+  "attachment": {
+    "bytes": 46496,
+    "filename": "采购公告.zip",
+    "members": [
+      {
+        "bytes": 50643,
+        "file": "国网河北电力雄安新区电网调度控制系统建设工程-配套物资采购招标公告.docx",
+        "sha256": "7c2c7c88f479623e50db9cb69c80e4e5419f4277f532f9726adaabfa7b4d6e7e",
+        "status": "parsed"
+      }
+    ],
+    "sha256": "127e84e1bd581abbb92fe217d3e4d4027e3899abf174634bb3807a3c55f35911",
+    "url": "https://sgccetp.com.cn/ecpwcmcore/index/downLoadBid?noticeId=2023120445199180&noticeDetId="
+  },
+  "attachment_notes": [],
+  "attachment_status": "downloaded",
+  "awards": [],
+  "body_sha256": "286c4d3417e6df15d94cd435d519e77ab504e8fa16420c871836ff34058620ba",
+  "buyer": "南瑞集团有限公司",
+  "channel": "doci-bid",
+  "date": "2023-12-04",
+  "demand": [],
+  "lifecycle_key": "NARI-S2-3-2023488L1",
+  "notice_id": "2023120445199180",
+  "numbers": [
+    "NARI-S2-3-2023488L1"
+  ],
+  "org": "南瑞集团有限公司",
+  "packages": [],
+  "published_at": "2023-12-04",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "招标或采购",
+  "title": "国网河北电力雄安新区电网调度控制系统建设工程-配套物资采购",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023120445199180_2018032900295987"
+}

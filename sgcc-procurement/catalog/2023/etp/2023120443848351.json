@@ -1,0 +1,42 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "not_offered",
+  "awards": [
+    {
+      "中标人": "斯贝特（湖北）科技有限公司",
+      "分标编号": "一标段",
+      "包号": "包1"
+    }
+  ],
+  "body_sha256": "86da75f9e548eee4a6e23549b626f73b3c7d68deed7e83c689605552b9a56e91",
+  "buyer": "湖北思极科技有限公司十堰分公司",
+  "channel": "doci-win",
+  "date": "2023-12-04",
+  "demand": [],
+  "lifecycle_key": "HBPH-2023-077",
+  "notice_id": "2023120443848351",
+  "numbers": [
+    "HBPH-2023-077"
+  ],
+  "org": "湖北普华工程咨询有限公司",
+  "packages": [
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "一标段",
+      "package_name": "包1",
+      "package_numbers": [],
+      "project_units": []
+    }
+  ],
+  "published_at": "2023-12-04 09:51:07",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "中标或成交",
+  "title": "国网十堰公司2023年地区调度自动化机房运行环境标准化整治服务公开竞争性谈判成交公告",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2023120443848351_2018060501171111"
+}
