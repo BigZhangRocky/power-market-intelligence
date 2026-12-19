@@ -108,3 +108,13 @@
 - ID/规范化键：https://www.cpnn.com.cn/news/dfny/202612/t20261217_1933836.html；发布日期：2026-12-17；标题：广东年度交易提示规范线上合同及场外返利；文号：未披露；阶段：新闻进展；URL：https://www.cpnn.com.cn/news/dfny/202612/t20261217_1933836.html；归档路径：daily/policy-news/2026/12/2026-12-18.md
 - ID/规范化键：https://www.escn.com.cn/news/show-2345306.html；发布日期：2026-12-16（转载日期；另有15日转载，首发日待核）；标题：西北至东北首次中长期跨区购电交易完成；文号：未披露；阶段：新闻进展；URL：https://www.escn.com.cn/news/show-2345306.html；归档路径：daily/policy-news/2026/12/2026-12-18.md
 - ID/规范化键：https://cpnn.com.cn/news/kj/202612/t20261211_1932642.html；发布日期：2026-12-11（署名转载页日期）；标题：南方电网投运电力行业首套全国产化超算集群；文号：未披露；阶段：新闻进展；URL：https://cpnn.com.cn/news/kj/202612/t20261211_1932642.html；归档路径：daily/policy-news/2026/12/2026-12-18.md
+
+## 2026-12-19
+
+- ID/规范化键：https://www.nea.gov.cn/20261218/adc2043686d84641ac9adb01bf4f7039/c.html；发布日期：2026-12-18；标题：2027年全国能源工作会议部署深化全国统一电力市场建设；文号：未披露；阶段：新闻进展；URL：https://www.nea.gov.cn/20261218/adc2043686d84641ac9adb01bf4f7039/c.html；归档路径：daily/policy-news/2026/12/2026-12-19.md
+- ID/规范化键：政策|上海市经济和信息化委员会、上海市发展和改革委员会|沪经信运〔2026〕811号|正式发布；发布日期：2026-12-18；标题：上海印发2027年电力直接交易年度工作方案；文号：沪经信运〔2026〕811号；阶段：正式发布；URL：https://www.sheitc.sh.gov.cn/cyfz/20261218/ece46e344854402bb83c376d455e2631.html；归档路径：daily/policy-news/2026/12/2026-12-19.md
+- ID/规范化键：https://chinapower.org.cn/index.php/detail/464928.html；发布日期：2026-12-18（转载日期）；标题：四川省间绿电交易覆盖国网经营区各区域电网；文号：未披露；阶段：新闻进展；URL：https://chinapower.org.cn/index.php/detail/464928.html；归档路径：daily/policy-news/2026/12/2026-12-19.md
+- ID/规范化键：https://www.nea.gov.cn/20261217/f953d94b3fcc4a528debeb795c22522c/c.html；发布日期：2026-12-17；标题：国家能源局部署2027年电力市场建设深化提升年行动；文号：未披露；阶段：新闻进展；URL：https://www.nea.gov.cn/20261217/f953d94b3fcc4a528debeb795c22522c/c.html；归档路径：daily/policy-news/2026/12/2026-12-19.md
+- ID/规范化键：https://hunb.nea.gov.cn/dtyw/jgdt/202612/t20261216_314528.html；发布日期：2026-12-16；标题：湖南监管办披露并网运行及辅助服务两个细则修订方向；文号：未披露；阶段：新闻进展；URL：https://hunb.nea.gov.cn/dtyw/jgdt/202612/t20261216_314528.html；归档路径：daily/policy-news/2026/12/2026-12-19.md
+- ID/规范化键：https://paper.people.com.cn/zgnyb/pc/content/202612/14/content_30197001.html；发布日期：2026-12-14；标题：中国能源报专访分析新版售电公司管理办法与零售市场风险；文号：未披露；阶段：新闻进展；URL：https://paper.people.com.cn/zgnyb/pc/content/202612/14/content_30197001.html；归档路径：daily/policy-news/2026/12/2026-12-19.md
+- ID/规范化键：https://www.nea.gov.cn/20261201/d3527b85e6a84c78abd5404704ab7e07/c.html；发布日期：2026-12-01（定向补录）；标题：广东2027年市场交易座谈会研讨批零价格传导及上限互锁；文号：未披露；阶段：新闻进展；URL：https://www.nea.gov.cn/20261201/d3527b85e6a84c78abd5404704ab7e07/c.html；归档路径：daily/policy-news/2026/12/2026-12-19.md
