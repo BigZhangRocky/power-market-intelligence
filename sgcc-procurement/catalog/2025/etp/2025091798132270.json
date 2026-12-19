@@ -1,0 +1,25 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "not_offered",
+  "awards": [],
+  "body_sha256": "87f02a8dee28b47a25e6ad4e521429d2022c75bd06c0ec5206e98daeda3c5954",
+  "buyer": "南京南瑞信息通信科技有限公司",
+  "channel": "doci-win",
+  "date": "2025-09-17",
+  "demand": [],
+  "lifecycle_key": "NARI-XTKJ-F24-202508017",
+  "notice_id": "2025091798132270",
+  "numbers": [
+    "NARI-XTKJ-F24-202508017"
+  ],
+  "org": "南京南瑞信息通信科技有限公司",
+  "packages": [],
+  "published_at": "2025-09-17 20:19:01",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "候选",
+  "title": "新疆调控云数据接口集成实施推荐的成交候选人公示",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2025091798132270_2018060501171107"
+}

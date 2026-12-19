@@ -1,0 +1,25 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "unsupported_public_control",
+  "awards": [],
+  "body_sha256": "f627c4bf4dfea8e8908c2e9abe35f52e5b6944d0fb08b1b3547693359b794e43",
+  "buyer": "南京南瑞信息通信科技有限公司",
+  "channel": "doci-win",
+  "date": "2025-09-22",
+  "demand": [],
+  "lifecycle_key": "NARI-XTKJ-F16-202508018",
+  "notice_id": "2025092208004542",
+  "numbers": [
+    "NARI-XTKJ-F16-202508018"
+  ],
+  "org": "南京南瑞信息通信科技有限公司",
+  "packages": [],
+  "published_at": "2025-09-22 13:42:04",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "中标或成交",
+  "title": "吉林调控云移动应用实施服务成交公告",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2025092208004542_2018060501171111"
+}

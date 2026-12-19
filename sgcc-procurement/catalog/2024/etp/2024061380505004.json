@@ -1,0 +1,38 @@
+{
+  "amount_fields": [],
+  "attachment": {
+    "bytes": 37936,
+    "filename": "采购公告.zip",
+    "members": [
+      {
+        "bytes": 40354,
+        "file": "2024年open3000及D5200系统技术支撑服务采购公告.docx",
+        "sha256": "c2fc2f387411ded7a2c249aa7fd4fd343cedb4700e91b0770a215086b56774e5",
+        "status": "parsed"
+      }
+    ],
+    "sha256": "bc808cbf705bdc899e593142eeeeb8cb6b2c86a15fed37d1555130e6291c9993",
+    "url": "https://sgccetp.com.cn/ecpwcmcore/index/downLoadBid?noticeId=2024061380505004&noticeDetId="
+  },
+  "attachment_notes": [],
+  "attachment_status": "downloaded",
+  "awards": [],
+  "body_sha256": "c640894af132fb487d609e2b1e420b0bc03f67211bb829ddca4c8efe95093173",
+  "buyer": "国电南瑞南京控制系统有限公司",
+  "channel": "doci-bid",
+  "date": "2024-06-13",
+  "demand": [],
+  "lifecycle_key": "NARI-PDGS-D04-202406003",
+  "notice_id": "2024061380505004",
+  "numbers": [
+    "NARI-PDGS-D04-202406003"
+  ],
+  "org": "国电南瑞配农电分公司",
+  "packages": [],
+  "published_at": "2024-06-13",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "招标或采购",
+  "title": "2024年open3000及D5200系统技术支撑服务",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-bid/2024061380505004_2018032900295987"
+}

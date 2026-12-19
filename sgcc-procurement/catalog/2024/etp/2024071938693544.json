@@ -1,0 +1,42 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "not_offered",
+  "awards": [
+    {
+      "分标编号": "标1",
+      "包号": "包1",
+      "成交人": "浙江旭阳智控技术有限公司"
+    }
+  ],
+  "body_sha256": "0be5074832c95ea0f17f4a647bf4142c7a59fd080fa164c118040ffc96d0d8de",
+  "buyer": "国电南瑞南京控制系统有限公司",
+  "channel": "doci-win",
+  "date": "2024-07-19",
+  "demand": [],
+  "lifecycle_key": "NARI-PDGS-D04-202406003L",
+  "notice_id": "2024071938693544",
+  "numbers": [
+    "NARI-PDGS-D04-202406003L"
+  ],
+  "org": "苏美达国际技术贸易有限公司",
+  "packages": [
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "标1",
+      "package_name": "包1",
+      "package_numbers": [],
+      "project_units": []
+    }
+  ],
+  "published_at": "2024-07-19 15:59:09",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "中标或成交",
+  "title": "2024年open3000及D5200系统技术支撑服务成交公告",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2024071938693544_2018060501171111"
+}
