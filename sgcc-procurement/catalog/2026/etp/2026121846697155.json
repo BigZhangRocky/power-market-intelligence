@@ -1,0 +1,31 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "not_offered",
+  "awards": [
+    {
+      "分包编号": "包1",
+      "分标名称": "湖北调控云图形及模型数据质量提升服务",
+      "分标编号": "标1"
+    }
+  ],
+  "body_sha256": "71b8dce1d58970ff0660c0e55c413daf3cf744ddfd1966e9a9e4620a6efc3ba4",
+  "buyer": "南京南瑞信息通信科技有限公司",
+  "channel": "doci-win",
+  "date": "2026-12-18",
+  "demand": [],
+  "lifecycle_key": "NARI-XTKJ-F23-202612015",
+  "notice_id": "2026121846697155",
+  "numbers": [
+    "NARI-XTKJ-F23-202612015"
+  ],
+  "org": "南京南瑞信息通信科技有限公司",
+  "packages": [],
+  "published_at": "2026-12-18 20:14:24",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "候选",
+  "title": "湖北调控云图形及模型数据质量提升服务项目推荐的成交候选人公示",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2026121846697155_2018060501171107"
+}

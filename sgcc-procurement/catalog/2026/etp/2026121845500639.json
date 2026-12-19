@@ -1,0 +1,25 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "not_offered",
+  "awards": [],
+  "body_sha256": "aef16771281e6891a714ce4241ef174b3d71ab98e946c9e39f4f64ed89e23586",
+  "buyer": "天津电力交易中心有限公司",
+  "channel": "doci-win",
+  "date": "2026-12-18",
+  "demand": [],
+  "lifecycle_key": "CY0326SJY608",
+  "notice_id": "2026121845500639",
+  "numbers": [
+    "CY0326SJY608"
+  ],
+  "org": "天津电力交易中心有限公司",
+  "packages": [],
+  "published_at": "2026-12-18 15:17:34",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "候选",
+  "title": "天津电力交易中心有限公司2026年第八次服务公开谈判采购项目推荐的预成交供应商公示",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2026121845500639_2018060501171107"
+}
