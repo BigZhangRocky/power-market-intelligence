@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "a8c1296b77deba2eea90be260b3f68db4014b8d8823ece99cfc96bd83d9c61a4",
+  "channel": "招标公告",
+  "date": "2026-12-18",
+  "numbers": [
+    "CG2100022002481088"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "359.95"
+      },
+      "name": "配电网智能规划协同优化研究"
+    }
+  ],
+  "published_at": "2026-12-18 18:06:35",
+  "stage": "招标",
+  "stage_group": "CG2100022002481088|招标",
+  "title": "2026年南方电网人工智能科技有限公司配网规划第一批专项服务公开招标项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200455219.jhtml"
+}

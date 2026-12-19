@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "590c3afb96172b75520ad72ea53e24069d0cb445bf52e6313de0fc68a8fc5442",
+  "channel": "招标公告",
+  "date": "2026-12-18",
+  "numbers": [
+    "CG2100022002481066"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "231"
+      },
+      "name": "大模型训练推理算力租赁服务"
+    }
+  ],
+  "published_at": "2026-12-18 18:09:25",
+  "stage": "招标",
+  "stage_group": "CG2100022002481066|招标",
+  "title": "2026年南方电网人工智能科技有限公司大模型训练推理算力租赁服务公开招标项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200455218.jhtml"
+}

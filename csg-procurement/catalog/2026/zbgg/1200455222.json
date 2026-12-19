@@ -1,0 +1,85 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "2fd1c6b7a7998d972bd05242294a8703045fc5c50d87b677730d18fe4e0cb1a2",
+  "channel": "招标公告",
+  "date": "2026-12-18",
+  "numbers": [
+    "CG2700022002440561"
+  ],
+  "org": "广州供电局",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "338"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "338"
+      },
+      "name": "2027-2028年信息系统维护-数据平台（广州局边缘节点时空大数据服务）-时空大数据平台、时空大数据平台_营销地址结构化与地名库管理应用"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "25"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "25"
+      },
+      "name": "2027-2028年信息系统维护-时空大数据平台（电子围栏应急预警短信模块应用）"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "491"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "491"
+      },
+      "name": "企业知识共享与知识全生命周期管理运营"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "250"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "250"
+      },
+      "name": "人工智能平台（广州局边缘节点）运营技术支持"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "493"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "493"
+      },
+      "name": "统一物联网平台（广州局边缘节点）运营技术支持"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "170"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "170"
+      },
+      "name": "广州局智慧安监系统、电网管理平台（生产项目管理应用）、广州局营销运营分析系统（营销域多源数据聚合与精细化自主分析应用）、广州局企业运营系统（企业运营监控应用）"
+    }
+  ],
+  "published_at": "2026-12-18 17:53:42",
+  "stage": "招标",
+  "stage_group": "CG2700022002440561|招标",
+  "title": "广州供电局2027-2028年人工智能相关信息系统维护框架(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200455222.jhtml"
+}
