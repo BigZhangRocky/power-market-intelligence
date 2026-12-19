@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "833433c5475ebee942137a43783ee22503c66819af7e8f939b5503d68ecee79c",
+  "channel": "招标公告",
+  "date": "2022-11-01",
+  "numbers": [
+    "CG0000022001543480"
+  ],
+  "org": "中国南方电网有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "69.37"
+      },
+      "name": "南网总调网络安全漏洞及安全配置扫描设备改造"
+    }
+  ],
+  "published_at": "2022-11-01 19:22:25",
+  "stage": "招标",
+  "stage_group": "CG0000022001543480|招标",
+  "title": "南网总调网络安全漏洞及安全配置扫描设备改造项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200320940.jhtml"
+}

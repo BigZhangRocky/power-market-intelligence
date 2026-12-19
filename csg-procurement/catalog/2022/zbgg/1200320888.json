@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "1a164736a6683d06baddbc37658630cccedb976523a0ddc1cc384b323fc93620",
+  "channel": "招标公告",
+  "date": "2022-11-01",
+  "numbers": [
+    "CG0000022001542999"
+  ],
+  "org": "中国南方电网有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "317.79"
+      },
+      "name": "南网总调珠江新城备调大楼语音交换系统改造项目"
+    }
+  ],
+  "published_at": "2022-11-01 15:47:25",
+  "stage": "招标",
+  "stage_group": "CG0000022001542999|招标",
+  "title": "南网总调珠江新城备调大楼语音交换系统改造项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200320888.jhtml"
+}

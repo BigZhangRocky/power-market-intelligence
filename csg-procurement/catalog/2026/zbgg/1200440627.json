@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "77c1088629734a25d13139530c1642119b17d7591ae10610b943edc9fc7c6dc0",
+  "channel": "招标公告",
+  "date": "2026-08-28",
+  "numbers": [
+    "CG1800022002369275"
+  ],
+  "org": "广州电力交易中心有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "96.6"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "96.6"
+      },
+      "name": "广州电力交易中心有限责任公司“面向全国统一电力市场的‘十五五’南方区域电力交易机构管理体系与企业架构研究”管理创新项目"
+    }
+  ],
+  "published_at": "2026-08-28 10:56:18",
+  "stage": "招标",
+  "stage_group": "CG1800022002369275|招标",
+  "title": "广州电力交易中心有限责任公司“面向全国统一电力市场的‘十五五’南方区域电力交易机构管理体系与企业架构研究”管理创新项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200440627.jhtml"
+}

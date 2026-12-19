@@ -1,0 +1,41 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "2310ab975a692caabc4789c85ec1e1956d81970e6968246b3f0cb1201c5944da",
+  "channel": "招标公告",
+  "date": "2025-11-05",
+  "numbers": [
+    "CG0000022002180774"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "367.46"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "367.46"
+      },
+      "name": "适应新型电力系统的自动化基础量测适应性、精度及可信度提升技术研究及设备研制"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "310.64"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "310.64"
+      },
+      "name": "适应新型电力系统的自动化基础量测适应性及精度提升工程应用研究及设备研制"
+    }
+  ],
+  "published_at": "2025-11-05 16:19:10",
+  "stage": "招标",
+  "stage_group": "CG0000022002180774|招标",
+  "title": "南方总调面向新型电力系统的厂站自动化基础量测适应性及精度提升关键技术研究及工程应用项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200412691.jhtml"
+}

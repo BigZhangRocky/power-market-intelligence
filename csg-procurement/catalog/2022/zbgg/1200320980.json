@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "2e4dab6dfd8d7a27ef368f897d401b8baeff04dfd9b782c50c96c98bdac8e5b5",
+  "channel": "招标公告",
+  "date": "2022-11-02",
+  "numbers": [
+    "CG0000022001543420"
+  ],
+  "org": "中国南方电网有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "357.72"
+      },
+      "name": "南网总调通信调度多维监视支撑系统建设项目"
+    }
+  ],
+  "published_at": "2022-11-02 16:26:11",
+  "stage": "招标",
+  "stage_group": "CG0000022001543420|招标",
+  "title": "南网总调通信调度多维监视支撑系统建设项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200320980.jhtml"
+}

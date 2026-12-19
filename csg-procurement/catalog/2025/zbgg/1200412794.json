@@ -1,0 +1,56 @@
+{
+  "archive_exact": [
+    "history/procurement/2025.md"
+  ],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "c47cf72b117b013f37116954cc36701a8d424f7ba8f19a7ffb0fdcba2c97c947",
+  "channel": "招标公告",
+  "date": "2025-11-06",
+  "numbers": [
+    "CG0000022002159719"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "96.96"
+      },
+      "name": "主、备调水调自动化系统水调平台安全可靠改造及应用功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "400.36"
+      },
+      "name": "主、备调水调自动化系统高级应用安全可靠改造及应用功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "43.91"
+      },
+      "name": "主、备调小水电调度管理系统安全可靠改造及应用功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "286.62"
+      },
+      "name": "新能源调度运行管理平台运行信息统计与监视功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "68"
+      },
+      "name": "新能源调度运行管理平台系统管理功能改造"
+    }
+  ],
+  "published_at": "2025-11-06 11:06:50",
+  "stage": "招标",
+  "stage_group": "CG0000022002159719|招标",
+  "title": "南方总调水电调度运行系统与新能源运行管理平台安全可靠改造及功能加装项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200412794.jhtml"
+}

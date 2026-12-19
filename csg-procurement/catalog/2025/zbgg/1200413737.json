@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "4028343c813c096ea4eeac1f3dd3079f35b53aa3792ecdc57a75088b181ea210",
+  "channel": "招标公告",
+  "date": "2025-11-12",
+  "numbers": [
+    "CG0000022002176865"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "32.0458"
+      },
+      "name": "施工部分"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "45.7521"
+      },
+      "name": "设备购置部分"
+    }
+  ],
+  "published_at": "2025-11-12 16:52:20",
+  "stage": "招标",
+  "stage_group": "CG0000022002176865|招标",
+  "title": "南方总调电力监控系统网络安全监控中心及应急会商室生产环境改造项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200413737.jhtml"
+}

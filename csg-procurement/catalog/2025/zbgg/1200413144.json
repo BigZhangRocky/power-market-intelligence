@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "fc24daff05359fd309fa822a1f93f202a8af564bd6b6cc3952954f55b6e8616f",
+  "channel": "招标公告",
+  "date": "2025-11-07",
+  "numbers": [
+    "CG0000022002173645"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "/"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "152"
+      },
+      "name": "标包1"
+    }
+  ],
+  "published_at": "2025-11-07 17:22:22",
+  "stage": "招标",
+  "stage_group": "CG0000022002173645|招标",
+  "title": "南方总调2026年度生产技改项目设计评审框架采购招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200413144.jhtml"
+}

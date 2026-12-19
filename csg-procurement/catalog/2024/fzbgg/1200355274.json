@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "1f6bfe0708280afeb4b31159f1aa072cae0a216fc4fccf99b2bfd61afd117864",
+  "channel": "非招标公告",
+  "date": "2024-04-11",
+  "numbers": [
+    "CG3800062001727131",
+    "CG38000620017271311"
+  ],
+  "org": "南方电网产业投资集团有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "70"
+      },
+      "name": "南方电网通用航空服务有限公司2024年水冲洗技术辅助服务"
+    }
+  ],
+  "published_at": "2024-04-11 15:06:32",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "南方电网通用航空服务有限公司2024年水冲洗技术辅助服务采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200355274.jhtml"
+}

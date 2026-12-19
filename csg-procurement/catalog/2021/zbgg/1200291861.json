@@ -1,0 +1,21 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "c793e83fa5a94fd656ef640985c5f65d99943dcd1825fbc9ed7b2b7ebf1e5bc2",
+  "channel": "招标公告",
+  "date": "2021-07-05",
+  "numbers": [
+    "0002200000083181",
+    "00022000000831811"
+  ],
+  "org": "深圳供电局有限公司",
+  "packages": [],
+  "published_at": "2021-07-05 16:02:25",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "深圳供电局有限公司2021年同步时钟系统传输及接入设备改造升级等项目专项招标（共4个标的：调制解调器及前置采集通道设备、会议电视成套设备、运维实操仿真软件、时钟频率同步设备）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200291861.jhtml"
+}

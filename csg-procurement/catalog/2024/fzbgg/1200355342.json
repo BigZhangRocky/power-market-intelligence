@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "44c84606fae5f4a85028ff98f203fba168140c0d6cf59c3141c3a7125f18ef99",
+  "channel": "非招标公告",
+  "date": "2024-04-11",
+  "numbers": [
+    "CG3800062001734495",
+    "CG38000620017344951"
+  ],
+  "org": "南方电网产业投资集团有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "单价最高限价（万元）",
+        "value_text": "见报价明细表。"
+      },
+      "name": "南方电网产业投资集团有限责任公司2024至2025年新兴业务品牌培育路径课题研究辅助服务"
+    }
+  ],
+  "published_at": "2024-04-11 17:02:23",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "南方电网产业投资集团有限责任公司2024至2025年新兴业务品牌培育路径课题研究辅助服务采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200355342.jhtml"
+}

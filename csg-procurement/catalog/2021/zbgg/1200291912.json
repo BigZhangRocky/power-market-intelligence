@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "87c0bdefe81b1ab5609e79614fb0fd051b830d678411f18e6a09e853a950570d",
+  "channel": "招标公告",
+  "date": "2021-07-06",
+  "numbers": [
+    "0002200000082440"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "200"
+      },
+      "name": "5G业务测量系统和网络仿真系统"
+    }
+  ],
+  "published_at": "2021-07-06 08:53:35",
+  "stage": "招标",
+  "stage_group": "0002200000082440|招标",
+  "title": "数字电网关键技术（国重配套）课题3：融合5G的数字电网高安全高可靠通信技术配套测试及软件采购项目（5G业务测量系统和网络仿真系统采购）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200291912.jhtml"
+}

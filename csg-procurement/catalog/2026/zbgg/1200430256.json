@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "34fce1d46a1d49685dcab92aece7926a0aebdcb7c1e9e560bf0a20d388f5817d",
+  "channel": "招标公告",
+  "date": "2026-05-21",
+  "numbers": [
+    "CG2100022002263597"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "23.5"
+      },
+      "name": "通信自动驾驶等级评估及性能测试"
+    }
+  ],
+  "published_at": "2026-05-21 18:49:29",
+  "stage": "招标",
+  "stage_group": "CG2100022002263597|招标",
+  "title": "2026年南方电网人工智能科技有限公司调度业务第三批服务类专项采购(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200430256.jhtml"
+}

@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "369baa5e6d4c9bb5ad63b56a58a6bb87949436b87a9f62d025c6e83925ab61e5",
+  "channel": "招标公告",
+  "date": "2023-10-18",
+  "numbers": [
+    "CG2700022001633800"
+  ],
+  "org": "广州供电局",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "单价限价，详见《报价表》"
+      },
+      "name": "2023-2024年广州供电局试研院试验检验辅助服务"
+    }
+  ],
+  "published_at": "2023-10-18 16:51:17",
+  "stage": "招标",
+  "stage_group": "CG2700022001633800|招标",
+  "title": "2023-2024年广州供电局试研院试验检验辅助服务招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200342377.jhtml"
+}

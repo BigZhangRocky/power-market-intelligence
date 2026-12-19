@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "55ec7eba3820ca64a6284f642868bf3b35a062984c1b0dd46966231f8c13850b",
+  "channel": "招标公告",
+  "date": "2022-10-12",
+  "numbers": [
+    "CG0000022001531977"
+  ],
+  "org": "中国南方电网有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "869.6"
+      },
+      "name": "南网总调科研基地自动化机房UPS扩容改造项目"
+    }
+  ],
+  "published_at": "2022-10-12 17:20:12",
+  "stage": "招标",
+  "stage_group": "CG0000022001531977|招标",
+  "title": "南网总调科研基地自动化机房UPS扩容改造项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200319397.jhtml"
+}

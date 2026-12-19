@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "1e11d8bcf50b822e6d8c96f301e06c0ac5108c0dc33b768578fb5df9261aab53",
+  "channel": "非招标公告",
+  "date": "2024-05-22",
+  "numbers": [
+    "CG3800062001764252"
+  ],
+  "org": "南方电网产业投资集团有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "详见报价表"
+      },
+      "name": "南方电网电动汽车服务有限公司2024年财务辅助服务项目"
+    }
+  ],
+  "published_at": "2024-05-22 15:48:42",
+  "stage": "非招标采购",
+  "stage_group": "CG3800062001764252|非招标采购",
+  "title": "南方电网电动汽车服务有限公司2024年财务辅助服务项目公开竞争性谈判采购采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200358421.jhtml"
+}

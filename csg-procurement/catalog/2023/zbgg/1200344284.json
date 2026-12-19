@@ -1,0 +1,34 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "3a7de749916e9014fc129a933b13c0aff97ca56ce48c544f88661bdebf731588",
+  "channel": "招标公告",
+  "date": "2023-11-09",
+  "numbers": [
+    "CG2100022001633342",
+    "CG21000220016333421"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "139.56"
+      },
+      "name": "无人机培训设施及场地租赁"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "253"
+      },
+      "name": "北斗技术研究实施辅助服务项目"
+    }
+  ],
+  "published_at": "2023-11-09 16:20:31",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "2023年南方电网数字电网科技（广东）有限公司数字输电技术研究辅助服务、设施租赁项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200344284.jhtml"
+}

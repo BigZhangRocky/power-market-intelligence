@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "b08e002b8b32f8ca2bc5c4169e0b0da52860dba08a44f7ac87ae8b2fb817e63c",
+  "channel": "非招标公告",
+  "date": "2025-01-07",
+  "numbers": [
+    "CG3800062001960893"
+  ],
+  "org": "南方电网产业投资集团有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "42（分项最高限价详见采购文件报价表）"
+      },
+      "name": "南方电网电动汽车服务有限公司2025年创新载体、科技资助、奖励认证等项目申报辅助服务单位框架采购"
+    }
+  ],
+  "published_at": "2025-01-07 16:40:45",
+  "stage": "非招标采购",
+  "stage_group": "CG3800062001960893|非招标采购",
+  "title": "南方电网电动汽车服务有限公司2025年创新载体、科技资助、奖励认证等项目申报辅助服务单位框架项目竞争性谈判(二次采购)采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200384520.jhtml"
+}

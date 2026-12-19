@@ -1,0 +1,40 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "108937b6b100e776f829f6f630046e2887197c05fa3e3d1c7fa5814dc507a03e",
+  "channel": "招标公告",
+  "date": "2026-05-25",
+  "numbers": [
+    "CG2100022002317438"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "224.73"
+      },
+      "name": "标包1：基于AI与多模态数据融合的营配业务协同核心技术研究项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "190"
+      },
+      "name": "标包1：生产指挥智能体决策系统建设"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "250"
+      },
+      "name": "标包2：营销业务电量预测模型建设项目"
+    }
+  ],
+  "published_at": "2026-05-25 21:06:41",
+  "stage": "招标",
+  "stage_group": "CG2100022002317438|招标",
+  "title": "2026年南方电网人工智能科技有限公司生产业务第一批服务类专项采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200430696.jhtml"
+}

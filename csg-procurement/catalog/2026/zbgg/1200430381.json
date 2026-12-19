@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "c321454c529b8e837da701823094c99edf8fff117524da76078fc6a57e9ce4b1",
+  "channel": "招标公告",
+  "date": "2026-05-22",
+  "numbers": [
+    "CG0200022002296222"
+  ],
+  "org": "南方电网储能股份有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "700"
+      },
+      "name": "修试公司2026至2027年设备状态大数据分析系统人工智能技术开发及服务"
+    }
+  ],
+  "published_at": "2026-05-22 12:56:39",
+  "stage": "招标",
+  "stage_group": "CG0200022002296222|招标",
+  "title": "南网储能修试公司2026至2027年设备状态大数据分析系统人工智能技术开发及服务公开招标项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200430381.jhtml"
+}

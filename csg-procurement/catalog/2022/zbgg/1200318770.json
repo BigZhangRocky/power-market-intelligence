@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "8482c241d170e13953befb2372ccf80322af16ba1d9f3301f82c31f393035ebe",
+  "channel": "招标公告",
+  "date": "2022-09-29",
+  "numbers": [
+    "CG0000022001535292"
+  ],
+  "org": "中国南方电网有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "249.095"
+      },
+      "name": "2022年南网总调电力监控系统第三方并网安全测评服务统一采购"
+    }
+  ],
+  "published_at": "2022-09-29 17:55:07",
+  "stage": "招标",
+  "stage_group": "CG0000022001535292|招标",
+  "title": "2022年南网总调电力监控系统第三方并网安全测评服务统一采购招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200318770.jhtml"
+}

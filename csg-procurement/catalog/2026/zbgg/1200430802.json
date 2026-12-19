@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "f16ecc4cf095bdb1369e0090f47d93e4907d403c16b8ffb2bd366b156f858151",
+  "channel": "招标公告",
+  "date": "2026-05-26",
+  "numbers": [
+    "CG2100022002265853"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "239.88"
+      },
+      "name": "2026年南方电网人工智能科技有限公司能源领域AI赋能创新实践与落地应用研究项目"
+    }
+  ],
+  "published_at": "2026-05-26 17:40:52",
+  "stage": "招标",
+  "stage_group": "CG2100022002265853|招标",
+  "title": "2026年南方电网人工智能科技有限公司智慧新能源业务第一批服务类专项采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200430802.jhtml"
+}

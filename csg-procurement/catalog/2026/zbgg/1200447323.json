@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "04b8ac7f115ce2866416f0117ba9268e71abbeb4969b3c56e0f8d1925ecf40a1",
+  "channel": "招标公告",
+  "date": "2026-10-27",
+  "numbers": [
+    "CG1800022002409006"
+  ],
+  "org": "广州电力交易中心有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "338.44"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "338.44"
+      },
+      "name": "南方区域电力市场仿真推演与培训关键技术研究与应用"
+    }
+  ],
+  "published_at": "2026-10-27 15:13:44",
+  "stage": "招标",
+  "stage_group": "CG1800022002409006|招标",
+  "title": "南方区域电力市场仿真推演与培训关键技术研究与应用招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200447323.jhtml"
+}

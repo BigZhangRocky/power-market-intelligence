@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "75b4bd1811c141dda5b0f11ee4cb01c1f7d55adfc3eb17ec7a54c7b74c14554a",
+  "channel": "招标公告",
+  "date": "2026-05-25",
+  "numbers": [
+    "CG2100022002317388"
+  ],
+  "org": "南方电网数字电网研究院股份有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "160"
+      },
+      "name": "2026年南网数研院电网与人工智能前沿业务布局发展研究咨询公开招标采购项目"
+    }
+  ],
+  "published_at": "2026-05-25 11:35:25",
+  "stage": "招标",
+  "stage_group": "CG2100022002317388|招标",
+  "title": "2026年南网数研院电网与人工智能前沿业务布局发展研究咨询公开招标采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200430576.jhtml"
+}

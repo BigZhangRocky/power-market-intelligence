@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "f469b3dbf84875fc112251880419c4d82138ff93b09a81e2c9aa34f32c5addab",
+  "channel": "招标公告",
+  "date": "2022-10-17",
+  "numbers": [
+    "CG0000022001543031"
+  ],
+  "org": "中国南方电网有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "342.98"
+      },
+      "name": "南网总调综合基地2号楼空调及环境监控系统改造"
+    }
+  ],
+  "published_at": "2022-10-17 11:23:55",
+  "stage": "招标",
+  "stage_group": "CG0000022001543031|招标",
+  "title": "南网总调综合基地2号楼空调及环境监控系统改造招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200319639.jhtml"
+}

@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "1ff2d7b490eedbd330280ff009b553b67134aad19e40015919f4c6ba20aa2144",
+  "channel": "招标公告",
+  "date": "2022-10-13",
+  "numbers": [
+    "CG0000022001533965"
+  ],
+  "org": "中国南方电网有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "60"
+      },
+      "name": "南方电网主干调度数据网B平面整网改造项目（南网总调）（堡垒机设备采购部分）（二次招标）"
+    }
+  ],
+  "published_at": "2022-10-13 08:56:18",
+  "stage": "招标",
+  "stage_group": "CG0000022001533965|招标",
+  "title": "南方电网主干调度数据网B平面整网改造项目（南网总调）（堡垒机设备采购部分）(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200319464.jhtml"
+}

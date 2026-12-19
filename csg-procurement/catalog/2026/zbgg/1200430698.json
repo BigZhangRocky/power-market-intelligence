@@ -1,0 +1,48 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "fef8a281118aa55b7f872cb156956e28666d82e60863dc86a98d974f1043f55c",
+  "channel": "招标公告",
+  "date": "2026-05-25",
+  "numbers": [
+    "CG2100022002319649",
+    "JS-KS-RGZN-25-0178"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "1800"
+      },
+      "name": "标包1：面向客服领域（95598）的在线智能办理组件采购"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "400"
+      },
+      "name": "标包2：面向客服领域（95598）的智能考培组件采购"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "350"
+      },
+      "name": "标包3：面向客服领域（95598）的虚拟数字人组件采购"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "300"
+      },
+      "name": "标包4：面向客服领域（95598）的智能问数组件采购"
+    }
+  ],
+  "published_at": "2026-05-25 21:03:26",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "2026年南方电网人工智能科技有限公司面向客服领域（95598）的在线智能办理组件等组件采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200430698.jhtml"
+}

@@ -1,0 +1,28 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "092a00d4bb79075066eb9a1ebc61cf627a655014d460f022542a1513b5de75e4",
+  "channel": "招标公告",
+  "date": "2021-12-06",
+  "numbers": [
+    "0002200000086638"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "166.8"
+      },
+      "name": "新型电力系统多场景仿真建模辨识理论研究"
+    }
+  ],
+  "published_at": "2021-12-06 10:43:28",
+  "stage": "招标",
+  "stage_group": "0002200000086638|招标",
+  "title": "以新能源为主体的新型电力系统建模仿真技术与应用研究（课题1：新型电力系统仿真评价的基础理论研究）（标包2）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200301513.jhtml"
+}

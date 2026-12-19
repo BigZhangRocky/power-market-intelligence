@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "20ec68d8b41034933d569bce8e6fc600149e65571ac007b3906eb50881cb756b",
+  "channel": "招标公告",
+  "date": "2026-09-21",
+  "numbers": [
+    "CG1800022002373700"
+  ],
+  "org": "广州电力交易中心有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "117.5"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "117.5"
+      },
+      "name": "广州电力交易中心2026年新型电力系统背景下南方区域电力市场的容量市场竞价模型及分摊机制研究"
+    }
+  ],
+  "published_at": "2026-09-21 14:24:15",
+  "stage": "招标",
+  "stage_group": "CG1800022002373700|招标",
+  "title": "广州电力交易中心2026年新型电力系统背景下南方区域电力市场的容量市场竞价模型及分摊机制研究招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200443536.jhtml"
+}

@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "b56b69a782f186b9e93890464d77d31899d7fd01734790e6f2fa8e9d890b815f",
+  "channel": "招标公告",
+  "date": "2026-09-02",
+  "numbers": [
+    "CG1800022002329949"
+  ],
+  "org": "广州电力交易中心有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "190.6"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "190.6"
+      },
+      "name": "广州电力交易中心2026年南方区域电力市场风险监测体系构建及关键监测技术研究项目"
+    }
+  ],
+  "published_at": "2026-09-02 18:27:21",
+  "stage": "招标",
+  "stage_group": "CG1800022002329949|招标",
+  "title": "广州电力交易中心2026年南方区域电力市场风险监测体系构建及关键监测技术研究项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200441185.jhtml"
+}

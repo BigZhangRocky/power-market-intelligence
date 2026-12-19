@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "b54074767929cdd6872e2bc0577c9a552e34905318aac4e92ba4b586a816c466",
+  "channel": "招标公告",
+  "date": "2023-11-08",
+  "numbers": [
+    "CG3800022001640259",
+    "CG38000220016402591"
+  ],
+  "org": "南方电网产业投资集团有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "详见报价 明细表"
+      },
+      "name": "南方电网通用航空服务有限公司海缆路由及应急巡视等辅助服务框架项目"
+    }
+  ],
+  "published_at": "2023-11-08 15:06:42",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南方电网通用航空服务有限公司海缆路由及应急巡视等辅助服务框架项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200344057.jhtml"
+}

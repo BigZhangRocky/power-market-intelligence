@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "60cde7570a9f5b0a91f10128c089a62af9a89f9ad2e5278955ea7c500bf91eef",
+  "channel": "招标公告",
+  "date": "2026-05-14",
+  "numbers": [
+    "CG0200022002296581"
+  ],
+  "org": "南方电网储能股份有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "819.800000"
+      },
+      "name": "南网储能公司2026-2029年人工智能高性能算力资源租赁服务项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "218.297900"
+      },
+      "name": "南网储能公司2026-2027年软硬件平台维护（网络设备、安全设备部分）"
+    }
+  ],
+  "published_at": "2026-05-14 14:05:10",
+  "stage": "招标",
+  "stage_group": "CG0200022002296581|招标",
+  "title": "南网储能公司2026-2029年人工智能高性能算力资源租赁服务、2026-2027年软硬件平台维护（网络设备、安全设备部分）服务类公开招标项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200429577.jhtml"
+}

@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "ee3043b898bd737e1e5167a370ca3d4cea4e5d82948dd7b2164adef9257f9e39",
+  "channel": "招标公告",
+  "date": "2026-06-04",
+  "numbers": [
+    "CG2100022002324906"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "196"
+      },
+      "name": "标包1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "50"
+      },
+      "name": "标包2"
+    }
+  ],
+  "published_at": "2026-06-04 19:08:59",
+  "stage": "招标",
+  "stage_group": "CG2100022002324906|招标",
+  "title": "2026年南方电网人工智能科技有限公司输电缺陷隐患智能定级与结构化理解技术服务采购招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200431849.jhtml"
+}

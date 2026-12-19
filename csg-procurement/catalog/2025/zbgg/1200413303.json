@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "2d5595685b64079b1c7865c83f08f8a76436b49343fc724c4d46bfe28798ef90",
+  "channel": "招标公告",
+  "date": "2025-11-10",
+  "numbers": [
+    "CG0000022002029384"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "140"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "140"
+      },
+      "name": "南方总调以“卓越调度、世界一流”指标体系为牵引的系统运行管理体系融合建设路径研究项目"
+    }
+  ],
+  "published_at": "2025-11-10 14:15:10",
+  "stage": "招标",
+  "stage_group": "CG0000022002029384|招标",
+  "title": "南方总调以“卓越调度、世界一流”指标体系为牵引的系统运行管理体系融合建设路径研究项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200413303.jhtml"
+}

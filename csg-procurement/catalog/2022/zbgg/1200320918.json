@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "525c84909563ff5ff63afc68954529bfbdd3d46e726c5def7b96535b1542c86b",
+  "channel": "招标公告",
+  "date": "2022-11-01",
+  "numbers": [
+    "CG0000022001539502"
+  ],
+  "org": "中国南方电网有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "103.24"
+      },
+      "name": "南网总调珠江新城备调大楼922会议室多媒体系统改造项目"
+    }
+  ],
+  "published_at": "2022-11-01 16:43:40",
+  "stage": "招标",
+  "stage_group": "CG0000022001539502|招标",
+  "title": "南网总调珠江新城备调大楼922会议室多媒体系统改造项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200320918.jhtml"
+}

@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [
+    "daily/procurement/2026/12/2026-12-14.md",
+    "indexes/2026/12/procurement.md"
+  ],
+  "attachment_labels": [],
+  "body_sha256": "a6eef1059dfe05c126bd7380767fe2168d3327d86de271d110c906a9bb0c2895",
+  "channel": "招标公告",
+  "date": "2026-11-17",
+  "numbers": [
+    "CG2000022002428142"
+  ],
+  "org": "南方电网澜湄国际能源有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "260"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "260"
+      },
+      "name": "包1：南方电网澜湄国际能源有限责任公司2026年中老泰联网衔接澜湄共同电力市场建设研究咨询服务"
+    }
+  ],
+  "published_at": "2026-11-17 17:13:24",
+  "stage": "招标",
+  "stage_group": "CG2000022002428142|招标",
+  "title": "南方电网澜湄国际能源有限责任公司2026年中老泰联网衔接澜湄共同电力市场建设研究咨询服务专项采购（公开招标）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200450411.jhtml"
+}

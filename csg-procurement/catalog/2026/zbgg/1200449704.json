@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "406e050eed2441cab81b458a9a4561700ed58e34e7ef23720fab1c9e8780a8e5",
+  "channel": "招标公告",
+  "date": "2026-11-12",
+  "numbers": [
+    "CG0000022002441330"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "155.8"
+      },
+      "name": "南方总调电力通信网平急结合韧性防御体系与私接入侵检测关键技术研究及试点应用（课题1：电力通信网平急结合韧性防御体系研究）"
+    }
+  ],
+  "published_at": "2026-11-12 17:53:31",
+  "stage": "招标",
+  "stage_group": "CG0000022002441330|招标",
+  "title": "南方总调电力通信网平急结合韧性防御体系与私接入侵检测关键技术研究及试点应用（课题1：电力通信网平急结合韧性防御体系研究）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200449704.jhtml"
+}

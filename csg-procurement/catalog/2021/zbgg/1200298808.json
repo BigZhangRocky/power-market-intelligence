@@ -1,0 +1,21 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "68ceee9e559567b4961d6193d2151e3195e5d07767fcfa0088858c5493ef4d3b",
+  "channel": "招标公告",
+  "date": "2021-10-26",
+  "numbers": [
+    "0002200000084904",
+    "00022000000849041"
+  ],
+  "org": "深圳供电局有限公司",
+  "packages": [],
+  "published_at": "2021-10-26 14:42:45",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "深圳供电局有限公司2021年平台软件采购项目等项目（共6个标的：业务安全仿真系统、安全验证平台、数据库同步工具、一体化云迁移工具、云环境自动化运维组件、RPA流程机器人平台许可）专项招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200298808.jhtml"
+}

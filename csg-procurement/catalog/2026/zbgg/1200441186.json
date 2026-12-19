@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "2b12942653ee9fa243b39dead7695c6b28ed6b043097502ae30e50754c3e08a7",
+  "channel": "招标公告",
+  "date": "2026-09-02",
+  "numbers": [
+    "CG1800022002330768"
+  ],
+  "org": "广州电力交易中心有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "80.7"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "80.7"
+      },
+      "name": "广州电力交易中心2026年南方区域电力市场信用评价体系建设及应用措施研究项目"
+    }
+  ],
+  "published_at": "2026-09-02 18:25:37",
+  "stage": "招标",
+  "stage_group": "CG1800022002330768|招标",
+  "title": "广州电力交易中心2026年南方区域电力市场信用评价体系建设及应用措施研究项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200441186.jhtml"
+}

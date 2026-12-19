@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "1b50fd913d818564f1fa334d09d429699c35d00c2f942778c3ffd9fccd7efaf8",
+  "channel": "招标公告",
+  "date": "2025-11-07",
+  "numbers": [
+    "CG0000022002196493"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "20"
+      },
+      "name": "《面向多维不确定性的电力系统在线安全稳定防御关键技术及系统》项目执行期间财务咨询与专项审计服务"
+    }
+  ],
+  "published_at": "2025-11-07 16:42:22",
+  "stage": "招标",
+  "stage_group": "CG0000022002196493|招标",
+  "title": "南方总调《面向多维不确定性的电力系统在线安全稳定防御关键技术及系统》项目执行期间财务咨询与专项审计服务项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200413040.jhtml"
+}

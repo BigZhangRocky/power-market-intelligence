@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "10aa37b5f02e3df6ba62411059853ffd6c18be06cf4ba29f4d9400a3784be8fb",
+  "channel": "招标公告",
+  "date": "2021-11-17",
+  "numbers": [
+    "0002200000086347",
+    "00022000000863471"
+  ],
+  "org": "南方电网数字电网研究院有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "946.24"
+      },
+      "name": "2021-2022年生产灾备及研发仿真环境高级运维服务项目"
+    }
+  ],
+  "published_at": "2021-11-17 11:55:46",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "2021-2022年生产灾备及研发仿真环境高级运维服务项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200300218.jhtml"
+}
