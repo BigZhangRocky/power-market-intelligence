@@ -118,3 +118,11 @@
 - ID/规范化键：https://hunb.nea.gov.cn/dtyw/jgdt/202612/t20261216_314528.html；发布日期：2026-12-16；标题：湖南监管办披露并网运行及辅助服务两个细则修订方向；文号：未披露；阶段：新闻进展；URL：https://hunb.nea.gov.cn/dtyw/jgdt/202612/t20261216_314528.html；归档路径：daily/policy-news/2026/12/2026-12-19.md
 - ID/规范化键：https://paper.people.com.cn/zgnyb/pc/content/202612/14/content_30197001.html；发布日期：2026-12-14；标题：中国能源报专访分析新版售电公司管理办法与零售市场风险；文号：未披露；阶段：新闻进展；URL：https://paper.people.com.cn/zgnyb/pc/content/202612/14/content_30197001.html；归档路径：daily/policy-news/2026/12/2026-12-19.md
 - ID/规范化键：https://www.nea.gov.cn/20261201/d3527b85e6a84c78abd5404704ab7e07/c.html；发布日期：2026-12-01（定向补录）；标题：广东2027年市场交易座谈会研讨批零价格传导及上限互锁；文号：未披露；阶段：新闻进展；URL：https://www.nea.gov.cn/20261201/d3527b85e6a84c78abd5404704ab7e07/c.html；归档路径：daily/policy-news/2026/12/2026-12-19.md
+
+## 2026-12-20
+
+- ID/规范化键：https://m.yicai.com/news/103496758.html；发布日期：2026-12-18；标题：广西、云南及广东年度售电交易风险提示与合同履约风险；文号：未披露；阶段：新闻进展；URL：https://m.yicai.com/news/103496758.html；归档路径：daily/policy-news/2026/12/2026-12-20.md
+- ID/规范化键：https://www.ndrc.gov.cn/fzggw/jgsj/yxj/sjdt/202612/t20261217_1410684.html；发布日期：2026-12-17；标题：全国冬季负荷创新高，发改委部署发挥中长期与现货市场保供作用；文号：未披露；阶段：新闻进展；URL：https://www.ndrc.gov.cn/fzggw/jgsj/yxj/sjdt/202612/t20261217_1410684.html；归档路径：daily/policy-news/2026/12/2026-12-20.md
+- ID/规范化键：https://drc.xizang.gov.cn/zwgk_1941/tz/202612/t20261217_573887.html；发布日期：2026-12-17；标题：西藏自治区发展和改革委员会关于进一步优化完善我区电价机制有关事项的通知；文号：未披露；阶段：正式发布；URL：https://drc.xizang.gov.cn/zwgk_1941/tz/202612/t20261217_573887.html；归档路径：daily/policy-news/2026/12/2026-12-20.md
+- ID/规范化键：https://www.cpnn.com.cn/news/dianli2023/202612/t20261215_1933299.html；发布日期：2026-12-15；标题：宁夏2027年中长期交易安排：小时级绿电、批零封顶与火电实时价格联动；文号：宁发改电力〔2026〕683号（转载文件文号待官方原件核验）；阶段：新闻进展；URL：https://www.cpnn.com.cn/news/dianli2023/202612/t20261215_1933299.html；归档路径：daily/policy-news/2026/12/2026-12-20.md
+- ID/规范化键：https://paper.people.com.cn/zgnyb/pc/content/202612/07/content_30195617.html；发布日期：2026-12-07（跨期补录）；标题：中国能源报独立采访：虚拟电厂分级入市与聚合单元边界；文号：未披露；阶段：新闻进展；URL：https://paper.people.com.cn/zgnyb/pc/content/202612/07/content_30195617.html；归档路径：daily/policy-news/2026/12/2026-12-20.md
