@@ -1,0 +1,25 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "unsupported_public_control",
+  "awards": [],
+  "body_sha256": "4b149aeb35cf79d05b852a563dc488f1620e259d2ecebc17ca0f0f54459ec7bc",
+  "buyer": "南京南瑞信息通信科技有限公司",
+  "channel": "doci-win",
+  "date": "2025-08-25",
+  "demand": [],
+  "lifecycle_key": "NARI-XTKJ-F23-202507008",
+  "notice_id": "2025082545752416",
+  "numbers": [
+    "NARI-XTKJ-F23-202507008"
+  ],
+  "org": "南京南瑞信息通信科技有限公司",
+  "packages": [],
+  "published_at": "2025-08-25 14:41:48",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "中标或成交",
+  "title": "国网新源湖北区域网省调度通信技术服务成交公告",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2025082545752416_2018060501171111"
+}

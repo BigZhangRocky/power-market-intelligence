@@ -1,0 +1,25 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "unsupported_public_control",
+  "awards": [],
+  "body_sha256": "8ab5c637fef303a50c2d98ada51bdcf778f5e6d9e24f655a46c9e364e854e4b2",
+  "buyer": "",
+  "channel": "doci-win",
+  "date": "2025-09-08",
+  "demand": [],
+  "lifecycle_key": "NARI-BJKD-N21-202508010",
+  "notice_id": "2025090880449814",
+  "numbers": [
+    "NARI-BJKD-N21-202508010"
+  ],
+  "org": "北京科东电力控制系统有限责任公司",
+  "packages": [],
+  "published_at": "2025-09-08 14:13:21",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "中标或成交",
+  "title": "内蒙古电网省调D5000系统商密改造项目服务器密码机采购",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2025090880449814_2018060501171107"
+}

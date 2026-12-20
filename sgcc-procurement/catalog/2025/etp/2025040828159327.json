@@ -1,0 +1,38 @@
+{
+  "amount_fields": [],
+  "attachment": {
+    "bytes": 39357,
+    "filename": "采购公告.zip",
+    "members": [
+      {
+        "bytes": 41418,
+        "file": "新疆地区电网调度系统硬件延保及应急保障服务采购公告.docx",
+        "sha256": "eb3ce25eb11b1b8098066b00498924841bd46c0d74fed5a07a7b357cd8bdef9c",
+        "status": "parsed"
+      }
+    ],
+    "sha256": "d99ce45c6eb613c6d787f6fbd2610f579de37235056e052a6e7ba80e9386123c",
+    "url": "https://sgccetp.com.cn/ecpwcmcore/index/downLoadBid?noticeId=2025040828159327&noticeDetId="
+  },
+  "attachment_notes": [],
+  "attachment_status": "downloaded",
+  "awards": [],
+  "body_sha256": "d4a17fb5d2fb4e5413b887869a22d7985ce7a47b9100569a9f3a3d6052bfb18d",
+  "buyer": "国电南瑞南京控制系统有限公司",
+  "channel": "doci-bid",
+  "date": "2025-04-08",
+  "demand": [],
+  "lifecycle_key": "NARI-DWGS-D45-202504501",
+  "notice_id": "2025040828159327",
+  "numbers": [
+    "NARI-DWGS-D45-202504501"
+  ],
+  "org": "国电南瑞电网分公司",
+  "packages": [],
+  "published_at": "2025-04-08",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "招标或采购",
+  "title": "新疆地区电网调度系统硬件延保及应急保障服务",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-bid/2025040828159327_2018032900295987"
+}

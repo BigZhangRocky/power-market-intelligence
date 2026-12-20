@@ -1,0 +1,25 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "not_offered",
+  "awards": [],
+  "body_sha256": "3ad1382240297a4753285e8aef984915d484fa5fb90dcb627e8df3faed882feb",
+  "buyer": "国电南瑞南京控制系统有限公司",
+  "channel": "doci-win",
+  "date": "2024-12-24",
+  "demand": [],
+  "lifecycle_key": "NARI-PDGS-D04-202412022",
+  "notice_id": "2024122442758597",
+  "numbers": [
+    "NARI-PDGS-D04-202412022"
+  ],
+  "org": "国电南瑞配农电分公司",
+  "packages": [],
+  "published_at": "2024-12-24 13:42:13",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "候选",
+  "title": "电网调度运行辅助能力提升服务项目推荐的成交候选人公示",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2024122442758597_2018060501171107"
+}

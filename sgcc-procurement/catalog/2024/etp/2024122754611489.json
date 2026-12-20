@@ -1,0 +1,45 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "not_offered",
+  "awards": [
+    {
+      "分标编号": "标段1",
+      "包号": "包1",
+      "成交人": "南京鼎研电力科技有限公司",
+      "项目单位": "南京南瑞信息通信科技有限公司"
+    }
+  ],
+  "body_sha256": "ef15dd04b7506554a4edb37b4510f1fc82ac55169fc3f6f86ec3b80844153de5",
+  "buyer": "南京南瑞信息通信科技有限公司",
+  "channel": "doci-win",
+  "date": "2024-12-27",
+  "demand": [],
+  "lifecycle_key": "NARI-XTKJ-F20-202412006",
+  "notice_id": "2024122754611489",
+  "numbers": [
+    "NARI-XTKJ-F20-202412006"
+  ],
+  "org": "江苏中辉工程咨询管理有限公司",
+  "packages": [
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "标段1",
+      "package_name": "包1",
+      "package_numbers": [],
+      "project_units": [
+        "南京南瑞信息通信科技有限公司"
+      ]
+    }
+  ],
+  "published_at": "2024-12-27 17:27:26",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "中标或成交",
+  "title": "成都供指中心有源配电网调度预警响应实施服务成交公告",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2024122754611489_2018060501171111"
+}

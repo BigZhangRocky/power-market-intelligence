@@ -1,0 +1,25 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "not_offered",
+  "awards": [],
+  "body_sha256": "ae6adac4be6f8c482921108f1ab6fb03d0aefc945b26863abfadd2cee71c9d9f",
+  "buyer": "南京南瑞信息通信科技有限公司",
+  "channel": "doci-win",
+  "date": "2025-08-22",
+  "demand": [],
+  "lifecycle_key": "NARI-XTKJ-F20-202508001",
+  "notice_id": "2025082223560912",
+  "numbers": [
+    "NARI-XTKJ-F20-202508001"
+  ],
+  "org": "南京南瑞信息通信科技有限公司",
+  "packages": [],
+  "published_at": "2025-08-22 13:55:03",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "候选",
+  "title": "江苏省调网络安全管理无损扫描统一管理分析模块功能完善服务 推荐的成交候选人公示",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2025082223560912_2018060501171107"
+}
