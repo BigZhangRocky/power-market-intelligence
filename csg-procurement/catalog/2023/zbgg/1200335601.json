@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "57d00f8dedffa12b01743ffbae6d0bc9b20a462f3f754aa81a2feec5b58a8e57",
+  "channel": "招标公告",
+  "date": "2023-06-30",
+  "numbers": [
+    "CG0000022001605525"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "单价最高限价：1.8万元/人/月"
+      },
+      "name": "南网总调2023-2025年项目科研财务助理服务"
+    }
+  ],
+  "published_at": "2023-06-30 17:19:44",
+  "stage": "招标",
+  "stage_group": "CG0000022001605525|招标",
+  "title": "南网总调2023-2025年项目科研财务助理服务招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200335601.jhtml"
+}

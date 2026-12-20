@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "cea1c39ea7bfd9c980e32b8f1dcffb30b2a56611507e840b66345b1f8d9cf177",
+  "channel": "招标公告",
+  "date": "2026-11-19",
+  "numbers": [
+    "CG0000022002428074"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "630"
+      },
+      "name": "南方总调基于广域宽频测量的新型电力系统振荡在线抑制决策关键技术研究及应用"
+    }
+  ],
+  "published_at": "2026-11-19 10:10:07",
+  "stage": "招标",
+  "stage_group": "CG0000022002428074|招标",
+  "title": "南方总调基于广域宽频测量的新型电力系统振荡在线抑制决策关键技术研究及应用项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200450637.jhtml"
+}

@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "2f9507074779b0cd2972913e162376e49a4759625ceca6243f876fd2af4c43ef",
+  "channel": "招标公告",
+  "date": "2022-03-01",
+  "numbers": [
+    "0002200000087598",
+    "00022000000875981"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "90"
+      },
+      "name": "新型配电动模与数字仿真实验室建设与调试"
+    }
+  ],
+  "published_at": "2022-03-01 14:08:59",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南网科研院新型配电动模与数字仿真实验室建设与调试招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200306148.jhtml"
+}

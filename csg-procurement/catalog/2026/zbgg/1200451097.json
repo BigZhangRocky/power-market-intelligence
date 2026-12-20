@@ -1,0 +1,35 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [
+    "daily/procurement/2026/12/2026-12-14.md"
+  ],
+  "attachment_labels": [],
+  "body_sha256": "763f882c9de55a677782378dce646135936f734d6372714aec1cee47deb27eb8",
+  "channel": "招标公告",
+  "date": "2026-11-23",
+  "numbers": [
+    "CG0000022002422326"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "199"
+      },
+      "name": "标包1：基于大语言模型的运行方式多智能体构建与自组织仿真推演方法研究"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "526.9"
+      },
+      "name": "标包2：复杂大电网运行策划多智能体协同编排及风险校核关键技术研究及应用"
+    }
+  ],
+  "published_at": "2026-11-23 11:13:00",
+  "stage": "招标",
+  "stage_group": "CG0000022002422326|招标",
+  "title": "南方总调基于大语言模型的复杂大电网方式策划智能体群关键技术研究项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200451097.jhtml"
+}

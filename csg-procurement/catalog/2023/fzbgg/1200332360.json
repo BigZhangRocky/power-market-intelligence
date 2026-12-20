@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "13c91b02750aa5caa30519af501300726f058e1b59baad4fb5fddc3890661c0c",
+  "channel": "非招标公告",
+  "date": "2023-05-11",
+  "numbers": [
+    "CG0200062001581092"
+  ],
+  "org": "南方电网储能股份有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "番禺生产检修基地2023-2025年医疗服务"
+    }
+  ],
+  "published_at": "2023-05-11 16:54:30",
+  "stage": "非招标采购",
+  "stage_group": "CG0200062001581092|非招标采购",
+  "title": "南网储能公司2023年4月管理咨询与辅助服务类项目（医疗服务）(二次采购)采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200332360.jhtml"
+}

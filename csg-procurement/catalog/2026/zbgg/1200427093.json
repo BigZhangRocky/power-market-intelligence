@@ -1,0 +1,41 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "f63f0c2d57cc7296db60f2d011aedd6ef1ddb3140fac84fc4e1ca8f16d9f0653",
+  "channel": "招标公告",
+  "date": "2026-04-13",
+  "numbers": [
+    "CG2100022002263597"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "23.5"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "23.5"
+      },
+      "name": "通信网自智管控（自动驾驶）系统自动驾驶等级评估测试"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "325"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "325"
+      },
+      "name": "2026年南方电网人工智能科技有限公司电网运行方式智能场景生成等技术研究与实现采购项目"
+    }
+  ],
+  "published_at": "2026-04-13 20:07:53",
+  "stage": "招标",
+  "stage_group": "CG2100022002263597|招标",
+  "title": "2026年南方电网人工智能科技有限公司调度业务第三批服务类专项采购招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200427093.jhtml"
+}

@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "8c274890039bd241f7c8bca49cc85fea4b42b76dccda47c63c29eb0c793cf1f1",
+  "channel": "招标公告",
+  "date": "2026-01-29",
+  "numbers": [
+    "CG1000022002244032"
+  ],
+  "org": "南方电网财务有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "481.86"
+      },
+      "name": "南方电网财务有限公司2026年人工智能算力设备采购"
+    }
+  ],
+  "published_at": "2026-01-29 14:50:19",
+  "stage": "招标",
+  "stage_group": "CG1000022002244032|招标",
+  "title": "南方电网财务有限公司2026年人工智能算力设备采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200422201.jhtml"
+}

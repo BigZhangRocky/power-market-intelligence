@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "14345fb42ba309e0aa0d90c83abd0509f2465516f877cd65b4cfc39eec7bc70a",
+  "channel": "招标公告",
+  "date": "2026-11-18",
+  "numbers": [
+    "CG0000022002421745"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "524.4"
+      },
+      "name": "南方总调海量气象数据质控融合及同化技术研究"
+    }
+  ],
+  "published_at": "2026-11-18 10:52:45",
+  "stage": "招标",
+  "stage_group": "CG0000022002421745|招标",
+  "title": "南方总调海量气象数据质控融合及同化技术研究项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200450483.jhtml"
+}

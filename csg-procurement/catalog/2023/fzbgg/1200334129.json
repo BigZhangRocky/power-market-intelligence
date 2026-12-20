@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "b98f7b604526e6da7763affca3869a0bdf3f94f34a867af21b5d47bb58882370",
+  "channel": "非招标公告",
+  "date": "2023-06-09",
+  "numbers": [
+    "CG3800062001589254",
+    "CG38000620015892541"
+  ],
+  "org": "南方电网产业投资集团有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "25"
+      },
+      "name": "南方电网互联网服务有限公司招聘辅助服务项目"
+    }
+  ],
+  "published_at": "2023-06-09 11:40:40",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "南方电网互联网服务有限公司招聘辅助服务项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200334129.jhtml"
+}

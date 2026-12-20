@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "b88d5872f3bff1b8505798296859bd82637a0106fe805656e18f7ff051fbe603",
+  "channel": "招标公告",
+  "date": "2022-12-30",
+  "numbers": [
+    "CG1300022001548900",
+    "CG13000220015489001"
+  ],
+  "org": "南方电网数字传媒科技有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "590"
+      },
+      "name": "南方电网数字传媒科技有限公司综合辅助服务（车辆驾驶及文员）"
+    }
+  ],
+  "published_at": "2022-12-30 16:52:17",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南方电网数字传媒科技有限公司综合辅助服务项目（车辆驾驶及文员）(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200325640.jhtml"
+}

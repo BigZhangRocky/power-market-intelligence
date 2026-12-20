@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "6da651e0975f5fe23e8092f72817ff81cf2d93e5da09d251c60c1b629eba92a6",
+  "channel": "招标公告",
+  "date": "2026-11-19",
+  "numbers": [
+    "CG0000022002450280"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "400"
+      },
+      "name": "标包1"
+    }
+  ],
+  "published_at": "2026-11-19 15:16:44",
+  "stage": "招标",
+  "stage_group": "CG0000022002450280|招标",
+  "title": "南方总调2026-2029年生产科研综合基地2号精密空调系统运行维护保养项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200450665.jhtml"
+}

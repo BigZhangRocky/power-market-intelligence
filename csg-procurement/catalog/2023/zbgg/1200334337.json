@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "40ad33fe18e763e84b45016603fb96f3f09b0e35d55c32cd2669e482a7c42eaa",
+  "channel": "招标公告",
+  "date": "2023-06-12",
+  "numbers": [
+    "CG0000022001593070"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "207.99"
+      },
+      "name": "南网总调棠下数据中心通道建设OTN扩容改造"
+    }
+  ],
+  "published_at": "2023-06-12 16:56:01",
+  "stage": "招标",
+  "stage_group": "CG0000022001593070|招标",
+  "title": "南网总调棠下数据中心通道建设OTN扩容改造项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200334337.jhtml"
+}

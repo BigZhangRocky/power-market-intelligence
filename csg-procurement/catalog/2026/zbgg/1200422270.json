@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "9eed8abafa80034b51e1d3b3a89cc8ae4e95bb5f85168f8e2ffae151836ba9db",
+  "channel": "招标公告",
+  "date": "2026-01-29",
+  "numbers": [
+    "CG2100022002252389"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "476.100000"
+      },
+      "name": "基于RAG的知识库问答软件采购项目"
+    }
+  ],
+  "published_at": "2026-01-29 18:00:54",
+  "stage": "招标",
+  "stage_group": "CG2100022002252389|招标",
+  "title": "2025年南方电网人工智能科技有限公司基于RAG的知识库问答软件采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200422270.jhtml"
+}

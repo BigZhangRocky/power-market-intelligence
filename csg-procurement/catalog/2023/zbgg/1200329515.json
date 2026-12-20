@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "a0ae2dc20053daf38d0ffc1525a393f7d5a335eeb2a20db5298c7551bcf989a4",
+  "channel": "招标公告",
+  "date": "2023-03-20",
+  "numbers": [
+    "CG0000022001570045"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "320"
+      },
+      "name": "南网总调自动化主备调机房辅助设施及运行环境值守服务项目（2023-2024）"
+    }
+  ],
+  "published_at": "2023-03-20 11:24:51",
+  "stage": "招标",
+  "stage_group": "CG0000022001570045|招标",
+  "title": "南网总调自动化主备调机房辅助设施及运行环境值守服务项目（2023-2024）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200329515.jhtml"
+}

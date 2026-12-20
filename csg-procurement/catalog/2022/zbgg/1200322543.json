@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "717f3fa2265f947944e40d49db0c1275583fa07ce3ee83dbd7f35feeeefb13f8",
+  "channel": "招标公告",
+  "date": "2022-11-22",
+  "numbers": [
+    "CG0500022001546425",
+    "CG05000220015464251"
+  ],
+  "org": "云南电网物资有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "详见报价明细表"
+      },
+      "name": "包1：采购及供应商业务辅助服务"
+    }
+  ],
+  "published_at": "2022-11-22 11:03:45",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "云南电网物资有限公司2023-2024年采购及供应商业务辅助服务框架采购（公开招标）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200322543.jhtml"
+}

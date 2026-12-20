@@ -1,0 +1,52 @@
+{
+  "archive_exact": [
+    "daily/procurement/2026/12/2026-12-10.md",
+    "history/procurement/2026.md"
+  ],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "99b6ad91c966fec1b0514063c33d2ba55594838f546e36d34033e5ac1db83b61",
+  "channel": "招标公告",
+  "date": "2026-11-18",
+  "numbers": [
+    "CG0000022002420333"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "323"
+      },
+      "name": "标包1：新能源送区域现货预测综合防误功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "305"
+      },
+      "name": "标包2：新能源预测传输全链路分级告警及动态监视功能加装"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "277"
+      },
+      "name": "标包3：新能源多源预测算法动态优选及替代功能加装"
+    },
+    {
+      "name": "标包1：新能源送区域现货预测综合防误功能加装"
+    },
+    {
+      "name": "标包2：新能源预测传输全链路分级告警及动态监视功能加装"
+    },
+    {
+      "name": "标包3：新能源多源预测算法动态优选及替代功能加装"
+    }
+  ],
+  "published_at": "2026-11-18 11:17:06",
+  "stage": "招标",
+  "stage_group": "CG0000022002420333|招标",
+  "title": "南方总调新能源多时空尺度预测系统数据防误及分级告警监视等20项功能加装项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200450492.jhtml"
+}

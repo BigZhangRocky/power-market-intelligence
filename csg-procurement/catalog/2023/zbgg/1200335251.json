@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "219ba9bfde296c87f3ef111be1f821c3461dc146591513cc080e46ed338c0f9e",
+  "channel": "招标公告",
+  "date": "2023-06-26",
+  "numbers": [
+    "CG0000022001602893"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "55.26"
+      },
+      "name": "南网总调2023年度新增生产项目初步设计评审批次采购"
+    }
+  ],
+  "published_at": "2023-06-26 16:49:13",
+  "stage": "招标",
+  "stage_group": "CG0000022001602893|招标",
+  "title": "南网总调2023年度新增生产项目初步设计评审批次采购招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200335251.jhtml"
+}

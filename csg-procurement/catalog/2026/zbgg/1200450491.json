@@ -1,0 +1,29 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "5f8da39624f2aaae0020c2a14d39abd402034fb33c76c8da8fb060506c4823fd",
+  "channel": "招标公告",
+  "date": "2026-11-18",
+  "numbers": [
+    "CG0000022002373505"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "886.16"
+      },
+      "name": "标包1"
+    },
+    {
+      "name": "标包1"
+    }
+  ],
+  "published_at": "2026-11-18 11:08:14",
+  "stage": "招标",
+  "stage_group": "CG0000022002373505|招标",
+  "title": "南方总调调度人工智能创新平台功能加装项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200450491.jhtml"
+}

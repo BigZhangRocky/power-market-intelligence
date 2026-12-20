@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "3bbc0692662fb3944df77bd005a9475b487692fcd2f185b8dadd10a0dfd259fc",
+  "channel": "招标公告",
+  "date": "2022-05-17",
+  "numbers": [
+    "0002200000088966"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "144.5"
+      },
+      "name": "南网科研院新能源仿真建模与参数辨识技术研究"
+    }
+  ],
+  "published_at": "2022-05-17 11:00:59",
+  "stage": "招标",
+  "stage_group": "0002200000088966|招标",
+  "title": "南网科研院新能源仿真建模与参数辨识技术研究(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200310167.jhtml"
+}

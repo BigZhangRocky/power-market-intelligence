@@ -1,0 +1,43 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "3fada35530acb4da9caa6db95b356907a2259c2808f2d6456bc2dee9a190698f",
+  "channel": "非招标公告",
+  "date": "2023-07-13",
+  "numbers": [
+    "CG0400062001601604"
+  ],
+  "org": "广西电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "详见附件"
+      },
+      "name": "贺州供电局2023-2024年培训评价辅助服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "25.500000"
+      },
+      "name": "贺州供电局110kV静州送变电（韦恩云数据中心业扩配套）工程航道通航条件影响评价技术服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "详见附件"
+      },
+      "name": "钟山供电公司生日蛋糕（券）购置服务"
+    }
+  ],
+  "published_at": "2023-07-13 10:35:56",
+  "stage": "非招标采购",
+  "stage_group": "CG0400062001601604|非招标采购",
+  "title": "广西电网公司贺州供电局2023年第三批基建专业、工会专业、人力资源专业教育培训辅助服务等3个公开竞争性谈判采购项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200336292.jhtml"
+}

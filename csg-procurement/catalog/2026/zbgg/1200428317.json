@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "7445a79b09b3577ea2875b0d120a43b69d514c82006a237f14dfad4f539a2b44",
+  "channel": "招标公告",
+  "date": "2026-04-27",
+  "numbers": [
+    "CG2100022002293486"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "详见报价表"
+      },
+      "name": "2026-2028年度南方电网人工智能科技有限公司专利与软件著作权申请代理服务框架采购项目"
+    }
+  ],
+  "published_at": "2026-04-27 20:26:18",
+  "stage": "招标",
+  "stage_group": "CG2100022002293486|招标",
+  "title": "2026-2028年度南方电网人工智能科技有限公司专利与软件著作权申请代理服务框架采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200428317.jhtml"
+}

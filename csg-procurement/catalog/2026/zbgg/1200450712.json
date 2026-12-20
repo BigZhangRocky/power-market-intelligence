@@ -1,0 +1,41 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "5f0ef9f78ce0e6ddefd4c71307c3cd583dade57c0a3d5f36d9167d25eb7b4cb8",
+  "channel": "招标公告",
+  "date": "2026-11-19",
+  "numbers": [
+    "CG0000022002368895"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "442.92"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "442.92"
+      },
+      "name": "南方总调自动化机房场所及运维安全三防模块功能加装项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "222.4"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "222.4"
+      },
+      "name": "南方总调综合基地自动化机房核心UPS蓄电池更换项目"
+    }
+  ],
+  "published_at": "2026-11-19 17:28:25",
+  "stage": "招标",
+  "stage_group": "CG0000022002368895|招标",
+  "title": "南方总调自动化机房场所及运维安全三防模块功能加装项目及南方总调综合基地自动化机房核心UPS蓄电池更换项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200450712.jhtml"
+}

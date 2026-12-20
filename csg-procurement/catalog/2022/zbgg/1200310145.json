@@ -1,0 +1,34 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "8e92d668014cba0ff4ecc292834db6cef05edfbc7296e8e335a13ef32f333a6e",
+  "channel": "招标公告",
+  "date": "2022-05-17",
+  "numbers": [
+    "0002200000088954",
+    "00022000000889541"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "170"
+      },
+      "name": "新型电力系统风光新能源建模研究"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "170"
+      },
+      "name": "新型电力系统风光新能源实时仿真工具研发"
+    }
+  ],
+  "published_at": "2022-05-17 10:13:38",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南网科研院新型电力系统风光新能源建模及实时仿真工具研发招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200310145.jhtml"
+}

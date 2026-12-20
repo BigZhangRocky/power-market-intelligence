@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "688187e8e7f2358330766156b37f80f0ed680f5ffac1714eef4dc60f5edb8437",
+  "channel": "招标公告",
+  "date": "2022-12-21",
+  "numbers": [
+    "CG0300022001557569"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "name": "广东电科院试验检验辅助服务采购项目"
+    },
+    {
+      "name": "茂名检测平台试验检验辅助服务采购项目"
+    },
+    {
+      "name": "东莞检测平台试验检验辅助服务采购项目"
+    }
+  ],
+  "published_at": "2022-12-21 17:52:13",
+  "stage": "招标",
+  "stage_group": "CG0300022001557569|招标",
+  "title": "广东电网2023年试验检验辅助服务采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200324977.jhtml"
+}

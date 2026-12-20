@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "cc77e3b696bfac6c4bb28b91fd080598c345177f99e49432259f20a10fa7255c",
+  "channel": "招标公告",
+  "date": "2026-11-18",
+  "numbers": [
+    "CG0000022002417773"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "592.26"
+      },
+      "name": "电力监控系统“三防”安全管控与攻击主动诱捕总体技术体系架构研究及技术平台研制项目"
+    }
+  ],
+  "published_at": "2026-11-18 14:10:12",
+  "stage": "招标",
+  "stage_group": "CG0000022002417773|招标",
+  "title": "南方总调电力监控系统“三防”安全管控与攻击主动诱捕总体技术体系架构研究及技术平台研制项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200450509.jhtml"
+}

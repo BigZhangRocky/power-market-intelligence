@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "a47e7215c57e493434be36e8fec546003cd9afce8f094925932bc72826a32d2d",
+  "channel": "招标公告",
+  "date": "2023-04-04",
+  "numbers": [
+    "CG0000022001557383"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "11.5870"
+      },
+      "name": "南方电网主干调度数据网B平面整网改造项目（南网总调）（监理部分）"
+    }
+  ],
+  "published_at": "2023-04-04 11:14:00",
+  "stage": "招标",
+  "stage_group": "CG0000022001557383|招标",
+  "title": "南方电网主干调度数据网B平面整网改造项目（南网总调）（监理部分）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200330304.jhtml"
+}

@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "a0f220b1ee175d8fb0ef3adf9f39c55ae1f1c750c71faa196cda824006d634e3",
+  "channel": "非招标公告",
+  "date": "2023-05-05",
+  "numbers": [
+    "CG3800062001582378"
+  ],
+  "org": "南方电网电动汽车服务有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "详见采购文件报价明细表"
+      },
+      "name": "南方电网电动汽车服务有限公司2023年财务辅助服务项目"
+    }
+  ],
+  "published_at": "2023-05-05 10:55:33",
+  "stage": "非招标采购",
+  "stage_group": "CG3800062001582378|非招标采购",
+  "title": "南方电网电动汽车服务有限公司2023年财务辅助服务项目公开竞争性谈判采购采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200331900.jhtml"
+}

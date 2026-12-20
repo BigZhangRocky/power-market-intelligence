@@ -1,0 +1,35 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "f68c3d6a70c711f18abe924162445ee0c5d6722ceae2d61f7f43b1ed402fcd5c",
+  "channel": "招标公告",
+  "date": "2022-06-13",
+  "numbers": [
+    "CG0300022001523538"
+  ],
+  "org": "广东电网有限责任公司电力科学研究院",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "126.22"
+      },
+      "name": "高效电力电子设备的本征特性建模和仿真研究"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "465"
+      },
+      "name": "新型高饱和导磁材料综合性能结构、磁特性及其环境稳定性试验测试"
+    }
+  ],
+  "published_at": "2022-06-13 17:42:23",
+  "stage": "招标",
+  "stage_group": "CG0300022001523538|招标",
+  "title": "广东电科院2022年第5批服务（高效电力电子设备的本征特性建模和仿真研究；新型高饱和导磁材料综合性能结构、磁特性及其环境稳定性试验测试）2个标的招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200311715.jhtml"
+}

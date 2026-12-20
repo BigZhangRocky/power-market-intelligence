@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "b6634126d8480f97fac0efe74ddc784d5373cece7a28c02b4b1eb333f4eced81",
+  "channel": "招标公告",
+  "date": "2022-01-11",
+  "numbers": [
+    "0002200000086637"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "105"
+      },
+      "name": "新型电力系统多场景仿真评价方法与指标、模型适应性准则研究"
+    }
+  ],
+  "published_at": "2022-01-11 13:53:48",
+  "stage": "招标",
+  "stage_group": "0002200000086637|招标",
+  "title": "以新能源为主体的新型电力系统建模仿真技术与应用研究（课题1：新型电力系统仿真评价的基础理论研究）（标包1）(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200303869.jhtml"
+}

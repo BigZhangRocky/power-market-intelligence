@@ -1,0 +1,61 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "f06fc5fb54e5ce2de512bff81a5573fd237cc3b1eb39b1ff96047fb9ff2cb30b",
+  "channel": "非招标公告",
+  "date": "2023-04-14",
+  "numbers": [
+    "CG0200062001581092"
+  ],
+  "org": "调峰调频发电公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "2023年专业公司学习地图搭建"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "流程框架设计及业务流程优化"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "储能科技公司2023-2025年员工工装洗涤服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "储能科研院2023年信息情报支持服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "储能科技公司基建期档案、综合等辅助服务框架采购"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "番禺生产检修基地2023-2025年医疗服务"
+    }
+  ],
+  "published_at": "2023-04-14 16:57:03",
+  "stage": "非招标采购",
+  "stage_group": "CG0200062001581092|非招标采购",
+  "title": "南网储能公司2023年4月管理咨询与辅助服务类项目（地图搭建、流程优化、工装洗涤、信息情报、辅助服务、医疗服务）采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200330911.jhtml"
+}

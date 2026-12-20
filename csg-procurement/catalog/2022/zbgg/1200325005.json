@@ -1,0 +1,34 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "311a0a375dbfa7ebb0970c3ee30387e2b73995c800e8e1af87f420e9a4770431",
+  "channel": "招标公告",
+  "date": "2022-12-22",
+  "numbers": [
+    "0002200000092193",
+    "00022000000921931"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "详见报价表"
+      },
+      "name": "广东南海电力设计院工程有限公司业务辅助服务采购项目1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "详见报价表"
+      },
+      "name": "广东南海电力设计院工程有限公司业务辅助服务采购项目2"
+    }
+  ],
+  "published_at": "2022-12-22 11:03:23",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "广东南海电力设计院工程有限公司业务辅助服务框架采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200325005.jhtml"
+}

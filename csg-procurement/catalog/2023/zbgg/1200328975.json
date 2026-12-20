@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "2f308c7d14a6e6d2d5313cb142334c4898ac9b7ef1a2327b1b2c31d2192158fd",
+  "channel": "招标公告",
+  "date": "2023-03-08",
+  "numbers": [
+    "CG0000022001543801"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "80.42"
+      },
+      "name": "南网总调网安监控室KVM矩阵及工作站改造项目"
+    }
+  ],
+  "published_at": "2023-03-08 13:37:09",
+  "stage": "招标",
+  "stage_group": "CG0000022001543801|招标",
+  "title": "南网总调网安监控室KVM矩阵及工作站改造项目(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200328975.jhtml"
+}
