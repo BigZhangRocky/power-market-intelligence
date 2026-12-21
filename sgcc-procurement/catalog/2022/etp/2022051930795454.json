@@ -1,0 +1,38 @@
+{
+  "amount_fields": [],
+  "attachment": {
+    "bytes": 34159,
+    "filename": "采购公告.zip",
+    "members": [
+      {
+        "bytes": 38476,
+        "file": "2022年南瑞四月科研类-电网调度巡航技术研究项目所需运行规则识别软件等物资（公告）.docx",
+        "sha256": "2689f79e3b806ada8fb32388eba91cfcf1af8b16c7467fd4714f982f0b020978",
+        "status": "parsed"
+      }
+    ],
+    "sha256": "96111f1557dc4ca9dffa822c51d8b8d341dec97ac06d8486cea09d50c50ae828",
+    "url": "https://sgccetp.com.cn/ecpwcmcore/index/downLoadBid?noticeId=2022051930795454&noticeDetId="
+  },
+  "attachment_notes": [],
+  "attachment_status": "downloaded",
+  "awards": [],
+  "body_sha256": "747086847892aab419bc67d01cfe858521f65ab51704b21c0d68c6b3c759c352",
+  "buyer": "南瑞集团有限公司",
+  "channel": "doci-bid",
+  "date": "2022-05-19",
+  "demand": [],
+  "lifecycle_key": "NARI-T-2-2022187",
+  "notice_id": "2022051930795454",
+  "numbers": [
+    "NARI-T-2-2022187"
+  ],
+  "org": "南瑞集团有限公司",
+  "packages": [],
+  "published_at": "2022-05-19",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "招标或采购",
+  "title": "2022年南瑞四月科研类-电网调度巡航技术研究项目所需运行规则识别软件等物资",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-bid/2022051930795454_2018032900295987"
+}

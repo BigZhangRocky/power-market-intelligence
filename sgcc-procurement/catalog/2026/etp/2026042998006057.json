@@ -1,0 +1,25 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "not_offered",
+  "awards": [],
+  "body_sha256": "963b1a12472c207123a82ae01b7e645f41578465683846e394b68367690e60f1",
+  "buyer": "首都电力交易中心有限公司",
+  "channel": "doci-win",
+  "date": "2026-04-29",
+  "demand": [],
+  "lifecycle_key": "SDDL-2026ZF02",
+  "notice_id": "2026042998006057",
+  "numbers": [
+    "SDDL-2026ZF02"
+  ],
+  "org": "首都电力交易中心有限公司",
+  "packages": [],
+  "published_at": "2026-04-29 12:50:46",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "候选",
+  "title": "首都电力交易中心有限公司2026年第二次服务公开招标项目--推荐的中标候选人公示",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2026042998006057_2018060501171107"
+}

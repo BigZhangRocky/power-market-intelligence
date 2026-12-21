@@ -1,0 +1,87 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "not_offered",
+  "awards": [
+    {
+      "中标人": "中电传媒股份有限公司",
+      "分标编号": "广告宣传服务企业形象及文化宣传",
+      "包号": "包12026年北京地区电力市场主体培训宣传服务"
+    },
+    {
+      "中标人": "北京天驰君泰律师事务所",
+      "分标编号": "技术服务技术支持服务",
+      "包号": "包22026年北京地区售电公司现场核验"
+    },
+    {
+      "中标人": "北京恒泰实达科技股份有限公司",
+      "分标编号": "技术服务技术支持服务",
+      "包号": "包3大屏幕显示视讯集成系统2026年维护技术服务项目"
+    },
+    {
+      "中标人": "福建省华通市场研究有限公司",
+      "分标编号": "咨询服务",
+      "包号": "包4首都电力交易中心2026年经营主体服务满意度调查项目"
+    }
+  ],
+  "body_sha256": "d57104ca7d15c2f2d150169dc0ea734b78fa6e30f0d0c64f7ffb4fa00fb8b79f",
+  "buyer": "首都电力交易中心有限公司",
+  "channel": "doci-win",
+  "date": "2026-05-07",
+  "demand": [],
+  "lifecycle_key": "SDDL-2026ZF02",
+  "notice_id": "2026050708892400",
+  "numbers": [
+    "SDDL-2026ZF02"
+  ],
+  "org": "首都电力交易中心有限公司",
+  "packages": [
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "广告宣传服务企业形象及文化宣传",
+      "package_name": "包12026年北京地区电力市场主体培训宣传服务",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "技术服务技术支持服务",
+      "package_name": "包22026年北京地区售电公司现场核验",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "技术服务技术支持服务",
+      "package_name": "包3大屏幕显示视讯集成系统2026年维护技术服务项目",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "咨询服务",
+      "package_name": "包4首都电力交易中心2026年经营主体服务满意度调查项目",
+      "package_numbers": [],
+      "project_units": []
+    }
+  ],
+  "published_at": "2026-05-07 11:06:29",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "中标或成交",
+  "title": "首都电力交易中心有限公司2026年第二次服务公开招标项目-结果公告",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2026050708892400_2018060501171111"
+}

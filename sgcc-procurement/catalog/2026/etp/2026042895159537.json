@@ -1,0 +1,57 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "unsupported_public_control",
+  "awards": [
+    {
+      "中标人": "武汉智网兴电科技开发有限公司",
+      "分标编号": "标段一：其他技术支持服务",
+      "包号": "包1"
+    },
+    {
+      "中标人": "武汉众信开云科技有限责任公司",
+      "分标编号": "标段一：其他技术支持服务",
+      "包号": "包2"
+    }
+  ],
+  "body_sha256": "61f928dde957fe620bdc2892ea59af98703c17447bfc2f510e9198217837b73a",
+  "buyer": "湖北电力交易中心有限公司",
+  "channel": "doci-win",
+  "date": "2026-04-28",
+  "demand": [],
+  "lifecycle_key": "CY1526SJYA04",
+  "notice_id": "2026042895159537",
+  "numbers": [
+    "CY1526SJYA04"
+  ],
+  "org": "湖北电力交易中心有限公司",
+  "packages": [
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "标段一：其他技术支持服务",
+      "package_name": "包1",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "标段一：其他技术支持服务",
+      "package_name": "包2",
+      "package_numbers": [],
+      "project_units": []
+    }
+  ],
+  "published_at": "2026-04-28 12:12:50",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "中标或成交",
+  "title": "国网湖北电力交易中心2026年子公司第四次服务授权公开招标采购中标公告",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2026042895159537_2018060501171111"
+}

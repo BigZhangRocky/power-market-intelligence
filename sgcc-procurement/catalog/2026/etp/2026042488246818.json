@@ -1,0 +1,25 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "not_offered",
+  "awards": [],
+  "body_sha256": "e5759b5ce8700c36ca80eab192d538f63535f1834ae17f8a9e14d7cab09c45c6",
+  "buyer": "湖北电力交易中心有限公司",
+  "channel": "doci-win",
+  "date": "2026-04-24",
+  "demand": [],
+  "lifecycle_key": "CY1526SJYA03",
+  "notice_id": "2026042488246818",
+  "numbers": [
+    "CY1526SJYA03"
+  ],
+  "org": "湖北电力交易中心有限公司",
+  "packages": [],
+  "published_at": "2026-04-24 15:58:40",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "候选",
+  "title": "国网湖北电力交易中心2026年子公司第三次服务授权框架协议公开招标采购中标候选人公示",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2026042488246818_2018060501171107"
+}

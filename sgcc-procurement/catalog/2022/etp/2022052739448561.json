@@ -1,0 +1,38 @@
+{
+  "amount_fields": [],
+  "attachment": {
+    "bytes": 8326,
+    "filename": "采购公告.zip",
+    "members": [
+      {
+        "bytes": 30208,
+        "file": "22GC12181-采购公告.doc",
+        "sha256": "aaffd5aa2660ebc553a02927a2ffb0326dc3cce8490bee87143069422ef33f32",
+        "status": "unsupported_format"
+      }
+    ],
+    "sha256": "5237c72715273901dfb22712fefd66d78a8364669ca459e4ef90d01f42d81c4c",
+    "url": "https://sgccetp.com.cn/ecpwcmcore/index/downLoadBid?noticeId=2022052739448561&noticeDetId="
+  },
+  "attachment_notes": [],
+  "attachment_status": "partial_parse",
+  "awards": [],
+  "body_sha256": null,
+  "buyer": "南京南瑞信息通信科技有限公司",
+  "channel": "doci-bid",
+  "date": "2022-05-27",
+  "demand": [],
+  "lifecycle_key": "22GC12181",
+  "notice_id": "2022052739448561",
+  "numbers": [
+    "22GC12181"
+  ],
+  "org": "南京南瑞信息通信科技有限公司",
+  "packages": [],
+  "published_at": "2022-05-27",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "招标或采购",
+  "title": "岷江电网调度控制系统调度日志应用功能实施运维",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-bid/2022052739448561_2018032900295987"
+}

@@ -1,0 +1,38 @@
+{
+  "amount_fields": [],
+  "attachment": {
+    "bytes": 42262,
+    "filename": "采购公告.zip",
+    "members": [
+      {
+        "bytes": 47122,
+        "file": "采购公告.docx",
+        "sha256": "81d360cec926c8ed30d8b328c97afd426e861237bd4c9a2df57755a8c48f48ea",
+        "status": "parsed"
+      }
+    ],
+    "sha256": "78c74cda972515fc16dba7a163d46b06eeb3c1051fe22bc65da7844af766b823",
+    "url": "https://sgccetp.com.cn/ecpwcmcore/index/downLoadBid?noticeId=2026102757930050&noticeDetId="
+  },
+  "attachment_notes": [],
+  "attachment_status": "downloaded",
+  "awards": [],
+  "body_sha256": "578d7775a6df44eea63978a088abe014db4a8678ea94861f8ea311ab942885f2",
+  "buyer": "国网上海市电力公司电力科学研究院",
+  "channel": "doci-bid",
+  "date": "2026-10-27",
+  "demand": [],
+  "lifecycle_key": "CY0926SDSF10",
+  "notice_id": "2026102757930050",
+  "numbers": [
+    "CY0926SDSF10"
+  ],
+  "org": "国网上海市电力公司电力科学研究院",
+  "packages": [],
+  "published_at": "2026-10-27",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "招标或采购",
+  "title": "国网上海电力电科院（华东电试院）2026年第十次服务授权谈判采购",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-bid/2026102757930050_2018032900295987"
+}

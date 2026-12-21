@@ -1,0 +1,25 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "not_offered",
+  "awards": [],
+  "body_sha256": "19e98e0569379fe8f53a8355b9d6885d83d129a1cce6b33cc780c7c4cac62e8e",
+  "buyer": "国电南瑞科技股份有限公司",
+  "channel": "doci-win",
+  "date": "2026-10-27",
+  "demand": [],
+  "lifecycle_key": "NARI-T-2-2026927",
+  "notice_id": "2026102758041444",
+  "numbers": [
+    "NARI-T-2-2026927"
+  ],
+  "org": "国电南瑞科技股份有限公司",
+  "packages": [],
+  "published_at": "2026-10-27 09:32:36",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "候选",
+  "title": "2026年国网电科院全面风险管理与内部控制咨询服务框架推荐的成交候选人公示",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2026102758041444_2018060501171107"
+}

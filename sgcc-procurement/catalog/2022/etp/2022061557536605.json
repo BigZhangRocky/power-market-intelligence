@@ -1,0 +1,25 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "unsupported_public_control",
+  "awards": [],
+  "body_sha256": "882ac27bdf1d36ab8d40e7e9c60e568f6dc74c431e6779bfc1518278184d8dea",
+  "buyer": "南京南瑞信息通信科技有限公司",
+  "channel": "doci-win",
+  "date": "2022-06-15",
+  "demand": [],
+  "lifecycle_key": "22GC12181",
+  "notice_id": "2022061557536605",
+  "numbers": [
+    "22GC12181"
+  ],
+  "org": "苏美达国际技术贸易有限公司",
+  "packages": [],
+  "published_at": "2022-06-15 16:48:52",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "中标或成交",
+  "title": "南京南瑞信息通信科技有限公司岷江电网调度控制系统调度日志应用功能实施运维成交结果公告",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2022061557536605_2018060501171111"
+}

@@ -1,0 +1,38 @@
+{
+  "amount_fields": [],
+  "attachment": {
+    "bytes": 41183,
+    "filename": "采购公告.zip",
+    "members": [
+      {
+        "bytes": 41874,
+        "file": "国网安徽电力电科院2026年原集体企业第八次服务授权竞争性谈判采购采购公告.zip",
+        "sha256": "16e851918939710744dac691cdd61891e348600a53b1acde78dd92d05e78c6e5",
+        "status": "unsupported_format"
+      }
+    ],
+    "sha256": "46d357eb68796b8939b2c7246cafd6d82fd7f4a8c9f03dd4e323907de01f58da",
+    "url": "https://sgccetp.com.cn/ecpwcmcore/index/downLoadBid?noticeId=2026102759297681&noticeDetId="
+  },
+  "attachment_notes": [],
+  "attachment_status": "partial_parse",
+  "awards": [],
+  "body_sha256": null,
+  "buyer": "安徽新力电业科技有限责任公司",
+  "channel": "doci-bid",
+  "date": "2026-10-27",
+  "demand": [],
+  "lifecycle_key": "CY1226SKY008",
+  "notice_id": "2026102759297681",
+  "numbers": [
+    "CY1226SKY008"
+  ],
+  "org": "安徽新力电业科技有限责任公司",
+  "packages": [],
+  "published_at": "2026-10-27",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "招标或采购",
+  "title": "国网安徽电力电科院2026年原集体企业第八次服务授权竞争性谈判采购",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-bid/2026102759297681_2018032900295987"
+}

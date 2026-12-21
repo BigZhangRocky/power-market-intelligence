@@ -1,0 +1,57 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "unsupported_public_control",
+  "awards": [
+    {
+      "中标人": "武汉供电设计院有限公司",
+      "分标编号": "标段一：数字化咨询设计",
+      "包号": "包1"
+    },
+    {
+      "中标人": "湖北正信电力工程咨询有限公司",
+      "分标编号": "标段一：数字化咨询设计",
+      "包号": "包2"
+    }
+  ],
+  "body_sha256": "514833395b8d6da061ced1211daeecf909bfb48fb674db42696630f1364a8f82",
+  "buyer": "湖北电力交易中心有限公司",
+  "channel": "doci-win",
+  "date": "2026-04-28",
+  "demand": [],
+  "lifecycle_key": "CY1526SJYA03",
+  "notice_id": "2026042895483853",
+  "numbers": [
+    "CY1526SJYA03"
+  ],
+  "org": "湖北电力交易中心有限公司",
+  "packages": [
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "标段一：数字化咨询设计",
+      "package_name": "包1",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "标段一：数字化咨询设计",
+      "package_name": "包2",
+      "package_numbers": [],
+      "project_units": []
+    }
+  ],
+  "published_at": "2026-04-28 12:12:00",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "中标或成交",
+  "title": "国网湖北电力交易中心2026年子公司第三次服务授权框架协议公开招标采购中标公告",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2026042895483853_2018060501171111"
+}

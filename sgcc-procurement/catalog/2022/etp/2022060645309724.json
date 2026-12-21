@@ -1,0 +1,63 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "not_offered",
+  "awards": [
+    {
+      "分标编号": "标1",
+      "包号": "包1",
+      "成交人": "北京信普达系统工程有限公司",
+      "项目单位": "南瑞集团有限公司"
+    },
+    {
+      "分标编号": "标2",
+      "包号": "包1",
+      "成交人": "北京用尚科技股份有限公司",
+      "项目单位": "南瑞集团有限公司"
+    }
+  ],
+  "body_sha256": "73a124ed38ffe0bc90ab9d1c67f90b3a9de18e122d1a94c4c95f9f6b0ab10073",
+  "buyer": "国网电力科学研究院有限公司",
+  "channel": "doci-win",
+  "date": "2022-06-06",
+  "demand": [],
+  "lifecycle_key": "NARI-T-2-2022187",
+  "notice_id": "2022060645309724",
+  "numbers": [
+    "NARI-T-2-2022187"
+  ],
+  "org": "江苏省招标中心有限公司",
+  "packages": [
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "标1",
+      "package_name": "包1",
+      "package_numbers": [],
+      "project_units": [
+        "南瑞集团有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "标2",
+      "package_name": "包1",
+      "package_numbers": [],
+      "project_units": [
+        "南瑞集团有限公司"
+      ]
+    }
+  ],
+  "published_at": "2022-06-06 10:43:14",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "中标或成交",
+  "title": "南瑞集团有限公司2022年南瑞四月科研类-电网调度巡航技术研究项目所需运行规则识别软件等物资成交公告",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2022060645309724_2018060501171111"
+}

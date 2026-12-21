@@ -1,0 +1,38 @@
+{
+  "amount_fields": [],
+  "attachment": {
+    "bytes": 21941,
+    "filename": "采购公告.zip",
+    "members": [
+      {
+        "bytes": 22949,
+        "file": "国家电网采购公告.docx",
+        "sha256": "342a3f6467d32064f525439aecf632d94152c45ad0ae630bd83ec064fda89771",
+        "status": "parsed"
+      }
+    ],
+    "sha256": "b0b70ec8cfafdb1f3feff09a34fced7c6b4e9ff2c03b6d647f032bf4c37da35a",
+    "url": "https://sgccetp.com.cn/ecpwcmcore/index/downLoadBid?noticeId=2022062469268244&noticeDetId="
+  },
+  "attachment_notes": [],
+  "attachment_status": "downloaded",
+  "awards": [],
+  "body_sha256": "11d0bee4c5b400c0faf5c3ded0c246dd721947955b6896e273da099ac7aea2c3",
+  "buyer": "七台河富兴电力工程有限责任公司",
+  "channel": "doci-bid",
+  "date": "2022-06-24",
+  "demand": [],
+  "notice_id": "2022062469268244",
+  "numbers": [
+    "RDZB2021GWWZ-16",
+    "RDZB2022GWWZ-16"
+  ],
+  "org": "七台河富兴电力工程有限责任公司",
+  "packages": [],
+  "published_at": "2022-06-24",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "招标或采购",
+  "title": "黑龙江七台河地区电网调度控制系统整体改造配套通信系统建设工程",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-bid/2022062469268244_2018032900295987"
+}
