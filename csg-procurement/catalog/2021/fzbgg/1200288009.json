@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "8d3625c39ad50d8cace2ced583e68fd187af20067b36d33497e64803744a0953",
+  "channel": "非招标公告",
+  "date": "2021-05-08",
+  "numbers": [
+    "0006200000081525",
+    "00062000000815251"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价",
+        "value_text": "详见报价明细表"
+      },
+      "name": "业务辅助服务框架采购"
+    }
+  ],
+  "published_at": "2021-05-08 13:54:14",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "云南通用航空有限公司业务辅助服务框架采购公开竞争性谈判采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200288009.jhtml"
+}

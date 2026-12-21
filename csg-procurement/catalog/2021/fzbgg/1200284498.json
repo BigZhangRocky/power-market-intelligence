@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "c8c48950d7d5971695f0dc226afa2ecf74179b9f93fd6a5714dd046b7b3ed9b1",
+  "channel": "非招标公告",
+  "date": "2021-03-05",
+  "numbers": [
+    "0006200000079959",
+    "00062000000799591"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "详见下表"
+      },
+      "name": "广州业务辅助服务框架采购"
+    }
+  ],
+  "published_at": "2021-03-05 08:52:11",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "南方电网通用航空服务有限公司业务辅助服务框架采购公开竞争性谈判方案采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200284498.jhtml"
+}

@@ -1,0 +1,37 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "1965364616200c5e78619c5d1fd1b3389599212c6152b244a0760f9a64f1f439",
+  "channel": "招标公告",
+  "date": "2022-09-19",
+  "numbers": [
+    "CG0300022001526904",
+    "CG03000220015269041"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "周转箱及栈板小车"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "现场作业记录仪"
+    }
+  ],
+  "published_at": "2022-09-19 17:52:41",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "2022年广东电网有限责任公司电能表错误接线智能仿真系统、周转箱及栈板小车等设备框架招标(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200318127.jhtml"
+}

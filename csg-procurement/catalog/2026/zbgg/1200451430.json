@@ -1,0 +1,68 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "87578c61c699d48541012cf3451b547674e9027a963c50b0317a5f3fc3024813",
+  "channel": "招标公告",
+  "date": "2026-11-24",
+  "numbers": [
+    "CG0000022002375833"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "2544.63"
+      },
+      "name": "南方总调2026-2028年调度域数据运营实施项目"
+    },
+    {
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "488.00"
+      },
+      "name": "南方总调2026-2028年调度域数据运营实施项目"
+    },
+    {
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "477.85"
+      },
+      "name": "南方总调2026-2028年调度域数据运营实施项目"
+    },
+    {
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "360.73"
+      },
+      "name": "南方总调2026-2028年调度域数据运营实施项目"
+    },
+    {
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "267.03"
+      },
+      "name": "南方总调2026-2028年调度域数据运营实施项目"
+    },
+    {
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "229.56"
+      },
+      "name": "南方总调2026-2028年调度域数据运营实施项目"
+    },
+    {
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "2544.63"
+      },
+      "name": "南方总调2026-2028年调度域数据运营实施项目"
+    }
+  ],
+  "published_at": "2026-11-24 15:13:57",
+  "stage": "招标",
+  "stage_group": "CG0000022002375833|招标",
+  "title": "南方总调2026-2028年调度域数据运营实施项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200451430.jhtml"
+}

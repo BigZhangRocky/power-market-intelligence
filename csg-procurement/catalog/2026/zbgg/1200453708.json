@@ -1,0 +1,29 @@
+{
+  "archive_exact": [
+    "daily/procurement/2026/12/2026-12-09.md",
+    "indexes/2026/12/procurement.md"
+  ],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "ae3c78a3ce1618b3674c987beae4fa1a60a946692e04f7a006dc780863873a8a",
+  "channel": "招标公告",
+  "date": "2026-12-09",
+  "numbers": [
+    "CG0000022002422535"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "680"
+      },
+      "name": "标包1"
+    }
+  ],
+  "published_at": "2026-12-09 11:04:25",
+  "stage": "招标",
+  "stage_group": "CG0000022002422535|招标",
+  "title": "南方总调考虑多类型设备影响的电力系统强度高效评估方法研究及应用项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200453708.jhtml"
+}

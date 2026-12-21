@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "d17415a4c3f26638690bb24d579140d706d46156b4cdeea14594b7aab70dac30",
+  "channel": "非招标公告",
+  "date": "2021-04-22",
+  "numbers": [
+    "0006200000081233",
+    "00062000000812331"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "25"
+      },
+      "name": "南方电网互联网服务有限公司2021年社会招聘辅助服务项目"
+    }
+  ],
+  "published_at": "2021-04-22 15:10:05",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "南方电网互联网服务有限公司2021年社会招聘辅助服务项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200287199.jhtml"
+}

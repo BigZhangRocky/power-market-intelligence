@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "14aa39df56a8d4a4f7aa543474ee43f130c47177b759a674b0070778c9d598b0",
+  "channel": "招标公告",
+  "date": "2023-08-25",
+  "numbers": [
+    "CG0000022001613058"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "62.3"
+      },
+      "name": "南网总调保护运行分析支撑系统保护设备隐患管理模块功能完善项目"
+    }
+  ],
+  "published_at": "2023-08-25 14:09:59",
+  "stage": "招标",
+  "stage_group": "CG0000022001613058|招标",
+  "title": "南网总调保护运行分析支撑系统保护设备隐患管理模块功能完善项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200338921.jhtml"
+}

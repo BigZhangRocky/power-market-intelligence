@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "0a2755fbabce97ae54ab371aa441b988fedcc0f9b5ac2eafd4d82cb1b6af6bf6",
+  "channel": "招标公告",
+  "date": "2023-07-31",
+  "numbers": [
+    "CG0000022001602513"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "131.53"
+      },
+      "name": "南网总调边界安全防护设备更新改造项目"
+    }
+  ],
+  "published_at": "2023-07-31 16:24:32",
+  "stage": "招标",
+  "stage_group": "CG0000022001602513|招标",
+  "title": "南网总调边界安全防护设备更新改造项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200337437.jhtml"
+}

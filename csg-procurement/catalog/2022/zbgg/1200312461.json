@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "665673a1a5be9faef959ed28b498eede8e8103f39eb0a03a9912baa82dd9ee0e",
+  "channel": "招标公告",
+  "date": "2022-06-24",
+  "numbers": [
+    "0002200000089820"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "120"
+      },
+      "name": "南网科研院电磁暂态仿真并行计算的模型和方法研究"
+    }
+  ],
+  "published_at": "2022-06-24 14:14:00",
+  "stage": "招标",
+  "stage_group": "0002200000089820|招标",
+  "title": "南网科研院电磁暂态仿真并行计算的模型和方法研究(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200312461.jhtml"
+}

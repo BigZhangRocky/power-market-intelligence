@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "922a1e863f29e32e992c1fb5ce7cfbe5e8e464d582ace28d39b607b7e9037d2a",
+  "channel": "招标公告",
+  "date": "2026-11-23",
+  "numbers": [
+    "CG0000022002454445"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "102"
+      },
+      "name": "南方总调“六网”协同调度运行机制研究"
+    }
+  ],
+  "published_at": "2026-11-23 17:36:06",
+  "stage": "招标",
+  "stage_group": "CG0000022002454445|招标",
+  "title": "南方总调“六网”协同调度运行机制研究招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200451236.jhtml"
+}

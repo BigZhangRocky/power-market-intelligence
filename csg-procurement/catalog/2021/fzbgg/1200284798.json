@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "8e21a131314f52802a5d8b158e12d84bd5737a965cedd62b5780d1d059d0aff2",
+  "channel": "非招标公告",
+  "date": "2021-03-11",
+  "numbers": [
+    "0006200000080116",
+    "00062000000801161"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "70"
+      },
+      "name": "南方电网产业投资集团有限责任公司2021年至2022年财务基础辅助服务"
+    }
+  ],
+  "published_at": "2021-03-11 12:52:16",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "南方电网产业投资集团有限责任公司2021年至2022年财务基础辅助服务采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200284798.jhtml"
+}

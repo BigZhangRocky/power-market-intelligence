@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "7429e0f892a44a4c415afb273977efa3b7350728672d6ac94183bc7c97d4a39e",
+  "channel": "非招标公告",
+  "date": "2022-01-06",
+  "numbers": [
+    "0006200000086993",
+    "00062000000869931"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高单价限价(万元)",
+        "value_text": "详见报价明细表"
+      },
+      "name": "直升机快巡作业辅助服务"
+    }
+  ],
+  "published_at": "2022-01-06 17:21:33",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "南方电网通用航空服务有限公司直升机快巡作业辅助服务采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200303684.jhtml"
+}

@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "e2b386df68b04ff86a61051f51a5f7e1f53c0859c76002e184d4968755028000",
+  "channel": "招标公告",
+  "date": "2023-08-25",
+  "numbers": [
+    "CG0000022001595348"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "18.22"
+      },
+      "name": "南网总调科学城主调调度大厅门禁安保系统综合改造"
+    }
+  ],
+  "published_at": "2023-08-25 11:35:54",
+  "stage": "招标",
+  "stage_group": "CG0000022001595348|招标",
+  "title": "南网总调科学城主调调度大厅门禁安保系统综合改造项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200338911.jhtml"
+}

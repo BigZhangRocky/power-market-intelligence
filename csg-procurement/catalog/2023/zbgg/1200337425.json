@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "3dad9108e138c7c5dd142dfbd5fed28993b0f8447880f64545cfea88fe2a3821",
+  "channel": "招标公告",
+  "date": "2023-07-31",
+  "numbers": [
+    "CG0000022001607187"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "65"
+      },
+      "name": "南网总调矩阵式KVM系统和IPKVM系统维护服务（2023-2025）"
+    }
+  ],
+  "published_at": "2023-07-31 13:54:18",
+  "stage": "招标",
+  "stage_group": "CG0000022001607187|招标",
+  "title": "南网总调矩阵式KVM系统和IPKVM系统维护服务（2023-2025）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200337425.jhtml"
+}

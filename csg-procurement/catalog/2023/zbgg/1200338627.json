@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "c487945f05c6e3a8beb3e1afb64b916369c73203005e2c4136f54f266c6b0ea3",
+  "channel": "招标公告",
+  "date": "2023-08-21",
+  "numbers": [
+    "CG0000022001612684"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "150.07"
+      },
+      "name": "南网总调数据网管功能加装"
+    }
+  ],
+  "published_at": "2023-08-21 13:16:47",
+  "stage": "招标",
+  "stage_group": "CG0000022001612684|招标",
+  "title": "南网总调数据网管功能加装项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200338627.jhtml"
+}

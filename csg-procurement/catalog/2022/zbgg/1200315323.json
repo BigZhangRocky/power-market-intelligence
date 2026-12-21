@@ -1,0 +1,61 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "50ef586ced727d3e73449792e7c658158bf631c0438d8ace09c0ac626b6f3e4f",
+  "channel": "招标公告",
+  "date": "2022-08-08",
+  "numbers": [
+    "CG0200022001530987"
+  ],
+  "org": "调峰调频发电公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "南方区域新型储能科研示范基地建设前期研究"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "445.000000"
+      },
+      "name": "储能电池加速老化分析和寿命预测技术研究与应用"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "基于倍福的高压级联储能变流器控制器研发"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "钠离子电池储能火灾危险性及消防安全技术研究"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "水下无损检测及数据分析技术服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "抽水蓄能电站监控系统全工况动态仿真测试验证技术研究"
+    }
+  ],
+  "published_at": "2022-08-08 16:28:51",
+  "stage": "招标",
+  "stage_group": "CG0200022001530987|招标",
+  "title": "调峰调频公司储能科研院2022年7月批次研发类公开招标项目（科研基地建设前期、储能电池老化与寿命、变流器控制器、钠离子电池储能安全、水下无损检测及数据分析、监控系统全工况动态仿真测试验证）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200315323.jhtml"
+}

@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "cc7177f312c6e093ad7e7963d599f3980cd35f9e2cf95c3afd5d4b4f0e8e6458",
+  "channel": "招标公告",
+  "date": "2023-07-31",
+  "numbers": [
+    "CG0000022001602492"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "67"
+      },
+      "name": "南网总调办公网络可靠性提升及安全加固项目"
+    }
+  ],
+  "published_at": "2023-07-31 16:27:28",
+  "stage": "招标",
+  "stage_group": "CG0000022001602492|招标",
+  "title": "南网总调办公网络可靠性提升及安全加固项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200337439.jhtml"
+}

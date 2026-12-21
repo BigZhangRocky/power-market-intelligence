@@ -1,0 +1,69 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "eae7a0fddce8300d9793d95ddeeb61b5f34a8e1ef942489263022277ba1cca8c",
+  "channel": "招标公告",
+  "date": "2022-08-18",
+  "numbers": [
+    "CG0900022001531896",
+    "CG09000220015318961"
+  ],
+  "org": "深圳供电局有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "181.058"
+      },
+      "name": "RFID门禁控制系统等"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "98.7"
+      },
+      "name": "门禁系统"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "LED大屏幕"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "视频会议系统"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "114.2497"
+      },
+      "name": "信息机房系统"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "105.7196"
+      },
+      "name": "坐席配套设备"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "300"
+      },
+      "name": "变电站综合仿真培训系统"
+    }
+  ],
+  "published_at": "2022-08-18 16:28:47",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "深圳供电局有限公司2022年RFID门禁控制系统等、门禁系统（电缆隧道）、LED大屏幕、视频会议系统、信息机房系统、坐席配套设备、变电站综合仿真培训系统7个标的专项招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200316110.jhtml"
+}

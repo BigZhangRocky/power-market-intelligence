@@ -1,0 +1,65 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "87863e8d65aeecde44b3fb728dff317ce1ebc40bc79b512dce89ded7092cd264",
+  "channel": "招标公告",
+  "date": "2022-08-23",
+  "numbers": [
+    "CG0300022001526904",
+    "CG03000220015269041"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "周转箱及栈板小车"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "电能表错误接线智能仿真系统"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "低压集抄自主运维仿真培训装置"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "现场作业记录仪"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "智能计量周转柜"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "计量用合格、停用、准用证"
+    }
+  ],
+  "published_at": "2022-08-23 18:21:37",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "2022年广东电网有限责任公司电能表错误接线智能仿真系统、周转箱及栈板小车等设备框架招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200316416.jhtml"
+}

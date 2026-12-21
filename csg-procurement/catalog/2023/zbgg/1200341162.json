@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "287f36dd25f02c7ef17d350ea26fd1ef9565ccc972b53e7b7793fd06c42684c4",
+  "channel": "招标公告",
+  "date": "2023-09-26",
+  "numbers": [
+    "CG0000022001627701"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "133.21"
+      },
+      "name": "南网总调备调安保提升改造项目"
+    }
+  ],
+  "published_at": "2023-09-26 17:25:57",
+  "stage": "招标",
+  "stage_group": "CG0000022001627701|招标",
+  "title": "南网总调备调安保提升改造项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200341162.jhtml"
+}

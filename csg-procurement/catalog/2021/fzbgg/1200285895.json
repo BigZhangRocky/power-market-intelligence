@@ -1,0 +1,29 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "ee899af1426037caffdb741c604ae2d4cec3eb3be5a29cafce98ed43c75d37d7",
+  "channel": "非招标公告",
+  "date": "2021-03-31",
+  "numbers": [
+    "0006200000080207"
+  ],
+  "org": "南方电网物资有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "单价限价，详见报价表"
+      },
+      "name": "南网物资公司2021年财务业务辅助服务项目"
+    }
+  ],
+  "published_at": "2021-03-31 09:11:36",
+  "stage": "非招标采购",
+  "stage_group": "0006200000080207|非招标采购",
+  "title": "南网物资公司2021年财务业务辅助服务项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200285895.jhtml"
+}

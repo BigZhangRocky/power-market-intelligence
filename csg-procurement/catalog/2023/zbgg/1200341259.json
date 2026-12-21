@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "03d30c2104f04d31f77896b0459faa249167412b1df697c8c592d0cf751dac61",
+  "channel": "招标公告",
+  "date": "2023-09-27",
+  "numbers": [
+    "CG0000022001595124"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "194.8613"
+      },
+      "name": "南网总调调度实时运行保供数据综合统计分析功能模块加装"
+    }
+  ],
+  "published_at": "2023-09-27 16:30:25",
+  "stage": "招标",
+  "stage_group": "CG0000022001595124|招标",
+  "title": "南网总调调度实时运行保供数据综合统计分析功能模块加装项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200341259.jhtml"
+}

@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "9c11446d94e9e83f3c53f3cc63ff0e10b2218885ca87d38ee5299b33547e2f2e",
+  "channel": "招标公告",
+  "date": "2023-09-04",
+  "numbers": [
+    "CG0000022001620498"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "95"
+      },
+      "name": "南网总调自动化机房UPS及空调保养（2024-2026）"
+    }
+  ],
+  "published_at": "2023-09-04 14:43:49",
+  "stage": "招标",
+  "stage_group": "CG0000022001620498|招标",
+  "title": "南网总调自动化机房UPS及空调保养（2024-2026）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200339630.jhtml"
+}

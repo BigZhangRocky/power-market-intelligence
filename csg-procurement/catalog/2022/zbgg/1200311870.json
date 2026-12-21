@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "4253d65d69949709607e9218318619e5ade28d76e97b170123195321e58482f9",
+  "channel": "招标公告",
+  "date": "2022-06-15",
+  "numbers": [
+    "0002200000090249",
+    "00022000000902491"
+  ],
+  "org": "南方电网数字电网研究院有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "250"
+      },
+      "name": "网络安全仿真平台采购"
+    }
+  ],
+  "published_at": "2022-06-15 11:17:28",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "2022年南网数研院平台安全分公司网络安全仿真平台采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200311870.jhtml"
+}

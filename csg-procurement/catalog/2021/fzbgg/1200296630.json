@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "aa950d5bb983916ffad2ac6a8ba7c3ff099c28f8b9595cd4f70bf3933ba74ff1",
+  "channel": "非招标公告",
+  "date": "2021-09-17",
+  "numbers": [
+    "0006200000084721",
+    "00062000000847211"
+  ],
+  "org": "南方电网数字电网研究院有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "/"
+      },
+      "name": "2021-2023智慧临电共享服务项目工程全过程管理辅助服务项目"
+    }
+  ],
+  "published_at": "2021-09-17 12:38:43",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "2021-2023智慧临电共享服务项目工程全过程管理辅助服务采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200296630.jhtml"
+}

@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "43f0fec95569ebe1ef1d56ba26445101d5928a8e976d0859bdad34123c31531e",
+  "channel": "招标公告",
+  "date": "2026-11-24",
+  "numbers": [
+    "CG0000022002342912"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "437.98"
+      },
+      "name": "南方总调2026-2027年信息化技术服务项目"
+    }
+  ],
+  "published_at": "2026-11-24 18:55:55",
+  "stage": "招标",
+  "stage_group": "CG0000022002342912|招标",
+  "title": "南方总调2026-2027年信息化技术服务项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200451507.jhtml"
+}

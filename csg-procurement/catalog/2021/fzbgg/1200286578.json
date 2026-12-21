@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "fc630e50037deed8a8508ebeefe78a5310b2e4aac3bb9144685fc9d1f84075f6",
+  "channel": "非招标公告",
+  "date": "2021-04-13",
+  "numbers": [
+    "0006200000080028",
+    "00062000000800281"
+  ],
+  "org": "南方电网传媒有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "详见报价清单"
+      },
+      "name": "网络直播互动辅助服务项目"
+    }
+  ],
+  "published_at": "2021-04-13 08:49:23",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "南方电网数字传媒科技有限公司网络直播互动辅助服务项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200286578.jhtml"
+}

@@ -1,0 +1,29 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "bdfbd3deb7ceb90edca9ce5618e0d8350a8767914018f31a271a1005c88f04a9",
+  "channel": "非招标公告",
+  "date": "2022-02-24",
+  "numbers": [
+    "0006200000087944"
+  ],
+  "org": "调峰调频发电公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价( 万元)",
+        "value_text": "/"
+      },
+      "name": "储能电站生产运行辅助服务项目"
+    }
+  ],
+  "published_at": "2022-02-24 17:48:10",
+  "stage": "非招标采购",
+  "stage_group": "0006200000087944|非招标采购",
+  "title": "南方电网调峰调频（广东）储能科技有限公司储能电站生产运行辅助服务项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200305959.jhtml"
+}

@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "38458a5731bb464dd32bda52b0d9bc34ebae0ac49bdc48827ea98cc6f2052a0d",
+  "channel": "招标公告",
+  "date": "2023-09-20",
+  "numbers": [
+    "CG0000022001615075"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "139.65"
+      },
+      "name": "标包1：南网总调生产科研基地自动化机房扩容改造（工程实施部分）"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "403.57"
+      },
+      "name": "标包2：南网总调生产科研基地自动化机房扩容改造（设备采购部分）"
+    }
+  ],
+  "published_at": "2023-09-20 15:15:55",
+  "stage": "招标",
+  "stage_group": "CG0000022001615075|招标",
+  "title": "南网总调生产科研基地自动化机房扩容改造招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200340733.jhtml"
+}

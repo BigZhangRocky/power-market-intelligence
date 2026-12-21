@@ -1,0 +1,25 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "9ed128211fe5ed77391e0ecf781a36b11bbafe665773253b62c6112831b0b49a",
+  "channel": "公示公告",
+  "date": "2025-11-06",
+  "numbers": [
+    "CG0000022002100816"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "name": "南方总调电力监控系统内部网络攻防演练服务（2025-2027年）"
+    },
+    {
+      "name": "南方总调电力监控系统网络安全物理抵近攻防演练及渗透测试（2025-2026年）"
+    }
+  ],
+  "published_at": "2025-11-06 11:03:43",
+  "stage": "中标",
+  "stage_group": "CG0000022002100816|中标",
+  "title": "南方总调电力监控系统内部网络攻防演练（2025-2027年）、网络安全物理抵近攻防演练及渗透测试（2025-2026年）技术服务项目中标公示",
+  "url": "https://www.bidding.csg.cn/zbhxrgs/1200412793.jhtml"
+}

@@ -1,0 +1,29 @@
+{
+  "archive_exact": [
+    "daily/procurement/2026/12/2026-12-09.md",
+    "indexes/2026/12/procurement.md"
+  ],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "d980c6ecdb1a3e45247e98c723ee3c6c87405873b048001e57a0f92878c571b1",
+  "channel": "招标公告",
+  "date": "2026-12-09",
+  "numbers": [
+    "CG0000022002444542"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "587.07"
+      },
+      "name": "南方总调电力通信网智能监控技术研究与示范项目（课题1：大小模型协同及模型构建关键技术研究与示范）"
+    }
+  ],
+  "published_at": "2026-12-09 11:02:04",
+  "stage": "招标",
+  "stage_group": "CG0000022002444542|招标",
+  "title": "南方总调电力通信网智能监控技术研究与示范项目（课题1：大小模型协同及模型构建关键技术研究与示范）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200453705.jhtml"
+}

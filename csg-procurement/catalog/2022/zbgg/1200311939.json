@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "ee22f00887d63a79c91293771363612bda9ffcec1aed9540914f4d851f18357c",
+  "channel": "招标公告",
+  "date": "2022-06-16",
+  "numbers": [
+    "0002200000089011",
+    "00022000000890111"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "268.2"
+      },
+      "name": "电网安全风险实时仿真平台研发"
+    }
+  ],
+  "published_at": "2022-06-16 11:59:49",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南网科研院电网安全风险实时仿真平台研发(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200311939.jhtml"
+}

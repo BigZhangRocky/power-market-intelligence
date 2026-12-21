@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "9f08bd85b96aa3b5ece8469808d519da7489d2fead5f34189148f97b74817bfd",
+  "channel": "招标公告",
+  "date": "2022-06-16",
+  "numbers": [
+    "0002200000088713",
+    "00022000000887131"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "187"
+      },
+      "name": "新能源概率化电力电量平衡方法及仿真模块开发"
+    }
+  ],
+  "published_at": "2022-06-16 12:02:10",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南网科研院新能源概率化电力电量平衡方法及仿真模块开发(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200311940.jhtml"
+}

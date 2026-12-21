@@ -1,0 +1,29 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "ee125c2fd4b70144191b2c8f8fcac85e4533c292600300fc76774ef82edb89a8",
+  "channel": "非招标公告",
+  "date": "2021-07-06",
+  "numbers": [
+    "0006200000081044",
+    "00062000000810441"
+  ],
+  "org": "云南电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "40"
+      },
+      "name": "云南电力试验研究院带电作业检测辅助服务框架项目"
+    }
+  ],
+  "published_at": "2021-07-06 14:33:20",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "云南电网有限责任公司2021年授权云南电力试验研究院（集团）有限公司带电作业检测辅助服务框架项目(二次采购)采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200291932.jhtml"
+}

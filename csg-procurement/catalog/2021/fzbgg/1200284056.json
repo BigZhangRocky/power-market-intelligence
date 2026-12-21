@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "8d61e41c53828f2905d213816877ac0debb3684544478d333c9f05fa62915278",
+  "channel": "非招标公告",
+  "date": "2021-02-24",
+  "numbers": [
+    "00062000000797381"
+  ],
+  "org": "海南电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "2021年度采购业务辅助服务"
+    }
+  ],
+  "published_at": "2021-02-24 11:58:36",
+  "stage": "非招标采购",
+  "stage_group": "00062000000797381|非招标采购",
+  "title": "海南电网物资有限公司2021年度采购业务辅助服务公开竞争性谈判采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200284056.jhtml"
+}
