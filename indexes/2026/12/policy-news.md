@@ -126,3 +126,9 @@
 - ID/规范化键：https://drc.xizang.gov.cn/zwgk_1941/tz/202612/t20261217_573887.html；发布日期：2026-12-17；标题：西藏自治区发展和改革委员会关于进一步优化完善我区电价机制有关事项的通知；文号：未披露；阶段：正式发布；URL：https://drc.xizang.gov.cn/zwgk_1941/tz/202612/t20261217_573887.html；归档路径：daily/policy-news/2026/12/2026-12-20.md
 - ID/规范化键：https://www.cpnn.com.cn/news/dianli2023/202612/t20261215_1933299.html；发布日期：2026-12-15；标题：宁夏2027年中长期交易安排：小时级绿电、批零封顶与火电实时价格联动；文号：宁发改电力〔2026〕683号（转载文件文号待官方原件核验）；阶段：新闻进展；URL：https://www.cpnn.com.cn/news/dianli2023/202612/t20261215_1933299.html；归档路径：daily/policy-news/2026/12/2026-12-20.md
 - ID/规范化键：https://paper.people.com.cn/zgnyb/pc/content/202612/07/content_30195617.html；发布日期：2026-12-07（跨期补录）；标题：中国能源报独立采访：虚拟电厂分级入市与聚合单元边界；文号：未披露；阶段：新闻进展；URL：https://paper.people.com.cn/zgnyb/pc/content/202612/07/content_30195617.html；归档路径：daily/policy-news/2026/12/2026-12-20.md
+
+## 2026-12-21
+
+- ID/规范化键：https://www.ne21.com/news/show-237311.html；发布日期：2026-12-18（转载日期）；标题：广东2027年度中长期交易截至12月17日累计成交1225.126亿千瓦时；文号：未披露；阶段：新闻进展；URL：https://www.ne21.com/news/show-237311.html；归档路径：daily/policy-news/2026/12/2026-12-21.md
+- ID/规范化键：https://hzj.nea.gov.cn/xxgk/zcjd/202612/t20261212_314252.html；发布日期：2026-12-10（网页正文标注；补录）；标题：江西5.0版官方深度解读：新能源预测偏差反馈与市场力测试；文号：华中监能市场规〔2026〕120号（被解读文件）；阶段：新闻进展；URL：https://hzj.nea.gov.cn/xxgk/zcjd/202612/t20261212_314252.html；归档路径：daily/policy-news/2026/12/2026-12-21.md
+- ID/规范化键：政策|国家能源局华北监管局|华北监能市场〔2026〕306号|修订发布；发布日期：2026-11-19（官网公开；补录）；标题：华北区域并网运行及辅助服务管理实施细则（2026修订版）印发；文号：华北监能市场〔2026〕306号；阶段：修订发布；URL：https://hbj.nea.gov.cn/xxgk/fdzdgknr/scxxgk/202611/t20261119_312766.html；归档路径：daily/policy-news/2026/12/2026-12-21.md
