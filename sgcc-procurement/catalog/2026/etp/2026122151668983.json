@@ -1,0 +1,25 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "unsupported_public_control",
+  "awards": [],
+  "body_sha256": "02fc2a840411c615a220337aa09d711b52c9f9b9dd01db543477941aac4547b4",
+  "buyer": "南京南瑞新能源科技有限公司",
+  "channel": "doci-win",
+  "date": "2026-12-21",
+  "demand": [],
+  "lifecycle_key": "NARI-CNGS-H63-2026120401",
+  "notice_id": "2026122151668983",
+  "numbers": [
+    "NARI-CNGS-H63-2026120401"
+  ],
+  "org": "南京南瑞新能源科技有限公司",
+  "packages": [],
+  "published_at": "2026-12-21 09:52:18",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "中标或成交",
+  "title": "江苏电科院不同并网方式仿真验证技术平台全景监控系统-电力电子实时仿真器成交公告",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2026122151668983_2018060501171111"
+}

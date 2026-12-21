@@ -1,0 +1,38 @@
+{
+  "amount_fields": [],
+  "attachment": {
+    "bytes": 38722,
+    "filename": "采购公告.zip",
+    "members": [
+      {
+        "bytes": 40814,
+        "file": "江西现货市场评估监管辅助服务采购公告.docx",
+        "sha256": "0dbb19f3bf0f944e65195b6f3e7f6eacc3401f2cd656b5d7cbeda824f8263810",
+        "status": "parsed"
+      }
+    ],
+    "sha256": "81c6f9e0aeb843334babba33d0c123c6b9bbb02a55b7b482354ab527ee7f8f69",
+    "url": "https://sgccetp.com.cn/ecpwcmcore/index/downLoadBid?noticeId=2026122152644681&noticeDetId="
+  },
+  "attachment_notes": [],
+  "attachment_status": "downloaded",
+  "awards": [],
+  "body_sha256": "6f7c0acd1730027fe769a5e6f62246e83a5a6518cc4ad4ebf8840a842423586b",
+  "buyer": "国电南瑞南京控制系统有限公司",
+  "channel": "doci-bid",
+  "date": "2026-12-21",
+  "demand": [],
+  "lifecycle_key": "NARI-DWGS-D30-202612505",
+  "notice_id": "2026122152644681",
+  "numbers": [
+    "NARI-DWGS-D30-202612505"
+  ],
+  "org": "国电南瑞电网分公司",
+  "packages": [],
+  "published_at": "2026-12-21",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "招标或采购",
+  "title": "江西现货市场评估监管辅助服务",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-bid/2026122152644681_2018032900295987"
+}

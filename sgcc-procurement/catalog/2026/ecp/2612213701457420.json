@@ -1,0 +1,67 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "not_offered",
+  "awards": [
+    {
+      "分标名称": "辅助设备",
+      "分标编号": "362603-9011",
+      "包号": "包1",
+      "项目单位": "北京电力交易中心有限公司"
+    },
+    {
+      "分标名称": "辅助设备",
+      "分标编号": "362603-9011",
+      "包号": "包2",
+      "项目单位": "北京电力交易中心有限公司"
+    }
+  ],
+  "body_sha256": "979807c8031b0ffc69136a8b26142e8d699921c8fd4aad40b50778b5fded8f66",
+  "buyer": "北京电力交易中心有限公司",
+  "channel": "doci-win",
+  "date": "2026-12-21",
+  "demand": [],
+  "lifecycle_key": "0711-26OTL16033053",
+  "notice_id": "2612213701457420",
+  "numbers": [
+    "0711-26OTL16033053"
+  ],
+  "org": "北京电力交易中心有限公司",
+  "packages": [
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [
+        "辅助设备"
+      ],
+      "lot_number": "362603-9011",
+      "package_name": "包1",
+      "package_numbers": [],
+      "project_units": [
+        "北京电力交易中心有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [
+        "辅助设备"
+      ],
+      "lot_number": "362603-9011",
+      "package_name": "包2",
+      "package_numbers": [],
+      "project_units": [
+        "北京电力交易中心有限公司"
+      ]
+    }
+  ],
+  "published_at": "2026-12-21 15:19:52",
+  "round": "未明示",
+  "source": "ecp",
+  "stage": "候选",
+  "title": "北京电力交易中心2026年第一次物资公开招标采购推荐的中标候选人公示",
+  "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2612213701457420_2018060501171107"
+}
