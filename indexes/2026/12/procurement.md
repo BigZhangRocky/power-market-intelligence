@@ -74,3 +74,14 @@
 - ID/规范化键：采购|https://www.bidding.csg.cn/zbgg/1200455220.jhtml；发布日期：2026-12-18；标题：南方电网人工智能科技有限公司配网规划第二批专项服务公开招标；项目编号：CG2100022002481093；阶段：招标；URL：https://www.bidding.csg.cn/zbgg/1200455220.jhtml；归档路径：daily/procurement/2026/12/2026-12-21.md
 - ID/规范化键：采购|https://www.bidding.csg.cn/zbhxrgs/1200455196.jhtml；发布日期：2026-12-18；标题：2027年南网电算工程公司（含代管公司）电力市场交易服务采购项目中标公示；项目编号：CG2100062002476036；阶段：成交候选人公示；URL：https://www.bidding.csg.cn/zbhxrgs/1200455196.jhtml；归档路径：daily/procurement/2026/12/2026-12-21.md
 - ID/规范化键：采购|https://www.bidding.csg.cn/zbhxrgs/1200455209.jhtml；发布日期：2026-12-18；标题：2027年南网电算工程公司（含代管公司）电力市场交易服务采购项目中止公告；项目编号：CG2100062002476036；阶段：中止（范围待核）；URL：https://www.bidding.csg.cn/zbhxrgs/1200455209.jhtml；归档路径：daily/procurement/2026/12/2026-12-21.md
+
+## 2026-12-22
+
+- ID/规范化键：采购|https://www.bidding.csg.cn/zbhxrgs/1200455434.jhtml；发布日期：2026-12-21；标题：南方区域电力辅助服务市场技术支持系统18项功能加装项目中标公示；项目编号：CG0000022002422943；阶段：中标候选人公示；URL：https://www.bidding.csg.cn/zbhxrgs/1200455434.jhtml；归档路径：daily/procurement/2026/12/2026-12-22.md
+- ID/规范化键：采购|https://www.bidding.csg.cn/zbhxrgs/1200455480.jhtml；发布日期：2026-12-21；标题：南方区域电力辅助服务市场技术支持系统18项功能加装项目中止公告；项目编号：CG0000022002422943；阶段：采购中止；URL：https://www.bidding.csg.cn/zbhxrgs/1200455480.jhtml；归档路径：daily/procurement/2026/12/2026-12-22.md
+- ID/规范化键：采购|https://www.bidding.csg.cn/zbhxrgs/1200455457.jhtml；发布日期：2026-12-21；标题：海南电力交易中心2026年第一批信息化框架（工单制）中标公示；项目编号：CG0700022002443083；阶段：中标候选人公示（含标包失败）；URL：https://www.bidding.csg.cn/zbhxrgs/1200455457.jhtml；归档路径：daily/procurement/2026/12/2026-12-22.md
+- ID/规范化键：采购|https://www.bidding.csg.cn/zbgg/1200455421.jhtml；发布日期：2026-12-21；标题：海南电网2027-2028年调度专业生产类项目可研、勘察设计框架公开招标；项目编号：CG0700022002445620；阶段：公开招标；URL：https://www.bidding.csg.cn/zbgg/1200455421.jhtml；归档路径：daily/procurement/2026/12/2026-12-22.md
+- ID/规范化键：采购|https://www.bidding.csg.cn/zbhxrgs/1200455405.jhtml；发布日期：2026-12-21；标题：广西电网调度控制中心2026年第二批系统运行专业保护自动化装置原屏改造总承包等2个项目中标公告；项目编号：CG0400022002396734；阶段：最终中标；URL：https://www.bidding.csg.cn/zbhxrgs/1200455405.jhtml；归档路径：daily/procurement/2026/12/2026-12-22.md
+- ID/规范化键：采购|https://www.bidding.csg.cn/fzbgg/1200455528.jhtml；发布日期：2026-12-21；标题：广东电力交易中心2027-2029年手机号三验真接入服务（二次采购）；项目编号：CG0300062002464559；阶段：公开谈判（二次采购）；URL：https://www.bidding.csg.cn/fzbgg/1200455528.jhtml；归档路径：daily/procurement/2026/12/2026-12-22.md
+- ID/规范化键：采购|https://www.bidding.csg.cn/zbhxrgs/1200455369.jhtml；发布日期：2026-12-21；标题：南网人工智能公司大模型训练推理算力租赁服务澄清公告（一）；项目编号：CG2100022002481066；阶段：变更/澄清；URL：https://www.bidding.csg.cn/zbhxrgs/1200455369.jhtml；归档路径：daily/procurement/2026/12/2026-12-22.md
+- ID/规范化键：采购|https://www.bidding.csg.cn/zbhxrgs/1200455544.jhtml；发布日期：2026-12-22；标题：汕尾供电局县域配网故障智能研判与跨域协同管理咨询服务项目中标公告；项目编号：CG0300022002425398；阶段：最终中标；URL：https://www.bidding.csg.cn/zbhxrgs/1200455544.jhtml；归档路径：daily/procurement/2026/12/2026-12-22.md
