@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "c05d71fb208903f303b8af1ef46646d0ad7e3a4779e78bcb4f41c1ed0471b0bf",
+  "channel": "招标公告",
+  "date": "2022-10-10",
+  "numbers": [
+    "0002200000091476",
+    "00022000000914761"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "160"
+      },
+      "name": "变压器负荷能力数值仿真模型研究"
+    }
+  ],
+  "published_at": "2022-10-10 15:50:17",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南网科研院变压器负荷能力数值仿真模型研究招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200319225.jhtml"
+}

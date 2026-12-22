@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "2cfaeb6712473c03476e318f0de0a0b744f5beac1b3b3dc19fb2f900e00380b7",
+  "channel": "招标公告",
+  "date": "2022-11-16",
+  "numbers": [
+    "CG1500022001541701",
+    "CG15000220015417011"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "96"
+      },
+      "name": "南网科研院多能源配电网真型仿真实验室方案设计与模块调试"
+    }
+  ],
+  "published_at": "2022-11-16 15:18:18",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南网科研院多能源配电网真型仿真实验室方案设计与模块调试招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200322110.jhtml"
+}

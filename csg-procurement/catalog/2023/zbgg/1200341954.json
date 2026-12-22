@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "e389f4ec58e07bba0dc3f9c98ffec24ba0ba9dcd89747b531e220402589a9d5e",
+  "channel": "招标公告",
+  "date": "2023-10-12",
+  "numbers": [
+    "CG0000022001632562"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "387.06"
+      },
+      "name": "软件安全管控中心功能建设与可信防御组件加装"
+    }
+  ],
+  "published_at": "2023-10-12 17:37:22",
+  "stage": "招标",
+  "stage_group": "CG0000022001632562|招标",
+  "title": "南网总调软件安全管控中心功能建设与可信组件加装项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200341954.jhtml"
+}

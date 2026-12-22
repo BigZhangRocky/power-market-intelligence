@@ -1,0 +1,40 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "66597a5614330cdd972787f8ba39963747158bcd7f6d98c13385f968d51314db",
+  "channel": "招标公告",
+  "date": "2025-04-22",
+  "numbers": [
+    "CG2100022002049058"
+  ],
+  "org": "南方电网数字电网研究院股份有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "详见报价表"
+      },
+      "name": "标包1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "详见报价表"
+      },
+      "name": "标包2"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "详见报价表"
+      },
+      "name": "标包3"
+    }
+  ],
+  "published_at": "2025-04-22 17:22:59",
+  "stage": "招标",
+  "stage_group": "CG2100022002049058|招标",
+  "title": "2025年南方电网人工智能科技有限公司算法研发专业劳务服务框架采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200392136.jhtml"
+}

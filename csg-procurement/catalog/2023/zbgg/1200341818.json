@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "4db8156043e35cd3bbe90b2a37944e5c86bd8ca24e8d2faaf16605bf24451441",
+  "channel": "招标公告",
+  "date": "2023-10-11",
+  "numbers": [
+    "CG0000022001629454"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "296.69"
+      },
+      "name": "南网总调网络约束自动辨识和辅助校核功能开发项目"
+    }
+  ],
+  "published_at": "2023-10-11 10:32:48",
+  "stage": "招标",
+  "stage_group": "CG0000022001629454|招标",
+  "title": "南网总调网络约束自动辨识和辅助校核功能开发项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200341818.jhtml"
+}

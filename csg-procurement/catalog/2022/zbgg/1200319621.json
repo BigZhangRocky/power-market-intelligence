@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "867d70550c861ba2227696e5684ad93f4b054fd50c5abc74f4a8e68550ea2391",
+  "channel": "招标公告",
+  "date": "2022-10-14",
+  "numbers": [
+    "CG0200022001538872"
+  ],
+  "org": "调峰调频发电公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "调峰调频公司可变速抽水蓄能机组实时仿真计算系统采购项目"
+    }
+  ],
+  "published_at": "2022-10-14 17:19:22",
+  "stage": "招标",
+  "stage_group": "CG0200022001538872|招标",
+  "title": "调峰调频公司2022年可变速抽水蓄能机组实时仿真计算系统采购公开招标项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200319621.jhtml"
+}

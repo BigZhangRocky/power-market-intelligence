@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "c668ee95924b4f0722fdd080ae382b549f374a6d3b9ffe56b56e760bcba6b848",
+  "channel": "招标公告",
+  "date": "2022-11-09",
+  "numbers": [
+    "0002200000091670",
+    "00022000000916701"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "102"
+      },
+      "name": "湾区外环交流通道与背靠背及近区直流协调控制技术研究及仿真测试验证"
+    }
+  ],
+  "published_at": "2022-11-09 16:45:34",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南网科研院湾区外环交流通道与背靠背及近区直流协调控制技术研究及仿真测试验证招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200321599.jhtml"
+}

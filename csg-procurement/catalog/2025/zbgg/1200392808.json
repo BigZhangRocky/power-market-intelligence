@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "67eb14f248a89b2c14bb5febed86ca0523b976ec5a5edbba6eb4061ae68161d3",
+  "channel": "招标公告",
+  "date": "2025-04-29",
+  "numbers": [
+    "CG2100022002054809"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "93.00"
+      },
+      "name": "2025年南方电网数字平台科技（广东）有限公司人工智能管理可视化大屏开发实施服务采购项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "68.00"
+      },
+      "name": "2025年南方电网数字平台科技（广东）有限公司RPA开发组件功能优化提升服务采购项目"
+    }
+  ],
+  "published_at": "2025-04-29 17:25:49",
+  "stage": "招标",
+  "stage_group": "CG2100022002054809|招标",
+  "title": "2025年南方电网数字平台科技（广东）有限公司人工智能配套功能优化提升服务采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200392808.jhtml"
+}

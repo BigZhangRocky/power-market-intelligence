@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "dc168c69a8f9428d8319efae5168a4b6c70b20703f6bcfcf70bb35feacdedf36",
+  "channel": "招标公告",
+  "date": "2022-10-18",
+  "numbers": [
+    "0002200000091510",
+    "00022000000915101"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "280.25"
+      },
+      "name": "南网科研院图形化新型电力系统跨平台建模仿真软件研发"
+    }
+  ],
+  "published_at": "2022-10-18 11:11:18",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南网科研院图形化新型电力系统跨平台建模仿真软件研发招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200319782.jhtml"
+}

@@ -1,0 +1,47 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "c26890124025deac35cb19da42029ef91e31a1abc4923acbeedf4fd6ed86c5a3",
+  "channel": "招标公告",
+  "date": "2023-12-05",
+  "numbers": [
+    "CG2700022001642315"
+  ],
+  "org": "广州供电局",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "2361.69"
+      },
+      "name": "标包1：供应链中心2024-2025年第三方值守配送及仓库辅助服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "906.03"
+      },
+      "name": "标包1：供应链中心2024-2025年第三方逆向工作辅助服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "详见附表"
+      },
+      "name": "标包1：直属各区局"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "详见附表"
+      },
+      "name": "标包2：输电一所、输电二所、变电一所、变电二所、变电三所、通信中心、培评中心、试研院、综合服务中心、系统运行部"
+    }
+  ],
+  "published_at": "2023-12-05 16:17:58",
+  "stage": "招标",
+  "stage_group": "CG2700022001642315|招标",
+  "title": "广州供电局2024-2025年第三方运输配送及仓库辅助服务项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200346547.jhtml"
+}

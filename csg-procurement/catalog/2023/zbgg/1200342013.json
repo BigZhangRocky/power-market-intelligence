@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "cb2bc20fa966218bb95294fe105ce120eb36c31e7b703823264029f94a6597e4",
+  "channel": "招标公告",
+  "date": "2023-10-13",
+  "numbers": [
+    "CG0000022001632771"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "251.68"
+      },
+      "name": "南网总调移动介质统一摆渡平台"
+    }
+  ],
+  "published_at": "2023-10-13 14:21:58",
+  "stage": "招标",
+  "stage_group": "CG0000022001632771|招标",
+  "title": "南网总调移动介质统一摆渡平台加装项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200342013.jhtml"
+}

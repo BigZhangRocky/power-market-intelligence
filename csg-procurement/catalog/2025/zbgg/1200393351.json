@@ -1,0 +1,57 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "b6861e43a3f6673f36042368a3f49cde29127b65cd9ccb77b4ddbf0cc145dd5a",
+  "channel": "招标公告",
+  "date": "2025-05-08",
+  "numbers": [
+    "CG2100022002057641"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "78.12"
+      },
+      "name": "新能源场站监控一体化系统模块采购"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "119.98"
+      },
+      "name": "新能源交易辅助决策模型模块采购"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "168"
+      },
+      "name": "碳排放动态预测与辅助分析"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "96"
+      },
+      "name": "重点行业碳排放认证与辅助分析"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "179"
+      },
+      "name": "重点行业电碳大模型技术研究"
+    }
+  ],
+  "published_at": "2025-05-08 15:55:06",
+  "stage": "招标",
+  "stage_group": "CG2100022002057641|招标",
+  "title": "2025年南方电网人工智能科技有限公司绿色能源业务第三批服务类专项采购招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200393351.jhtml"
+}

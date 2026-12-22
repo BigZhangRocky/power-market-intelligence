@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "e58112b7f8090df93b21456fdadad49bcb18058f2af33c9c324c271c90e2bca0",
+  "channel": "招标公告",
+  "date": "2023-10-12",
+  "numbers": [
+    "CG0000022001632595"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "377.64"
+      },
+      "name": "南网总调网络安全统一密码服务平台设施加装采购项目"
+    }
+  ],
+  "published_at": "2023-10-12 17:50:48",
+  "stage": "招标",
+  "stage_group": "CG0000022001632595|招标",
+  "title": "南网总调网络安全统一密码服务平台设施加装项目（一期）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200341956.jhtml"
+}

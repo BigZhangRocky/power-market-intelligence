@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "7ea3f6d07a07793bbe82a04a7152b95495e14cdf9581f5f167d1bfd1044a5c51",
+  "channel": "招标公告",
+  "date": "2023-09-27",
+  "numbers": [
+    "CG0000022001594998"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "247"
+      },
+      "name": "南网总调调度实时运行业务辅助校核功能加装"
+    }
+  ],
+  "published_at": "2023-09-27 16:34:18",
+  "stage": "招标",
+  "stage_group": "CG0000022001594998|招标",
+  "title": "南网总调调度实时运行业务辅助校核功能加装项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200341261.jhtml"
+}

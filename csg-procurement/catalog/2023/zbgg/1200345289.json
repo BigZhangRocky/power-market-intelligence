@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "badba8f843bede6e771c9fc7bf8efdbab01e97d7798724a5b02c513bf99f3218",
+  "channel": "招标公告",
+  "date": "2023-11-21",
+  "numbers": [
+    "CG0200022001646845"
+  ],
+  "org": "南方电网储能股份有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "6296.829"
+      },
+      "name": "修试、运行公司2023-2025年设备运维、生产运行辅助服务（广蓄、惠蓄）"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "580"
+      },
+      "name": "海南蓄能发电有限公司2023-2025年设备运维辅助服务"
+    }
+  ],
+  "published_at": "2023-11-21 16:28:57",
+  "stage": "招标",
+  "stage_group": "CG0200022001646845|招标",
+  "title": "南网储能公司2023-2025年蓄能电厂设备运维、生产运行辅助服务公开招标项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200345289.jhtml"
+}

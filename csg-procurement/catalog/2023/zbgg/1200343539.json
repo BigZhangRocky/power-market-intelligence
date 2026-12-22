@@ -1,0 +1,40 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "8293d38c53e5ebe541bf158bae95ddd4a9dd5ab51fcb1bb466413bf5fffc52c5",
+  "channel": "招标公告",
+  "date": "2023-11-01",
+  "numbers": [
+    "CG0000022001632123"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "330.4"
+      },
+      "name": "标包1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "141.6"
+      },
+      "name": "标包2"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "23"
+      },
+      "name": "标包1"
+    }
+  ],
+  "published_at": "2023-11-01 17:24:31",
+  "stage": "招标",
+  "stage_group": "CG0000022001632123|招标",
+  "title": "南网总调2024-2025年度生产技改项目可研编制、勘察设计及设计评审框架采购招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200343539.jhtml"
+}

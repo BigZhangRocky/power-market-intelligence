@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "b8165ae2491d294f7ba2969da37785a75dcd01e35baef8962c1a77f33c81ba8d",
+  "channel": "招标公告",
+  "date": "2023-12-19",
+  "numbers": [
+    "CG0000022001631218"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "8.52"
+      },
+      "name": "标包1：南网总调二次值班室及自动化机房开发室配套设施改造（工程施工）"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "105.66"
+      },
+      "name": "标包2：南网总调二次值班室及自动化机房开发室配套设施改造（设备采购）"
+    }
+  ],
+  "published_at": "2023-12-19 10:26:28",
+  "stage": "招标",
+  "stage_group": "CG0000022001631218|招标",
+  "title": "南网总调二次值班室及自动化机房开发室配套设施改造(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200347843.jhtml"
+}

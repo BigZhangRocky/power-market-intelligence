@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "305ca3e5400b701de1354f05048168000ce7c6a9b4b427bdd1044baa11100db9",
+  "channel": "招标公告",
+  "date": "2025-04-29",
+  "numbers": [
+    "CG2100022002024456"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "59"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "59"
+      },
+      "name": "分布式互动资源调控技术研究、算法设计及仿真建模技术服务"
+    }
+  ],
+  "published_at": "2025-04-29 17:05:16",
+  "stage": "招标",
+  "stage_group": "CG2100022002024456|招标",
+  "title": "2025年南方电网人工智能科技有限公司绿色能源业务第一批服务类专项采购(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200392803.jhtml"
+}

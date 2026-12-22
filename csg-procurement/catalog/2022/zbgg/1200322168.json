@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "5de5be3104435917c83c48d1c8a16e3579e9ee592dc9a29a2c22dd71c2a3307d",
+  "channel": "招标公告",
+  "date": "2022-11-17",
+  "numbers": [
+    "CG1500022001544519",
+    "CG15000220015445191"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "435"
+      },
+      "name": "南网科研院含大规模分布式电源配电网自动化建模与多速率仿真技术项目"
+    }
+  ],
+  "published_at": "2022-11-17 09:45:06",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南网科研院含大规模分布式电源配电网自动化建模与多速率仿真技术项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200322168.jhtml"
+}

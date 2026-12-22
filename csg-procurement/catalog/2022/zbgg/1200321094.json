@@ -1,0 +1,41 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "c4dfc10d0e4432dc2655d9d0a2aaaf7d89c93a3452a2e2f629fcc52cb8bc3053",
+  "channel": "招标公告",
+  "date": "2022-11-03",
+  "numbers": [
+    "CG0900022001531896",
+    "CG09000220015318961"
+  ],
+  "org": "深圳供电局有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "LED大屏幕"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "视频会议系统"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "114.2497"
+      },
+      "name": "信息机房系统"
+    }
+  ],
+  "published_at": "2022-11-03 16:32:19",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "深圳供电局有限公司2022年RFID门禁控制系统等、门禁系统（电缆隧道）、LED大屏幕、视频会议系统、信息机房系统、坐席配套设备、变电站综合仿真培训系统7个标的专项招标(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200321094.jhtml"
+}

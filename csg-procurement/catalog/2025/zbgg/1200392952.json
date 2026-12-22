@@ -1,0 +1,195 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "c0d763e1e218c274d65d07fbf08577b2dfbfdbf5ac1bb692c591fdebd35b0fff",
+  "channel": "招标公告",
+  "date": "2025-04-30",
+  "numbers": [
+    "CG2700022001986205"
+  ],
+  "org": "广州供电局",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "460.7157"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "460.7157"
+      },
+      "name": "数字技术平台适应性改造（共库、算法实验区、算法OTA下发等能力建设）"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "140.74"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "140.74"
+      },
+      "name": "数字化工具运营支持"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "140.34"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "140.34"
+      },
+      "name": "自助分析平台升级改造"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "169.9"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "169.9"
+      },
+      "name": "数字运营适应性改造（工会管理应用一期）建设项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "248.7199"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "248.7199"
+      },
+      "name": "数据安全管理（数据安全运营服务平台建设）"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "286.14"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "286.14"
+      },
+      "name": "标包1：III区数据中心开发及实施"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "173.6"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "173.6"
+      },
+      "name": "标包2：IV区数据中心能力升级软件采购项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "278.76"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "278.76"
+      },
+      "name": "数字技术平台适应性改造（地址数据融合及用电场景建设）"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "301.09"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "301.09"
+      },
+      "name": "数字运营适应性改造（科技创新数字化监测应用二期）建设"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "582.12"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "582.12"
+      },
+      "name": "市政交互平台能力升级"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "57.56"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "57.56"
+      },
+      "name": "穗智管“智慧电力”应用适配改造开发及实施"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "163.38"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "163.38"
+      },
+      "name": "数据资产运营-（2025年元数据治理提升）项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "227.9936"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "227.9936"
+      },
+      "name": "数字运营适应性改造（数字电网体验中心实施V3.0）"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "338.184"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "338.184"
+      },
+      "name": "数据资产运营能力提升与配套服务（业务范围1）与报表建模与接口共享实施"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "227.0176"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "227.0176"
+      },
+      "name": "数据资产运营能力提升配套服务（业务范围2）"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "201.84"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "201.84"
+      },
+      "name": "电碳协同运营服务"
+    }
+  ],
+  "published_at": "2025-04-30 16:18:35",
+  "stage": "招标",
+  "stage_group": "CG2700022001986205|招标",
+  "title": "2025年广州供电局数据要素运营、数据中心及平台工具、人工智能平台能力提升、对接数字政府及综合域数字化建设等信息化项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200392952.jhtml"
+}

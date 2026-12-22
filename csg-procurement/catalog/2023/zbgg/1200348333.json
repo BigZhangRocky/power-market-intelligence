@@ -1,0 +1,55 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "3ab4dea21459e48512111c441632a4441aaf4dfd6d97c7002382c05c9acb847e",
+  "channel": "招标公告",
+  "date": "2023-12-25",
+  "numbers": [
+    "CG1300022001624306",
+    "CG13000220016243061"
+  ],
+  "org": "南方电网数字传媒科技有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "详见报价表"
+      },
+      "name": "品牌建设咨询辅助服务标包1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "详见报价表"
+      },
+      "name": "品牌建设咨询辅助服务标包2"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "详见报价表"
+      },
+      "name": "品牌建设咨询辅助服务标包3"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "详见报价表"
+      },
+      "name": "南方电网CIS系统建设咨询辅助服务标包1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "详见报价表"
+      },
+      "name": "南方电网CIS系统建设咨询辅助服务标包2"
+    }
+  ],
+  "published_at": "2023-12-25 09:20:17",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南方电网数字传媒科技有限公司品牌建设咨询辅助服务项目框架招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200348333.jhtml"
+}

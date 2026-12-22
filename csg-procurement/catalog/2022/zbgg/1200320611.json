@@ -1,0 +1,34 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "fa723f776bfa6609b4fa2777272d4f111d60d0542f783169fd4cadfc8af5aa5d",
+  "channel": "招标公告",
+  "date": "2022-10-28",
+  "numbers": [
+    "0002200000091516",
+    "00022000000915161"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "405"
+      },
+      "name": "基于集中式紧耦合架构的电磁暂态实时仿真关键组件选型及样机研发"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "315"
+      },
+      "name": "基于分布式互联架构的电磁暂态实时仿真关键组件选型及样机研发"
+    }
+  ],
+  "published_at": "2022-10-28 11:31:04",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南网科研院基于高性能计算的电磁暂态实时仿真关键组件选型及样机研发招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200320611.jhtml"
+}

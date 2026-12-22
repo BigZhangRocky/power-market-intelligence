@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "e385d5bccd0c7a63992cbd95683d8fd3f000d1e2bfdd1d4d93e90f3447da6b05",
+  "channel": "招标公告",
+  "date": "2023-11-29",
+  "numbers": [
+    "CG3800022001645635",
+    "CG38000220016456351"
+  ],
+  "org": "南方电网产业投资集团有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "详见报价表"
+      },
+      "name": "南方电网通用航空服务有限公司2024年数据分析及信息技术业务辅助服务外委框架采购项目"
+    }
+  ],
+  "published_at": "2023-11-29 16:44:05",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南方电网通用航空服务有限公司2024年数据分析及信息技术业务辅助服务框架采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200345997.jhtml"
+}

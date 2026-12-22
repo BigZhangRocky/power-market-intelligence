@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "bf27f2dce97e5ac176661553636f610d0771d7fee51a2732e844193e86fb99d7",
+  "channel": "非招标公告",
+  "date": "2025-11-20",
+  "numbers": [
+    "CG1500062002198381"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "160"
+      },
+      "name": "电力人工智能大模型评估数据增强与防护关键技术研究"
+    }
+  ],
+  "published_at": "2025-11-20 17:08:10",
+  "stage": "非招标采购",
+  "stage_group": "CG1500062002198381|非招标采购",
+  "title": "南网科研院电力人工智能大模型评估数据增强与防护关键技术研究公开谈判采购项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200414820.jhtml"
+}

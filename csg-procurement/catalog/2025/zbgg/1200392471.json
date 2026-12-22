@@ -1,0 +1,36 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "51181a092d6952892ce262da6efb980e61e69f44b0eeeb3186e84b029bc28ba7",
+  "channel": "招标公告",
+  "date": "2025-04-25",
+  "numbers": [
+    "CG2100022002049564"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "67"
+      },
+      "name": "2025年人工智能公司自主巡检无人机设备系统研制开发及部署实施项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "163.8"
+      },
+      "name": "2025年人工智能公司覆冰监测设备研制及部署实施项目"
+    }
+  ],
+  "published_at": "2025-04-25 18:30:47",
+  "stage": "招标",
+  "stage_group": "CG2100022002049564|招标",
+  "title": "2025年南方电网人工智能科技有限公司室内GIS巡检无人机及覆冰监测装置采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200392471.jhtml"
+}

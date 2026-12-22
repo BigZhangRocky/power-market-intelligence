@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "9fcf8fcd4558f0eeb1ea03e00dcd61f51530840fb5866fa6be597ebea28702dd",
+  "channel": "招标公告",
+  "date": "2022-10-09",
+  "numbers": [
+    "0002200000091523",
+    "00022000000915231"
+  ],
+  "org": "南方电网数字电网研究院有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "106.46"
+      },
+      "name": "配电物联融合终端配套终端采集监测与人机交互功能、工装器具研发及仿真测试平台研究"
+    }
+  ],
+  "published_at": "2022-10-09 09:41:40",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "2022年南网数研院配电物联融合终端配套终端采集监测与人机交互功能、工装器具研发及仿真测试平台研究招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200319053.jhtml"
+}

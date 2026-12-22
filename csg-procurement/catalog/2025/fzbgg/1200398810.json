@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "d8763420a5bfb6d29800f3390f6c723c8c95adce0dbf7d11b8a679b06339f41d",
+  "channel": "非招标公告",
+  "date": "2025-06-30",
+  "numbers": [
+    "CG2100062002099721"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "300"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "300"
+      },
+      "name": "2025年世界人工智能大会论坛及服务保障采购项目"
+    }
+  ],
+  "published_at": "2025-06-30 17:47:38",
+  "stage": "非招标采购",
+  "stage_group": "CG2100062002099721|非招标采购",
+  "title": "2025年南方电网人工智能科技有限公司世界人工智能大会论坛及服务保障采购项目采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200398810.jhtml"
+}

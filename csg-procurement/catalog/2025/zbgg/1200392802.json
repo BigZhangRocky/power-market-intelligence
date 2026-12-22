@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "c1bed1ea7bc4ad29104181b0d8ddf49b45a99d0651c33cb81bda1f04fb770d14",
+  "channel": "招标公告",
+  "date": "2025-04-29",
+  "numbers": [
+    "CG2100022002024239"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "12"
+      },
+      "name": "硬件装置及软件平台第三方检测技术服务采购项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "9"
+      },
+      "name": "新能源场站快速功率控制装置第三方型式检测技术服务采购项目"
+    }
+  ],
+  "published_at": "2025-04-29 17:04:43",
+  "stage": "招标",
+  "stage_group": "CG2100022002024239|招标",
+  "title": "2025年南方电网人工智能科技有限公司绿色能源业务第二批服务类专项采购(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200392802.jhtml"
+}

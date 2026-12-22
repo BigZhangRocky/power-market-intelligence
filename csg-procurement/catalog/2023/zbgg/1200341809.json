@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "0e3f31fb0a4df0b2a3ee3a8920ebaf017512ab31bf5077e38aa8bc54257042cc",
+  "channel": "招标公告",
+  "date": "2023-10-11",
+  "numbers": [
+    "CG0000022001632747"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "184.5446"
+      },
+      "name": "南网总调220kV母线负荷预测系统（主备调）母线负荷预测对象管理等3项功能加装"
+    }
+  ],
+  "published_at": "2023-10-11 09:27:02",
+  "stage": "招标",
+  "stage_group": "CG0000022001632747|招标",
+  "title": "南网总调220kV母线负荷预测系统（主备调）母线负荷预测对象管理等3项功能加装招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200341809.jhtml"
+}

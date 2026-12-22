@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "64df1df5d5cdd73a3dce3a2b6e6d4449b053426e59956bcc4c1a59382ebbbd3c",
+  "channel": "招标公告",
+  "date": "2023-12-06",
+  "numbers": [
+    "CG3800022001639645"
+  ],
+  "org": "南方电网产业投资集团有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "870"
+      },
+      "name": "标包1：深圳市宝安、光明、南山、福田、龙华、罗湖区"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "580"
+      },
+      "name": "标包2：深圳市龙岗、盐田、坪山、大鹏、深汕区"
+    }
+  ],
+  "published_at": "2023-12-06 17:02:29",
+  "stage": "招标",
+  "stage_group": "CG3800022001639645|招标",
+  "title": "南方电网电动汽车服务有限公司受托运维充电场站2024年运维辅助服务项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200346653.jhtml"
+}

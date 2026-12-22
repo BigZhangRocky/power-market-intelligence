@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "0b94afb3d39911fbc0c46a99162bad397b72cf045eb2f923938ee8d26b77a0b1",
+  "channel": "公示公告",
+  "date": "2026-01-08",
+  "numbers": [
+    "CG0500062002188790"
+  ],
+  "org": "昆明电力交易中心",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "18"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "18"
+      },
+      "name": "包1：出版服务"
+    }
+  ],
+  "published_at": "2026-01-08 16:56:01",
+  "stage": "公示",
+  "stage_group": "CG0500062002188790|公示",
+  "title": "昆明电力交易中心有限责任公司2025年新型电力系统下日前电力市场机制研究与实践服务专项采购（标2包1两次公开询比失败转直接采购）直接采购公示",
+  "url": "https://www.bidding.csg.cn/zbhxrgs/1200420660.jhtml"
+}

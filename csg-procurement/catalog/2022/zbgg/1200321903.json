@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "2df0168f1fc7a913549d2c96810357fc9583eded3f1f83d83ef7ad4207c537e6",
+  "channel": "招标公告",
+  "date": "2022-11-14",
+  "numbers": [
+    "CG0000022001543452"
+  ],
+  "org": "中国南方电网有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "120"
+      },
+      "name": "电磁暂态仿真并行计算架构与算法研究"
+    }
+  ],
+  "published_at": "2022-11-14 17:10:31",
+  "stage": "招标",
+  "stage_group": "CG0000022001543452|招标",
+  "title": "电磁暂态仿真并行计算架构与算法研究招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200321903.jhtml"
+}
