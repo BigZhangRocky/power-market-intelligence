@@ -132,3 +132,12 @@
 - ID/规范化键：https://www.ne21.com/news/show-237311.html；发布日期：2026-12-18（转载日期）；标题：广东2027年度中长期交易截至12月17日累计成交1225.126亿千瓦时；文号：未披露；阶段：新闻进展；URL：https://www.ne21.com/news/show-237311.html；归档路径：daily/policy-news/2026/12/2026-12-21.md
 - ID/规范化键：https://hzj.nea.gov.cn/xxgk/zcjd/202612/t20261212_314252.html；发布日期：2026-12-10（网页正文标注；补录）；标题：江西5.0版官方深度解读：新能源预测偏差反馈与市场力测试；文号：华中监能市场规〔2026〕120号（被解读文件）；阶段：新闻进展；URL：https://hzj.nea.gov.cn/xxgk/zcjd/202612/t20261212_314252.html；归档路径：daily/policy-news/2026/12/2026-12-21.md
 - ID/规范化键：政策|国家能源局华北监管局|华北监能市场〔2026〕306号|修订发布；发布日期：2026-11-19（官网公开；补录）；标题：华北区域并网运行及辅助服务管理实施细则（2026修订版）印发；文号：华北监能市场〔2026〕306号；阶段：修订发布；URL：https://hbj.nea.gov.cn/xxgk/fdzdgknr/scxxgk/202611/t20261119_312766.html；归档路径：daily/policy-news/2026/12/2026-12-21.md
+
+## 2026-12-22
+
+- ID/规范化键：https://www.nea.gov.cn/20261221/c8932da61d244c9e81ce4a5cf870e260/c.html；发布日期：2026-12-21；标题：国家能源局修订印发《电力并网运行管理规定》；文号：未披露（官网索引号000019705/2026-000210，非文号）；阶段：修订发布；URL：https://www.nea.gov.cn/20261221/c8932da61d244c9e81ce4a5cf870e260/c.html；归档路径：daily/policy-news/2026/12/2026-12-22.md
+- ID/规范化键：https://www.nea.gov.cn/20261221/9d8d5a6c1f8b44f0869e19ae0ebea989/c.html；发布日期：2026-12-21；标题：国家能源局通报六起电力市场典型违规案件；文号：未披露（官网索引号000019705/2026-000209）；阶段：新闻进展；URL：https://www.nea.gov.cn/20261221/9d8d5a6c1f8b44f0869e19ae0ebea989/c.html；归档路径：daily/policy-news/2026/12/2026-12-22.md
+- ID/规范化键：https://www.ndrc.gov.cn/xwdt/dt/dfdt/202612/t20261221_1410732.html；发布日期：2026-12-21（国家发改委转载日期）；标题：宁夏召开2027年电力市场建设工作会议并宣贯交易安排；文号：未披露；阶段：新闻进展；URL：https://www.ndrc.gov.cn/xwdt/dt/dfdt/202612/t20261221_1410732.html；归档路径：daily/policy-news/2026/12/2026-12-22.md
+- ID/规范化键：https://www.cpnn.com.cn/news/dfny/202612/t20261221_1934324.html；发布日期：2026-12-21；标题：上海2027年直接交易规模预计650亿千瓦时，售电集中度逐月拦截；文号：未披露（关联沪经信运〔2026〕811号）；阶段：新闻进展；URL：https://www.cpnn.com.cn/news/dfny/202612/t20261221_1934324.html；归档路径：daily/policy-news/2026/12/2026-12-22.md
+- ID/规范化键：https://paper.people.com.cn/rmrb/pc/content/202612/21/content_30198064.html；发布日期：2026-12-21；标题：人民日报评论售电行业向专业交易和风控能力转型；文号：未披露；阶段：新闻进展；URL：https://paper.people.com.cn/rmrb/pc/content/202612/21/content_30198064.html；归档路径：daily/policy-news/2026/12/2026-12-22.md
+- ID/规范化键：https://news.iqilu.com/shandong/yuanchuang/2026/1219/5973005.shtml；发布日期：2026-12-19（补录）；标题：山东火电省间现货外送交易落地；文号：未披露；阶段：新闻进展；URL：https://news.iqilu.com/shandong/yuanchuang/2026/1219/5973005.shtml；归档路径：daily/policy-news/2026/12/2026-12-22.md
