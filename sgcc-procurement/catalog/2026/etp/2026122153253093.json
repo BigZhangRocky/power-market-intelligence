@@ -1,0 +1,25 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "unsupported_public_control",
+  "awards": [],
+  "body_sha256": "f627c4bf4dfea8e8908c2e9abe35f52e5b6944d0fb08b1b3547693359b794e43",
+  "buyer": "南京南瑞信息通信科技有限公司",
+  "channel": "doci-win",
+  "date": "2026-12-21",
+  "demand": [],
+  "lifecycle_key": "NARI-XTKJ-F29-202612011",
+  "notice_id": "2026122153253093",
+  "numbers": [
+    "NARI-XTKJ-F29-202612011"
+  ],
+  "org": "南京南瑞信息通信科技有限公司",
+  "packages": [],
+  "published_at": "2026-12-21 20:11:44",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "中标或成交",
+  "title": "国网上海调控中心调控云图模数共享功能改造运维管理系统等采购（配电）成交公告",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2026122153253093_2018060501171111"
+}

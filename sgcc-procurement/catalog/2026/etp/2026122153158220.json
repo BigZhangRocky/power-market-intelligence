@@ -1,0 +1,31 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "not_offered",
+  "awards": [
+    {
+      "分包编号": "包1",
+      "分标名称": "湖北省调值班管理功能部署调试服务",
+      "分标编号": "标1"
+    }
+  ],
+  "body_sha256": "cdcfa7ecd07ac58d394f82437568877ff908a7a431dddf3d2c15c148e68ea1ca",
+  "buyer": "南京南瑞信息通信科技有限公司",
+  "channel": "doci-win",
+  "date": "2026-12-21",
+  "demand": [],
+  "lifecycle_key": "NARI-XTKJ-F30-202612015",
+  "notice_id": "2026122153158220",
+  "numbers": [
+    "NARI-XTKJ-F30-202612015"
+  ],
+  "org": "南京南瑞信息通信科技有限公司",
+  "packages": [],
+  "published_at": "2026-12-21 18:39:26",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "候选",
+  "title": "湖北省调值班管理功能部署调试服务项目推荐的成交候选人公示",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2026122153158220_2018060501171107"
+}

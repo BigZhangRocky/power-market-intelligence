@@ -1,0 +1,38 @@
+{
+  "amount_fields": [],
+  "attachment": {
+    "bytes": 5233745,
+    "filename": "采购公告.zip",
+    "members": [
+      {
+        "bytes": 5247075,
+        "file": "采购公告17FI11.docx",
+        "sha256": "c92591ebcdd4ee4d1666e515ebeb7aa42dab91f4dfd42aa0a4f91b78e8d8fc23",
+        "status": "parsed"
+      }
+    ],
+    "sha256": "3001fa6a8f142dbb7ec451cfeae253ad4056624ad291ae7d2d380831c018e80b",
+    "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/downLoadBid?noticeId=2612213702989602&noticeDetId="
+  },
+  "attachment_notes": [],
+  "attachment_status": "downloaded",
+  "awards": [],
+  "body_sha256": "41d3c0a69c9a7dfd9f9fb87ad9c098f2d1f5f82693bcf84e905468929855676a",
+  "buyer": "国网河南省电力公司电力科学研究院",
+  "channel": "doci-bid",
+  "date": "2026-12-21",
+  "demand": [],
+  "lifecycle_key": "17FI11",
+  "notice_id": "2612213702989602",
+  "numbers": [
+    "17FI11"
+  ],
+  "org": "国网河南省电力公司电力科学研究院",
+  "packages": [],
+  "published_at": "2026-12-21",
+  "round": "未明示",
+  "source": "ecp",
+  "stage": "招标或采购",
+  "title": "国网河南电力电科院2026年第六次服务授权框架协议竞争性谈判采购",
+  "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2612213702989602_2018032900295987"
+}
