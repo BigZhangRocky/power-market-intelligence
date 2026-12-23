@@ -1,0 +1,42 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "not_offered",
+  "awards": [
+    {
+      "分标编号": "713-人力资源服务",
+      "包号": "包1",
+      "成交人": "北京网聘信息技术有限公司"
+    }
+  ],
+  "body_sha256": "0806a77958951ee5c9f1bda59a48da23a034d9635321696a8ae2fe819aee8c2e",
+  "buyer": "天津电力交易中心有限公司",
+  "channel": "doci-win",
+  "date": "2026-12-22",
+  "demand": [],
+  "lifecycle_key": "CY0326SJYHA1",
+  "notice_id": "2026122254944138",
+  "numbers": [
+    "CY0326SJYHA1"
+  ],
+  "org": "天津电力交易中心有限公司",
+  "packages": [
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "713-人力资源服务",
+      "package_name": "包1",
+      "package_numbers": [],
+      "project_units": []
+    }
+  ],
+  "published_at": "2026-12-22 17:04:51",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "中标或成交",
+  "title": "天津电力交易中心有限公司2026年第一次服务邀请谈判采购成交结果公告",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2026122254944138_2018060501171111"
+}

@@ -1,0 +1,38 @@
+{
+  "amount_fields": [],
+  "attachment": {
+    "bytes": 38631,
+    "filename": "采购公告.zip",
+    "members": [
+      {
+        "bytes": 40620,
+        "file": "极端条件下协同应急调控恢复研究辅助服务采购公告.docx",
+        "sha256": "1d726a120258c3d215e33ac357302e8ac0164b75bc9ff2e17cd44f2f039df0d2",
+        "status": "parsed"
+      }
+    ],
+    "sha256": "049fae5b220d642313e178c855724fc88bafde45e7946ddea7b9d3e8abacdb04",
+    "url": "https://sgccetp.com.cn/ecpwcmcore/index/downLoadBid?noticeId=2026122255059451&noticeDetId="
+  },
+  "attachment_notes": [],
+  "attachment_status": "downloaded",
+  "awards": [],
+  "body_sha256": "ae03568b76ddb805fa825a34301e788b21ba0d6318bf6ec1588776d8d1e76646",
+  "buyer": "国电南瑞南京控制系统有限公司",
+  "channel": "doci-bid",
+  "date": "2026-12-22",
+  "demand": [],
+  "lifecycle_key": "NARI-DWGS-D30-202612508",
+  "notice_id": "2026122255059451",
+  "numbers": [
+    "NARI-DWGS-D30-202612508"
+  ],
+  "org": "国电南瑞电网分公司",
+  "packages": [],
+  "published_at": "2026-12-22",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "招标或采购",
+  "title": "极端条件下协同应急调控恢复研究辅助服务",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-bid/2026122255059451_2018032900295987"
+}

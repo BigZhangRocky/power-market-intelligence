@@ -1,0 +1,25 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "unsupported_public_control",
+  "awards": [],
+  "body_sha256": "5fbaf79c4907520de4e32839a1889c689991bcad949f1db71869cfae9388544c",
+  "buyer": "",
+  "channel": "doci-win",
+  "date": "2026-12-21",
+  "demand": [],
+  "lifecycle_key": "NARI-BJKD-N22-202601202",
+  "notice_id": "2026122151902305",
+  "numbers": [
+    "NARI-BJKD-N22-202601202"
+  ],
+  "org": "北京科东电力控制系统有限责任公司",
+  "packages": [],
+  "published_at": "2026-12-21 10:45:12",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "中标或成交",
+  "title": "成交候选公示-电科院新技术验证平台网安设备检测费",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2026122151902305_2018060501171107"
+}

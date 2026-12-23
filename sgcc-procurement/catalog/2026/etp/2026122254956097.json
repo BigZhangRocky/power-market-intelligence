@@ -1,0 +1,57 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "not_offered",
+  "awards": [
+    {
+      "分标编号": "603-业务运营服务",
+      "包号": "包1",
+      "成交人": "北京科东电力控制系统有限责任公司"
+    },
+    {
+      "分标编号": "904-广告宣传服务",
+      "包号": "包1",
+      "成交人": "天津三源电力信息技术股份有限公司"
+    }
+  ],
+  "body_sha256": "253ec12bb309bafa133b3f1212fe2b2d1844ce7ef02a2f9236095b67c25e7d5d",
+  "buyer": "天津电力交易中心有限公司",
+  "channel": "doci-win",
+  "date": "2026-12-22",
+  "demand": [],
+  "lifecycle_key": "CY0326SJY608",
+  "notice_id": "2026122254956097",
+  "numbers": [
+    "CY0326SJY608"
+  ],
+  "org": "天津电力交易中心有限公司",
+  "packages": [
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "603-业务运营服务",
+      "package_name": "包1",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "904-广告宣传服务",
+      "package_name": "包1",
+      "package_numbers": [],
+      "project_units": []
+    }
+  ],
+  "published_at": "2026-12-22 17:11:04",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "中标或成交",
+  "title": "天津电力交易中心有限公司2026年第八次服务公开谈判采购成交结果公告",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2026122254956097_2018060501171111"
+}

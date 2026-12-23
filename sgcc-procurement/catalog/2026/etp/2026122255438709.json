@@ -1,0 +1,31 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "not_offered",
+  "awards": [
+    {
+      "分包编号": "包1",
+      "分标名称": "湖北调控云发电设备模型质量提升服务",
+      "分标编号": "标1"
+    }
+  ],
+  "body_sha256": "366315e0497b95517b76fb51738e73ba6d2ae998433e9478a6309feb94d8cbff",
+  "buyer": "南京南瑞信息通信科技有限公司",
+  "channel": "doci-win",
+  "date": "2026-12-22",
+  "demand": [],
+  "lifecycle_key": "NARI-XTKJ-F07-202612010",
+  "notice_id": "2026122255438709",
+  "numbers": [
+    "NARI-XTKJ-F07-202612010"
+  ],
+  "org": "南京南瑞信息通信科技有限公司",
+  "packages": [],
+  "published_at": "2026-12-22 21:19:29",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "候选",
+  "title": "湖北调控云发电设备模型质量提升服务项目推荐的成交候选人公示",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2026122255438709_2018060501171107"
+}
