@@ -1,0 +1,32 @@
+{
+  "archive_exact": [
+    "daily/procurement/2026/12/2026-12-23.md",
+    "indexes/2026/12/procurement.md"
+  ],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "f68e59d60da7ed574bbd908cec1cee160dffed866256da035581af490617ffbc",
+  "channel": "招标公告",
+  "date": "2026-12-22",
+  "numbers": [
+    "CG2100022002450824"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "142.23115"
+      },
+      "name": "安全专项套件购置"
+    },
+    {
+      "name": "安全专项套件购置"
+    }
+  ],
+  "published_at": "2026-12-22 17:00:31",
+  "stage": "招标",
+  "stage_group": "CG2100022002450824|招标",
+  "title": "2026年南方电网数字电网科技（广东）有限公司数智生产仿真环境安全整改专项公开招标采购项目(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200455771.jhtml"
+}

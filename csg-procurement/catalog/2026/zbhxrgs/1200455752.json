@@ -1,0 +1,28 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [
+    "daily/procurement/2026/12/2026-12-21.md",
+    "daily/procurement/2026/12/2026-12-22.md",
+    "daily/procurement/2026/12/2026-12-23.md",
+    "history/procurement/2026.md",
+    "indexes/2026/12/procurement.md"
+  ],
+  "attachment_labels": [],
+  "body_sha256": "76034a92ec6d1811a91547c1da22b06e8bafeea4282bfb4b52b8056db3dda30d",
+  "channel": "公示公告",
+  "date": "2026-12-22",
+  "numbers": [
+    "CG0000022002373089"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "name": "南方总调电网运行管理系统（新能源并网管理、调度运行信息管理等功能）建设项目"
+    }
+  ],
+  "published_at": "2026-12-22 16:26:42",
+  "stage": "中标",
+  "stage_group": "CG0000022002373089|中标",
+  "title": "南方总调电网运行管理系统（新能源并网管理、调度运行信息管理等功能）建设项目中标公告",
+  "url": "https://www.bidding.csg.cn/zbhxrgs/1200455752.jhtml"
+}

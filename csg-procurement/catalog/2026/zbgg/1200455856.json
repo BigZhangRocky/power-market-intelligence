@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "36992f21135a0ea8205d39292077ea14ab2996ee8bd05a8c0dc8c988f2503866",
+  "channel": "招标公告",
+  "date": "2026-12-23",
+  "numbers": [
+    "CG0000022002454016"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "115"
+      },
+      "name": "南方电网公司人工智能驱动组织用工管理模式变革研究技术服务项目"
+    }
+  ],
+  "published_at": "2026-12-23 14:14:45",
+  "stage": "招标",
+  "stage_group": "CG0000022002454016|招标",
+  "title": "南方电网公司人工智能驱动组织用工管理模式变革研究技术服务项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200455856.jhtml"
+}

@@ -1,0 +1,39 @@
+{
+  "archive_exact": [
+    "daily/procurement/2026/12/2026-12-23.md",
+    "indexes/2026/12/procurement.md"
+  ],
+  "archive_number_candidates": [
+    "daily/procurement/2026/12/2026-12-14.md",
+    "daily/procurement/2026/12/2026-12-22.md"
+  ],
+  "attachment_labels": [],
+  "body_sha256": "bbe91e4f34b2a2f979c6771fc7ae60616001dc3c848001f18eebf91d471d26a8",
+  "channel": "招标公告",
+  "date": "2026-12-22",
+  "numbers": [
+    "CG0000022002422943"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "216.205"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "216.205"
+      },
+      "name": "电力辅助服务市场相关功能加装"
+    },
+    {
+      "name": "电力辅助服务市场相关功能加装"
+    }
+  ],
+  "published_at": "2026-12-22 17:17:43",
+  "stage": "招标",
+  "stage_group": "CG0000022002422943|招标",
+  "title": "南方区域电力辅助服务市场技术支持系统18项功能加装项目(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200455773.jhtml"
+}
