@@ -141,3 +141,11 @@
 - ID/规范化键：https://www.cpnn.com.cn/news/dfny/202612/t20261221_1934324.html；发布日期：2026-12-21；标题：上海2027年直接交易规模预计650亿千瓦时，售电集中度逐月拦截；文号：未披露（关联沪经信运〔2026〕811号）；阶段：新闻进展；URL：https://www.cpnn.com.cn/news/dfny/202612/t20261221_1934324.html；归档路径：daily/policy-news/2026/12/2026-12-22.md
 - ID/规范化键：https://paper.people.com.cn/rmrb/pc/content/202612/21/content_30198064.html；发布日期：2026-12-21；标题：人民日报评论售电行业向专业交易和风控能力转型；文号：未披露；阶段：新闻进展；URL：https://paper.people.com.cn/rmrb/pc/content/202612/21/content_30198064.html；归档路径：daily/policy-news/2026/12/2026-12-22.md
 - ID/规范化键：https://news.iqilu.com/shandong/yuanchuang/2026/1219/5973005.shtml；发布日期：2026-12-19（补录）；标题：山东火电省间现货外送交易落地；文号：未披露；阶段：新闻进展；URL：https://news.iqilu.com/shandong/yuanchuang/2026/1219/5973005.shtml；归档路径：daily/policy-news/2026/12/2026-12-22.md
+
+## 2026-12-23
+
+- ID/规范化键：https://www.nea.gov.cn/20261222/ae13d01479b54711820413475095341e/c.html；发布日期：2026-12-22；标题：国家能源局11月12398通报披露贵州电力市场违规交易案例；文号：未披露；阶段：新闻进展；URL：https://www.nea.gov.cn/20261222/ae13d01479b54711820413475095341e/c.html；归档路径：daily/policy-news/2026/12/2026-12-23.md
+- ID/规范化键：https://www.nea.gov.cn/20261221/f17d597683e946b98153d3855ba1d494/c.html；发布日期：2026-12-21（公告落款及征求意见起始日；12月22日内蒙古能源局转载）；标题：国家能源局就电力法修订草案征求意见；文号：未披露（政府信息公开索引号000019705/2026-000212）；阶段：征求意见；URL：https://www.nea.gov.cn/20261221/f17d597683e946b98153d3855ba1d494/c.html；归档路径：daily/policy-news/2026/12/2026-12-23.md
+- ID/规范化键：https://www.cpnn.com.cn/news/hy/202612/t20261221_1934329.html；发布日期：2026-12-21；标题：中电联专家解读电力法修订草案与统一市场建设；文号：未披露；阶段：新闻进展；URL：https://www.cpnn.com.cn/news/hy/202612/t20261221_1934329.html；归档路径：daily/policy-news/2026/12/2026-12-23.md
+- ID/规范化键：https://gsb.nea.gov.cn/dtyw/jgdt/202612/t20261221_314771.html；发布日期：2026-12-21；标题：甘肃完成2027年省内中长期年度交易；文号：未披露；阶段：新闻进展；URL：https://gsb.nea.gov.cn/dtyw/jgdt/202612/t20261221_314771.html；归档路径：daily/policy-news/2026/12/2026-12-23.md
+- ID/规范化键：https://fjb.nea.gov.cn/dtyw/jgdt/202612/t20261221_314742.html；发布日期：2026-12-21；标题：福建能源监管办推进2027版现货实施细则等四项规则制修订；文号：未披露；阶段：新闻进展；URL：https://fjb.nea.gov.cn/dtyw/jgdt/202612/t20261221_314742.html；归档路径：daily/policy-news/2026/12/2026-12-23.md
