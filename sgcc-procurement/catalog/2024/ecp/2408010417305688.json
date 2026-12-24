@@ -1,0 +1,38 @@
+{
+  "amount_fields": [],
+  "attachment": {
+    "bytes": 707486,
+    "filename": "招标公告.zip",
+    "members": [
+      {
+        "bytes": 706933,
+        "file": "附件1：国网甘肃省电力公司2024年电力市场秋季论坛专项服务公开招标采购招标公告  （272448）.zip",
+        "sha256": "3097defdb17aa217a1ba8a7fa89196ac18e651b7b34d89d5743a9ceccdf8410d",
+        "status": "unsupported_format"
+      }
+    ],
+    "sha256": "896d06a46b105ddc6320bbda78aafa5a5105765efe455a630a5af27ac9027bd5",
+    "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/downLoadBid?noticeId=2408010417305688&noticeDetId="
+  },
+  "attachment_notes": [],
+  "attachment_status": "partial_parse",
+  "awards": [],
+  "body_sha256": null,
+  "buyer": "国网甘肃省电力公司",
+  "channel": "doci-bid",
+  "date": "2024-08-01",
+  "demand": [],
+  "lifecycle_key": "272448",
+  "notice_id": "2408010417305688",
+  "numbers": [
+    "272448"
+  ],
+  "org": "国网甘肃省电力公司",
+  "packages": [],
+  "published_at": "2024-08-01",
+  "round": "未明示",
+  "source": "ecp",
+  "stage": "招标或采购",
+  "title": "国网甘肃省电力公司2024年电力市场秋季论坛专项服务公开招标采购",
+  "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2408010417305688_2018032700291334"
+}

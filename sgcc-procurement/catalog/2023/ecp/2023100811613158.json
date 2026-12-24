@@ -1,0 +1,1794 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "not_offered",
+  "awards": [
+    {
+      "中标人": "国电南瑞南京控制系统有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包1",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "南京南瑞信息通信科技有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包2",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "南京南瑞信息通信科技有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包3",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "中国电力科学研究院有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包4",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "南京南瑞信息通信科技有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包5",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "北京中电普华信息技术有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包6",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "南京南瑞信息通信科技有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包7",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "四川中电启明星信息技术有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包8",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "北京国网信通埃森哲信息技术有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包9",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "北京中电普华信息技术有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包10",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "北京中电普华信息技术有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包11",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "南京南瑞信息通信科技有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包12",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "国网信通亿力科技有限责任公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包13",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "安徽继远软件有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包14",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "国电南瑞南京控制系统有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包15",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "北京国电通网络技术有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包16",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "北京中电普华信息技术有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包17",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "北京国电通网络技术有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包18",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "北京国电通网络技术有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包19",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "北京国电通网络技术有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包20",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "北京国电通网络技术有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包21",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "北京国电通网络技术有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包22",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "南京南瑞信息通信科技有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包23",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "北京国电通网络技术有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包24",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "南京南瑞信息通信科技有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包25",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "国网征信有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包26",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "天津市普迅电力信息技术有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包27",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "福建亿榕信息技术有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包28",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "北京中电飞华通信有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包29",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "安徽继远软件有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包30",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "天津市普迅电力信息技术有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包31",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "四川中电启明星信息技术有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包32",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "北京中电普华信息技术有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包33",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "北京中电普华信息技术有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包34",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "北京国电通网络技术有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包35",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "北京国电通网络技术有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包36",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "国网信通亿力科技有限责任公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包37",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "国网信通亿力科技有限责任公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包38",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "中国电力科学研究院有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包39",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "北京国电通网络技术有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包40",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "北京国电通网络技术有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包41",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "国网新能源云技术有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包42",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "国网新能源云技术有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包43",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "南京南瑞信息通信科技有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包44",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "南京南瑞信息通信科技有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包45",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "北京科东电力控制系统有限责任公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包46",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "四川中电启明星信息技术有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包47",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "四川中电启明星信息技术有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包48",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "国网区块链科技（北京）有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包49",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "四川中电启明星信息技术有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包50",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "北京科东电力控制系统有限责任公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包51",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "北京科东电力控制系统有限责任公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包52",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "北京科东电力控制系统有限责任公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包53",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "国网商用大数据有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包54",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "中国电力科学研究院有限公司南京分院",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包55",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "国网新能源云技术有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包56",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "北京智芯微电子科技有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包57",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "南京南瑞信息通信科技有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包58",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "国网区块链科技（北京）有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包59",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "国网区块链科技（北京）有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包60",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "北京国网信通埃森哲信息技术有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包61",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "国网经济技术研究院有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包62",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "北京国网信通埃森哲信息技术有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包63",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "北京国网信通埃森哲信息技术有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包64",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "北京国网信通埃森哲信息技术有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包65",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "北京国电通网络技术有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包66",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "中国电力科学研究院有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包67",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "中国电力科学研究院有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包68",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "国网信通亿力科技有限责任公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包69",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "北京中电普华信息技术有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包70",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "国网信通亿力科技有限责任公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包71",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "国网信通亿力科技有限责任公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包72",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "北京国电通网络技术有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包73",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "北京国电通网络技术有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包74",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "国网商用大数据有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包75",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "国网征信有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包76",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "国网能源研究院有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包77",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "国网信通亿力科技有限责任公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包78",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "北京中电普华信息技术有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包79",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "国网信通亿力科技有限责任公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包80",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "南京南瑞信息通信科技有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包81",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "国网信通亿力科技有限责任公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包82",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "南京南瑞信息通信科技有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包83",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "国网商用大数据有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包84",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "北京中电普华信息技术有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包85",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "北京科东电力控制系统有限责任公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包86",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "四川中电启明星信息技术有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包87",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "四川中电启明星信息技术有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包88",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "北京中电飞华通信有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包89",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "北京中电普华信息技术有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包90",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "北京国网信通埃森哲信息技术有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包91",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "南京南瑞信息通信科技有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包92",
+      "项目单位": "国家电网有限公司"
+    },
+    {
+      "中标人": "南京南瑞信息通信科技有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2318-9007-12001",
+      "包号": "包93",
+      "项目单位": "国家电网有限公司"
+    }
+  ],
+  "body_sha256": "3f6d648ec4dacd7f791e22d37cfca8211b3c4d03311caf3e4257b3e2a43d7ab4",
+  "buyer": "国家电网有限公司",
+  "channel": "doci-win",
+  "date": "2023-10-08",
+  "demand": [],
+  "lifecycle_key": "0711-23OTL10512044",
+  "notice_id": "2023100811613158",
+  "numbers": [
+    "0711-23OTL10512044"
+  ],
+  "org": "国家电网有限公司",
+  "packages": [
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包1",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包2",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包3",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包4",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包5",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包6",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包7",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包8",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包9",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包10",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包11",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包12",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包13",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包14",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包15",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包16",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包17",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包18",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包19",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包20",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包21",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包22",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包23",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包24",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包25",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包26",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包27",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包28",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包29",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包30",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包31",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包32",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包33",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包34",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包35",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包36",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包37",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包38",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包39",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包40",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包41",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包42",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包43",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包44",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包45",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包46",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包47",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包48",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包49",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包50",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包51",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包52",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包53",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包54",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包55",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包56",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包57",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包58",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包59",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包60",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包61",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包62",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包63",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包64",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包65",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包66",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包67",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包68",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包69",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包70",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包71",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包72",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包73",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包74",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包75",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包76",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包77",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包78",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包79",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包80",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包81",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包82",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包83",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包84",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包85",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包86",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包87",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包88",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包89",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包90",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包91",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包92",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2318-9007-12001",
+      "package_name": "包93",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    }
+  ],
+  "published_at": "2023-10-08 11:31:20",
+  "round": "未明示",
+  "source": "ecp",
+  "stage": "中标或成交",
+  "title": "国家电网有限公司2023年第四十批采购（数字化项目第二次服务招标采购）中标公告",
+  "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2023100811613158_2018060501171111"
+}

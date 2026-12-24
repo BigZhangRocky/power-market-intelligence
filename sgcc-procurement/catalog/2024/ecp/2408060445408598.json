@@ -1,0 +1,25 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "unsupported_public_control",
+  "awards": [],
+  "body_sha256": "c4eb1871fe05afdc8f18845e9b15c5225082472f036734a405ba601995f5cc9c",
+  "buyer": "国网甘肃省电力公司",
+  "channel": "doci-change",
+  "date": "2024-08-06",
+  "demand": [],
+  "lifecycle_key": "272448",
+  "notice_id": "2408060445408598",
+  "numbers": [
+    "272448"
+  ],
+  "org": "国网甘肃省电力公司",
+  "packages": [],
+  "published_at": "2024-08-06",
+  "round": "未明示",
+  "source": "ecp",
+  "stage": "变更",
+  "title": "国网甘肃省电力公司2024年电力市场秋季论坛专项服务公开招标采购变更公告1",
+  "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-change/2408060445408598_2018032700291334"
+}

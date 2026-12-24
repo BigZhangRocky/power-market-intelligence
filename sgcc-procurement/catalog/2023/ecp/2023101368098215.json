@@ -1,0 +1,22 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "unsupported_public_control",
+  "awards": [],
+  "body_sha256": "f627c4bf4dfea8e8908c2e9abe35f52e5b6944d0fb08b1b3547693359b794e43",
+  "buyer": "国网甘肃省电力公司",
+  "channel": "doci-win",
+  "date": "2023-10-13",
+  "demand": [],
+  "notice_id": "2023101368098215",
+  "numbers": [],
+  "org": "国网甘肃省电力公司",
+  "packages": [],
+  "published_at": "2023-10-13 16:16:24",
+  "round": "未明示",
+  "source": "ecp",
+  "stage": "候选",
+  "title": "国网甘肃省电力公司2023年第一次数字化项目服务公开招标采购推荐的中标候选人及否决事项公示",
+  "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2023101368098215_2018060501171107"
+}

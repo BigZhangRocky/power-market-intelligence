@@ -1,0 +1,22 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "unsupported_public_control",
+  "awards": [],
+  "body_sha256": "be6d7a7384c4d7015bda36ff3ff22ea53f490629c10444c1b0e772de272dafa7",
+  "buyer": "国网甘肃省电力公司",
+  "channel": "doci-win",
+  "date": "2024-08-23",
+  "demand": [],
+  "notice_id": "2408230696740863",
+  "numbers": [],
+  "org": "国网甘肃省电力公司",
+  "packages": [],
+  "published_at": "2024-08-23 16:06:29",
+  "round": "未明示",
+  "source": "ecp",
+  "stage": "候选",
+  "title": "国网甘肃省电力公司2024年电力市场秋季论坛专项服务公开招标采购推荐的中标候选人公示",
+  "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2408230696740863_2018060501171107"
+}
