@@ -1,0 +1,29 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [
+    "daily/procurement/2026/12/2026-12-11.md",
+    "daily/procurement/2026/12/2026-12-21.md",
+    "indexes/2026/12/procurement.md"
+  ],
+  "attachment_labels": [],
+  "body_sha256": "959907466e572f3f9dd55e7127fed670051920bf3024814e93e6321e267dd986",
+  "channel": "公示公告",
+  "date": "2026-12-23",
+  "numbers": [
+    "CG2100062002476036"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "name": "2027年南网电算工程公司电力市场交易服务采购项目"
+    },
+    {
+      "name": "2027年贵州广思公司电力市场交易服务采购项目"
+    }
+  ],
+  "published_at": "2026-12-23 17:46:12",
+  "stage": "中标",
+  "stage_group": "CG2100062002476036|中标",
+  "title": "2027年南网电算工程公司（含代管公司）电力市场交易服务采购项目中标公告",
+  "url": "https://www.bidding.csg.cn/zbhxrgs/1200455904.jhtml"
+}
