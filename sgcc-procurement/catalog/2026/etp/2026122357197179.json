@@ -1,0 +1,25 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "unsupported_public_control",
+  "awards": [],
+  "body_sha256": "4c141a1780cf88179a6174312d681e273087f105afa7197db2f03f0da10b589d",
+  "buyer": "国网湖北省电力有限公司电力科学研究院",
+  "channel": "doci-win",
+  "date": "2026-12-23",
+  "demand": [],
+  "lifecycle_key": "CY1526SU0C07",
+  "notice_id": "2026122357197179",
+  "numbers": [
+    "CY1526SU0C07"
+  ],
+  "org": "国网湖北省电力有限公司电力科学研究院",
+  "packages": [],
+  "published_at": "2026-12-23 16:02:30",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "候选",
+  "title": "国网湖北电力电科院2026年原集体企业第七次服务授权批次谈判采购推荐的成交候选人公示",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2026122357197179_2018060501171107"
+}
