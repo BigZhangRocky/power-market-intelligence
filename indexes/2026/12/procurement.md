@@ -101,3 +101,15 @@
 - ID/规范化键：采购|https://www.bidding.csg.cn/zbgg/1200455805.jhtml；发布日期：2026-12-22；标题：南方电网数字电网集团（广东）有限公司数据服务能力集成与任务智能编排技术研发服务专项公开招标；项目编号：CG2100022002465655；阶段：公开招标；URL：https://www.bidding.csg.cn/zbgg/1200455805.jhtml；归档路径：daily/procurement/2026/12/2026-12-23.md
 - ID/规范化键：采购|https://www.bidding.csg.cn/zbgg/1200455771.jhtml；发布日期：2026-12-22；标题：南方电网数字电网科技（广东）有限公司数智生产仿真环境安全整改专项公开招标（二次招标）；项目编号：CG2100022002450824；阶段：公开招标（二次）；URL：https://www.bidding.csg.cn/zbgg/1200455771.jhtml；归档路径：daily/procurement/2026/12/2026-12-23.md
 - ID/规范化键：采购|https://www.bidding.csg.cn/zbhxrgs/1200455575.jhtml；发布日期：2026-12-22；标题：南方电网公司2026年第九批信息化项目中标公告；项目编号：CG0000022002408733；阶段：最终中标；URL：https://www.bidding.csg.cn/zbhxrgs/1200455575.jhtml；归档路径：daily/procurement/2026/12/2026-12-23.md
+
+## 2026-12-24
+
+- ID/规范化键：采购|https://www.bidding.csg.cn/zbgg/1200455931.jhtml；发布日期：2026-12-23；标题：海南电力交易中心2026年第一批信息化框架（工单制）二次招标；项目编号：CG0700022002443083；阶段：公开招标（二次）；URL：https://www.bidding.csg.cn/zbgg/1200455931.jhtml；归档路径：daily/procurement/2026/12/2026-12-24.md
+- ID/规范化键：采购|https://www.bidding.csg.cn/zbhxrgs/1200455752.jhtml；发布日期：2026-12-22；标题：南方总调电网运行管理系统（新能源并网管理、调度运行信息管理等功能）建设项目中标公告；项目编号：CG0000022002373089；阶段：最终中标公告（名单待核）；URL：https://www.bidding.csg.cn/zbhxrgs/1200455752.jhtml；归档路径：daily/procurement/2026/12/2026-12-24.md
+- ID/规范化键：采购|https://www.bidding.csg.cn/zbhxrgs/1200455942.jhtml；发布日期：2026-12-23；标题：广东电网2026年第二批OS2省地级主站基础软硬件框架招标中标公告；项目编号：CG0300022002381985；阶段：最终中标；URL：https://www.bidding.csg.cn/zbhxrgs/1200455942.jhtml；归档路径：daily/procurement/2026/12/2026-12-24.md
+- ID/规范化键：采购|https://www.bidding.csg.cn/zbgg/1200455966.jhtml；发布日期：2026-12-23；标题：广东电网中调通信网管系统采购；项目编号：CG0300022002459381；阶段：公开招标；URL：https://www.bidding.csg.cn/zbgg/1200455966.jhtml；归档路径：daily/procurement/2026/12/2026-12-24.md
+- ID/规范化键：采购|https://www.bidding.csg.cn/zbhxrgs/1200455861.jhtml；发布日期：2026-12-23；标题：南方总调2026-2027年信息化技术服务项目中标公示；项目编号：CG0000022002342912；阶段：中标候选人公示；URL：https://www.bidding.csg.cn/zbhxrgs/1200455861.jhtml；归档路径：daily/procurement/2026/12/2026-12-24.md
+- ID/规范化键：采购|https://www.bidding.csg.cn/zbgg/1200455860.jhtml；发布日期：2026-12-23；标题：省域高比例分布式新能源聚合调控及协同稳定运行示范工程-课题2、3（二次招标）；项目编号：CG0000022002343954；阶段：公开招标（二次）；URL：https://www.bidding.csg.cn/zbgg/1200455860.jhtml；归档路径：daily/procurement/2026/12/2026-12-24.md
+- ID/规范化键：采购|https://www.bidding.csg.cn/zbhxrgs/1200455724.jhtml；发布日期：2026-12-22；标题：南方总调新型电力系统超大规模优化计算软硬协同关键技术AI训练服务器采购项目中标公示；项目编号：CG0000022002455318；阶段：中标候选人公示（待官方复核）；URL：https://www.bidding.csg.cn/zbhxrgs/1200455724.jhtml；归档路径：daily/procurement/2026/12/2026-12-24.md
+- ID/规范化键：采购|https://www.bidding.csg.cn/zbhxrgs/1200455746.jhtml；发布日期：2026-12-22；标题：南方总调自动化机房场所及运维安全三防模块功能加装项目及南方总调综合基地自动化机房核心UPS蓄电池更换项目中标公示；项目编号：CG0000022002368895；阶段：中标候选人公示（待官方复核）；URL：https://www.bidding.csg.cn/zbhxrgs/1200455746.jhtml；归档路径：daily/procurement/2026/12/2026-12-24.md
+- ID/规范化键：采购|https://www.bidding.csg.cn/fzbgg/1200455774.jhtml；发布日期：2026-12-22；标题：广西电网河池供电局第二批调度专业二次专业其他生产服务等3个公开询比采购；项目编号：CG0400062002465537；阶段：公开询比；URL：https://www.bidding.csg.cn/fzbgg/1200455774.jhtml；归档路径：daily/procurement/2026/12/2026-12-24.md
