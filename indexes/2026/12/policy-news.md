@@ -149,3 +149,13 @@
 - ID/规范化键：https://www.cpnn.com.cn/news/hy/202612/t20261221_1934329.html；发布日期：2026-12-21；标题：中电联专家解读电力法修订草案与统一市场建设；文号：未披露；阶段：新闻进展；URL：https://www.cpnn.com.cn/news/hy/202612/t20261221_1934329.html；归档路径：daily/policy-news/2026/12/2026-12-23.md
 - ID/规范化键：https://gsb.nea.gov.cn/dtyw/jgdt/202612/t20261221_314771.html；发布日期：2026-12-21；标题：甘肃完成2027年省内中长期年度交易；文号：未披露；阶段：新闻进展；URL：https://gsb.nea.gov.cn/dtyw/jgdt/202612/t20261221_314771.html；归档路径：daily/policy-news/2026/12/2026-12-23.md
 - ID/规范化键：https://fjb.nea.gov.cn/dtyw/jgdt/202612/t20261221_314742.html；发布日期：2026-12-21；标题：福建能源监管办推进2027版现货实施细则等四项规则制修订；文号：未披露；阶段：新闻进展；URL：https://fjb.nea.gov.cn/dtyw/jgdt/202612/t20261221_314742.html；归档路径：daily/policy-news/2026/12/2026-12-23.md
+
+## 2026-12-24
+
+- ID/规范化键：https://www.ne21.com/news/show-237839.html；发布日期：2026-12-23（转载页日期）；标题：海南零售市场实施细则印发报道：自然日连续交易与分时定价；文号：未披露（新闻）；阶段：新闻进展；URL：https://www.ne21.com/news/show-237839.html；归档路径：daily/policy-news/2026/12/2026-12-24.md
+- ID/规范化键：https://www.cpnn.com.cn/news/dfny/202612/t20261223_1934921.html；发布日期：2026-12-23；标题：西藏2027年度中长期交易方案报道：直接交易预计80亿千瓦时；文号：未披露（新闻）；阶段：新闻进展；URL：https://www.cpnn.com.cn/news/dfny/202612/t20261223_1934921.html；归档路径：daily/policy-news/2026/12/2026-12-24.md
+- ID/规范化键：https://www.nea.gov.cn/20261223/28a736c2839d4401b5f732dc80e3dbd1/c.html；发布日期：2026-12-23；标题：东北三省冬季负荷创新高，监管机构要求发挥区域互济和省间现货作用；文号：未披露（新闻）；阶段：新闻进展；URL：https://www.nea.gov.cn/20261223/28a736c2839d4401b5f732dc80e3dbd1/c.html；归档路径：daily/policy-news/2026/12/2026-12-24.md
+- ID/规范化键：https://www.nea.gov.cn/20261223/b6b039a5b35f4a6391051499835e5dc1/c.html；发布日期：2026-12-23；标题：西北监管局部署2027年跨省跨区及省间互济市场监管；文号：未披露（新闻）；阶段：新闻进展；URL：https://www.nea.gov.cn/20261223/b6b039a5b35f4a6391051499835e5dc1/c.html；归档路径：daily/policy-news/2026/12/2026-12-24.md
+- ID/规范化键：https://www.xizang.gov.cn/xwzx_406/bmkx/202612/t20261221_574324.html；发布日期：2026-12-21（报纸及转载日期）；标题：西藏达成2027年送上海0.84亿千瓦时绿电PPA交易；文号：未披露（新闻）；阶段：新闻进展；URL：https://www.xizang.gov.cn/xwzx_406/bmkx/202612/t20261221_574324.html；归档路径：daily/policy-news/2026/12/2026-12-24.md
+- ID/规范化键：https://www.cpnn.com.cn/news/dfny/202612/t20261221_1934325.html；发布日期：2026-12-21；标题：湖北2027年各类中长期交易采用24小时全时段方式；文号：未披露（新闻）；阶段：新闻进展；URL：https://www.cpnn.com.cn/news/dfny/202612/t20261221_1934325.html；归档路径：daily/policy-news/2026/12/2026-12-24.md
+- ID/规范化键：https://hzj.nea.gov.cn/dtyw/jgdt/202612/t20261217_314605.html；发布日期：2026-12-17；标题：华中监管局解读鄂赣渝备用市场：区域接口、新型主体与分档限价；文号：未披露（新闻）；阶段：新闻进展；URL：https://hzj.nea.gov.cn/dtyw/jgdt/202612/t20261217_314605.html；归档路径：daily/policy-news/2026/12/2026-12-24.md
