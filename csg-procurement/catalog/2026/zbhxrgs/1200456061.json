@@ -1,0 +1,22 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "cc18fed1e7674b42449485af98e7ec0e3009fb35edbf1e1f9150121eaf2773cb",
+  "channel": "公示公告",
+  "date": "2026-12-24",
+  "numbers": [
+    "CG0000022002373505"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "name": "标包1"
+    }
+  ],
+  "published_at": "2026-12-24 16:05:03",
+  "stage": "中标",
+  "stage_group": "CG0000022002373505|中标",
+  "title": "南方总调调度人工智能创新平台功能加装项目中标公示",
+  "url": "https://www.bidding.csg.cn/zbhxrgs/1200456061.jhtml"
+}
