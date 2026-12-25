@@ -159,3 +159,12 @@
 - ID/规范化键：https://www.xizang.gov.cn/xwzx_406/bmkx/202612/t20261221_574324.html；发布日期：2026-12-21（报纸及转载日期）；标题：西藏达成2027年送上海0.84亿千瓦时绿电PPA交易；文号：未披露（新闻）；阶段：新闻进展；URL：https://www.xizang.gov.cn/xwzx_406/bmkx/202612/t20261221_574324.html；归档路径：daily/policy-news/2026/12/2026-12-24.md
 - ID/规范化键：https://www.cpnn.com.cn/news/dfny/202612/t20261221_1934325.html；发布日期：2026-12-21；标题：湖北2027年各类中长期交易采用24小时全时段方式；文号：未披露（新闻）；阶段：新闻进展；URL：https://www.cpnn.com.cn/news/dfny/202612/t20261221_1934325.html；归档路径：daily/policy-news/2026/12/2026-12-24.md
 - ID/规范化键：https://hzj.nea.gov.cn/dtyw/jgdt/202612/t20261217_314605.html；发布日期：2026-12-17；标题：华中监管局解读鄂赣渝备用市场：区域接口、新型主体与分档限价；文号：未披露（新闻）；阶段：新闻进展；URL：https://hzj.nea.gov.cn/dtyw/jgdt/202612/t20261217_314605.html；归档路径：daily/policy-news/2026/12/2026-12-24.md
+
+## 2026-12-25
+
+- ID/规范化键：https://jsb.nea.gov.cn/dtyw/jgdt/202612/t20261224_314980.html；发布日期：2026-12-24；标题：江苏电力现货市场转入正式运行并同步开展应急演练；文号：未披露；阶段：新闻进展；URL：https://jsb.nea.gov.cn/dtyw/jgdt/202612/t20261224_314980.html；归档路径：daily/policy-news/2026/12/2026-12-25.md
+- ID/规范化键：https://jsb.nea.gov.cn/dtyw/jgdt/202612/t20261224_314965.html；发布日期：2026-12-24；标题：江苏监管办督促2027年用户签约服务与未签约清单管理；文号：未披露；阶段：新闻进展；URL：https://jsb.nea.gov.cn/dtyw/jgdt/202612/t20261224_314965.html；归档路径：daily/policy-news/2026/12/2026-12-25.md
+- ID/规范化键：https://www.nea.gov.cn/20261223/4a359c543f564d40b36953857144cc41/c.html；发布日期：2026-12-23（官网首页公开日期；制发2026-12-21）；标题：国家能源局拟立项电力市场批发侧及零售侧电费结算方法规范并征求意见；文号：未披露；阶段：征求意见；URL：https://www.nea.gov.cn/20261223/4a359c543f564d40b36953857144cc41/c.html；归档路径：daily/policy-news/2026/12/2026-12-25.md
+- ID/规范化键：https://www.nea.gov.cn/20261221/2073ef25c2764e7c9b175bfb49e8cb81/c.html；发布日期：2026-12-21；标题：2026年11月中国绿证价格指数环比上涨21.8%；文号：未披露；阶段：新闻进展；URL：https://www.nea.gov.cn/20261221/2073ef25c2764e7c9b175bfb49e8cb81/c.html；归档路径：daily/policy-news/2026/12/2026-12-25.md
+- ID/规范化键：https://paper.people.com.cn/zgnyb/pc/content/202612/21/content_30199094.html；发布日期：2026-12-21；标题：中国能源报：寒潮下南方电网跨经营区互济与市场化需求响应能力；文号：未披露；阶段：新闻进展；URL：https://paper.people.com.cn/zgnyb/pc/content/202612/21/content_30199094.html；归档路径：daily/policy-news/2026/12/2026-12-25.md
+- ID/规范化键：https://m.ne21.com/news/show-237539.html；发布日期：2026-12-21（转载页日期）；标题：重庆现货交易实施细则V3.0报道：独立储能及新能源申报机制；文号：关联政策线索：渝经信发〔2026〕81号；阶段：新闻进展；URL：https://m.ne21.com/news/show-237539.html；归档路径：daily/policy-news/2026/12/2026-12-25.md
