@@ -3,14 +3,8 @@
   "attachment": null,
   "attachment_notes": [],
   "attachment_status": "not_offered",
-  "awards": [
-    {
-      "分包编号": "包1",
-      "分标名称": "机巢巡检路径规划辅助服务",
-      "分标编号": "标1"
-    }
-  ],
-  "body_sha256": "2d27e5a91a756dbed90edc9ee836151070bba3af9553f174d97f176464e164e0",
+  "awards": [],
+  "body_sha256": "c9015fb1689786fb0dea7c93c4677c149904b9327428882dc9f3eb5558c418ca",
   "buyer": "国网电力科学研究院武汉南瑞有限责任公司",
   "channel": "doci-win",
   "date": "2026-12-23",

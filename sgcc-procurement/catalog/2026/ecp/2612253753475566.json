@@ -1,0 +1,71 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "not_offered",
+  "awards": [
+    {
+      "中标人": "北京中电飞华通信有限公司",
+      "中标状态": "中标",
+      "分标名称": "辅助设备",
+      "分标编号": "362603-9011",
+      "包号": "包1",
+      "项目单位": "北京电力交易中心有限公司"
+    },
+    {
+      "中标人": "国网思极网安科技（北京）有限公司",
+      "中标状态": "中标",
+      "分标名称": "辅助设备",
+      "分标编号": "362603-9011",
+      "包号": "包2",
+      "项目单位": "北京电力交易中心有限公司"
+    }
+  ],
+  "body_sha256": "b2e8bc347a23f108f0a3f14874b497c44891e79feb1466cfbeaf738886beae5a",
+  "buyer": "北京电力交易中心有限公司",
+  "channel": "doci-win",
+  "date": "2026-12-25",
+  "demand": [],
+  "lifecycle_key": "0711-26OTL16033053",
+  "notice_id": "2612253753475566",
+  "numbers": [
+    "0711-26OTL16033053"
+  ],
+  "org": "北京电力交易中心有限公司",
+  "packages": [
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [
+        "辅助设备"
+      ],
+      "lot_number": "362603-9011",
+      "package_name": "包1",
+      "package_numbers": [],
+      "project_units": [
+        "北京电力交易中心有限公司"
+      ]
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [
+        "辅助设备"
+      ],
+      "lot_number": "362603-9011",
+      "package_name": "包2",
+      "package_numbers": [],
+      "project_units": [
+        "北京电力交易中心有限公司"
+      ]
+    }
+  ],
+  "published_at": "2026-12-25 10:03:06",
+  "round": "未明示",
+  "source": "ecp",
+  "stage": "中标或成交",
+  "title": "北京电力交易中心2026年第一次物资公开招标采购中标公告",
+  "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2612253753475566_2018060501171111"
+}

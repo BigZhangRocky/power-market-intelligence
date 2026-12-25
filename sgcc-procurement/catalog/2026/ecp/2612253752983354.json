@@ -1,0 +1,22 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "unsupported_public_control",
+  "awards": [],
+  "body_sha256": "703170d435b92c2a63eb8910a3fa10e8337cdeeeb3beb12863cc97ef3734a8cb",
+  "buyer": "国网湖北省电力有限公司电力科学研究院",
+  "channel": "doci-win",
+  "date": "2026-12-25",
+  "demand": [],
+  "notice_id": "2612253752983354",
+  "numbers": [],
+  "org": "湖北正信电力工程咨询有限公司",
+  "packages": [],
+  "published_at": "2026-12-25 09:04:19",
+  "round": "未明示",
+  "source": "ecp",
+  "stage": "中标或成交",
+  "title": "国网湖北电力电科院2026年第五次服务授权谈判采购成交结果公告 （采购编号：15FU05）",
+  "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2612253752983354_2018060501171111"
+}
