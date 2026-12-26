@@ -1,0 +1,31 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "unsupported_public_control",
+  "awards": [
+    {
+      "分包编号": "包1",
+      "分标名称": "调控云IaaS平台采购",
+      "分标编号": "标1"
+    }
+  ],
+  "body_sha256": "f8448051d8644b16498eac7d5a5af4b27487b0946c08c91dfdc8404bdaab6cc9",
+  "buyer": "南京南瑞信息通信科技有限公司",
+  "channel": "doci-win",
+  "date": "2026-12-25",
+  "demand": [],
+  "lifecycle_key": "NARI-XTKJ-F29-202612028",
+  "notice_id": "2026122563767444",
+  "numbers": [
+    "NARI-XTKJ-F29-202612028"
+  ],
+  "org": "南京南瑞信息通信科技有限公司",
+  "packages": [],
+  "published_at": "2026-12-25 22:17:09",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "候选",
+  "title": "调控云IaaS平台采购推荐的成交候选人公示",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2026122563767444_2018060501171107"
+}

@@ -1,0 +1,31 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "unsupported_public_control",
+  "awards": [
+    {
+      "分包编号": "包1",
+      "分标名称": "吉林省调调控云B节点模型及应用功能部署调试服务",
+      "分标编号": "标1"
+    }
+  ],
+  "body_sha256": "1bdd82357172290c4f10d830b277f378e3cf5fefb9a7f21ebd4367ba099067b9",
+  "buyer": "南京南瑞信息通信科技有限公司",
+  "channel": "doci-win",
+  "date": "2026-12-25",
+  "demand": [],
+  "lifecycle_key": "NARI-XTKJ-F23-202612031",
+  "notice_id": "2026122563620622",
+  "numbers": [
+    "NARI-XTKJ-F23-202612031"
+  ],
+  "org": "南京南瑞信息通信科技有限公司",
+  "packages": [],
+  "published_at": "2026-12-25 20:51:58",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "候选",
+  "title": "吉林省调调控云B节点模型及应用功能部署调试服务推荐的成交候选人公示",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2026122563620622_2018060501171107"
+}
