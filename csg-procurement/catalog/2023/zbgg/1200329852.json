@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "766eb0cdd2e4997433eb680ae9b37d821852ddfa67f13a2bf19fc6445e666340",
+  "channel": "招标公告",
+  "date": "2023-03-27",
+  "numbers": [
+    "CG1500022001574781",
+    "CG15000220015747811"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "144"
+      },
+      "name": "新能源机组控制保护链接库实时仿真硬件"
+    }
+  ],
+  "published_at": "2023-03-27 16:39:47",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南网科研院新能源机组控制保护链接库实时仿真硬件项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200329852.jhtml"
+}

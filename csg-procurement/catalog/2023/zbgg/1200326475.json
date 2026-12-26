@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "c12db86ed35cf61f8eb0591c76e8a3687ad35299ed8e67e87647249b7b83b3ff",
+  "channel": "招标公告",
+  "date": "2023-01-17",
+  "numbers": [
+    "CG2700022001557262"
+  ],
+  "org": "广州供电局有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "标包1(电网调控一体化、变电运维一体化仿真实训系统升级改造软件及设备购置-系统升级改造采购）"
+    }
+  ],
+  "published_at": "2023-01-17 11:33:17",
+  "stage": "招标",
+  "stage_group": "CG2700022001557262|招标",
+  "title": "电网调控一体化、变电运维一体化仿真实训系统升级改造软件及设备购置-系统升级改造采购招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200326475.jhtml"
+}

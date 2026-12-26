@@ -1,0 +1,34 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "074d805dfeae34ccffb543685ed773f2b7b4ad8951e1c359e055272980559c5a",
+  "channel": "招标公告",
+  "date": "2022-11-17",
+  "numbers": [
+    "CG1500022001545072",
+    "CG15000220015450721"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "大电网机电仿真图表编辑界面环境开发"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "DSP软件界面系统升级及高级功能开发"
+    }
+  ],
+  "published_at": "2022-11-17 18:01:06",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南网科研院大电网机电仿真用户界面功能优化技术服务框架采购招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200322236.jhtml"
+}

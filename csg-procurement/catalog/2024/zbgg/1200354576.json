@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "c2712336ed2ba8a3a416d1b3551ff4878db4fd5a11f95282d42deee1116c4822",
+  "channel": "招标公告",
+  "date": "2024-04-01",
+  "numbers": [
+    "CG1500022001723446",
+    "CG15000220017234461"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "框架采购限单价"
+      },
+      "name": "南网科研院2024-2026年用电计量商密产品生产辅助服务项目"
+    }
+  ],
+  "published_at": "2024-04-01 17:20:55",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南网科研院2024-2026年用电计量商密产品生产辅助服务项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200354576.jhtml"
+}

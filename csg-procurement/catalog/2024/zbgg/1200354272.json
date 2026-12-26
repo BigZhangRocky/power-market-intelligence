@@ -1,0 +1,29 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "d2499674aca8608eef5d4162f4b7cba204f9474b1346a4bfab98511697e136f4",
+  "channel": "招标公告",
+  "date": "2024-03-27",
+  "numbers": [
+    "CG2100022001723187",
+    "CG21000220017231871"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "527"
+      },
+      "name": "时空综合服务算法及组件开发"
+    }
+  ],
+  "published_at": "2024-03-27 18:33:44",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "2024年南方电网数字电网科技（广东）有限公司北斗时空技术研究辅助服务项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200354272.jhtml"
+}

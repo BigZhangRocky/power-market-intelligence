@@ -1,0 +1,28 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [
+    "history/procurement/2024.md"
+  ],
+  "attachment_labels": [],
+  "body_sha256": "6ce6065a142e386e2d35cfa4afaa7b045e6d7235c5300cfb6ce3e1a41f054260",
+  "channel": "招标公告",
+  "date": "2024-05-31",
+  "numbers": [
+    "CG0000022001756178"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "286"
+      },
+      "name": "南网总调电网安全预控系统断面校核、安全阈值计算等6项功能加装项目"
+    }
+  ],
+  "published_at": "2024-05-31 17:11:41",
+  "stage": "招标",
+  "stage_group": "CG0000022001756178|招标",
+  "title": "南网总调电网安全预控系统断面校核、安全阈值计算等6项功能加装项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200359384.jhtml"
+}

@@ -1,0 +1,41 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "5eed957cc5a4a4e59cb1b8c9bca61ee42a82ed49b14d45e0c02f3cd91835805d",
+  "channel": "招标公告",
+  "date": "2024-03-29",
+  "numbers": [
+    "CG1500022001699849",
+    "CG15000220016998491"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "框架采购限单价。"
+      },
+      "name": "南网科研院2024-2026年电网控制保护等设备检测辅助服务（45%份额）"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "框架采购限单价。"
+      },
+      "name": "南网科研院2024-2026年电网控制保护等设备检测辅助服务（35%份额）"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "框架采购限单价。"
+      },
+      "name": "南网科研院2024-2026年电网控制保护等设备检测辅助服务（20%份额）"
+    }
+  ],
+  "published_at": "2024-03-29 15:19:05",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南网科研院2024-2026年电网控制保护等设备检测辅助服务项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200354409.jhtml"
+}

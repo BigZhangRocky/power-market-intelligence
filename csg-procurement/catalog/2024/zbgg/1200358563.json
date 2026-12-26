@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "c88a8e4998b7e2df235fba08fac30f9d14e934bdcb42d8f3505bf936ad5267ea",
+  "channel": "招标公告",
+  "date": "2024-05-23",
+  "numbers": [
+    "CG0000022001643910"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "1707.34"
+      },
+      "name": "标包1：电力系统场景化人工智能平台关键技术研究及其应用"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "1491.84"
+      },
+      "name": "标包2：电力系统NLP大模型技术研究与应用"
+    }
+  ],
+  "published_at": "2024-05-23 16:19:11",
+  "stage": "招标",
+  "stage_group": "CG0000022001643910|招标",
+  "title": "南网总调电力系统AI基础训练设施关键技术项目（课题1、课题2）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200358563.jhtml"
+}

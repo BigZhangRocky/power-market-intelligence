@@ -1,0 +1,62 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "fa5efb6ef78484033f524795a10d854bed494797e946d38222a4d0db8773c966",
+  "channel": "招标公告",
+  "date": "2023-12-29",
+  "numbers": [
+    "CG1300022001649282",
+    "CG13000220016492821"
+  ],
+  "org": "南方电网数字传媒科技有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "品牌文化传播之展览展示（固定场所）项目辅助服务框架（标包一）"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "品牌文化传播之展览展示（固定场所）项目辅助服务框架（标包二）"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "品牌文化传播之展览展示（固定场所）项目辅助服务框架（标包三）"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "品牌文化传播之展览展示（固定场所）项目辅助服务框架（标包四）"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "品牌文化传播之展览展示（固定场所）项目辅助服务框架（标包五）"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "品牌文化传播之展览展示（固定场所）项目辅助服务框架（标包六）"
+    }
+  ],
+  "published_at": "2023-12-29 15:27:15",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "品牌文化传播之展览展示（固定场所）项目辅助服务框架招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200348818.jhtml"
+}

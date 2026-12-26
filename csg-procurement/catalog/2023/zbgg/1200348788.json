@@ -1,0 +1,23 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "cc67292d681b1184078a82b14648d5a4dbe3182798f54f9aa073ce31a8b6161b",
+  "channel": "招标公告",
+  "date": "2023-12-28",
+  "numbers": [
+    "CG0500022001620666",
+    "CG05000220016206661"
+  ],
+  "org": "云南电网公司",
+  "packages": [
+    {
+      "name": "包1"
+    }
+  ],
+  "published_at": "2023-12-28 17:53:53",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "云南电网有限责任公司2024年计量物资第三方物流配送及计量中心计量设备相关辅助服务框架采购（公开招标）(标2包1二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200348788.jhtml"
+}

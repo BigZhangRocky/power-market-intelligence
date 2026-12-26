@@ -1,0 +1,25 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "e31142ab2be2d1a755fb7b03faa313c647d6a3480b0fcd8d2b4065380ca447e6",
+  "channel": "公示公告",
+  "date": "2025-12-05",
+  "numbers": [
+    "CG0000022002163090"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "name": "调度数字运营底座关键技术研究与应用"
+    },
+    {
+      "name": "调度数字运营服务智能体关键技术研究与应用"
+    }
+  ],
+  "published_at": "2025-12-05 14:17:49",
+  "stage": "中标",
+  "stage_group": "CG0000022002163090|中标",
+  "title": "南方总调面向源网荷储新型主体的调度数字运营服务关键技术研究与应用项目中标公示",
+  "url": "https://www.bidding.csg.cn/zbhxrgs/1200416876.jhtml"
+}

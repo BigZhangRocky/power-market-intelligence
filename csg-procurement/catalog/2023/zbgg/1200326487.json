@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "5c1eb2b989c8110e29769e5dd0e2c66eb9e31613724fd2662ae747502ae8dc8d",
+  "channel": "招标公告",
+  "date": "2023-01-16",
+  "numbers": [
+    "CG1500022001557129",
+    "CG15000220015571291"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "85"
+      },
+      "name": "南网科研院适用于大规模新能源+柔性直流送出系统的快速电磁暂态仿真方法研究与架构设计研究"
+    }
+  ],
+  "published_at": "2023-01-16 16:45:21",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南网科研院适用于大规模新能源+柔性直流送出系统的快速电磁暂态仿真方法研究与架构设计研究招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200326487.jhtml"
+}

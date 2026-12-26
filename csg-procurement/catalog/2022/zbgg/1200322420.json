@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "2e3e5056b5e347edac878ddc8d7279e36c151784609ef17b0978c0af456990ef",
+  "channel": "招标公告",
+  "date": "2022-11-21",
+  "numbers": [
+    "CG1500022001544495",
+    "CG15000220015444951"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "120"
+      },
+      "name": "南网科研院大电网机电仿真数据管理模块功能升级"
+    }
+  ],
+  "published_at": "2022-11-21 13:54:53",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南网科研院大电网机电仿真数据管理模块功能升级招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200322420.jhtml"
+}

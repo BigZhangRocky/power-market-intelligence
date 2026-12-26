@@ -1,0 +1,38 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "0b8d9d15487d7fa24df66a4ea50a0fe7aa854051f44a44bc0e1575c52a4065e3",
+  "channel": "招标公告",
+  "date": "2023-05-23",
+  "numbers": [
+    "CG0300022001592493",
+    "CG03000220015924931"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "145"
+      },
+      "name": "配网自动化仿真培训系统"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "86"
+      },
+      "name": "0.4kV配网带电作业模拟实训系统"
+    }
+  ],
+  "published_at": "2023-05-23 18:09:03",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "2023年广东电网有限责任公司肇庆供电局配网自动化仿真培训系统、0.4kV配网带电作业模拟实训系统购置招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200333096.jhtml"
+}

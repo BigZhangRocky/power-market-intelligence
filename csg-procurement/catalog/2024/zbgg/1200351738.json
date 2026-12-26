@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "7c89ffb841b66312e5eb3aa772068a7cfc9e95e88706d9ebc033d6ca570f8eda",
+  "channel": "招标公告",
+  "date": "2024-02-08",
+  "numbers": [
+    "CG06000220017015862"
+  ],
+  "org": "贵州电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元/车/月）",
+        "value_text": "1.6048"
+      },
+      "name": "【1-1】南方电网贵州电动汽车服务有限公司2024年度服务类无人机现场起飞辅助服务"
+    }
+  ],
+  "published_at": "2024-02-08 16:53:39",
+  "stage": "招标",
+  "stage_group": "CG06000220017015862|招标",
+  "title": "南方电网贵州电动汽车服务有限公司2024年度服务类无人机现场起飞辅助服务公开招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200351738.jhtml"
+}

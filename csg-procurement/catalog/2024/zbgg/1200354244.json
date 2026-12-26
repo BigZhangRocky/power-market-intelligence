@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "9db257a07bbeeaf21a64818d2b710970aaece86e789793acefdc04322aef0f32",
+  "channel": "招标公告",
+  "date": "2024-03-27",
+  "numbers": [
+    "CG0000022001635717"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "151.1589"
+      },
+      "name": "2023年南网总调电力监控系统第三方并网安全测评服务统一采购"
+    }
+  ],
+  "published_at": "2024-03-27 16:22:02",
+  "stage": "招标",
+  "stage_group": "CG0000022001635717|招标",
+  "title": "2023年南网总调电力监控系统第三方并网安全测评服务统一采购(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200354244.jhtml"
+}

@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "c57c55052422f94ff28698237c460ce7b951cacb445a064a32fc74ec0bb53a21",
+  "channel": "招标公告",
+  "date": "2024-02-06",
+  "numbers": [
+    "CG0000022001694853"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "120"
+      },
+      "name": "南网总调安风体系文化建设"
+    }
+  ],
+  "published_at": "2024-02-06 16:59:24",
+  "stage": "招标",
+  "stage_group": "CG0000022001694853|招标",
+  "title": "南网总调安风体系文化建设项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200351587.jhtml"
+}

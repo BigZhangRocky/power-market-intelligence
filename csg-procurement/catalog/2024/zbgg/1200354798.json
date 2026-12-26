@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "33aebbf6c6b8b00c7b4ff875f987ab618fc9fa46455f1338d755b4c8876d1064",
+  "channel": "招标公告",
+  "date": "2024-04-03",
+  "numbers": [
+    "CG0000022001733199"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "115.86"
+      },
+      "name": "南网总调面向电能量全过程管理的系统运行管理体系（S-EPMA）优化升级研究与实践项目"
+    }
+  ],
+  "published_at": "2024-04-03 16:27:36",
+  "stage": "招标",
+  "stage_group": "CG0000022001733199|招标",
+  "title": "南网总调面向电能量全过程管理的系统运行管理体系（S-EPMA）优化升级研究与实践项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200354798.jhtml"
+}

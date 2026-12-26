@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "b904ac8b2a9230184e34d736a09d6f1367c4c9dbf470a4b707291b5384d0d274",
+  "channel": "招标公告",
+  "date": "2024-02-06",
+  "numbers": [
+    "CG0000022001694900"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "195.48"
+      },
+      "name": "安全生产监督管控系统智能辅助加装及国产化适应性改造"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "198.96"
+      },
+      "name": "安风体系管理功能加装"
+    }
+  ],
+  "published_at": "2024-02-06 16:59:02",
+  "stage": "招标",
+  "stage_group": "CG0000022001694900|招标",
+  "title": "南网总调系统运行安全生产监督管控系统智能辅助、安风体系管理功能加装及国产化适应性改造项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200351586.jhtml"
+}

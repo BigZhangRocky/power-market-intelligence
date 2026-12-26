@@ -1,0 +1,65 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "0983db8d540310116256a36587a08fc3c8bbdac05e4b02f17b10f05eb10c45cd",
+  "channel": "招标公告",
+  "date": "2023-05-11",
+  "numbers": [
+    "CG0300022001586875",
+    "CG03000220015868751"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "231.65"
+      },
+      "name": "高性能高温超导材料及磁储能应用项目YBCO超导材料采购"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "85"
+      },
+      "name": "分布式终端测试台体购置"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "408"
+      },
+      "name": "110kV合成酯绝缘油电力变压器设备试制"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "102"
+      },
+      "name": "域控终端可信接入模拟仿真与验证测试软件"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "130"
+      },
+      "name": "35kV硅橡胶变压器以及老化线圈模型组试制"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "204"
+      },
+      "name": "线路运行状态诊断系统及线路安装调试"
+    }
+  ],
+  "published_at": "2023-05-11 17:33:28",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "广东电科院2023年第2批物资（YBCO超导材料、分布式终端测试台、合成酯绝缘油变压器、域控终端可信接入模拟仿真与验证软件、硅橡胶变压器及老化线圈、线路运行状态诊断系统等）购置招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200332367.jhtml"
+}

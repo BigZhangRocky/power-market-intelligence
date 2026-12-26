@@ -1,0 +1,28 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "3b99445c7a18683bfbf10834cbf011a30eda9368e0fbae37b400b72798caa295",
+  "channel": "公示公告",
+  "date": "2025-12-05",
+  "numbers": [
+    "CG0000022002173570"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "name": "标包1：跟网/构网新能源控制响应过程和故障演化机理分析"
+    },
+    {
+      "name": "标包2：电力电子主动支撑传统继电保护故障辨识的控制优化策略"
+    },
+    {
+      "name": "标包3：与电力电子故障主动控制策略多维度协同的保护原理研究"
+    }
+  ],
+  "published_at": "2025-12-05 14:44:31",
+  "stage": "中标",
+  "stage_group": "CG0000022002173570|中标",
+  "title": "南方总调电力电子控制与继电保护协同的新型电力系统故障分析和故障隔离技术外委研究部分项目中标公示",
+  "url": "https://www.bidding.csg.cn/zbhxrgs/1200416941.jhtml"
+}

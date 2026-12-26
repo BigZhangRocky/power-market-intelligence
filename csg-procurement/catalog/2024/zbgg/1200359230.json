@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "ce8832875524c64acb16d82c67b0154efb37e465192e9cabf44bb2439496995f",
+  "channel": "招标公告",
+  "date": "2024-05-30",
+  "numbers": [
+    "CG0000022001766894"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "284.96"
+      },
+      "name": "大规模新能源接入电网暂态同步稳定机理及提升策略研究"
+    }
+  ],
+  "published_at": "2024-05-30 16:11:59",
+  "stage": "招标",
+  "stage_group": "CG0000022001766894|招标",
+  "title": "南网总调大规模新能源接入电网暂态同步稳定机理及提升策略研究项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200359230.jhtml"
+}

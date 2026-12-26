@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "8e24eaa005e71fd79c0468e7295599a40a03db84258e536156e0e955ddb86050",
+  "channel": "招标公告",
+  "date": "2024-02-06",
+  "numbers": [
+    "CG0000022001694818"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "196.386"
+      },
+      "name": "南网总调系统运行应急管理及演练系统智能辅助功能加装及国产化适应性改造项目"
+    }
+  ],
+  "published_at": "2024-02-06 17:00:03",
+  "stage": "招标",
+  "stage_group": "CG0000022001694818|招标",
+  "title": "南网总调系统运行应急管理及演练系统智能辅助功能加装及国产化适应性改造项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200351588.jhtml"
+}

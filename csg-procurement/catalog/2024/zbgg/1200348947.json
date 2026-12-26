@@ -1,0 +1,34 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "cfe777f0649a27c9dedfe58ae9efa1bdb30628c55c4cc8a0048f22d1ec823b57",
+  "channel": "招标公告",
+  "date": "2024-01-02",
+  "numbers": [
+    "CG1300022001641939",
+    "CG13000220016419391"
+  ],
+  "org": "南方电网数字传媒科技有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "104.58765"
+      },
+      "name": "品牌文化阵地建设项目（展会运营服务类）辅助服务框架（标包1）"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "104.58765"
+      },
+      "name": "品牌文化阵地建设项目（展会运营服务类）辅助服务框架（标包2）"
+    }
+  ],
+  "published_at": "2024-01-02 08:47:17",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南方电网数字传媒科技有限公司品牌文化阵地建设（展会运营服务类）辅助服务框架招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200348947.jhtml"
+}

@@ -1,0 +1,24 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "cba011b67b10a5ed3475bea33af1651ee824943992de602aff980ebe68e3309d",
+  "channel": "招标公告",
+  "date": "2024-02-26",
+  "numbers": [
+    "CG0300022001699212"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "name": "广东电力通信科技有限公司2024年公共辅助服务（专业类）框架采购"
+    }
+  ],
+  "published_at": "2024-02-26 17:35:44",
+  "stage": "招标",
+  "stage_group": "CG0300022001699212|招标",
+  "title": "广东电力通信科技有限公司2024年公共辅助服务（专业类）框架采购招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200352302.jhtml"
+}

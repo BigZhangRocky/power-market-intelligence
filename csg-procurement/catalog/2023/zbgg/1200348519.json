@@ -1,0 +1,40 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "80156ec73037ffa4dbb2242e5e93949024fb58b3b7c0a938ee69a48e77efc32f",
+  "channel": "招标公告",
+  "date": "2023-12-26",
+  "numbers": [
+    "CG2700022001656403"
+  ],
+  "org": "南方电网供应链集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "177.20"
+      },
+      "name": "2023-2024年度财务决算预审查及2024-2025年度日常报表审查服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "单价限价"
+      },
+      "name": "2024-2025年度财务专业服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "单价限价"
+      },
+      "name": "2024-2025年度财务业务辅助服务"
+    }
+  ],
+  "published_at": "2023-12-26 14:35:26",
+  "stage": "招标",
+  "stage_group": "CG2700022001656403|招标",
+  "title": "南网供应链集团及所属单位2023-2024年度财务决算预审查及2024-2025年度日常报表审查服务、财务专业服务、财务业务辅助服务公开招标项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200348519.jhtml"
+}

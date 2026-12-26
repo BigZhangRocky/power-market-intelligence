@@ -1,6 +1,10 @@
 {
-  "archive_exact": [],
-  "archive_number_candidates": [],
+  "archive_exact": [
+    "daily/procurement/2026/12/2026-12-25.md"
+  ],
+  "archive_number_candidates": [
+    "indexes/2026/12/procurement.md"
+  ],
   "attachment_labels": [],
   "body_sha256": "cea1c39ea7bfd9c980e32b8f1dcffb30b2a56611507e840b66345b1f8d9cf177",
   "channel": "招标公告",

@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "a539655232dc9e2660a40f8f3b423e3d566aedcdb922b9f19ca60693e1a38d63",
+  "channel": "招标公告",
+  "date": "2022-11-18",
+  "numbers": [
+    "CG1500022001543896",
+    "CG15000220015438961"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "590"
+      },
+      "name": "南网科研院含大规模分布式电源配电网数字仿真技术架构研究与模块开发项目"
+    }
+  ],
+  "published_at": "2022-11-18 17:04:36",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南网科研院含大规模分布式电源配电网数字仿真技术架构研究与模块开发项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200322340.jhtml"
+}

@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "820fa8c7b13b3606d1c7dd3e130e73c9a9080ed8fc64971d11ee02ba388a5b2b",
+  "channel": "招标公告",
+  "date": "2024-04-26",
+  "numbers": [
+    "CG0000022001717661"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "85.4"
+      },
+      "name": "南网总调AVC系统适应电网柔直互联的控制功能加装"
+    }
+  ],
+  "published_at": "2024-04-26 18:37:19",
+  "stage": "招标",
+  "stage_group": "CG0000022001717661|招标",
+  "title": "南网总调AVC系统适应电网柔直互联的控制功能加装项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200356438.jhtml"
+}

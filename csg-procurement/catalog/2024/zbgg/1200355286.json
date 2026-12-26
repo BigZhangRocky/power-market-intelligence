@@ -1,0 +1,51 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "89cd3fa1a2f7d78c08a52efcda6562cacb4843c16d874dde58b3e1476b68f5a1",
+  "channel": "招标公告",
+  "date": "2024-04-10",
+  "numbers": [
+    "CG0300022001724857"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "name": "标包1"
+    },
+    {
+      "name": "标包2"
+    },
+    {
+      "name": "标包3"
+    },
+    {
+      "name": "标包4"
+    },
+    {
+      "name": "标包5"
+    },
+    {
+      "name": "标包6"
+    },
+    {
+      "name": "标包7"
+    },
+    {
+      "name": "标包8"
+    },
+    {
+      "name": "标包9"
+    },
+    {
+      "name": "标包10"
+    }
+  ],
+  "published_at": "2024-04-10 17:59:20",
+  "stage": "招标",
+  "stage_group": "CG0300022001724857|招标",
+  "title": "2024年广东电网有限责任公司党组织建设辅助服务框架采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200355286.jhtml"
+}

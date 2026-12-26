@@ -1,0 +1,25 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "ec09f535848d3ab95439b61181488de48d36cf0f8e128af011b78125ac3d6cce",
+  "channel": "公示公告",
+  "date": "2025-11-24",
+  "numbers": [
+    "CG0000022002156884"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "name": "新能源AGC控制策略和集中监视功能改造"
+    },
+    {
+      "name": "新能源AVC控制策略和集中监视功能改造"
+    }
+  ],
+  "published_at": "2025-11-24 16:23:05",
+  "stage": "中标",
+  "stage_group": "CG0000022002156884|中标",
+  "title": "南方总调新能源自动控制主站系统控制策略和集中监视功能改造项目中标公告",
+  "url": "https://www.bidding.csg.cn/zbhxrgs/1200415212.jhtml"
+}

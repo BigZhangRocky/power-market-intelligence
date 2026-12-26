@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "6df13b84182051e6fd84097bf092f6d605be2ae7924485b07e7ed824c7802113",
+  "channel": "招标公告",
+  "date": "2024-06-04",
+  "numbers": [
+    "CG0000022001728246"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "167"
+      },
+      "name": "2024年南网总调电力监控系统数据安全风险评估服务"
+    }
+  ],
+  "published_at": "2024-06-04 14:14:41",
+  "stage": "招标",
+  "stage_group": "CG0000022001728246|招标",
+  "title": "2024年南网总调电力监控系统数据安全风险评估服务项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200359518.jhtml"
+}

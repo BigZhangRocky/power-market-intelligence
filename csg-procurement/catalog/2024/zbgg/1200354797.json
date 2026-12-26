@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "bc09c7c680e8c71c76a87c1d442dfad57a7de9dd1c10f304589ca70b297593cc",
+  "channel": "招标公告",
+  "date": "2024-04-03",
+  "numbers": [
+    "CG0000022001733217"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "79.14"
+      },
+      "name": "南网总调数字化转型下公司调度生产项目前期管理精益化提升研究与实践项目"
+    }
+  ],
+  "published_at": "2024-04-03 16:26:58",
+  "stage": "招标",
+  "stage_group": "CG0000022001733217|招标",
+  "title": "南网总调数字化转型下公司调度生产项目前期管理精益化提升研究与实践项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200354797.jhtml"
+}
