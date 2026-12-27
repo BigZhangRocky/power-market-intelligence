@@ -176,3 +176,10 @@
 - ID/规范化键：https://nfj.nea.gov.cn/xwzx/jgdt/202612/t20261224_314943.html；发布日期：2026-12-24；标题：南方区域首轮低温冰冻过程的电网风险预警和协同处置；文号：未披露；阶段：新闻进展；URL：https://nfj.nea.gov.cn/xwzx/jgdt/202612/t20261224_314943.html；归档路径：daily/policy-news/2026/12/2026-12-26.md
 - ID/规范化键：https://www.cpnn.com.cn/news/dianli2023/202612/t20261222_1934599.html；发布日期：2026-12-22；标题：贵州2027年度零售交易风险提示：实名签约、保底用户及授权管理；文号：未披露；阶段：新闻进展；URL：https://www.cpnn.com.cn/news/dianli2023/202612/t20261222_1934599.html；归档路径：daily/policy-news/2026/12/2026-12-26.md
 - ID/规范化键：https://www.cpnn.com.cn/news/dianli2023/202612/t20261221_1934258.html；发布日期：2026-12-21（转载日）；标题：西北独立储能省间中长期交易截至11月底达3.5亿千瓦时；文号：未披露；阶段：新闻进展；URL：https://www.cpnn.com.cn/news/dianli2023/202612/t20261221_1934258.html；归档路径：daily/policy-news/2026/12/2026-12-26.md
+
+## 2026-12-27
+
+- ID/规范化键：https://www.cnfin.com/dz-lb/detail/20261226/4514209_1.html；发布日期：2026-12-26；标题：江西电力现货市场自12月26日零时转入正式运行；文号：未披露；阶段：新闻进展；URL：https://www.cnfin.com/dz-lb/detail/20261226/4514209_1.html；归档路径：daily/policy-news/2026/12/2026-12-27.md
+- ID/规范化键：https://www.cpnn.com.cn/news/hy/202612/t20261225_1935412.html；发布日期：2026-12-25；标题：电力法修订草案专家解读：新型经营主体法律地位与公平竞争；文号：未披露；阶段：新闻进展；URL：https://www.cpnn.com.cn/news/hy/202612/t20261225_1935412.html；归档路径：daily/policy-news/2026/12/2026-12-27.md
+- ID/规范化键：https://www.ditan.com/industry/energy/106256.html；发布日期：2026-12-22（转载页日期）；标题：广东延长广州深圳车网互动试点放电上网电价政策至2028年底（报道）；文号：粤发改价格函〔2026〕2274号（转载文号，官方原件待核）；阶段：新闻进展；URL：https://www.ditan.com/industry/energy/106256.html；归档路径：daily/policy-news/2026/12/2026-12-27.md
+- ID/规范化键：政策|国家能源局湖南监管办公室|湘监能〔2026〕61号|修订发布；发布日期：2026-11-25（官网公开，跨期补录）；标题：湖南印发新版并网运行及辅助服务两个细则，明确2027年技术系统升级及试运行安排（补录）；文号：湘监能〔2026〕61号；阶段：修订发布；URL：https://hunb.nea.gov.cn/dtyw/tzgg/tz/202611/t20261125_313158.html；归档路径：daily/policy-news/2026/12/2026-12-27.md
