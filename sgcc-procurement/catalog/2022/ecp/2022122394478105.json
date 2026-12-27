@@ -1,0 +1,22 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "not_offered",
+  "awards": [],
+  "body_sha256": "90bb625eb4f837e420e32fc887159ea109b9e2afbe9d97d26f0ad380c72ac62e",
+  "buyer": "国家电网有限公司",
+  "channel": "doci-win",
+  "date": "2022-12-23",
+  "demand": [],
+  "notice_id": "2022122394478105",
+  "numbers": [],
+  "org": "国家电网有限公司",
+  "packages": [],
+  "published_at": "2022-12-23 16:34:19",
+  "round": "未明示",
+  "source": "ecp",
+  "stage": "候选",
+  "title": "2022年新增第二十九批采购（国调中心单一来源采购）推荐的中标候选人公示",
+  "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2022122394478105_2018060501171107"
+}

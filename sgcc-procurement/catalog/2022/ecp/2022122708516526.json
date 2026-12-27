@@ -1,0 +1,25 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "not_offered",
+  "awards": [],
+  "body_sha256": "35e2e7730ec00a125ecc689160a3e03e290d36e1a19087df4355bdeef3b50113",
+  "buyer": "国家电网有限公司",
+  "channel": "doci-win",
+  "date": "2022-12-27",
+  "demand": [],
+  "lifecycle_key": "0711-22OTL18112076",
+  "notice_id": "2022122708516526",
+  "numbers": [
+    "0711-22OTL18112076"
+  ],
+  "org": "国家电网有限公司",
+  "packages": [],
+  "published_at": "2022-12-27 09:37:18",
+  "round": "未明示",
+  "source": "ecp",
+  "stage": "中标或成交",
+  "title": "2022年新增第二十九批采购（国调中心单一来源采购）成交结果公告",
+  "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2022122708516526_2018060501171111"
+}

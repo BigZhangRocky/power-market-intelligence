@@ -1,0 +1,46 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "not_offered",
+  "awards": [
+    {
+      "中标人": "北京恒泰实达科技股份有限公司",
+      "中标状态": "中标",
+      "分标编号": "SG2264-2601-33034",
+      "包号": "包1",
+      "项目单位": "国家电网有限公司"
+    }
+  ],
+  "body_sha256": "d8c945aa434cebd72c048afcf83da1402aedeacd9d25c13df734b223caf99215",
+  "buyer": "国家电网有限公司",
+  "channel": "doci-win",
+  "date": "2022-11-04",
+  "demand": [],
+  "lifecycle_key": "0711-22OTL13833063",
+  "notice_id": "2022110469830091",
+  "numbers": [
+    "0711-22OTL13833063"
+  ],
+  "org": "国家电网有限公司",
+  "packages": [
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "SG2264-2601-33034",
+      "package_name": "包1",
+      "package_numbers": [],
+      "project_units": [
+        "国家电网有限公司"
+      ]
+    }
+  ],
+  "published_at": "2022-11-04 10:09:02",
+  "round": "未明示",
+  "source": "ecp",
+  "stage": "中标或成交",
+  "title": "国家电网有限公司2022年国调中心调度大厅主屏更换改造招标采购中标公告",
+  "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2022110469830091_2018060501171111"
+}
