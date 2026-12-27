@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "d594c30eef4b41eab0012f2507a449802f356074f148a6d76f930558a5ad41ea",
+  "channel": "招标公告",
+  "date": "2023-01-11",
+  "numbers": [
+    "CG3800022001559136",
+    "CG38000220015591361"
+  ],
+  "org": "南方电网通用航空服务有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "详见报价表"
+      },
+      "name": "南方电网通用航空服务有限公司无人机巡检业务辅助服务外包框架采购项目"
+    }
+  ],
+  "published_at": "2023-01-11 15:11:49",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南方电网通用航空服务有限公司无人机巡检业务辅助服务外包框架采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200326240.jhtml"
+}

@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "3bc93e404fc3d2aba00486d7a65880de4583a7c0cfc7399605be290f7ccecc95",
+  "channel": "招标公告",
+  "date": "2023-09-15",
+  "numbers": [
+    "CG1500022001613250",
+    "CG15000220016132501"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "264.2"
+      },
+      "name": "南网科研院适用于多核并行计算结构的电磁暂态实时仿真算法优化技术研究采购"
+    }
+  ],
+  "published_at": "2023-09-15 08:28:53",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南网科研院适用于多核并行计算结构的电磁暂态实时仿真算法优化技术研究采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200340314.jhtml"
+}

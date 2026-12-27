@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "566d5a1e29b7299a1d763630620eb2752b069c3a1df75466be5416189552798c",
+  "channel": "招标公告",
+  "date": "2023-08-21",
+  "numbers": [
+    "CG0200022001614974"
+  ],
+  "org": "南方电网储能股份有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "南网储能科技公司2023-2024年储能场站全域感知智能巡检装置定制化生产框架采购"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "基于虚拟现实的抽水蓄能电站建设全过程仿真技术研究"
+    }
+  ],
+  "published_at": "2023-08-21 11:21:40",
+  "stage": "招标",
+  "stage_group": "CG0200022001614974|招标",
+  "title": "南网储能公司2023年8月公开招标（感知智能巡检装置定制化生产、抽水蓄能电站建设全过程仿真技术研究）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200338663.jhtml"
+}

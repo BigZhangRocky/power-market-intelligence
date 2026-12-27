@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "c38b06af1d3baa899dacbfa3938ccace7082e24c855e3c666cc3bacf2c1341bd",
+  "channel": "招标公告",
+  "date": "2024-08-23",
+  "numbers": [
+    "CG0000022001829374"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "534.55"
+      },
+      "name": "基于柔性架构的继电保护智能运维关键技术研究（课题1：继电保护柔性智能运维柔性架构体系）"
+    }
+  ],
+  "published_at": "2024-08-23 15:35:33",
+  "stage": "招标",
+  "stage_group": "CG0000022001829374|招标",
+  "title": "南网总调基于柔性架构的继电保护智能运维关键技术研究（课题1：继电保护柔性智能运维柔性架构体系）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200368745.jhtml"
+}

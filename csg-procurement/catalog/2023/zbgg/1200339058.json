@@ -1,0 +1,79 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "8ee641040230bda81e8ab317311001c7ff532f1112b53c12ec09302c05e55301",
+  "channel": "招标公告",
+  "date": "2023-08-25",
+  "numbers": [
+    "CG0300022001618547",
+    "CG03000220016185471"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "221"
+      },
+      "name": "分布式能源感知控制装备"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "161.5"
+      },
+      "name": "数字配网全景交互仿真平台购置"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "98"
+      },
+      "name": "气相色谱质谱联用仪购置"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "384.25"
+      },
+      "name": "智能型柔直换流阀阀段及运行状态管理系统设备试制"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "210.8"
+      },
+      "name": "太赫兹检测仪"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "518"
+      },
+      "name": "锚点移位和姿态监测系统设备试制"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "90"
+      },
+      "name": "红外成像检漏仪购置"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "560"
+      },
+      "name": "超导带材低温磁场下电流传输能力无损检测平台试制"
+    }
+  ],
+  "published_at": "2023-08-25 17:29:05",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "广东电科院2023年第4批物资（分布式能源控制装备、气质联用仪、柔直换流阀阀段及运行状态管理系统、太赫兹检测仪、锚点移位和姿态监测系统、红外检漏仪、数字配网仿真和超导带材无损检测平台）购置招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200339058.jhtml"
+}

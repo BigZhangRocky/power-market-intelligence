@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "aa9227e2cccf67d9de4d299fd962cac44a4af5ea819dc37e71826ebcedc5ad51",
+  "channel": "招标公告",
+  "date": "2024-06-06",
+  "numbers": [
+    "CG0000022001762224"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "200"
+      },
+      "name": "南网总调2024-2026年中长期气候预测会商及技术咨询服务项目"
+    }
+  ],
+  "published_at": "2024-06-06 15:30:24",
+  "stage": "招标",
+  "stage_group": "CG0000022001762224|招标",
+  "title": "南网总调2024-2026年中长期气候预测会商及技术咨询服务项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200359933.jhtml"
+}

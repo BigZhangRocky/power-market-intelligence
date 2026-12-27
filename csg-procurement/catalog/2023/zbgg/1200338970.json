@@ -1,0 +1,38 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "d24e57436b21cbfdea6a5f8b41e5866aa19e8b3d9e03ff49b9ee750519009e89",
+  "channel": "招标公告",
+  "date": "2023-08-24",
+  "numbers": [
+    "CG0300022001620410",
+    "CG03000220016204101"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "name": "周转箱及栈板小车"
+    },
+    {
+      "name": "低压集抄运维仿真模拟培训装置"
+    },
+    {
+      "name": "计量错误接线培训装置"
+    },
+    {
+      "name": "计量用合格、停用、准用证"
+    },
+    {
+      "name": "智能计量周转柜"
+    }
+  ],
+  "published_at": "2023-08-24 17:11:57",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "2023年广东电网有限责任公司第二批营销类物资框架采购（周转箱及栈板小车、低压集抄运维仿真模拟培训装置等物资）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200338970.jhtml"
+}

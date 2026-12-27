@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "26135e51dee6bf992f62c15bbb493db27f9770adadabd56ed6ac76224b9e0163",
+  "channel": "招标公告",
+  "date": "2023-09-26",
+  "numbers": [
+    "CG0000022001623588"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "38.25"
+      },
+      "name": "继电保护主站镜像仿真培训系统硬件采购"
+    }
+  ],
+  "published_at": "2023-09-26 13:25:27",
+  "stage": "招标",
+  "stage_group": "CG0000022001623588|招标",
+  "title": "继电保护主站镜像仿真培训系统硬件采购招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200341135.jhtml"
+}

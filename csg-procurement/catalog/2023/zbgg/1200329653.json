@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "82c9a528dfccb3c0c1a4b51eb95e2df88377eccda19b7ff084473a5bbb79633d",
+  "channel": "招标公告",
+  "date": "2023-03-22",
+  "numbers": [
+    "CG2700022001565080"
+  ],
+  "org": "南方电网供应链集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "单价限价，具体详见报价表"
+      },
+      "name": "标包1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "单价限价，具体详见报价表"
+      },
+      "name": "标包2"
+    }
+  ],
+  "published_at": "2023-03-22 16:22:10",
+  "stage": "招标",
+  "stage_group": "CG2700022001565080|招标",
+  "title": "南网供应链集团2023年专项常规作业辅助服务外委项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200329653.jhtml"
+}

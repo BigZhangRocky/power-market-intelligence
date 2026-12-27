@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "e6bebf5059b369cd8a6a19331c1370ed21f8f096a68fd8f644b4758fa8ad1cae",
+  "channel": "招标公告",
+  "date": "2023-01-17",
+  "numbers": [
+    "CG0200022001560707"
+  ],
+  "org": "调峰调频发电公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "储能科技公司2022年-2025年科技成果转化宣传推广辅助服务框招"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "储能科技公司2022年-2025年创新工作辅助服务框招"
+    }
+  ],
+  "published_at": "2023-01-17 16:38:39",
+  "stage": "招标",
+  "stage_group": "CG0200022001560707|招标",
+  "title": "南网储能公司2023年科技成果转化推广和创新工作辅助服务招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200326561.jhtml"
+}

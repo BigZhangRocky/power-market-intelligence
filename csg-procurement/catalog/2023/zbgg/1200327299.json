@@ -1,0 +1,41 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "e46f23d796bba44f2f6bf66d9f8622d4b96e188c9e00f36834cd4bde7ce41135",
+  "channel": "招标公告",
+  "date": "2023-02-06",
+  "numbers": [
+    "CG3800022001562596",
+    "CG38000220015625961"
+  ],
+  "org": "南方电网产业投资集团有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "详见报价明细表"
+      },
+      "name": "知识产权服务1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "详见报价明细表"
+      },
+      "name": "知识产权服务2"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "详见报价明细表"
+      },
+      "name": "专利数据分析技术辅助服务"
+    }
+  ],
+  "published_at": "2023-02-06 10:39:04",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南方电网知识产权运营中心2023年知识产权及专利数据分析技术辅助服务招标项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200327299.jhtml"
+}

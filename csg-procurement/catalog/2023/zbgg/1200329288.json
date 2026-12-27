@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "f333808f66b8fcc696017a7ce43018b373614920ab20e1d3817e5a22b9a4a6d5",
+  "channel": "招标公告",
+  "date": "2023-03-15",
+  "numbers": [
+    "CG3800022001572395",
+    "CG38000220015723951"
+  ],
+  "org": "南方电网通用航空服务有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "详见报价明细表"
+      },
+      "name": "南方电网通用航空服务有限公司运行调度及航务部2023年业务辅助服务项目"
+    }
+  ],
+  "published_at": "2023-03-15 08:17:25",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南方电网通用航空服务有限公司运行调度及航务部2023年业务辅助服务项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200329288.jhtml"
+}

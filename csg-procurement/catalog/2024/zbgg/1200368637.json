@@ -1,0 +1,40 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "995100c29ca0599c08f0e8add13a2f935b022e2ec0f43826a3c3c4f46a742e08",
+  "channel": "招标公告",
+  "date": "2024-08-22",
+  "numbers": [
+    "CG0000022001813367"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "625"
+      },
+      "name": "基于组合模型的新能源功率预测建模技术研究"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "250"
+      },
+      "name": "基于新能源供电能力分析的多市场衔接机制及辅助决策技术研究"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "1200"
+      },
+      "name": "面向复杂电力市场的新能源全景预测系统研发"
+    }
+  ],
+  "published_at": "2024-08-22 16:48:04",
+  "stage": "招标",
+  "stage_group": "CG0000022001813367|招标",
+  "title": "南网总调面向复杂市场环境的新能源精细化组合预测技术及全景预测系统研发项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200368637.jhtml"
+}

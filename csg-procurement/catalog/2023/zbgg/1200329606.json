@@ -1,0 +1,43 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "dc23f7b7b1fd16632cd11441f76c21a59470a14e2c522c2b4fa6bd62083bcd43",
+  "channel": "招标公告",
+  "date": "2023-03-21",
+  "numbers": [
+    "CG04000220015532243"
+  ],
+  "org": "广西电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "详见附件"
+      },
+      "name": "南宁供电局2023-2024年度特种作业操作取（换）证业务辅助服务项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "详见附件"
+      },
+      "name": "崇左供电局2023-2024年培训评价辅助服务项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "详见附件"
+      },
+      "name": "来宾供电局2023-2024年人力资源培训后勤业务辅助服务项目"
+    }
+  ],
+  "published_at": "2023-03-21 16:27:50",
+  "stage": "招标",
+  "stage_group": "CG04000220015532243|招标",
+  "title": "广西电网公司2022年第四批人力资源专业教育培训辅助服务公开招标采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200329606.jhtml"
+}

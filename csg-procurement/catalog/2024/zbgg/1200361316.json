@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "e11d9c41bc2b7ea58868acac8c866f71b3c12b883b388924c38883f53baaea07",
+  "channel": "招标公告",
+  "date": "2024-06-20",
+  "numbers": [
+    "CG0000022001790327"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "30"
+      },
+      "name": "南网总调2025-2027年备调空调系统运行维护保养"
+    }
+  ],
+  "published_at": "2024-06-20 17:32:38",
+  "stage": "招标",
+  "stage_group": "CG0000022001790327|招标",
+  "title": "南网总调2025-2027年备调空调系统运行维护保养招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200361316.jhtml"
+}

@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "f413b5b211619c7124608ffab5d7a480f284f632ec736449ac9861a4b3c7fb3d",
+  "channel": "招标公告",
+  "date": "2023-09-04",
+  "numbers": [
+    "CG2100022001595421"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "169.2"
+      },
+      "name": "数字仿真平台研发及部署"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "170"
+      },
+      "name": "配电网仿真应用软件研发及工程实践"
+    }
+  ],
+  "published_at": "2023-09-04 14:36:25",
+  "stage": "招标",
+  "stage_group": "CG2100022001595421|招标",
+  "title": "2023年南方电网数字平台科技（广东）有限公司含分布式新能源配电网数字仿真技术研究及平台开发公开招标采购项目(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200339628.jhtml"
+}

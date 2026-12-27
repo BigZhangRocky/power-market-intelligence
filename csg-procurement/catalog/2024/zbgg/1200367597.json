@@ -1,0 +1,29 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "7c1f4829d3ce75e2987549f4553b4ad495eddd42443bb002c2342cf0afdfefba",
+  "channel": "招标公告",
+  "date": "2024-08-14",
+  "numbers": [
+    "CG0000022001827800"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "430.68"
+      },
+      "name": "南网总调电网DMZ区扩容改造"
+    },
+    {
+      "name": "南网总调电网DMZ区扩容改造"
+    }
+  ],
+  "published_at": "2024-08-14 11:14:55",
+  "stage": "招标",
+  "stage_group": "CG0000022001827800|招标",
+  "title": "南网总调电网DMZ区扩容改造招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200367597.jhtml"
+}

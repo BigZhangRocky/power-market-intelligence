@@ -1,0 +1,62 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "10c3224b930a1a74bf76de75f2590a82375ed0aa20d44a9f2f059e19e8b00d36",
+  "channel": "招标公告",
+  "date": "2023-02-02",
+  "numbers": [
+    "CG1300022001551478",
+    "CG13000220015514781"
+  ],
+  "org": "南方电网数字传媒科技有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "200"
+      },
+      "name": "包1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "140"
+      },
+      "name": "包2"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "60"
+      },
+      "name": "包3"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "150"
+      },
+      "name": "包1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "105"
+      },
+      "name": "包2"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "45"
+      },
+      "name": "包3"
+    }
+  ],
+  "published_at": "2023-02-02 14:24:31",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南方电网数字传媒科技有限公司AI及智慧3D沉浸式技术开发辅助服务框架招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200327196.jhtml"
+}

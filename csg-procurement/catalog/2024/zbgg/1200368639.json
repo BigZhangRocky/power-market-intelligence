@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "6727892786acb4b6e73184a74db587dd8071363aa8dd5cb5eb13b84d2cfcb312",
+  "channel": "招标公告",
+  "date": "2024-08-22",
+  "numbers": [
+    "CG0000022001740619"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "89.64"
+      },
+      "name": "南网总调态势感知系统资产状态监视强化功能及多余服务诊断优化功能加装项目"
+    }
+  ],
+  "published_at": "2024-08-22 16:56:24",
+  "stage": "招标",
+  "stage_group": "CG0000022001740619|招标",
+  "title": "南网总调态势感知系统资产状态监视强化功能及多余服务诊断优化功能加装项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200368639.jhtml"
+}

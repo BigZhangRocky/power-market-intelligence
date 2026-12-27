@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "50d9ec7131cb0131b32924dafe070503aa03dfaa489cd1755f041c6cd77054ce",
+  "channel": "招标公告",
+  "date": "2023-02-01",
+  "numbers": [
+    "CG1500022001560890",
+    "CG15000220015608901"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "282"
+      },
+      "name": "南网科研院2023-2024年经营发展辅助服务"
+    }
+  ],
+  "published_at": "2023-02-01 17:16:10",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南网科研院2023-2024年经营发展辅助服务招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200327164.jhtml"
+}

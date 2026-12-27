@@ -1,0 +1,22 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "1e969f51d6a5f8c1b53a524d51cc7ee80c95042b4888f13d6c1141efd1f483cb",
+  "channel": "招标公告",
+  "date": "2023-09-20",
+  "numbers": [
+    "CG0300022001623856",
+    "CG03000220016238561"
+  ],
+  "org": "广东电网公司",
+  "packages": [],
+  "published_at": "2023-09-20 18:06:35",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "广东电网公司2023年7月批次专项招标（配网分布式电化学储能系统、配网自愈测试及仿真培训平台）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200340784.jhtml"
+}

@@ -1,0 +1,28 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "c5d526d9e30cbfb2d149db4002087f6a1fb663367eabc6d6b1c51a39a539bf45",
+  "channel": "招标公告",
+  "date": "2023-02-24",
+  "numbers": [
+    "CG0300022001569295"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "170"
+      },
+      "name": "广东电力通信科技有限公司2023年度文书业务辅助服务及机动车驾驶服务外委项目"
+    }
+  ],
+  "published_at": "2023-02-24 17:17:08",
+  "stage": "招标",
+  "stage_group": "CG0300022001569295|招标",
+  "title": "广东电力通信科技有限公司2023年度文书业务辅助服务及机动车驾驶服务外委项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200328361.jhtml"
+}

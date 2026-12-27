@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "8d5240bc5c4cd6ea31eb38a0d495c0c7bbc6ba062b5fd44da360c1203cc9e515",
+  "channel": "招标公告",
+  "date": "2023-06-19",
+  "numbers": [
+    "CG0000022001591666"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "381.67"
+      },
+      "name": "继电保护主站仿真培训技术研究与应用"
+    }
+  ],
+  "published_at": "2023-06-19 13:57:21",
+  "stage": "招标",
+  "stage_group": "CG0000022001591666|招标",
+  "title": "继电保护主站仿真培训技术研究与应用招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200334769.jhtml"
+}

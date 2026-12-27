@@ -1,0 +1,40 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "d1743761b990da06cb2eee80a18930b60d89f6c501b97b0c4723e266104479bf",
+  "channel": "招标公告",
+  "date": "2023-08-28",
+  "numbers": [
+    "CG0200022001617704"
+  ],
+  "org": "南方电网储能股份有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "储能科技公司2023-2024年广东省电池储能项目环境影响评价服务及竣工环境保护验收咨询框架采购"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "储能科技公司2023-2024年广东省独立电池储能项目社会稳定风险评估服务框架采购"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "修试公司2023-2024年番禺电力科技园自动化仿真平台建设"
+    }
+  ],
+  "published_at": "2023-08-28 16:43:23",
+  "stage": "招标",
+  "stage_group": "CG0200022001617704|招标",
+  "title": "南网储能公司2023年8月服务类公开招标（环境影响评价服务及竣工环境保护验收咨询、社会稳定风险评估、自动化仿真平台建设）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200339140.jhtml"
+}

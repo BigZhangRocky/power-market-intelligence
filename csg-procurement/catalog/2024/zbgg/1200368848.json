@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "52d11c3ae0249849b5628b4f1b28e329256efac034460772cfe7dde7fa110e11",
+  "channel": "招标公告",
+  "date": "2024-08-23",
+  "numbers": [
+    "CG0000022001737788"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "70"
+      },
+      "name": "南网总调态势感知系统硬件专业定检及应急支持服务(2024-2027年)"
+    }
+  ],
+  "published_at": "2024-08-23 17:45:33",
+  "stage": "招标",
+  "stage_group": "CG0000022001737788|招标",
+  "title": "南网总调态势感知系统硬件专业定检及应急支持服务(2024-2027年)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200368848.jhtml"
+}

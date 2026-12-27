@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "19a56d66e5e1c2ede3285511e161289414ca0ab280ddfbd8095c3c1bfbe78b37",
+  "channel": "招标公告",
+  "date": "2024-08-23",
+  "numbers": [
+    "CG0000022001740691"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "360.75"
+      },
+      "name": "南网总调态势感知系统密码合规性改造项目"
+    }
+  ],
+  "published_at": "2024-08-23 09:57:31",
+  "stage": "招标",
+  "stage_group": "CG0000022001740691|招标",
+  "title": "南网总调态势感知系统密码合规性改造项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200368716.jhtml"
+}

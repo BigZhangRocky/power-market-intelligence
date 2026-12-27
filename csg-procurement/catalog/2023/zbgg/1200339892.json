@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "ea4981c7fd2bd19ebc4ca2579a31f05b6091673771115ae5d77c829dd8ba0973",
+  "channel": "招标公告",
+  "date": "2023-09-07",
+  "numbers": [
+    "CG1500022001609990",
+    "CG15000220016099901"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "1200"
+      },
+      "name": "南网科研院2023-2025年新能源场站并网仿真测试业务支撑服务采购"
+    }
+  ],
+  "published_at": "2023-09-07 10:45:22",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南网科研院2023-2025年新能源场站并网仿真测试业务支撑服务采购招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200339892.jhtml"
+}

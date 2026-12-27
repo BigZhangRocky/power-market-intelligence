@@ -1,0 +1,36 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [
+    "history/procurement/2025.md"
+  ],
+  "attachment_labels": [],
+  "body_sha256": "6239ff61c5c835b384242bc2694e06a571408319cae6e54bdc4d795c48792250",
+  "channel": "公示公告",
+  "date": "2025-12-09",
+  "numbers": [
+    "CG0000022002159719"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "name": "主、备调水调自动化系统水调平台安全可靠改造及应用功能加装"
+    },
+    {
+      "name": "主、备调水调自动化系统高级应用安全可靠改造及应用功能加装"
+    },
+    {
+      "name": "主、备调小水电调度管理系统安全可靠改造及应用功能加装"
+    },
+    {
+      "name": "新能源调度运行管理平台运行信息统计与监视功能加装"
+    },
+    {
+      "name": "新能源调度运行管理平台系统管理功能改造"
+    }
+  ],
+  "published_at": "2025-12-09 14:56:37",
+  "stage": "中标",
+  "stage_group": "CG0000022002159719|中标",
+  "title": "南方总调水电调度运行系统与新能源运行管理平台安全可靠改造及功能加装项目中标公示",
+  "url": "https://www.bidding.csg.cn/zbhxrgs/1200417426.jhtml"
+}

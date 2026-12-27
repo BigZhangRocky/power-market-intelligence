@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "e9ae780c447c373545ff81d7378ac6d71e0ec17abedb52918e15859172932ad6",
+  "channel": "招标公告",
+  "date": "2023-01-29",
+  "numbers": [
+    "CG0200022001560487"
+  ],
+  "org": "调峰调频发电公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "南网储能运行分公司2023-2025年水工辅助服务"
+    }
+  ],
+  "published_at": "2023-01-29 16:47:30",
+  "stage": "招标",
+  "stage_group": "CG0200022001560487|招标",
+  "title": "南网储能运行分公司2023-2025年水工辅助服务招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200326949.jhtml"
+}

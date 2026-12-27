@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "a7f74f4d7ba76c4fd207d58577db80175a29ebbeb9294b093892dd6392143289",
+  "channel": "招标公告",
+  "date": "2024-08-01",
+  "numbers": [
+    "CG0000022001838458"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "80"
+      },
+      "name": "促进南方区域新型储能科学高效调度运用的关键问题及相关机制研究"
+    }
+  ],
+  "published_at": "2024-08-01 16:49:24",
+  "stage": "招标",
+  "stage_group": "CG0000022001838458|招标",
+  "title": "南网总调促进南方区域新型储能科学高效调度运用的关键问题及相关机制研究项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200366277.jhtml"
+}

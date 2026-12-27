@@ -1,0 +1,48 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "4bc6c5ba4863c1eaadd6fd3267eaba724470f8ad4c51d3b5e06d643ccf2447b2",
+  "channel": "招标公告",
+  "date": "2023-02-23",
+  "numbers": [
+    "CG0600022001568871",
+    "CG06000220015688712"
+  ],
+  "org": "贵州电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "单价最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "【1-1】贵州电力建设监理咨询有限责任公司2023-2024年基建类配网勘察设计辅助服务"
+    },
+    {
+      "ceiling": {
+        "column": "单价最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "【1-2】贵州电力建设监理咨询有限责任公司2023-2024年营销类勘察设计辅助服务"
+    },
+    {
+      "ceiling": {
+        "column": "单价最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "【2-1】贵州电力建设监理咨询有限责任公司2023-2024年招标代理辅助服务"
+    },
+    {
+      "ceiling": {
+        "column": "单价最高限价（万元）",
+        "value_text": "14.5/套"
+      },
+      "name": "【3-1】基于拓扑建模及图实校核的二次设备可视化运维装置及系统OEM代工生产服务"
+    }
+  ],
+  "published_at": "2023-02-23 16:58:23",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "贵州电力建设监理咨询有限责任公司2023年第一批服务类辅助服务及OEM代工生产服务公开招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200328285.jhtml"
+}

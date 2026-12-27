@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "fc15868ca4851a2c7d78175826171cb87167e3c16ba98156863a927c71e26f72",
+  "channel": "招标公告",
+  "date": "2024-06-20",
+  "numbers": [
+    "CG0000022001763665"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "335.21"
+      },
+      "name": "课题2：新型电力系统电网模拟仿真及推演系统开发"
+    }
+  ],
+  "published_at": "2024-06-20 16:51:23",
+  "stage": "招标",
+  "stage_group": "CG0000022001763665|招标",
+  "title": "南网总调新型电力系统运行与保供分析仿真推演平台项目（课题二）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200361298.jhtml"
+}
