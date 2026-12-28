@@ -1,0 +1,22 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "unsupported_public_control",
+  "awards": [],
+  "body_sha256": "a0419575706dfb1a27b1e1fecf7fd0637d08a3a7a3eab33f7fa77bc31c6d9e5b",
+  "buyer": "安徽电力交易中心有限公司",
+  "channel": "doci-win",
+  "date": "2023-12-07",
+  "demand": [],
+  "notice_id": "2023120776989542",
+  "numbers": [],
+  "org": "安徽电力交易中心有限公司",
+  "packages": [],
+  "published_at": "2023-12-07 15:42:35",
+  "round": "未明示",
+  "source": "ecp",
+  "stage": "候选",
+  "title": "国网安徽电力交易中心有限公司2023年12月非物资竞争性谈判采购推荐成交候选人公示",
+  "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2023120776989542_2018060501171107"
+}

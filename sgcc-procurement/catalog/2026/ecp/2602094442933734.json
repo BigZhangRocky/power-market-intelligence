@@ -1,0 +1,22 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "unsupported_public_control",
+  "awards": [],
+  "body_sha256": "6e576ab01bcc4a574e9b1583c841cc0d34203652e81afb3df4e94c6756cec868",
+  "buyer": "国网山东省电力公司电力科学研究院",
+  "channel": "doci-win",
+  "date": "2026-02-09",
+  "demand": [],
+  "notice_id": "2602094442933734",
+  "numbers": [],
+  "org": "国网山东省电力公司电力科学研究院",
+  "packages": [],
+  "published_at": "2026-02-09 17:03:06",
+  "round": "未明示",
+  "source": "ecp",
+  "stage": "候选",
+  "title": "国网山东电科院2026年第一次服务授权框架竞争性谈判采购推荐的成交候选人公示",
+  "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2602094442933734_2018060501171107"
+}

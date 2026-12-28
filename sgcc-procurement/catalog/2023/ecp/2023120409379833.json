@@ -1,0 +1,45 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "not_offered",
+  "awards": [
+    {
+      "分标名称": "信息系统开发实施",
+      "分标编号": "362310-9010002",
+      "包号": "包1",
+      "投标报价（万元）": "78.00"
+    }
+  ],
+  "body_sha256": "443aee54ad2db9cf716848dc5b5d0cf2f027505c98a17f3ab6c1a88351646177",
+  "buyer": "北京电力交易中心有限公司",
+  "channel": "doci-win",
+  "date": "2023-12-04",
+  "demand": [],
+  "lifecycle_key": "362310",
+  "notice_id": "2023120409379833",
+  "numbers": [
+    "362310"
+  ],
+  "org": "北京电力交易中心有限公司",
+  "packages": [
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [
+        "信息系统开发实施"
+      ],
+      "lot_number": "362310-9010002",
+      "package_name": "包1",
+      "package_numbers": [],
+      "project_units": []
+    }
+  ],
+  "published_at": "2023-12-04 14:08:53",
+  "round": "未明示",
+  "source": "ecp",
+  "stage": "候选",
+  "title": "推荐的中标候选人公示-北京电力交易中心有限公司2023年第三次服务公开招标采购",
+  "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2023120409379833_2018060501171107"
+}

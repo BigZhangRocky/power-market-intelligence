@@ -1,0 +1,22 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "unsupported_public_control",
+  "awards": [],
+  "body_sha256": "98ec2053be849099884eb91cbbf3599bd0a02ae5b7840c82e553036543ca1f65",
+  "buyer": "国网四川省电力公司超高压分公司",
+  "channel": "doci-win",
+  "date": "2023-11-29",
+  "demand": [],
+  "notice_id": "2023112904237407",
+  "numbers": [],
+  "org": "国网四川省电力公司超高压分公司",
+  "packages": [],
+  "published_at": "2023-11-29 11:30:26",
+  "round": "未明示",
+  "source": "ecp",
+  "stage": "候选",
+  "title": "四川电力交易中心有限公司2023年第九次非物资竞争性谈判授权采购-成交候选人公示",
+  "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2023112904237407_2018060501171107"
+}
