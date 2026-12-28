@@ -1,0 +1,25 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "unsupported_public_control",
+  "awards": [],
+  "body_sha256": "1106b0fce27b07c69a03177b12ca47da62f7f6229124f0ca453b511ceb44f635",
+  "buyer": "国网山东省电力公司电力科学研究院",
+  "channel": "doci-win",
+  "date": "2026-12-28",
+  "demand": [],
+  "lifecycle_key": "CY0626S7F10",
+  "notice_id": "2026122870564071",
+  "numbers": [
+    "CY0626S7F10"
+  ],
+  "org": "国网山东省电力公司电力科学研究院",
+  "packages": [],
+  "published_at": "2026-12-28 11:46:51",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "候选",
+  "title": "国网山东电力电科院2026年原集体企业第十次服务授权公开招标采购中标候选人公示",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2026122870564071_2018060501171107"
+}
