@@ -126,3 +126,12 @@
 - ID/规范化键：采购|https://www.bidding.csg.cn/zbhxrgs/1200455734.jhtml；发布日期：2026-12-22；标题：南方总调主调UPS电容更换及备调高频开关电源、UPS电源改造；项目编号：CG0000022002439063；阶段：中标公示（阶段待核）；URL：https://www.bidding.csg.cn/zbhxrgs/1200455734.jhtml；归档路径：daily/procurement/2026/12/2026-12-25.md
 - ID/规范化键：采购|https://www.bidding.csg.cn/zbhxrgs/1200455904.jhtml；发布日期：2026-12-23；标题：2027年南网电算工程公司（含代管公司）电力市场交易服务采购；项目编号：CG2100062002476036；阶段：最终中标公告（名单待核）；URL：https://www.bidding.csg.cn/zbhxrgs/1200455904.jhtml；归档路径：daily/procurement/2026/12/2026-12-25.md
 - ID/规范化键：采购|https://www.bidding.csg.cn/zbhxrgs/1200455986.jhtml；发布日期：2026-12-24；标题：海南电网2027-2028年造价咨询服务框架采购（调度专业标的）；项目编号：未核实；阶段：最终中标公告；URL：https://www.bidding.csg.cn/zbhxrgs/1200455986.jhtml；归档路径：daily/procurement/2026/12/2026-12-25.md
+
+## 2026-12-28
+
+- ID/规范化键：采购|https://www.bidding.csg.cn/zbhxrgs/1200456224.jhtml；发布日期：2026-12-25；标题：南方区域电力辅助服务市场技术支持系统18项功能加装项目中标公告；项目编号：CG0000022002422943；阶段：最终中标公告（名单待核）；URL：https://www.bidding.csg.cn/zbhxrgs/1200456224.jhtml；归档路径：daily/procurement/2026/12/2026-12-28.md
+- ID/规范化键：采购|https://www.bidding.csg.cn/zbgg/1200456276.jhtml；发布日期：2026-12-25；标题：云南电网2026年第25批货物类整合专项采购；项目编号：CG0500022002477995；阶段：公开招标（部分标的二次采购）；URL：https://www.bidding.csg.cn/zbgg/1200456276.jhtml；归档路径：daily/procurement/2026/12/2026-12-28.md
+- ID/规范化键：采购|https://www.bidding.csg.cn/zbhxrgs/1200456061.jhtml；发布日期：2026-12-24；标题：南方总调调度人工智能创新平台功能加装项目中标公示；项目编号：CG0000022002373505；阶段：中标候选人公示（第三方正文待官方复核）；URL：https://www.bidding.csg.cn/zbhxrgs/1200456061.jhtml；归档路径：daily/procurement/2026/12/2026-12-28.md
+- ID/规范化键：采购|https://www.bidding.csg.cn/zbhxrgs/1200456304.jhtml；发布日期：2026-12-25；标题：南方总调2026-2028年南方电网调度云硬件维保服务项目中标公示；项目编号：CG0000022002349939；阶段：中标公示（具体阶段及名单待核）；URL：https://www.bidding.csg.cn/zbhxrgs/1200456304.jhtml；归档路径：daily/procurement/2026/12/2026-12-28.md
+- ID/规范化键：采购|https://www.bidding.csg.cn/zbhxrgs/1200456307.jhtml；发布日期：2026-12-25；标题：南方电网人工智能科技有限公司电力人工智能数据资源建设技术服务采购中标公告；项目编号：CG2100022002455637；阶段：最终中标公告（名单待核）；URL：https://www.bidding.csg.cn/zbhxrgs/1200456307.jhtml；归档路径：daily/procurement/2026/12/2026-12-28.md
+- ID/规范化键：采购|https://www.bidding.csg.cn/zbhxrgs/1200456357.jhtml；发布日期：2026-12-25；标题：南方电网数字电网集团（广东）智能网管、AI源代码审计、电力应急数字化专项采购中标公示；项目编号：CG2100022002391096；阶段：中标公示（具体阶段及名单待核）；URL：https://www.bidding.csg.cn/zbhxrgs/1200456357.jhtml；归档路径：daily/procurement/2026/12/2026-12-28.md
