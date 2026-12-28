@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "b4fe946e718fb4e47c7c56140001879d839840a5ac345d9bde79b3af272ebec6",
+  "channel": "招标公告",
+  "date": "2024-09-20",
+  "numbers": [
+    "CG0000022001861109"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "单价限价，详见报价表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "462"
+      },
+      "name": "南网总调2024-2025年度知识产权服务框架采购"
+    }
+  ],
+  "published_at": "2024-09-20 16:52:55",
+  "stage": "招标",
+  "stage_group": "CG0000022001861109|招标",
+  "title": "南网总调2024-2025年度知识产权服务框架采购招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200371869.jhtml"
+}

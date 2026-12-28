@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "1c5f03743fa78962622790d9221a6eb02d8d8691e3a6f54d87f9d4bde7caf094",
+  "channel": "招标公告",
+  "date": "2024-09-25",
+  "numbers": [
+    "CG0000022001799759"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "388.8"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "388.8"
+      },
+      "name": "南网总调安全稳定综合防御系统适应性改造及新能源仿真模型功能加装项目"
+    }
+  ],
+  "published_at": "2024-09-25 10:49:32",
+  "stage": "招标",
+  "stage_group": "CG0000022001799759|招标",
+  "title": "南网总调安全稳定综合防御系统适应性改造及新能源仿真模型功能加装项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200372312.jhtml"
+}

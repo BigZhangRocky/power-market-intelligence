@@ -1,0 +1,29 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "6ca70571791280caaf65b6aa303f7383eb48bf6c19883989f017ed2bed9ef90e",
+  "channel": "招标公告",
+  "date": "2021-05-26",
+  "numbers": [
+    "0002200000081941"
+  ],
+  "org": "调峰调频发电公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "/"
+      },
+      "name": "调峰调频公司2021-2024年统签统付合同管理、供应商管理、商城二级专区管理辅助服务"
+    }
+  ],
+  "published_at": "2021-05-26 16:23:15",
+  "stage": "招标",
+  "stage_group": "0002200000081941|招标",
+  "title": "调峰调频公司2021-2024年统签统付合同管理、供应商管理、商城二级专区管理辅助服务项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200289313.jhtml"
+}

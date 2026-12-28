@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "e03f3da1581c4c74e5c9d2aab8c54309da8b83123131cac051189a0761386a23",
+  "channel": "招标公告",
+  "date": "2024-09-23",
+  "numbers": [
+    "CG0000022001882636"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "261.0942"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "261.0942"
+      },
+      "name": "南网总调DCCS系统智能化调度操作仿真培训功能加装"
+    }
+  ],
+  "published_at": "2024-09-23 17:31:45",
+  "stage": "招标",
+  "stage_group": "CG0000022001882636|招标",
+  "title": "南网总调DCCS系统智能化调度操作仿真培训功能加装招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200372110.jhtml"
+}

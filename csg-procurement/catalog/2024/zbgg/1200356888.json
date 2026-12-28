@@ -1,0 +1,28 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "229671d2260354921c586c2e2e5f066357f369a39b68b3a9a9e1b280b833adcf",
+  "channel": "招标公告",
+  "date": "2024-04-30",
+  "numbers": [
+    "CG0300022001735244"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "详见报价表"
+      },
+      "name": "仿真测试技术服务"
+    }
+  ],
+  "published_at": "2024-04-30 19:41:13",
+  "stage": "招标",
+  "stage_group": "CG0300022001735244|招标",
+  "title": "广东电网有限责任公司2024年系统运行服务类第一批专项招标（控制保护系统仿真测试）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200356888.jhtml"
+}

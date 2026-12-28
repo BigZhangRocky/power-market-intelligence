@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "ff0e9a1c4c63655e6920e745440faf67ac9d3394f0714d2e5065bffea4e4c1d5",
+  "channel": "招标公告",
+  "date": "2023-10-11",
+  "numbers": [
+    "CG2100022001601859"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "1480.1201"
+      },
+      "name": "2023年-2024年南方电网数字平台科技（广东）有限公司研发仿真环境（软硬件、运营、安全）技术服务采购项目"
+    }
+  ],
+  "published_at": "2023-10-11 16:23:01",
+  "stage": "招标",
+  "stage_group": "CG2100022001601859|招标",
+  "title": "2023年-2024年南方电网数字平台科技（广东）有限公司研发仿真环境（软硬件、运营、安全）技术服务采购项目(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200341862.jhtml"
+}

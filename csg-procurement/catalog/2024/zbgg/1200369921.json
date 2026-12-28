@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "d42903ff41dfad6c0f5cd6988361e2d3a0022efb46a5f0421d8997715800ed85",
+  "channel": "招标公告",
+  "date": "2024-09-03",
+  "numbers": [
+    "CG0000022001849456"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "341.05"
+      },
+      "name": "南网总调珠江备调调度大厅大屏幕显示系统改造"
+    }
+  ],
+  "published_at": "2024-09-03 10:13:04",
+  "stage": "招标",
+  "stage_group": "CG0000022001849456|招标",
+  "title": "南网总调珠江备调调度大厅大屏幕显示系统改造招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200369921.jhtml"
+}

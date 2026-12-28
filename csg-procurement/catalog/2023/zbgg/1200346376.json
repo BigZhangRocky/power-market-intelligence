@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "21514cd32680d47264fa3d5a45f412eba989f6fd6e44e43960aafd6bf4e164a2",
+  "channel": "招标公告",
+  "date": "2023-12-04",
+  "numbers": [
+    "CG0900022001638113"
+  ],
+  "org": "深圳供电局有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "205.9093"
+      },
+      "name": "配电线路故障自愈测试仿真环境平台开发"
+    }
+  ],
+  "published_at": "2023-12-04 15:15:45",
+  "stage": "招标",
+  "stage_group": "CG0900022001638113|招标",
+  "title": "深圳供电局有限公司2023年配电线路故障自愈测试仿真环境平台开发服务第二批次服务专项公开招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200346376.jhtml"
+}

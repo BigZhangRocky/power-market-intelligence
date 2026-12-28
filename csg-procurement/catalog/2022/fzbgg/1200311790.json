@@ -1,0 +1,24 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "fb731138bc97a34cad8801c62d30429d07cb1fc466a7061412498b026ae69a8e",
+  "channel": "非招标公告",
+  "date": "2022-06-14",
+  "numbers": [
+    "CG2100062001522537"
+  ],
+  "org": "南方电网数字电网研究院有限公司",
+  "packages": [
+    {
+      "name": "广东电力信息科技有限公司2022年招聘辅助服务框架采购（第三次）"
+    }
+  ],
+  "published_at": "2022-06-14 10:31:25",
+  "stage": "非招标采购",
+  "stage_group": "CG2100062001522537|非招标采购",
+  "title": "广东电力信息科技有限公司2022年招聘辅助服务框架采购（第三次）采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200311790.jhtml"
+}

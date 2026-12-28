@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "a2e11fa174c711e5898a05b890f321f1b07f441c176c50d8baf10323b455ce10",
+  "channel": "招标公告",
+  "date": "2024-09-25",
+  "numbers": [
+    "CG0000022001793583"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "472.94"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "472.94"
+      },
+      "name": "南网总调节能发电调度系统适应南方区域现货市场改造项目"
+    }
+  ],
+  "published_at": "2024-09-25 10:50:05",
+  "stage": "招标",
+  "stage_group": "CG0000022001793583|招标",
+  "title": "南网总调节能发电调度系统适应南方区域现货市场改造项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200372313.jhtml"
+}

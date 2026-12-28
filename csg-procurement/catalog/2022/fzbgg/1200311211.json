@@ -1,0 +1,29 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "f65d3d14fa24697c7770f323abc6ed7542cd8d60e61f61990f85bdbc62d9e383",
+  "channel": "非招标公告",
+  "date": "2022-06-02",
+  "numbers": [
+    "0006200000089564",
+    "00062000000895641"
+  ],
+  "org": "云南电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价( 万元)",
+        "value_text": "详见谈判报价明细及限价表格"
+      },
+      "name": "包01：图文设计、物料制作、视频拍摄等辅助服务项目"
+    }
+  ],
+  "published_at": "2022-06-02 17:47:13",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "云南电力建设监理咨询有限责任公司2022年-2023年图文设计、物料制作、视频拍摄等辅助服务框架采购（公开竞争性谈判）采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200311211.jhtml"
+}

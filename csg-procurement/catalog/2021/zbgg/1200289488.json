@@ -1,0 +1,55 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "4ceb9478ad74cfbb40751505e505c241497ca38e73257bbddcf84c03b1b2dfe8",
+  "channel": "招标公告",
+  "date": "2021-05-28",
+  "numbers": [
+    "0002200000081952",
+    "00022000000819521"
+  ],
+  "org": "南方电网传媒有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "/"
+      },
+      "name": "标包1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "/"
+      },
+      "name": "标包2"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "/"
+      },
+      "name": "标包3"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "/"
+      },
+      "name": "标包4"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "/"
+      },
+      "name": "标包5"
+    }
+  ],
+  "published_at": "2021-05-28 16:13:20",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南方电网数字传媒科技有限公司信息安全辅助服务项目（框架采购）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200289488.jhtml"
+}

@@ -1,0 +1,40 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "421a89a7346d72867820559add403d84ff9ada1311eb7cded9b8758452c5297d",
+  "channel": "招标公告",
+  "date": "2023-10-20",
+  "numbers": [
+    "CG0900022001633408"
+  ],
+  "org": "深圳供电局有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "100.00"
+      },
+      "name": "标包1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "120.00"
+      },
+      "name": "标包1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "306.00"
+      },
+      "name": "标包1"
+    }
+  ],
+  "published_at": "2023-10-20 15:00:52",
+  "stage": "招标",
+  "stage_group": "CG0900022001633408|招标",
+  "title": "深圳供电局有限公司2023年仪器仪表、主网材料（数模一体化继电保护测试仪等、智能变电站继电保护仿真仪、断路器操动机构）第二批次物资专项公开招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200342598.jhtml"
+}

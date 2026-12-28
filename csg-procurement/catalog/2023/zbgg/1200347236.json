@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "aa675ca0560c90327b52546e2031526f6b55e4eba8b694db1851ef60baa0fc07",
+  "channel": "招标公告",
+  "date": "2023-12-12",
+  "numbers": [
+    "CG2800022001648222",
+    "CG28000220016482221"
+  ],
+  "org": "南方电网能源发展研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "480"
+      },
+      "name": "考虑绿色低碳转型的能源系统结构化建模及仿真功能开发"
+    }
+  ],
+  "published_at": "2023-12-12 16:17:10",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "考虑绿色低碳转型的能源系统结构化建模及仿真功能开发招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200347236.jhtml"
+}

@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "7aec16b4cda314b1efab79c2937601422431a5817b4b21fcf20fd309d1f920f7",
+  "channel": "非招标公告",
+  "date": "2022-07-29",
+  "numbers": [
+    "0006200000090756",
+    "00062000000907561"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "/"
+      },
+      "name": "2022-2023年电力设备高压试验辅助服务框架采购"
+    }
+  ],
+  "published_at": "2022-07-29 16:35:46",
+  "stage": "非招标采购",
+  "stage_group": null,
+  "title": "南网科研院2022-2023年电力设备高压试验辅助服务框架采购采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200314737.jhtml"
+}

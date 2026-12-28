@@ -1,0 +1,29 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "cf4bfcc10d22c48d334b3692af3a01d22e2bf313678ec5fbec8b082cd854cc74",
+  "channel": "招标公告",
+  "date": "2024-09-05",
+  "numbers": [
+    "CG0000022001813172"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "593.65"
+      },
+      "name": "数据与知识协同驱动的电网异常调度决策技术研究与应用"
+    },
+    {
+      "name": "数据与知识协同驱动的电网异常调度决策技术研究与应用"
+    }
+  ],
+  "published_at": "2024-09-05 16:56:18",
+  "stage": "招标",
+  "stage_group": "CG0000022001813172|招标",
+  "title": "南网总调数据与知识协同驱动的电网异常调度决策技术研究与应用项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200370357.jhtml"
+}

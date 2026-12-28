@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "d0c3d6e468f73afc43aaa3a7d730328aec50ec15aaa74c894f380f927c9d63bf",
+  "channel": "招标公告",
+  "date": "2024-09-10",
+  "numbers": [
+    "CG0000022001827823"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "224.55"
+      },
+      "name": "调度指令信息准确执行全流程监控及校核技术研究-课题1：调度业务信息全流程数字档案中心技术研究"
+    }
+  ],
+  "published_at": "2024-09-10 15:22:03",
+  "stage": "招标",
+  "stage_group": "CG0000022001827823|招标",
+  "title": "南网总调调度指令信息准确执行全流程监控及校核技术研究-课题1：调度业务信息全流程数字档案中心技术研究招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200370781.jhtml"
+}

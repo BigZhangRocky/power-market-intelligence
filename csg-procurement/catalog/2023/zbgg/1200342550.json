@@ -1,0 +1,34 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "78efee7bf5be1296330df44366ee2e84b4464c9287041b9b6fe495a002df3759",
+  "channel": "招标公告",
+  "date": "2023-10-19",
+  "numbers": [
+    "CG0600022001631408",
+    "CG06000220016314082"
+  ],
+  "org": "贵州电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "【1-1】贵州电网有限责任公司2023年多能源系统智能控制与仿真实验室场地建设EPC总承包项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "【2-1】贵州电网有限责任公司2023年电力监控系统网络安全实训室改造工程施工项目"
+    }
+  ],
+  "published_at": "2023-10-19 18:22:10",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "贵州电网有限责任公司2023年多能源系统智能控制与仿真实验室场地建设EPC总承包等项目公开招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200342550.jhtml"
+}

@@ -1,0 +1,54 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "5873475750b8f3e5c2b8791f42139824a41810314a97043d3e020e012e40313c",
+  "channel": "招标公告",
+  "date": "2024-06-06",
+  "numbers": [
+    "CG2100022001736061"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "80"
+      },
+      "name": "高压电缆物理仿真及数学交互模型软件"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "112"
+      },
+      "name": "基于IPV6终端监控的线路感知数据预警软件"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "20.4"
+      },
+      "name": "数据库主备集群软件"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "19.2"
+      },
+      "name": "工作站及国产操作系统"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "12"
+      },
+      "name": "商用密码应用"
+    }
+  ],
+  "published_at": "2024-06-06 09:45:21",
+  "stage": "招标",
+  "stage_group": "CG2100022001736061|招标",
+  "title": "2024年南方电网数字平台科技（广东）有限公司高压电缆物理仿真及数学交互模型软件、基于IPV6终端监控的线路感知数据预警软件、变电综合在线监测系统软硬件采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200359887.jhtml"
+}

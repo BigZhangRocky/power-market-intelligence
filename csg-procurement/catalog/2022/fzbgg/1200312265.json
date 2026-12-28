@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "252e53219fe9b180aeab4884b0632af06dae374142dd54771ad89f01304c445d",
+  "channel": "非招标公告",
+  "date": "2022-06-21",
+  "numbers": [
+    "CG2700062001523894"
+  ],
+  "org": "南方电网物资有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "业务辅助服务"
+    }
+  ],
+  "published_at": "2022-06-21 17:47:50",
+  "stage": "非招标采购",
+  "stage_group": "CG2700062001523894|非招标采购",
+  "title": "南方电网供应链科技（广东）有限公司2022年业务辅助服务外委采购公告",
+  "url": "https://www.bidding.csg.cn/fzbgg/1200312265.jhtml"
+}

@@ -1,0 +1,22 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "5051168f16f8dce5413be056475a60958e75a5f0989d2a4416af9f862e5502bd",
+  "channel": "公示公告",
+  "date": "2025-12-16",
+  "numbers": [
+    "CG0000022002173645"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "name": "标包1"
+    }
+  ],
+  "published_at": "2025-12-16 14:41:24",
+  "stage": "中标",
+  "stage_group": "CG0000022002173645|中标",
+  "title": "南方总调2026年度生产技改项目设计评审框架采购中标公示",
+  "url": "https://www.bidding.csg.cn/zbhxrgs/1200418349.jhtml"
+}

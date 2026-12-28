@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "dd48a949069b12029dfb43168f7ddffcf0b79b0bfdb279061229da1673c7eab7",
+  "channel": "招标公告",
+  "date": "2021-05-11",
+  "numbers": [
+    "0002200000081706",
+    "00022000000817061"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "单价限价，详见报价明细表"
+      },
+      "name": "输变电智能装备检测辅助服务"
+    }
+  ],
+  "published_at": "2021-05-11 15:18:14",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南网科研院输变电智能装备检测辅助服务招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200288254.jhtml"
+}

@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "0414f051606a22fff9bcb295ddf9b19779fb4f53203b22121bab5e876b51fe4f",
+  "channel": "招标公告",
+  "date": "2024-04-30",
+  "numbers": [
+    "CG1500022001740677",
+    "CG15000220017406771"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "205"
+      },
+      "name": "南网科研院2024年新能源动态链接库实时仿真平台建设项目"
+    }
+  ],
+  "published_at": "2024-04-30 11:16:28",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南网科研院2024年新能源动态链接库实时仿真平台建设项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200356715.jhtml"
+}

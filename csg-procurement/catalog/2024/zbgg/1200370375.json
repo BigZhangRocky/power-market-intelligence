@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "e25b306f5a43d6fe0825daa79957e32d0b919a16a1d91e45ce1c8e874bdcae9c",
+  "channel": "招标公告",
+  "date": "2024-09-05",
+  "numbers": [
+    "CG0000022001794760"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "397.43"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "397.43"
+      },
+      "name": "考虑运行约束耦合的跨省区优先计划多时序校核技术研究"
+    }
+  ],
+  "published_at": "2024-09-05 17:41:47",
+  "stage": "招标",
+  "stage_group": "CG0000022001794760|招标",
+  "title": "南网总调考虑运行约束耦合的跨省区优先计划多时序校核技术研究项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200370375.jhtml"
+}

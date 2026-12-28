@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "eb8756d82db8831546d314f3612b227e63bfe230633738f459e9b82b13e8d5f5",
+  "channel": "招标公告",
+  "date": "2024-09-11",
+  "numbers": [
+    "CG0000022001868023"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "327.58"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "327.58"
+      },
+      "name": "2024-2025年南网总调信息化技术服务"
+    }
+  ],
+  "published_at": "2024-09-11 16:01:33",
+  "stage": "招标",
+  "stage_group": "CG0000022001868023|招标",
+  "title": "2024-2025年南网总调信息化技术服务项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200370951.jhtml"
+}
