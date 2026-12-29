@@ -190,3 +190,10 @@
 - ID/规范化键：https://www.cpnn.com.cn/news/hy/202612/t20261225_1935398.html；发布日期：2026-12-25；标题：电力法修订草案专家解读：与能源法、可再生能源法的制度衔接；文号：未披露；阶段：新闻进展；URL：https://www.cpnn.com.cn/news/hy/202612/t20261225_1935398.html；归档路径：daily/policy-news/2026/12/2026-12-28.md
 - ID/规范化键：https://www.cpnn.com.cn/news/hy/202612/t20261225_1935188.html；发布日期：2026-12-25（转载日）；标题：青海油田多年期绿电双边交易累计签约3.12亿千瓦时；文号：未披露；阶段：新闻进展；URL：https://www.cpnn.com.cn/news/hy/202612/t20261225_1935188.html；归档路径：daily/policy-news/2026/12/2026-12-28.md
 - ID/规范化键：https://www.cpnn.com.cn/news/hy/202612/t20261225_1935181.html；发布日期：2026-12-25（转载日）；标题：南方电网联合开展中国电碳融合指数研究，首期覆盖南方五省区；文号：未披露；阶段：新闻进展；URL：https://www.cpnn.com.cn/news/hy/202612/t20261225_1935181.html；归档路径：daily/policy-news/2026/12/2026-12-28.md
+
+## 2026-12-29
+
+- ID/规范化键：https://www.nea.gov.cn/20261228/fbe418134bc1461fb9c225a6e39e1950/c.html；发布日期：2026-12-28；标题：国家能源局发布1—11月电力市场交易统计，累计交易电量突破7万亿千瓦时；文号：未披露；阶段：新闻进展；URL：https://www.nea.gov.cn/20261228/fbe418134bc1461fb9c225a6e39e1950/c.html；归档路径：daily/policy-news/2026/12/2026-12-29.md
+- ID/规范化键：https://ynb.nea.gov.cn/dtyw/gzdt/202612/t20261228_315111.html；发布日期：2026-12-28；标题：云南召开电力调度交易与市场秩序厂网联席会，部署全链条风险防控；文号：未披露；阶段：新闻进展；URL：https://ynb.nea.gov.cn/dtyw/gzdt/202612/t20261228_315111.html；归档路径：daily/policy-news/2026/12/2026-12-29.md
+- ID/规范化键：https://sxb.nea.gov.cn/dtyw/jgdt/202612/t20261228_315106.html；发布日期：2026-12-28；标题：山西推进人工智能+电力市场监管，部署复杂异常行为监测数据模型建设；文号：未披露；阶段：新闻进展；URL：https://sxb.nea.gov.cn/dtyw/jgdt/202612/t20261228_315106.html；归档路径：daily/policy-news/2026/12/2026-12-29.md
+- ID/规范化键：https://www.gdshe.org/article/28769.html；发布日期：2026-12-28（转载日）；标题：蒙东2027年度中长期交易通知署名转载：96时段组织与差异化结算；文号：内能源市场字〔2026〕836号（转载文号）；阶段：新闻进展；URL：https://www.gdshe.org/article/28769.html；归档路径：daily/policy-news/2026/12/2026-12-29.md
