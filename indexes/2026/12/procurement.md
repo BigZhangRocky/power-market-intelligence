@@ -135,3 +135,11 @@
 - ID/规范化键：采购|https://www.bidding.csg.cn/zbhxrgs/1200456304.jhtml；发布日期：2026-12-25；标题：南方总调2026-2028年南方电网调度云硬件维保服务项目中标公示；项目编号：CG0000022002349939；阶段：中标公示（具体阶段及名单待核）；URL：https://www.bidding.csg.cn/zbhxrgs/1200456304.jhtml；归档路径：daily/procurement/2026/12/2026-12-28.md
 - ID/规范化键：采购|https://www.bidding.csg.cn/zbhxrgs/1200456307.jhtml；发布日期：2026-12-25；标题：南方电网人工智能科技有限公司电力人工智能数据资源建设技术服务采购中标公告；项目编号：CG2100022002455637；阶段：最终中标公告（名单待核）；URL：https://www.bidding.csg.cn/zbhxrgs/1200456307.jhtml；归档路径：daily/procurement/2026/12/2026-12-28.md
 - ID/规范化键：采购|https://www.bidding.csg.cn/zbhxrgs/1200456357.jhtml；发布日期：2026-12-25；标题：南方电网数字电网集团（广东）智能网管、AI源代码审计、电力应急数字化专项采购中标公示；项目编号：CG2100022002391096；阶段：中标公示（具体阶段及名单待核）；URL：https://www.bidding.csg.cn/zbhxrgs/1200456357.jhtml；归档路径：daily/procurement/2026/12/2026-12-28.md
+
+## 2026-12-29
+
+- ID/规范化键：采购|https://www.bidding.csg.cn/zbhxrgs/1200456528.jhtml；发布日期：2026-12-28；标题：南方电网人工智能科技有限公司优化算子开发与实现采购；项目编号：CG2100022002461785；阶段：中标候选人公示；URL：https://www.bidding.csg.cn/zbhxrgs/1200456528.jhtml；归档路径：daily/procurement/2026/12/2026-12-29.md
+- ID/规范化键：采购|https://www.bidding.csg.cn/zbgg/1200456603.jhtml；发布日期：2026-12-28；标题：2027年广东电力交易中心技改修理项目可研编制、勘察设计服务，2027-2028年电子签章服务；项目编号：CG0300022002488540；阶段：公开招标；URL：https://www.bidding.csg.cn/zbgg/1200456603.jhtml；归档路径：daily/procurement/2026/12/2026-12-29.md
+- ID/规范化键：采购|https://www.bidding.csg.cn/zbgg/1200456600.jhtml；发布日期：2026-12-28；标题：梅州供电局2026年省级科技项目仿真与测试服务、设备试制服务采购；项目编号：CG0300022002477239；阶段：公开招标；URL：https://www.bidding.csg.cn/zbgg/1200456600.jhtml；归档路径：daily/procurement/2026/12/2026-12-29.md
+- ID/规范化键：采购|https://www.bidding.csg.cn/zbgg/1200456602.jhtml；发布日期：2026-12-28；标题：梅州供电局2026年省级科技项目设备购置；项目编号：CG0300022002478650；阶段：公开招标；URL：https://www.bidding.csg.cn/zbgg/1200456602.jhtml；归档路径：daily/procurement/2026/12/2026-12-29.md
+- ID/规范化键：采购|https://www.bidding.csg.cn/zbgg/1200456604.jhtml；发布日期：2026-12-29；标题：南方电网数据平台与安全（广东）有限公司数智融合大数据平台关键技术研究采购；项目编号：CG2100022002485879；阶段：公开招标；URL：https://www.bidding.csg.cn/zbgg/1200456604.jhtml；归档路径：daily/procurement/2026/12/2026-12-29.md
