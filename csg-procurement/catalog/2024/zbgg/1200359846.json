@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "f84970c640d0977452bc6c7c615c448e6a3682eff27df08e3b767091ceb5262b",
+  "channel": "招标公告",
+  "date": "2024-06-05",
+  "numbers": [
+    "CG0200022001773662"
+  ],
+  "org": "南方电网储能股份有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "抽蓄电站设备到货抽检试验服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "抽蓄电站高压电力设备监造辅助服务"
+    }
+  ],
+  "published_at": "2024-06-05 17:14:24",
+  "stage": "招标",
+  "stage_group": "CG0200022001773662|招标",
+  "title": "南网储能公司抽蓄电站设备到货抽检试验和高压电力设备监造辅助服务招标项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200359846.jhtml"
+}

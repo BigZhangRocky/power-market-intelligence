@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "160c1cefcf9cfccd1e3dad03e7829b163dc5740610984d9452f447df52c8685c",
+  "channel": "招标公告",
+  "date": "2024-04-28",
+  "numbers": [
+    "CG3800022001751419",
+    "CG38000220017514191"
+  ],
+  "org": "南方电网产业投资集团有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "详见报价表"
+      },
+      "name": "南方电网互联网服务有限公司2024年度财务辅助服务项目"
+    }
+  ],
+  "published_at": "2024-04-28 16:04:16",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南方电网互联网服务有限公司2024年度财务辅助服务项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200356553.jhtml"
+}

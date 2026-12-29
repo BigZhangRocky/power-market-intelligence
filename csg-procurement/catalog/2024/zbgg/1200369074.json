@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "d32c178186b8ab7063819b5a7de6688c29ad61ce73a2ef538f2dd5781989ba42",
+  "channel": "招标公告",
+  "date": "2024-08-27",
+  "numbers": [
+    "CG1500022001856178"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "685"
+      },
+      "name": "南网科研院高压开关四级协同仿真功能模块开发"
+    }
+  ],
+  "published_at": "2024-08-27 09:46:23",
+  "stage": "招标",
+  "stage_group": "CG1500022001856178|招标",
+  "title": "南网科研院高压开关四级协同仿真功能模块开发公开招标项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200369074.jhtml"
+}

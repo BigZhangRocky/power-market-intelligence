@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "616a9e438894d77e14b0d6394757cc53929859b7462bbba24631420a8564f9d0",
+  "channel": "招标公告",
+  "date": "2024-10-15",
+  "numbers": [
+    "CG0000022001738363"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "60"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "60"
+      },
+      "name": "南网总调电力监控系统网络安全动态威胁情报支持服务(2024-2026年)"
+    },
+    {
+      "name": "南网总调电力监控系统网络安全动态威胁情报支持服务(2024-2026年)"
+    }
+  ],
+  "published_at": "2024-10-15 16:20:36",
+  "stage": "招标",
+  "stage_group": "CG0000022001738363|招标",
+  "title": "南网总调电力监控系统网络安全动态威胁情报支持服务(2024-2026年)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200374317.jhtml"
+}

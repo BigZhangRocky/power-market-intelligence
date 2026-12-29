@@ -1,0 +1,61 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "81b42564d1f7f5507a3b4dbd1f929a7426a13b0058235a9165b0391226ab6593",
+  "channel": "招标公告",
+  "date": "2024-06-04",
+  "numbers": [
+    "CG1300022001676892"
+  ],
+  "org": "南方电网数字传媒科技有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价",
+        "value_text": "详见报价明细表"
+      },
+      "name": "标包1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价",
+        "value_text": "详见报价明细表"
+      },
+      "name": "标包2"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价",
+        "value_text": "详见报价明细表"
+      },
+      "name": "标包3"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价",
+        "value_text": "详见报价明细表"
+      },
+      "name": "标包4"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价",
+        "value_text": "详见报价明细表"
+      },
+      "name": "标包5"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价",
+        "value_text": "详见报价明细表"
+      },
+      "name": "标包6"
+    }
+  ],
+  "published_at": "2024-06-04 13:43:28",
+  "stage": "招标",
+  "stage_group": "CG1300022001676892|招标",
+  "title": "南方电网数字传媒科技有限公司影视创意策划制作辅助服务项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200359632.jhtml"
+}

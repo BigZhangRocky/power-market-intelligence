@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "93b490a64f6a20af895d36f3001355599e10371e40aafb22883cc14b701f7f86",
+  "channel": "招标公告",
+  "date": "2024-06-12",
+  "numbers": [
+    "CG3800022001798836"
+  ],
+  "org": "南方电网产业投资集团有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "南方电网互联网服务有限公司2024年技术辅助服务框架项目"
+    }
+  ],
+  "published_at": "2024-06-12 16:12:59",
+  "stage": "招标",
+  "stage_group": "CG3800022001798836|招标",
+  "title": "南方电网互联网服务有限公司2024年技术辅助服务框架项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200360450.jhtml"
+}

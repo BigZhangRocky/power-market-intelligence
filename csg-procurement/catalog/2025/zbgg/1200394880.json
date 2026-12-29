@@ -1,0 +1,29 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "144fa239b16f75a63ad4b55d6c841e03a5bc20c9e857f401242d907d2f2aa9df",
+  "channel": "招标公告",
+  "date": "2025-05-23",
+  "numbers": [
+    "CG2100022002048313"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "10.8"
+      },
+      "name": "2025年南方电网人工智能科技有限公司商标代理服务"
+    }
+  ],
+  "published_at": "2025-05-23 16:49:54",
+  "stage": "招标",
+  "stage_group": "CG2100022002048313|招标",
+  "title": "2025年南方电网人工智能科技有限公司商标代理、广告宣传用品制作与活动会展策服务框架采购项目(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200394880.jhtml"
+}

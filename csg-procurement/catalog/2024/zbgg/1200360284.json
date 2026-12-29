@@ -1,0 +1,54 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "2cca9ecfec41cef62d07e95606583c9286d4d2ba36a365cc9f108377ac627a2f",
+  "channel": "招标公告",
+  "date": "2024-06-11",
+  "numbers": [
+    "CG0200022001745328"
+  ],
+  "org": "南方电网储能股份有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "480"
+      },
+      "name": "南网储能广州分公司番禺基地企业展厅建设"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "353.1655"
+      },
+      "name": "建管公司抽水蓄能展厅建设"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "345.40037"
+      },
+      "name": "番禺电力科技园虚拟仿真实验室改造项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "193.83"
+      },
+      "name": "信通公司2024年企业文化建设（番禺基地办公楼改造）"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "122.1719"
+      },
+      "name": "南网储能公司广州分公司2024年番禺生产检修试验基地档案用房装修项目"
+    }
+  ],
+  "published_at": "2024-06-11 15:08:45",
+  "stage": "招标",
+  "stage_group": "CG0200022001745328|招标",
+  "title": "南网储能公司番禺基地企业展厅建设，建管公司抽水蓄能展厅建设，虚拟仿真实验室改造，信通公司办公楼改造，番禺基地档案用房装修项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200360284.jhtml"
+}

@@ -1,0 +1,28 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "666f08bf57bdd0d110e550e45f28c065b40fdc6f63b9a181d975e9362965761e",
+  "channel": "招标公告",
+  "date": "2024-07-10",
+  "numbers": [
+    "CG0300022001684986"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价(万元)",
+        "value_text": "153.1"
+      },
+      "name": "广东新型储能仿真方法研究及“十四五”规划布局"
+    }
+  ],
+  "published_at": "2024-07-10 18:32:23",
+  "stage": "招标",
+  "stage_group": "CG0300022001684986|招标",
+  "title": "2024年广东电网有限责任公司广东新型储能仿真方法研究及“十四五”规划布局专题项目采购招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200363603.jhtml"
+}

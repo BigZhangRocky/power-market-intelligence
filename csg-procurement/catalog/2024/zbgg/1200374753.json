@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "bffdba3269e97e33712f3131b45965072c3024cfab4ff8f947012c55cac330f6",
+  "channel": "招标公告",
+  "date": "2024-10-18",
+  "numbers": [
+    "CG0000022001890414"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "251"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "251"
+      },
+      "name": "南网总调调速器附加阻尼控制（GPSS）原型机技术升级改造项目"
+    }
+  ],
+  "published_at": "2024-10-18 15:25:09",
+  "stage": "招标",
+  "stage_group": "CG0000022001890414|招标",
+  "title": "南网总调调速器附加阻尼控制（GPSS）原型机技术升级改造项目（二次招标）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200374753.jhtml"
+}

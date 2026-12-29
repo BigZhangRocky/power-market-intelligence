@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "94a5f813f21b62b4fe03b23bcf83e22ac72e6fe3e3ee7c6fb14ee13a41e27098",
+  "channel": "招标公告",
+  "date": "2024-06-26",
+  "numbers": [
+    "CG1500022001770516"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "951"
+      },
+      "name": "南网科研院新型配电网全景数字仿真与分布式智能配电模拟平台建设"
+    }
+  ],
+  "published_at": "2024-06-26 16:13:49",
+  "stage": "招标",
+  "stage_group": "CG1500022001770516|招标",
+  "title": "南网科研院新型配电网全景数字仿真与分布式智能配电模拟平台建设招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200361982.jhtml"
+}

@@ -1,0 +1,47 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "cc4837af5c7fc4a83275f7ef2c076752f6498cc761938e2fc22a1a1b6c0d31d3",
+  "channel": "招标公告",
+  "date": "2024-05-20",
+  "numbers": [
+    "CG0200022001760182"
+  ],
+  "org": "南方电网储能股份有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "修试公司2024-2026年企业文化及品牌建设服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "南网储能公司2024-2025年企业文化和品牌建设服务项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "储能科研院2024-2025年创新项目管理辅助服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "储能科研院2024-2026年科研辅助服务"
+    }
+  ],
+  "published_at": "2024-05-20 16:37:13",
+  "stage": "招标",
+  "stage_group": "CG0200022001760182|招标",
+  "title": "南网储能公司企业文化和品牌建设、储研院创新项目和科研项目辅助服务公开招标项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200358169.jhtml"
+}

@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "bcd658904533d6e7219427459807a9b60459ff224f26de5952097dd5b11a2b2f",
+  "channel": "招标公告",
+  "date": "2024-10-17",
+  "numbers": [
+    "CG0000022001880327"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "85.2"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "85.2"
+      },
+      "name": "新型电力系统的灵活调节能力分析及提升措施研究"
+    }
+  ],
+  "published_at": "2024-10-17 16:58:21",
+  "stage": "招标",
+  "stage_group": "CG0000022001880327|招标",
+  "title": "南网总调新型电力系统的灵活调节能力分析及提升措施研究项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200374646.jhtml"
+}

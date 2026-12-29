@@ -1,0 +1,28 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "b8d0a33963793d908034b78878da70828078dac7e319a3ae818a3ae44b119c03",
+  "channel": "招标公告",
+  "date": "2025-06-06",
+  "numbers": [
+    "CG2100022002004340"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "554.6"
+      },
+      "name": "2025年南方电网人工智能科技有限公司电力具身操作数据集相关软硬件设备采购"
+    }
+  ],
+  "published_at": "2025-06-06 11:36:53",
+  "stage": "招标",
+  "stage_group": "CG2100022002004340|招标",
+  "title": "2025年南方电网人工智能科技有限公司电力具身智脑及操作数据集相关设备和技术研发服务项目(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200396227.jhtml"
+}

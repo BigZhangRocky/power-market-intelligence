@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "95e73c72d11c65c3c82de3bb746fedf789417f20fae9f4e32734a8cb7e964178",
+  "channel": "招标公告",
+  "date": "2024-04-19",
+  "numbers": [
+    "CG0200022001742136"
+  ],
+  "org": "南方电网储能股份有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "南网储能公司2024-2027年合同管理、供应商管理、商城运营及资料整理辅助服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "南网储能公司广州分公司2024-2026年培训基地管理及技术服务"
+    }
+  ],
+  "published_at": "2024-04-19 11:45:03",
+  "stage": "招标",
+  "stage_group": "CG0200022001742136|招标",
+  "title": "南网储能公司合同管理、供应商管理、商城运营及资料整理辅助服务，培训基地管理及技术服务招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200355872.jhtml"
+}

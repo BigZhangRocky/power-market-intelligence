@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "eae6b883d66a6e3997be2a5fbea47f980122dcd87a5100ddb863803b2d172e51",
+  "channel": "招标公告",
+  "date": "2024-10-21",
+  "numbers": [
+    "CG0000022001756419"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "135"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "135"
+      },
+      "name": "2025-2027年南网总调电力监控系统商用密码应用安全性评估服务"
+    }
+  ],
+  "published_at": "2024-10-21 17:39:54",
+  "stage": "招标",
+  "stage_group": "CG0000022001756419|招标",
+  "title": "2025-2027年南网总调电力监控系统商用密码应用安全性评估服务招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200375023.jhtml"
+}

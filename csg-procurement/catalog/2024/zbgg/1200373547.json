@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "94977f31fda65211f163b1026105abc8984a13e7165c46bcf8222f85ae9a8635",
+  "channel": "招标公告",
+  "date": "2024-10-09",
+  "numbers": [
+    "CG0000022001890033"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "151.23"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "151.23"
+      },
+      "name": "南网总调继电保护信息系统商用密码应用试点改造"
+    }
+  ],
+  "published_at": "2024-10-09 15:35:13",
+  "stage": "招标",
+  "stage_group": "CG0000022001890033|招标",
+  "title": "南网总调继电保护信息系统商用密码应用试点改造招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200373547.jhtml"
+}

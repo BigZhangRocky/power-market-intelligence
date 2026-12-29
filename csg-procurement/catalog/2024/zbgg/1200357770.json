@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "8a50053004dfb199e60cbc1af9c470bd311a4ee4c8980ade9d18aa3d8a92b1ec",
+  "channel": "招标公告",
+  "date": "2024-05-15",
+  "numbers": [
+    "CG1300022001656232",
+    "CG13000220016562321"
+  ],
+  "org": "南方电网数字传媒科技有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "详见投标价报价明细表"
+      },
+      "name": "南方电网数字传媒科技有限公司2024年NWDJ内部刊物印制发行等辅助服务项目"
+    }
+  ],
+  "published_at": "2024-05-15 14:13:28",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南方电网数字传媒科技有限公司2024年NWDJ内部刊物印制发行等辅助服务项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200357770.jhtml"
+}

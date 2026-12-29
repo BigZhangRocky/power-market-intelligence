@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "ba95fbfac9d02f4e256b4ac0ed5372ae3488b6ea1057aa4f0f41ee4cea88eeb5",
+  "channel": "招标公告",
+  "date": "2024-09-27",
+  "numbers": [
+    "CG0000022001804145"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "591"
+      },
+      "name": "南网总调应对新能源发电不确定性的水电中短期优化调度技术研究项目"
+    }
+  ],
+  "published_at": "2024-09-27 17:12:17",
+  "stage": "招标",
+  "stage_group": "CG0000022001804145|招标",
+  "title": "南网总调应对新能源发电不确定性的水电中短期优化调度技术研究项目(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200372734.jhtml"
+}

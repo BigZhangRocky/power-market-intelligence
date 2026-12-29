@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "fd0bb62b16d1bea7f0a9ffe3e74f4c2a8bf8045a8df6fe66c085bb061a07f9d2",
+  "channel": "招标公告",
+  "date": "2024-09-30",
+  "numbers": [
+    "CG0000022001866989"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "396.5"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "396.5"
+      },
+      "name": "南网总调KVM系统设备改造"
+    }
+  ],
+  "published_at": "2024-09-30 10:34:01",
+  "stage": "招标",
+  "stage_group": "CG0000022001866989|招标",
+  "title": "南网总调KVM系统设备改造项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200372972.jhtml"
+}

@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "fae739242e0950298351ba02108c96db38dde7b44748b29e0ee93b5db50eb8e5",
+  "channel": "招标公告",
+  "date": "2025-06-11",
+  "numbers": [
+    "CG0200022002055339"
+  ],
+  "org": "南方电网储能股份有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "352"
+      },
+      "name": "南网储能公司2025-2029年高性能人工智能算力资源租赁服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "12.08"
+      },
+      "name": "南网储能公司2025-2026年信息资源租赁（SAAS资源租赁）"
+    }
+  ],
+  "published_at": "2025-06-11 09:01:39",
+  "stage": "招标",
+  "stage_group": "CG0200022002055339|招标",
+  "title": "南网储能公司2025-2029年高性能人工智能算力资源租赁、2025-2026年信息资源租赁（SAAS资源租赁）服务公开招标项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200396672.jhtml"
+}

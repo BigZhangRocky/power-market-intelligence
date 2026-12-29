@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "f552ab32ff49fc0c369e4dd9497b94cab3e103c2e16c717bf17eae9c23a06d5b",
+  "channel": "招标公告",
+  "date": "2024-08-15",
+  "numbers": [
+    "CG1500022001853102"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "135"
+      },
+      "name": "南网科研院电磁暂态仿真软件测试及优化建议服务"
+    }
+  ],
+  "published_at": "2024-08-15 16:57:34",
+  "stage": "招标",
+  "stage_group": "CG1500022001853102|招标",
+  "title": "南网科研院电磁暂态仿真软件测试及优化建议服务招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200367801.jhtml"
+}

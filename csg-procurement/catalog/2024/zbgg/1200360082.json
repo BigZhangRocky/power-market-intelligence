@@ -1,0 +1,34 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "6495ac47fd12e933d699a99778ed43618e683ea55534a0499cf164a97866f707",
+  "channel": "招标公告",
+  "date": "2024-06-07",
+  "numbers": [
+    "CG1500022001720983",
+    "CG15000220017209831"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "630"
+      },
+      "name": "南网科研院2024-2026年电能计量设备一般检测服务项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "225"
+      },
+      "name": "南网科研院2024-2026年计量实验室日常管理辅助服务项目"
+    }
+  ],
+  "published_at": "2024-06-07 15:20:55",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南网科研院2024-2026年电能计量设备一般检测服务及计量实验室日常管理辅助服务项目(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200360082.jhtml"
+}

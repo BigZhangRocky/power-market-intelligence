@@ -1,0 +1,105 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "5c8091e9b17223d66664d3629b152322ae3999bfdff6b5d2b813ec92ac1fa4ec",
+  "channel": "招标公告",
+  "date": "2024-06-21",
+  "numbers": [
+    "CG0300022001757829"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "171.5"
+      },
+      "name": "存量仪器数字化改造装置试制"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "160"
+      },
+      "name": "数字化、集成化试验仪器样机试制"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "240"
+      },
+      "name": "油中溶解气体在线监测装置智能校准平台"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "600"
+      },
+      "name": "大容量直流断路器试制"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "765"
+      },
+      "name": "高温超导带材"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "157"
+      },
+      "name": "热裂解气相色谱-红外光谱联用系统"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "49.47"
+      },
+      "name": "物联视频终端视图智能检测工具"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "68"
+      },
+      "name": "配电网关主站应用仿真平台"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "110.43"
+      },
+      "name": "变压器局部放电自感知在线监测及预警系统试制"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "107.1"
+      },
+      "name": "局放声电联合测试系统"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "93.48"
+      },
+      "name": "人工引雷火箭发射平台搭建及自然雷电流多参数融合观测材料"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "145.8"
+      },
+      "name": "基于动态可重构电池网络的高能量效率数字储能系统（二次）"
+    }
+  ],
+  "published_at": "2024-06-21 20:25:59",
+  "stage": "招标",
+  "stage_group": "CG0300022001757829|招标",
+  "title": "广东电科院2024第2批物资（仪器数字化、数字集成、油在线装置校准、直流断路器、局放监测、PY/GC/FTIR、视图检测、主站仿真、局放声电联合、数字储能(二)）设备、（高温超导、雷电流参数观测）材料招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200361560.jhtml"
+}

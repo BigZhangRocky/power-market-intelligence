@@ -1,0 +1,27 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "e7cf2f03f880dd7b15fc250a6c7d42e1aacc114082189ef1a37bbd2161070c9c",
+  "channel": "招标公告",
+  "date": "2024-05-29",
+  "numbers": [
+    "CG3800022001760667",
+    "CG38000220017606671"
+  ],
+  "org": "南方电网产业投资集团有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "详见附件《技术规范书》及《限价表》"
+      },
+      "name": "南方电网通用航空服务有限公司2024年物流辅助服务外包框架项目"
+    }
+  ],
+  "published_at": "2024-05-29 13:36:00",
+  "stage": "招标",
+  "stage_group": null,
+  "title": "南方电网通用航空服务有限公司2024年物流辅助服务外包框架项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200359068.jhtml"
+}

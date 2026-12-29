@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "1e91150115c97198cc0ad94673f2e799e40870adb63da650e44a38cdd8bad419",
+  "channel": "招标公告",
+  "date": "2024-10-21",
+  "numbers": [
+    "CG0000022001761854"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "300"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "300"
+      },
+      "name": "2024-2027年南网总调电力监控系统第三方并网安全测评服务框架采购"
+    }
+  ],
+  "published_at": "2024-10-21 17:38:34",
+  "stage": "招标",
+  "stage_group": "CG0000022001761854|招标",
+  "title": "2024-2027年南网总调电力监控系统第三方并网安全测评服务框架采购招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200375022.jhtml"
+}

@@ -1,0 +1,41 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "0a3f01987aa76fb43e3fbe871f1174e812682bc56c08d4f73e0c56e01dae7cca",
+  "channel": "招标公告",
+  "date": "2024-09-29",
+  "numbers": [
+    "CG0000022001845742"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "79.1"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "79.1"
+      },
+      "name": "南网总调主调通信机房机柜扩容改造与WAPI加装项目（机柜扩容）"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "63.45"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "63.45"
+      },
+      "name": "南网总调主调通信机房机柜扩容改造与WAPI加装项目（WAPI加装）"
+    }
+  ],
+  "published_at": "2024-09-29 14:41:28",
+  "stage": "招标",
+  "stage_group": "CG0000022001845742|招标",
+  "title": "南网总调主调通信机房机柜扩容改造与WAPI加装项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200372818.jhtml"
+}

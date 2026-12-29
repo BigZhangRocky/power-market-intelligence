@@ -1,0 +1,41 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "adc058ed532594c3a4e536e2439941a13532da503e85c19b15b9f75be5fa5ba1",
+  "channel": "招标公告",
+  "date": "2024-09-29",
+  "numbers": [
+    "CG0000022001830731"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "237"
+      },
+      "name": "多分区异步互联电网多直流频率协同控制理论研究"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "333"
+      },
+      "name": "多分区异步互联电网频率协同控制体系及市场机制研究"
+    },
+    {
+      "name": "多分区异步互联电网多直流频率协同控制理论研究"
+    },
+    {
+      "name": "多分区异步互联电网频率协同控制体系及市场机制研究"
+    }
+  ],
+  "published_at": "2024-09-29 10:06:45",
+  "stage": "招标",
+  "stage_group": "CG0000022001830731|招标",
+  "title": "南网总调多分区异步互联电网统一调频控制体系及辅助服务市场机制研究项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200372794.jhtml"
+}

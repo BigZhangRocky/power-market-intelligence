@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "f128f3099bd9184c8f8fcb772ddd4748250c523ad137c0a4cc89082b9d054971",
+  "channel": "招标公告",
+  "date": "2025-05-09",
+  "numbers": [
+    "CG0000022002053297"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "352.2423"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "352.2423"
+      },
+      "name": "南网总调调度工作评价系统云化升级改造及人工智能辅助与RPA技术融合等4项功能加装"
+    }
+  ],
+  "published_at": "2025-05-09 14:41:49",
+  "stage": "招标",
+  "stage_group": "CG0000022002053297|招标",
+  "title": "南网总调调度工作评价系统云化升级改造及人工智能辅助与RPA技术融合等4项功能加装招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200393432.jhtml"
+}

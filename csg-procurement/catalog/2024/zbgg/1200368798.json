@@ -1,0 +1,28 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "4a20ab4201662b9dc98f6d9ca286ff83c2723b0a92dccb0e4884eb2402149d83",
+  "channel": "招标公告",
+  "date": "2024-08-23",
+  "numbers": [
+    "CG1500022001859804"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "245.7"
+      },
+      "name": "南网科研院面向数据设计的电力信息网络建模及大规模网络仿真技术研究"
+    }
+  ],
+  "published_at": "2024-08-23 15:29:33",
+  "stage": "招标",
+  "stage_group": "CG1500022001859804|招标",
+  "title": "南网科研院面向数据设计的电力信息网络建模及大规模网络仿真技术研究招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200368798.jhtml"
+}

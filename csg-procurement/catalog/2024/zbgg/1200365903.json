@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "9ce1c588b3a94dcbd0b8ac11882ecec2069691fc57925a5d9b1271207aece65b",
+  "channel": "招标公告",
+  "date": "2024-07-30",
+  "numbers": [
+    "CG2700022001828606"
+  ],
+  "org": "广州供电局",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "150"
+      },
+      "name": "智能变电站仿真实训系统软硬件购置-软件采购"
+    }
+  ],
+  "published_at": "2024-07-30 14:32:08",
+  "stage": "招标",
+  "stage_group": "CG2700022001828606|招标",
+  "title": "广州供电局智能变电站仿真实训系统软硬件购置-软件采购公开招标项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200365903.jhtml"
+}
