@@ -1,0 +1,46 @@
+{
+  "archive_exact": [
+    "daily/procurement/2026/12/2026-12-29.md",
+    "indexes/2026/12/procurement.md"
+  ],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "851a058eb14836595db531399724aa9a85d8859df655163f045976d153f3a271",
+  "channel": "招标公告",
+  "date": "2026-12-28",
+  "numbers": [
+    "CG0300022002477239"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "147.58"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "147.58"
+      },
+      "name": "“高比例分布式资源接入下主配微多级协同调控示范工程-课题5配套（国重配套）”科技项目仿真与测试服务采购"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "1069.97"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "1069.97"
+      },
+      "name": "“高比例分布式资源接入下主配微多级协同调控示范工程-课题5配套（国重配套）”科技项目设备试制采购"
+    }
+  ],
+  "published_at": "2026-12-28 20:49:09",
+  "stage": "招标",
+  "stage_group": "CG0300022002477239|招标",
+  "title": "广东电网有限责任公司梅州供电局2026年省级科技项目仿真与测试服务、设备试制服务采购招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200456600.jhtml"
+}

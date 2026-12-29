@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "d5766728bf89b36ff72646295356d725afda1c67165081562d5da93df0d8957e",
+  "channel": "招标公告",
+  "date": "2026-12-28",
+  "numbers": [
+    "CG2800022002454570"
+  ],
+  "org": "南方电网能源发展研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "123.5"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "123.5"
+      },
+      "name": "南网能源院2026年重点能源电力市场投资与发展研究"
+    }
+  ],
+  "published_at": "2026-12-28 14:26:42",
+  "stage": "招标",
+  "stage_group": "CG2800022002454570|招标",
+  "title": "南网能源院2026年重点能源电力市场投资与发展研究公开招标项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200456253.jhtml"
+}
