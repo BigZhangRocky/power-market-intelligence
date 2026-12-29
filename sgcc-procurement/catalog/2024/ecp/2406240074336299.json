@@ -1,0 +1,38 @@
+{
+  "amount_fields": [],
+  "attachment": {
+    "bytes": 51235,
+    "filename": "招标公告.zip",
+    "members": [
+      {
+        "bytes": 54185,
+        "file": "国家电网有限公司2024年公司定额站（含子站）科研与管理咨询、数字化服务招标采购招标公告.docx",
+        "sha256": "7a20900e3e4f03a606eba962e4453ead4229d76274e78b23606f562238fc9ca6",
+        "status": "parsed"
+      }
+    ],
+    "sha256": "dd57043e8f6baa5e4bed4c9defab58f81ed546365a3ab1ce4cd4c0393e63f0fa",
+    "url": "https://ecp.sgcc.com.cn/ecp2.0/ecpwcmcore//index/downLoadBid?noticeId=2406240074336299&noticeDetId="
+  },
+  "attachment_notes": [],
+  "attachment_status": "downloaded",
+  "awards": [],
+  "body_sha256": "f3393d1eb3d51595a15f1fbfa033f0db3036636d3dd04230dbdfcf6135ff4d9d",
+  "buyer": "国家电网有限公司",
+  "channel": "doci-bid",
+  "date": "2024-06-24",
+  "demand": [],
+  "lifecycle_key": "0711-24OTL07733030",
+  "notice_id": "2406240074336299",
+  "numbers": [
+    "0711-24OTL07733030"
+  ],
+  "org": "国家电网有限公司",
+  "packages": [],
+  "published_at": "2024-06-24",
+  "round": "未明示",
+  "source": "ecp",
+  "stage": "招标或采购",
+  "title": "国家电网有限公司2024年公司定额站（含子站）科研与管理咨询、数字化服务招标采购",
+  "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-bid/2406240074336299_2018032700291334"
+}
