@@ -1,8 +1,10 @@
 {
-  "archive_exact": [],
-  "archive_number_candidates": [
-    "daily/procurement/2026/12/2026-12-23.md",
+  "archive_exact": [
+    "daily/procurement/2026/12/2026-12-30.md",
     "indexes/2026/12/procurement.md"
+  ],
+  "archive_number_candidates": [
+    "daily/procurement/2026/12/2026-12-23.md"
   ],
   "attachment_labels": [],
   "body_sha256": "ee7e49a3e29bea0def9ccb5fce5864019979af6ed875d645c77a3e4012e634c0",

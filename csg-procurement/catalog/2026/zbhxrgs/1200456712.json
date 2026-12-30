@@ -1,0 +1,31 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [
+    "daily/procurement/2026/12/2026-12-28.md",
+    "indexes/2026/12/procurement.md"
+  ],
+  "attachment_labels": [],
+  "body_sha256": "2c890da1a7abba70b42bdcfc491a0c4b60adc7c3f46dc5e924ccd0f4c8319542",
+  "channel": "公示公告",
+  "date": "2026-12-29",
+  "numbers": [
+    "CG2100022002391096"
+  ],
+  "org": "南方电网数字电网集团（广东）有限公司",
+  "packages": [
+    {
+      "name": "智能网管关键技术服务采购子项"
+    },
+    {
+      "name": "基于人工智能的源代码审计技术研究子项"
+    },
+    {
+      "name": "电力应急数字化作战能力建设与应用采购子项"
+    }
+  ],
+  "published_at": "2026-12-29 16:05:48",
+  "stage": "中标",
+  "stage_group": "CG2100022002391096|中标",
+  "title": "2026年南方电网数字电网集团（广东）有限公司智能网管关键技术服务、基于人工智能的源代码审计技术研究、电力应急数字化作战能力建设与应用专项公开招标采购中标公告",
+  "url": "https://www.bidding.csg.cn/zbhxrgs/1200456712.jhtml"
+}
