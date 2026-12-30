@@ -143,3 +143,14 @@
 - ID/规范化键：采购|https://www.bidding.csg.cn/zbgg/1200456600.jhtml；发布日期：2026-12-28；标题：梅州供电局2026年省级科技项目仿真与测试服务、设备试制服务采购；项目编号：CG0300022002477239；阶段：公开招标；URL：https://www.bidding.csg.cn/zbgg/1200456600.jhtml；归档路径：daily/procurement/2026/12/2026-12-29.md
 - ID/规范化键：采购|https://www.bidding.csg.cn/zbgg/1200456602.jhtml；发布日期：2026-12-28；标题：梅州供电局2026年省级科技项目设备购置；项目编号：CG0300022002478650；阶段：公开招标；URL：https://www.bidding.csg.cn/zbgg/1200456602.jhtml；归档路径：daily/procurement/2026/12/2026-12-29.md
 - ID/规范化键：采购|https://www.bidding.csg.cn/zbgg/1200456604.jhtml；发布日期：2026-12-29；标题：南方电网数据平台与安全（广东）有限公司数智融合大数据平台关键技术研究采购；项目编号：CG2100022002485879；阶段：公开招标；URL：https://www.bidding.csg.cn/zbgg/1200456604.jhtml；归档路径：daily/procurement/2026/12/2026-12-29.md
+
+## 2026-12-30
+
+- ID/规范化键：采购|https://www.bidding.csg.cn/zbhxrgs/1200456616.jhtml；发布日期：2026-12-29；标题：南方总调新型电力系统超大规模优化计算软硬协同关键技术AI训练服务器采购项目中标公告；项目编号：CG0000022002455318；阶段：最终中标公告（第三方正文佐证）；URL：https://www.bidding.csg.cn/zbhxrgs/1200456616.jhtml；归档路径：daily/procurement/2026/12/2026-12-30.md
+- ID/规范化键：采购|https://www.bidding.csg.cn/zbhxrgs/1200456454.jhtml；发布日期：2026-12-28；标题：南方总调电力监控系统“三防”安全管控与攻击主动诱捕总体技术体系架构研究及技术平台研制项目中标公告；项目编号：CG0000022002417773；阶段：最终中标；URL：https://www.bidding.csg.cn/zbhxrgs/1200456454.jhtml；归档路径：daily/procurement/2026/12/2026-12-30.md
+- ID/规范化键：采购|https://www.bidding.csg.cn/zbhxrgs/1200456542.jhtml；发布日期：2026-12-28；标题：南方总调海量气象数据质控融合及同化技术研究项目中标公告；项目编号：CG0000022002421745；阶段：最终中标公告（名单待核）；URL：https://www.bidding.csg.cn/zbhxrgs/1200456542.jhtml；归档路径：daily/procurement/2026/12/2026-12-30.md
+- ID/规范化键：采购|https://www.bidding.csg.cn/zbhxrgs/1200456628.jhtml；发布日期：2026-12-29；标题：南方总调“六网”协同调度运行机制研究中标公告；项目编号：CG0000022002454445；阶段：最终中标公告（名单待核）；URL：https://www.bidding.csg.cn/zbhxrgs/1200456628.jhtml；归档路径：daily/procurement/2026/12/2026-12-30.md
+- ID/规范化键：采购|https://www.bidding.csg.cn/zbhxrgs/1200456450.jhtml；发布日期：2026-12-28；标题：南方总调自动化机房场所及运维安全三防模块功能加装项目及南方总调综合基地自动化机房核心UPS蓄电池更换项目中标公告；项目编号：CG0000022002368895；阶段：最终中标公告（名单待核）；URL：https://www.bidding.csg.cn/zbhxrgs/1200456450.jhtml；归档路径：daily/procurement/2026/12/2026-12-30.md
+- ID/规范化键：采购|https://www.bidding.csg.cn/zbhxrgs/1200456677.jhtml；发布日期：2026-12-29；标题：南方总调主调UPS电容更换及备调高频开关电源、UPS电源改造项目中标公告；项目编号：CG0000022002439063；阶段：最终中标公告（名单待核）；URL：https://www.bidding.csg.cn/zbhxrgs/1200456677.jhtml；归档路径：daily/procurement/2026/12/2026-12-30.md
+- ID/规范化键：采购|https://www.bidding.csg.cn/zbgg/1200456253.jhtml；发布日期：2026-12-28；标题：南网能源院2026年重点能源电力市场投资与发展研究公开招标项目；项目编号：CG2800022002454570；阶段：公开招标（正文待核）；URL：https://www.bidding.csg.cn/zbgg/1200456253.jhtml；归档路径：daily/procurement/2026/12/2026-12-30.md
+- ID/规范化键：采购|https://www.bidding.csg.cn/zbgg/1200456817.jhtml；发布日期：2026-12-29；标题：广东电网省地综合数据网和省地调度数据网A平面整网改造工程施工及监理；项目编号：CG0300022002474019；阶段：公开招标；URL：https://www.bidding.csg.cn/zbgg/1200456817.jhtml；归档路径：daily/procurement/2026/12/2026-12-30.md
