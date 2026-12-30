@@ -1,0 +1,75 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "not_offered",
+  "awards": [
+    {
+      "分标编号": "CY0926SDSF12-01",
+      "包名称": "华东电试院练塘站主变扩建工程交接试验机械化作业与管理配合服务",
+      "成交人": "华东送变电工程有限公司",
+      "成交金额（万元）": "31.890000"
+    },
+    {
+      "分标编号": "CY0926SDSF12-01",
+      "包名称": "2027年华东电试院上海公司生产基地安全状况监测（感知终端）运维服务和技术支持",
+      "成交人": "上海秋扬建设工程有限公司",
+      "成交金额（万元）": "255.407136"
+    },
+    {
+      "分标编号": "CY0926SDSF12-01",
+      "包名称": "2027年华东电试院生产基地安全状况监测（管理系统）运维服务和技术支持",
+      "成交人": "上海安保设备开发工程有限公司",
+      "成交金额（万元）": "79.358088"
+    }
+  ],
+  "body_sha256": "8b6b17f646d8ffdd1341e447a1f4f8de6a615e29cdde11e157666ae922a15ba9",
+  "buyer": "国网上海市电力公司电力科学研究院",
+  "channel": "doci-win",
+  "date": "2026-12-30",
+  "demand": [],
+  "lifecycle_key": "CY0926SDSF12",
+  "notice_id": "2026123073006026",
+  "numbers": [
+    "CY0926SDSF12"
+  ],
+  "org": "国网上海市电力公司电力科学研究院",
+  "packages": [
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SDSF12-01",
+      "package_name": "华东电试院练塘站主变扩建工程交接试验机械化作业与管理配合服务",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SDSF12-01",
+      "package_name": "2027年华东电试院上海公司生产基地安全状况监测（感知终端）运维服务和技术支持",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SDSF12-01",
+      "package_name": "2027年华东电试院生产基地安全状况监测（管理系统）运维服务和技术支持",
+      "package_numbers": [],
+      "project_units": []
+    }
+  ],
+  "published_at": "2026-12-30 08:26:12",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "中标或成交",
+  "title": "国网上海电力电科院（华东电试院）2026年第十二次服务授权谈判采购成交公告",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2026123073006026_2018060501171111"
+}

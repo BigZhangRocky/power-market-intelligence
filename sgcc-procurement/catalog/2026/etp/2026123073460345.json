@@ -1,0 +1,155 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "not_offered",
+  "awards": [
+    {
+      "分标编号": "CY0926SPNF12-01",
+      "包名称": "印刷机械维护保养（流标重招）",
+      "成交人": "上海昇嫚技术服务有限公司",
+      "成交折扣率/金额（万元）": "0.024402"
+    },
+    {
+      "分标编号": "CY0926SPNF12-01",
+      "包名称": "单相电能表自动化检定线运维辅助",
+      "成交人": "深圳市隆元科技有限公司",
+      "成交折扣率/金额（万元）": "99.01%"
+    },
+    {
+      "分标编号": "CY0926SPNF12-01",
+      "包名称": "三相电能表自动化检定线运维辅助",
+      "成交人": "浙江厚达智能科技股份有限公司",
+      "成交折扣率/金额（万元）": "98.50%"
+    },
+    {
+      "分标编号": "CY0926SPNF12-01",
+      "包名称": "三相兼容终端自动化检定线运维辅助",
+      "成交人": "深圳市隆元科技有限公司",
+      "成交折扣率/金额（万元）": "99.01%"
+    },
+    {
+      "分标编号": "CY0926SPNF12-01",
+      "包名称": "空压机系统运维保养辅助",
+      "成交人": "流标",
+      "成交折扣率/金额（万元）": "/"
+    },
+    {
+      "分标编号": "CY0926SPNF12-01",
+      "包名称": "采集终端验收辅助",
+      "成交人": "上海鹏福水电安装工程有限公司",
+      "成交折扣率/金额（万元）": "103.250000"
+    },
+    {
+      "分标编号": "CY0926SPNF12-01",
+      "包名称": "宽带载波模块验收辅助",
+      "成交人": "上海佑睿电子科技有限公司",
+      "成交折扣率/金额（万元）": "121.502500"
+    },
+    {
+      "分标编号": "CY0926SPNF12-01",
+      "包名称": "2027年璞能公司工程造价咨询",
+      "成交人": "上海同济工程咨询有限公司",
+      "成交折扣率/金额（万元）": "73.00%"
+    }
+  ],
+  "body_sha256": "0c90a28da48b0ead1bd168bc614e6d822be395b2a22db400235473d82a087d0a",
+  "buyer": "国网上海市电力公司电力科学研究院",
+  "channel": "doci-win",
+  "date": "2026-12-30",
+  "demand": [],
+  "lifecycle_key": "CY0926SPNF12",
+  "notice_id": "2026123073460345",
+  "numbers": [
+    "CY0926SPNF12"
+  ],
+  "org": "国网上海市电力公司电力科学研究院",
+  "packages": [
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SPNF12-01",
+      "package_name": "印刷机械维护保养（流标重招）",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SPNF12-01",
+      "package_name": "单相电能表自动化检定线运维辅助",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SPNF12-01",
+      "package_name": "三相电能表自动化检定线运维辅助",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SPNF12-01",
+      "package_name": "三相兼容终端自动化检定线运维辅助",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SPNF12-01",
+      "package_name": "空压机系统运维保养辅助",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SPNF12-01",
+      "package_name": "采集终端验收辅助",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SPNF12-01",
+      "package_name": "宽带载波模块验收辅助",
+      "package_numbers": [],
+      "project_units": []
+    },
+    {
+      "association": "待复核",
+      "demand_rows": 0,
+      "demand_units": [],
+      "lot_names": [],
+      "lot_number": "CY0926SPNF12-01",
+      "package_name": "2027年璞能公司工程造价咨询",
+      "package_numbers": [],
+      "project_units": []
+    }
+  ],
+  "published_at": "2026-12-30 12:41:50",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "中标或成交",
+  "title": "国网上海电力电科院（璞能）2026年第十二次服务授权谈判采购成交公告",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2026123073460345_2018060501171111"
+}

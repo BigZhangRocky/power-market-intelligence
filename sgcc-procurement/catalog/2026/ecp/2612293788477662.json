@@ -1,0 +1,22 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "unsupported_public_control",
+  "awards": [],
+  "body_sha256": "02fc2a840411c615a220337aa09d711b52c9f9b9dd01db543477941aac4547b4",
+  "buyer": "宁夏电力交易中心有限公司",
+  "channel": "doci-win",
+  "date": "2026-12-29",
+  "demand": [],
+  "notice_id": "2612293788477662",
+  "numbers": [],
+  "org": "宁夏电力交易中心有限公司",
+  "packages": [],
+  "published_at": "2026-12-29 17:15:30",
+  "round": "未明示",
+  "source": "ecp",
+  "stage": "候选",
+  "title": "国网宁夏电力交易中心2026年第一次服务授权框架协议(自主执行)公开谈判采购推荐的预成交（入围）供应商公示",
+  "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2612293788477662_2018060501171107"
+}
