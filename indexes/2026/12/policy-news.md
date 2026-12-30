@@ -197,3 +197,11 @@
 - ID/规范化键：https://ynb.nea.gov.cn/dtyw/gzdt/202612/t20261228_315111.html；发布日期：2026-12-28；标题：云南召开电力调度交易与市场秩序厂网联席会，部署全链条风险防控；文号：未披露；阶段：新闻进展；URL：https://ynb.nea.gov.cn/dtyw/gzdt/202612/t20261228_315111.html；归档路径：daily/policy-news/2026/12/2026-12-29.md
 - ID/规范化键：https://sxb.nea.gov.cn/dtyw/jgdt/202612/t20261228_315106.html；发布日期：2026-12-28；标题：山西推进人工智能+电力市场监管，部署复杂异常行为监测数据模型建设；文号：未披露；阶段：新闻进展；URL：https://sxb.nea.gov.cn/dtyw/jgdt/202612/t20261228_315106.html；归档路径：daily/policy-news/2026/12/2026-12-29.md
 - ID/规范化键：https://www.gdshe.org/article/28769.html；发布日期：2026-12-28（转载日）；标题：蒙东2027年度中长期交易通知署名转载：96时段组织与差异化结算；文号：内能源市场字〔2026〕836号（转载文号）；阶段：新闻进展；URL：https://www.gdshe.org/article/28769.html；归档路径：daily/policy-news/2026/12/2026-12-29.md
+
+## 2026-12-30
+
+- ID/规范化键：政策|国家能源局|国能发电力〔2026〕113号|正式发布；发布日期：2026-12-29（官网公开目录；制发日期2026-12-11）；标题：国家能源局印发电力领域新业态并网技术经济规范（暂行），明确整体入市与调控边界；文号：国能发电力〔2026〕113号；阶段：正式发布；URL：https://www.nea.gov.cn/20261229/4c941f60ab1f4720beb66e31763ef719/c.html；归档路径：daily/policy-news/2026/12/2026-12-30.md
+- ID/规范化键：https://www.cpnn.com.cn/news/ydylnyhz/202612/t20261228_1935460.html；发布日期：2026-12-28；标题：浙江三澳核电首笔批发交易签约，达成首批零碳电力证书划转意向；文号：未披露；阶段：新闻进展；URL：https://www.cpnn.com.cn/news/ydylnyhz/202612/t20261228_1935460.html；归档路径：daily/policy-news/2026/12/2026-12-30.md
+- ID/规范化键：https://www.cpnn.com.cn/news/ydylnyhz/202612/t20261224_1934979.html；发布日期：2026-12-24（转载页日期）；标题：福建绿证年度交易超700万张，园区电碳因子实现15分钟级更新；文号：未披露；阶段：新闻进展；URL：https://www.cpnn.com.cn/news/ydylnyhz/202612/t20261224_1934979.html；归档路径：daily/policy-news/2026/12/2026-12-30.md
+- ID/规范化键：https://www.cnesa.org/policy/detail/?column_id=6&id=8990；发布日期：2026-12-29；标题：安徽独立储能容量电价清单和备选库公布报道；文号：未披露；阶段：新闻进展；URL：https://www.cnesa.org/policy/detail/?column_id=6&id=8990；归档路径：daily/policy-news/2026/12/2026-12-30.md
+- ID/规范化键：https://paper.people.com.cn/zgnyb/pc/content/202612/14/content_30196998.html；发布日期：2026-12-14（补录）；标题：中国能源报独立采访：新版售电管理办法下零售市场的持续经营与风险管理；文号：未披露（关联发改能源规〔2026〕1741号）；阶段：新闻进展；URL：https://paper.people.com.cn/zgnyb/pc/content/202612/14/content_30196998.html；归档路径：daily/policy-news/2026/12/2026-12-30.md
