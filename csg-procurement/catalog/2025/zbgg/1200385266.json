@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "b317e0df3879752d4c86c9853439e50ba3ffa8e3926f3f84d4b943044bd718c7",
+  "channel": "招标公告",
+  "date": "2025-01-16",
+  "numbers": [
+    "CG0200022001989145"
+  ],
+  "org": "南方电网储能股份有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "485.3819"
+      },
+      "name": "云储公司云南文山丘北独立电池储能项目并网检测与仿真建模服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "建管公司抽水蓄能电站高压设备布置标准化设计服务项目"
+    }
+  ],
+  "published_at": "2025-01-16 16:32:11",
+  "stage": "招标",
+  "stage_group": "CG0200022001989145|招标",
+  "title": "南网储能公司文山丘北独立电池储能项目并网检测与仿真建模、抽水蓄能电站高压设备布置标准化设计服务招标项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200385266.jhtml"
+}

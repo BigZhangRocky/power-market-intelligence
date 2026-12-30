@@ -1,0 +1,52 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "4dd23ca1846a55561dfaab82c96d2acbb612eb06ed9d53e771472b08c12ae371",
+  "channel": "招标公告",
+  "date": "2024-10-31",
+  "numbers": [
+    "CG0000022001896047"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "399.3"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "399.3"
+      },
+      "name": "标段1：南网总调综合基地调度大厅硬件改造及综合展示提升项目（新增调度大屏部分）"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "9.8176"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "9.8176"
+      },
+      "name": "标段2：南网总调大楼数字化提升、南网总调综合基地调度大厅硬件改造及综合展示提升项目（监理部分）"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "144.51"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "144.51"
+      },
+      "name": "标段3：南网总调综合基地调度大厅硬件改造及综合展示提升项目（桌面液晶显示器及工作站等设备更换部分）"
+    }
+  ],
+  "published_at": "2024-10-31 17:36:51",
+  "stage": "招标",
+  "stage_group": "CG0000022001896047|招标",
+  "title": "南网总调综合基地调度大厅硬件改造及综合展示提升项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200376387.jhtml"
+}

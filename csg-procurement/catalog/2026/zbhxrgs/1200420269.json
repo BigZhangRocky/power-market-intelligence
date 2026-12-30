@@ -1,0 +1,28 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "52f34eb2c99eea1a12dd575fe391723b4b95ba2e1b620a745a42ec73bddb1f6e",
+  "channel": "公示公告",
+  "date": "2026-01-04",
+  "numbers": [
+    "CG0000022002170358"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "name": "标包1：量子通信网络异构组网技术和统一管理技术研究"
+    },
+    {
+      "name": "标包2：量子安全能力开放平台技术研究"
+    },
+    {
+      "name": "标包3：集成式量子密钥分发技术研究及装备研制"
+    }
+  ],
+  "published_at": "2026-01-04 15:00:49",
+  "stage": "中标",
+  "stage_group": "CG0000022002170358|中标",
+  "title": "南方总调量子通信网络异构组网技术和统一管理及安全能力开放平台研究项目中标公示",
+  "url": "https://www.bidding.csg.cn/zbhxrgs/1200420269.jhtml"
+}

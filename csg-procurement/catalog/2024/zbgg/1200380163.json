@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "f888ef94a3ac3bf4487dc3b859d1a99e7e08b018cf5ebc632dd267e894822c8b",
+  "channel": "招标公告",
+  "date": "2024-11-28",
+  "numbers": [
+    "CG0000022001930108"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "127.5"
+      },
+      "name": "新型电力系统保护运行边界评估及控制保护协同关键技术研究与应用（设备试制部分）"
+    }
+  ],
+  "published_at": "2024-11-28 15:03:47",
+  "stage": "招标",
+  "stage_group": "CG0000022001930108|招标",
+  "title": "南网总调新型电力系统保护运行边界评估及控制保护协同关键技术研究与应用（设备试制部分）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200380163.jhtml"
+}

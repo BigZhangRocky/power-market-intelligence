@@ -1,0 +1,31 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "9d5c067d23f2074873be40b52f51fa0574b1e35a340072a0aaf282306aa8a2c3",
+  "channel": "公示公告",
+  "date": "2026-01-12",
+  "numbers": [
+    "CG0000022002183098"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "name": "标包1：5G-A电力无线专网频率应用技术研究及仿真平台研制"
+    },
+    {
+      "name": "标包2：5G-A电力无线专网天线、通感一体、基站轻量化关键技术研究、设备研制及购置"
+    },
+    {
+      "name": "标包3：5G-A电力无线专网通信终端、模块关键技术研究、设备研制及购置"
+    },
+    {
+      "name": "标包4：5G-A电力无线专网通信测试关键技术研究"
+    }
+  ],
+  "published_at": "2026-01-12 09:26:11",
+  "stage": "中标",
+  "stage_group": "CG0000022002183098|中标",
+  "title": "南方总调融合通感一体的5G-A电力无线通信网络关键技术研究、系统研制与试验示范项目中标公告",
+  "url": "https://www.bidding.csg.cn/zbhxrgs/1200420827.jhtml"
+}

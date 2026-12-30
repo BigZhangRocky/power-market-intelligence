@@ -1,0 +1,75 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "20cc70e4a2c1b0d4d73b939646e6b8a61f370d0aae960ebc21be4a53152a5375",
+  "channel": "招标公告",
+  "date": "2024-10-30",
+  "numbers": [
+    "CG0300022001910969"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "×"
+      },
+      "name": "低压集抄运维仿真模拟培训装置"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "×"
+      },
+      "name": "计量错误接线培训装置"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "×"
+      },
+      "name": "低压装表接电智能仿真培训装置"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "×"
+      },
+      "name": "负荷管理终端模拟培训装置"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "×"
+      },
+      "name": "互感器现场检定仿真培训装置"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "×"
+      },
+      "name": "高压装表接电智能仿真培训装置"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "×"
+      },
+      "name": "计量用合格、停用、准用证"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "×"
+      },
+      "name": "智能计量周转柜"
+    }
+  ],
+  "published_at": "2024-10-30 18:23:59",
+  "stage": "招标",
+  "stage_group": "CG0300022001910969|招标",
+  "title": "2024年广东电网有限责任公司营销类第二批框架招标（计量运维仿真培训装置等设备）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200376228.jhtml"
+}

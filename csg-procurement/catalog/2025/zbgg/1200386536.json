@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "1e2d421303cd061605235224bba5c736e0d90fbce37e68b21875171516434f90",
+  "channel": "招标公告",
+  "date": "2025-02-08",
+  "numbers": [
+    "CG0000022001756331"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "135"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "135"
+      },
+      "name": "2025-2027年南网总调电力监控系统网络安全风险评估服务"
+    }
+  ],
+  "published_at": "2025-02-08 14:19:56",
+  "stage": "招标",
+  "stage_group": "CG0000022001756331|招标",
+  "title": "2025-2027年南网总调电力监控系统网络安全风险评估服务(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200386536.jhtml"
+}

@@ -1,0 +1,84 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "d38a514c72d00ed059e9b2d3435db0c68ee618a47177e996f9fb79e0285503c4",
+  "channel": "招标公告",
+  "date": "2024-11-06",
+  "numbers": [
+    "CG0300022001926375"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "98"
+      },
+      "name": "人机工程仿真系统购置（二次采购）"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "123.75"
+      },
+      "name": "中压配网柔性调控系统装备"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "74.6"
+      },
+      "name": "物联网内生安全网关等3台设备"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "900"
+      },
+      "name": "配变自动化检测工位"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "645"
+      },
+      "name": "一、二次融合自动化检测工位"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "100"
+      },
+      "name": "配网电源类检测工位"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "970"
+      },
+      "name": "电缆智能制样检测工位及综合检测工位"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "38.25"
+      },
+      "name": "电力物联网空间绘制及环境构建-软硬件（二次采购）"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "52"
+      },
+      "name": "电力物联网威胁捕获技术研究-软件（二次采购）"
+    }
+  ],
+  "published_at": "2024-11-06 18:24:31",
+  "stage": "招标",
+  "stage_group": "CG0300022001926375|招标",
+  "title": "广东电科院2024年第6批物资（配变、配网电源类、一二次融合自动检测工位，电缆智能制样及检测工位，人机工程仿真系统(二次)，物联网空间绘制软硬件(二次)、物联网威胁捕获软件(二次)）等9个标的购置招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200377238.jhtml"
+}

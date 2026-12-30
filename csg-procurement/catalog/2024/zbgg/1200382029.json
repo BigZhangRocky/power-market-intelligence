@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "14bc070ee81169219e4cdf9d550fe60a9b253dd7e98a45c73dd893a4d0f5a6fd",
+  "channel": "招标公告",
+  "date": "2024-12-12",
+  "numbers": [
+    "CG0200022001946490"
+  ],
+  "org": "南方电网储能股份有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "广蓄A厂厂用电改造项目变压器采购"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "储能科研院电化学储能系统接入电网测试平台开发项目电化学储能涉网性能仿真测试平台软硬件采购"
+    }
+  ],
+  "published_at": "2024-12-12 17:09:26",
+  "stage": "招标",
+  "stage_group": "CG0200022001946490|招标",
+  "title": "南网储能公司2024年11月货物（厂用变压器、电化学储能涉网仿真平台）招标项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200382029.jhtml"
+}

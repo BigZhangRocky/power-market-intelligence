@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "6f0d01f26e1f2183db870b5eb1f262ab596a11e9b9c3b14bbb0d3990b8237fe3",
+  "channel": "招标公告",
+  "date": "2024-11-21",
+  "numbers": [
+    "CG1500022001910179"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "249.9"
+      },
+      "name": "海上风电场群协同优化控制仿真验证平台配套材料采购"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "10"
+      },
+      "name": "海上风电场群协同优化控制仿真验证平台高性能计算机采购"
+    }
+  ],
+  "published_at": "2024-11-21 14:29:58",
+  "stage": "招标",
+  "stage_group": "CG1500022001910179|招标",
+  "title": "南网科研院2024年海上风电场群协同优化控制仿真验证平台相关材料及设备采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200379199.jhtml"
+}

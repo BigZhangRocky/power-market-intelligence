@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "50024155f6abd194d03f6b1f33ad613687d972077de296873a3f15d5121d847d",
+  "channel": "招标公告",
+  "date": "2024-10-29",
+  "numbers": [
+    "CG0000022001820184"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "688.79"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "688.79"
+      },
+      "name": "电力监控系统态势感知2.0与统一防控主站架构与原型研究"
+    },
+    {
+      "name": "电力监控系统态势感知2.0与统一防控主站架构与原型研究"
+    }
+  ],
+  "published_at": "2024-10-29 16:05:19",
+  "stage": "招标",
+  "stage_group": "CG0000022001820184|招标",
+  "title": "南网总调电力监控系统态势感知2.0与统一防控系统关键技术研究-课题1：电力监控系统态势感知2.0与统一防控主站架构研究与原型研制项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200376034.jhtml"
+}

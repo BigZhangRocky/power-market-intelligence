@@ -1,0 +1,28 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "d8705cb61f0cd1d5b42c81cd9b0cdd504de9e4e9bac5cf95dc3e91477b9ae80e",
+  "channel": "招标公告",
+  "date": "2025-02-25",
+  "numbers": [
+    "CG1500022001990071"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "本项目为框架采购，不限总价，仅限单价不超过6万元/套"
+      },
+      "name": "南网技术公司新能源实时仿真链接库通用平台RTLINK工控机及开发板公开招标框架采购"
+    }
+  ],
+  "published_at": "2025-02-25 17:16:18",
+  "stage": "招标",
+  "stage_group": "CG1500022001990071|招标",
+  "title": "南网技术公司新能源实时仿真链接库通用平台RTLINK工控机及开发板公开招标框架采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200387656.jhtml"
+}

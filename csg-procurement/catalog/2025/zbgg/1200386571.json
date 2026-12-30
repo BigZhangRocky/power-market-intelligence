@@ -1,0 +1,35 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "ded11de59c427266fcd66ea5e8e33690aeb9f45d61440781fbebe33f93cf8106",
+  "channel": "招标公告",
+  "date": "2025-02-08",
+  "numbers": [
+    "CG0300022001983116"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "158.71"
+      },
+      "name": "汕头供电局电能量数据支撑客服水平提升创新应用试点建设"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "89.8985"
+      },
+      "name": "汕头供电局新型电力负荷管理仿真实训装置试点建设"
+    }
+  ],
+  "published_at": "2025-02-08 18:01:40",
+  "stage": "招标",
+  "stage_group": "CG0300022001983116|招标",
+  "title": "2024年广东电网公司汕头供电局电能量数据支撑客服水平提升创新应用试点建设项目、新型电力负荷管理仿真实训装置试点建设项目专项招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200386571.jhtml"
+}

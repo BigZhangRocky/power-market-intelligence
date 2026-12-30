@@ -1,0 +1,35 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "f8f83fbeccc17fb9caa9226ac956d49f8ac4fa30b645f0eb91a7f5dff3a92b09",
+  "channel": "招标公告",
+  "date": "2024-09-05",
+  "numbers": [
+    "CG0300022001853326"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "210"
+      },
+      "name": "反窃电真实场景窃电及主站控制系统"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "140"
+      },
+      "name": "反窃电真实场景设备"
+    }
+  ],
+  "published_at": "2024-09-05 18:27:52",
+  "stage": "招标",
+  "stage_group": "CG0300022001853326|招标",
+  "title": "2023年潮州供电局反窃电仿真培训设备购置试点建设招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200370384.jhtml"
+}

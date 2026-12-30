@@ -1,0 +1,32 @@
+{
+  "archive_exact": [
+    "history/procurement/2024.md"
+  ],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "98e912c6a0665585bc8f7876894d71da7babbef6c6b5838aefd2400ca9e973f9",
+  "channel": "招标公告",
+  "date": "2024-11-18",
+  "numbers": [
+    "CG0000022001914622"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "185"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "185"
+      },
+      "name": "南网总调调度指挥控制系统运行维护服务（2024-2026年）"
+    }
+  ],
+  "published_at": "2024-11-18 09:22:02",
+  "stage": "招标",
+  "stage_group": "CG0000022001914622|招标",
+  "title": "南网总调调度指挥控制系统运行维护服务（2024-2026年）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200378609.jhtml"
+}

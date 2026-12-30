@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "0916fbbac62893b2f1d062d244342c2a44039d4af37db55eeca429e1ac884eb8",
+  "channel": "招标公告",
+  "date": "2024-10-29",
+  "numbers": [
+    "CG0000022001877410"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "740"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "740"
+      },
+      "name": "南网总调高密度负荷电网柔性直流灵活功率调控与孤网运行技术研究项目"
+    },
+    {
+      "name": "南网总调高密度负荷电网柔性直流灵活功率调控与孤网运行技术研究项目"
+    }
+  ],
+  "published_at": "2024-10-29 16:03:59",
+  "stage": "招标",
+  "stage_group": "CG0000022001877410|招标",
+  "title": "南网总调高密度负荷电网柔性直流灵活功率调控与孤网运行技术研究项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200376033.jhtml"
+}

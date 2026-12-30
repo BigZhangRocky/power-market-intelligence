@@ -1,0 +1,56 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "799a1d5148c1d23c05f3614c5366bcd3b69490eebacb8504eca7d7d445ed9870",
+  "channel": "招标公告",
+  "date": "2024-09-09",
+  "numbers": [
+    "CG2700022001865586"
+  ],
+  "org": "广州供电局",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "计量错误接线培训装置1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "低压集抄自主运维仿真培训装置1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "低压计量培训装置1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "高压计量培训装置1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "单相电能表分拣装置1"
+    }
+  ],
+  "published_at": "2024-09-09 17:48:29",
+  "stage": "招标",
+  "stage_group": "CG2700022001865586|招标",
+  "title": "广州供电局2024年第8批专项营销类（低压集抄自主运维仿真培训装置等）物资公开招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200370676.jhtml"
+}
