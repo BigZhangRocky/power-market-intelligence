@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "22457d8cf7710c270730a89d9718b94b3c9d7f9b2b0bfd25e55dcca21232ca92",
+  "channel": "招标公告",
+  "date": "2026-04-23",
+  "numbers": [
+    "CG0200022002288871"
+  ],
+  "org": "南方电网储能股份有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "总价限价495（另外有分项限价，详见报价表）"
+      },
+      "name": "南网储能公司广州分公司2026-2028年培训基地管理及技术服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "132"
+      },
+      "name": "西部修试公司2026-2028年档案管理、南宁仓储管理辅助服务"
+    }
+  ],
+  "published_at": "2026-04-23 16:23:25",
+  "stage": "招标",
+  "stage_group": "CG0200022002288871|招标",
+  "title": "南网储能公司培训基地管理及技术服务，西部修试公司档案管理、南宁仓储管理辅助服务公开招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200428007.jhtml"
+}

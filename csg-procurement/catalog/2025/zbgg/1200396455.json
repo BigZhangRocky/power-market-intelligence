@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "2ff8c3eb7125ab10866378e5513e925a42fa75089b8867158972564e8f717625",
+  "channel": "招标公告",
+  "date": "2025-06-09",
+  "numbers": [
+    "CG2100022002080253"
+  ],
+  "org": "南方电网数字电网研究院股份有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "182.4"
+      },
+      "name": "2025年南网数研院研发仿真环境云桌面网络带宽扩容采购项目"
+    }
+  ],
+  "published_at": "2025-06-09 16:57:35",
+  "stage": "招标",
+  "stage_group": "CG2100022002080253|招标",
+  "title": "2025年南网数研院研发仿真环境云桌面网络带宽扩容采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200396455.jhtml"
+}

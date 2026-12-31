@@ -1,0 +1,47 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "e1e2308929cf8c995e6248089e5196fd75fc53879c99a1c1a97c161b3513b78d",
+  "channel": "招标公告",
+  "date": "2025-05-23",
+  "numbers": [
+    "CG0000022002031776"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "300"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "300"
+      },
+      "name": "标包1：高比例新能源电力系统多目标前瞻调度系统平台建设及专家策略类算法开发"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "340"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "340"
+      },
+      "name": "标包2：高比例新能源电力系统多目标前瞻调度技术理论研究及概率类智能优化算法开发"
+    },
+    {
+      "name": "标包1：高比例新能源电力系统多目标前瞻调度系统平台建设及专家策略类算法开发"
+    },
+    {
+      "name": "标包2：高比例新能源电力系统多目标前瞻调度技术理论研究及概率类智能优化算法开发"
+    }
+  ],
+  "published_at": "2025-05-23 15:11:19",
+  "stage": "招标",
+  "stage_group": "CG0000022002031776|招标",
+  "title": "南网总调高比例新能源电力系统多目标前瞻调度技术研究项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200394799.jhtml"
+}

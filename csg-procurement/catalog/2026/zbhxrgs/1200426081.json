@@ -1,0 +1,24 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [
+    "history/procurement/2026.md"
+  ],
+  "attachment_labels": [],
+  "body_sha256": "4cb46eda685a6e2bba5a0cd8553eae907852df3c8489997966d96a5bae72b996",
+  "channel": "公示公告",
+  "date": "2026-03-31",
+  "numbers": [
+    "CG0000022002122969"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "name": "标包1：GPU+数据驱动融合的电力求解器关键技术研究"
+    }
+  ],
+  "published_at": "2026-03-31 16:26:50",
+  "stage": "中标",
+  "stage_group": "CG0000022002122969|中标",
+  "title": "南方总调新型电力系统超大规模优化计算软硬协同关键技术研究项目(二次招标)中标公告",
+  "url": "https://www.bidding.csg.cn/zbhxrgs/1200426081.jhtml"
+}

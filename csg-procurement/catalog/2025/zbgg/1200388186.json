@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "dfc35c118ac533767c73f20b9b95647b6b50f160cbaec9803d5acfe42e3f00e1",
+  "channel": "招标公告",
+  "date": "2025-03-04",
+  "numbers": [
+    "CG0200022002005105"
+  ],
+  "org": "南方电网储能股份有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "380"
+      },
+      "name": "电池储能系统仿真平台"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "220"
+      },
+      "name": "电池储能系统预警报警系统"
+    }
+  ],
+  "published_at": "2025-03-04 17:41:49",
+  "stage": "招标",
+  "stage_group": "CG0200022002005105|招标",
+  "title": "南网储能公司电池储能系统仿真平台及预警报警系统设备采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200388186.jhtml"
+}

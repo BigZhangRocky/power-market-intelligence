@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "9816f8f5e7e7d772b84e5e11af904ac3bc1082b98a720d8841baabbf9a0295b6",
+  "channel": "招标公告",
+  "date": "2025-04-22",
+  "numbers": [
+    "CG0300022002013535"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "100"
+      },
+      "name": "茂名供电局宿车培训基地配网自动化仿真实训系统招标项目"
+    }
+  ],
+  "published_at": "2025-04-22 18:58:45",
+  "stage": "招标",
+  "stage_group": "CG0300022002013535|招标",
+  "title": "广东电网有限责任公司2025年茂名供电局宿车培训基地配网自动化仿真实训系统招标项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200392151.jhtml"
+}

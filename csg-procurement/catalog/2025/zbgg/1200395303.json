@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "e26bab5d6bc09e71e90fb6816e41b8b931d1287e66350c97ef56cd80d52d3fee",
+  "channel": "招标公告",
+  "date": "2025-05-28",
+  "numbers": [
+    "CG2100022002042853"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "无"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "296"
+      },
+      "name": "海南公司2025-2026年光伏及储能电站并网监测与仿真建模技术服务框架项目"
+    }
+  ],
+  "published_at": "2025-05-28 15:03:00",
+  "stage": "招标",
+  "stage_group": "CG2100022002042853|招标",
+  "title": "南方电网数字电网集团（海南）有限公司2025-2026年光伏及储能电站并网监测与仿真建模技术服务公开招标框架项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200395303.jhtml"
+}

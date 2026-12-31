@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "41202c3a229e94b91b90d4279d544088fe8bd70bb664939e9265415f3258cd55",
+  "channel": "招标公告",
+  "date": "2025-03-17",
+  "numbers": [
+    "CG2800022001995569"
+  ],
+  "org": "南方电网能源发展研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "168"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "168"
+      },
+      "name": "全过程机械化施工评价方法和工艺动态仿真研究"
+    }
+  ],
+  "published_at": "2025-03-17 14:20:43",
+  "stage": "招标",
+  "stage_group": "CG2800022001995569|招标",
+  "title": "南网能源院2025年全过程机械化施工评价方法和工艺动态仿真研究(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200389263.jhtml"
+}

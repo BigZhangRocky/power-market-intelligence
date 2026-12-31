@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "87c3f9a5d1d5349b7f0bf816e4cc9d220db81991f4e140784cad35c4f3d46c4d",
+  "channel": "招标公告",
+  "date": "2026-03-17",
+  "numbers": [
+    "CG0600022002270040"
+  ],
+  "org": "贵州电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "0.145万元/组·天"
+      },
+      "name": "【1-1】贵州送变电有限责任公司2026年电力设备、设施基础数据采集作业辅助服务框架采购"
+    }
+  ],
+  "published_at": "2026-03-17 19:26:58",
+  "stage": "招标",
+  "stage_group": "CG0600022002270040|招标",
+  "title": "贵州送变电有限责任公司服务类2026年电力设备、设施基础数据采集作业辅助服务框架采购公开招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200424996.jhtml"
+}

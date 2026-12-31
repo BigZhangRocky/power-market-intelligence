@@ -1,0 +1,42 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "15eed20ae4ac25fd7c119d8a78a093fdf8e4dd502e04bf7448e82f8c33c47b01",
+  "channel": "招标公告",
+  "date": "2026-03-09",
+  "numbers": [
+    "CG0100022002255752"
+  ],
+  "org": "超高压输电公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "详见报价单"
+      },
+      "name": "标包1"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "详见报价单"
+      },
+      "name": "标包2"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "详见报价单"
+      },
+      "name": "标包3"
+    }
+  ],
+  "published_at": "2026-03-09 19:46:20",
+  "stage": "招标",
+  "stage_group": "CG0100022002255752|招标",
+  "title": "广东天广能源科技发展有限公司2026-2027年设备监理技术辅助服务劳务项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200424478.jhtml"
+}

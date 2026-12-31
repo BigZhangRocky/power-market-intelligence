@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "636aa2494d10006cafbfc91bcc567690e16ebf76382df5ca004ab536ba1abdce",
+  "channel": "公示公告",
+  "date": "2021-06-09",
+  "numbers": [],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "65"
+      },
+      "name": "南网总调主备调AVC系统专业定检与应急支持服务（2021.11-2024.11）"
+    }
+  ],
+  "published_at": "2021-06-09 14:10:14",
+  "stage": "公示",
+  "stage_group": null,
+  "title": "南网总调主备调AVC系统专业定检与应急支持服务（2021.11-2024.11）[0006200000081818]-公示公告",
+  "url": "https://www.bidding.csg.cn/zbhxrgs/1200290264.jhtml"
+}

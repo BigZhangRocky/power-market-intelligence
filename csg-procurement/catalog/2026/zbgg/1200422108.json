@@ -1,0 +1,87 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "57db26dd048f13370732903d8f8b75e2fb47e5753219b51b0f2ad495d0ecee18",
+  "channel": "招标公告",
+  "date": "2026-01-27",
+  "numbers": [
+    "CG0300022002239663"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "209.6"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "209.6"
+      },
+      "name": "兆瓦时级电池储能系统“场-路”耦合仿真模型开发与在线应用研究"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "846.81"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "846.81"
+      },
+      "name": "主配网储能随机规划与多周期全景运行模拟技术研究"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "详见报价表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "900"
+      },
+      "name": "波浪能发电装置“南鲲”号日常运维技术服务框架采购"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "103.47"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "103.47"
+      },
+      "name": "“南鲲”号平台维修及改造可行性论证及建议咨询服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "79.5"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "79.5"
+      },
+      "name": "国家科技重大专项“超高压电力变压器用植物基绝缘油研制关键技术”项目财务、档案服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "详见报价表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "180"
+      },
+      "name": "专著出版服务"
+    }
+  ],
+  "published_at": "2026-01-27 17:33:46",
+  "stage": "招标",
+  "stage_group": "CG0300022002239663|招标",
+  "title": "广东电科院2025年第十一批服务（电池储能“场-路”耦合仿真、主配网储能研究；“南鲲”号日常运维、改造可行性论证；国重项目财务档案服务；专著出版服务）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200422108.jhtml"
+}

@@ -1,0 +1,28 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "3e487c97c54957be02a055c417152fdcae94d7289ac9ef8ef9ab6701534ab726",
+  "channel": "招标公告",
+  "date": "2025-03-25",
+  "numbers": [
+    "CG0300022002013430"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "4313.44"
+      },
+      "name": "阳江三山岛海上风电柔直输电工程仿真试验与系统调试服务"
+    }
+  ],
+  "published_at": "2025-03-25 17:47:35",
+  "stage": "招标",
+  "stage_group": "CG0300022002013430|招标",
+  "title": "阳江三山岛海上风电柔直输电工程仿真试验与系统调试服务招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200389956.jhtml"
+}

@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "6caf741d0892d0df6322268c55bfcbe5b2f468fbf78896f27b7c15fb0819b7a4",
+  "channel": "招标公告",
+  "date": "2026-04-24",
+  "numbers": [
+    "CG3800022002269672"
+  ],
+  "org": "南方电网绿能科技（广东）有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "详见报价表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "250"
+      },
+      "name": "安全工器具专区专业技术辅助服务框架采购"
+    }
+  ],
+  "published_at": "2026-04-24 17:18:54",
+  "stage": "招标",
+  "stage_group": "CG3800022002269672|招标",
+  "title": "南方电网绿能科技（广东）有限公司2026-2027年安全工器具专区专业技术辅助服务框架采购(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200428166.jhtml"
+}

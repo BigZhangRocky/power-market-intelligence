@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "bfe78e3ec8122e4fc6bcc5f58b91369101e48be70e92d52c9c9e080a901b08e3",
+  "channel": "招标公告",
+  "date": "2025-05-09",
+  "numbers": [
+    "CG2800022002016501"
+  ],
+  "org": "南方电网能源发展研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "141.5"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "141.5"
+      },
+      "name": "基于全电磁暂态仿真的新能源并网主动支撑大系统仿真模型开发"
+    }
+  ],
+  "published_at": "2025-05-09 11:33:38",
+  "stage": "招标",
+  "stage_group": "CG2800022002016501|招标",
+  "title": "基于全电磁暂态仿真的新能源并网主动支撑大系统仿真研究招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200393458.jhtml"
+}

@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "ad9e50703c414613ff42888d5e71d471be6cf07b4d041598c5c2c7b281188c6d",
+  "channel": "招标公告",
+  "date": "2026-03-19",
+  "numbers": [
+    "CG0200022002266269"
+  ],
+  "org": "南方电网储能股份有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "570.000000"
+      },
+      "name": "南方电网调峰调频发电有限公司储能科研院2026-2028年科研辅助服务采购"
+    }
+  ],
+  "published_at": "2026-03-19 14:20:24",
+  "stage": "招标",
+  "stage_group": "CG0200022002266269|招标",
+  "title": "南网储能公司储能科研院2026-2028年科研辅助服务框架采购公开招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200425164.jhtml"
+}

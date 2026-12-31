@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "0e3aadaa8c89d070b5fee7647d75accb993ecd77c447cc3e5d02b7fbac7a1283",
+  "channel": "招标公告",
+  "date": "2026-03-25",
+  "numbers": [
+    "CG3800022002252318"
+  ],
+  "org": "南方电网产业投资集团有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价",
+        "value_text": "详见报价表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "1450"
+      },
+      "name": "南方电网电动汽车服务有限公司2026年充电场站运营运维辅助服务项目"
+    }
+  ],
+  "published_at": "2026-03-25 17:20:25",
+  "stage": "招标",
+  "stage_group": "CG3800022002252318|招标",
+  "title": "南方电网电动汽车服务有限公司2026年充电场站运营运维辅助服务项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200425691.jhtml"
+}

@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "dc5262825b11efeb175ce0040f8942629e766d8118b137f98bd4a1ff10443ca7",
+  "channel": "招标公告",
+  "date": "2025-05-26",
+  "numbers": [
+    "CG0000022002025020"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "423.0992"
+      },
+      "name": "南方电网主干OTN网扩容建设工程（南网总调）通信电源改造部分及主备调通信蓄电池消缺项目"
+    }
+  ],
+  "published_at": "2025-05-26 09:25:32",
+  "stage": "招标",
+  "stage_group": "CG0000022002025020|招标",
+  "title": "南方电网主干OTN网扩容建设工程（南网总调）通信电源改造部分及主备调通信蓄电池消缺项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200394955.jhtml"
+}

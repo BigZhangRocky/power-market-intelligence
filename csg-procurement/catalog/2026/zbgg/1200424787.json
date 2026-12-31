@@ -1,0 +1,28 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "799a97502847de836c3d08ab1bb7b61cf4e45385f3a0532e50bee721ba05b798",
+  "channel": "招标公告",
+  "date": "2026-03-13",
+  "numbers": [
+    "CG0300022002257293"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "estimate": {
+        "column": "预计采购金额(万元)",
+        "value_text": "250"
+      },
+      "name": "广东电力通信科技有限公司2026年文书业务辅助服务及机动车驾驶服务外委项目"
+    }
+  ],
+  "published_at": "2026-03-13 18:01:11",
+  "stage": "招标",
+  "stage_group": "CG0300022002257293|招标",
+  "title": "广东电力通信科技有限公司2026年文书业务辅助服务及机动车驾驶服务外委项目(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200424787.jhtml"
+}

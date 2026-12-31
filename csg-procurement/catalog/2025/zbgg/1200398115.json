@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "c9c09b9316bed188298ab79593610f1ce8ae3326d341a6a4f3d2645fdde14e98",
+  "channel": "招标公告",
+  "date": "2025-06-24",
+  "numbers": [
+    "CG1500022002072058"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "106.95"
+      },
+      "name": "南网科研院配电网实时仿真器与配件材料公开招标采购项目"
+    }
+  ],
+  "published_at": "2025-06-24 11:26:19",
+  "stage": "招标",
+  "stage_group": "CG1500022002072058|招标",
+  "title": "南网科研院配电网实时仿真器与配件材料公开招标采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200398115.jhtml"
+}

@@ -1,0 +1,41 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "ab7a961c768fa8e70441033d60377aaf713937646ff7660955479b812862c649",
+  "channel": "招标公告",
+  "date": "2025-06-19",
+  "numbers": [
+    "CG0000022002043944"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "75.37"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "75.37"
+      },
+      "name": "南方电网主干OTN网扩容建设工程（南网总调）（施工部分）"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "17.44"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "17.44"
+      },
+      "name": "南方电网主干OTN网扩容建设工程（南网总调）（监理部分）"
+    }
+  ],
+  "published_at": "2025-06-19 11:54:04",
+  "stage": "招标",
+  "stage_group": "CG0000022002043944|招标",
+  "title": "南方电网主干OTN网扩容建设工程（南网总调）施工及监理采购招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200397649.jhtml"
+}

@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "49d44b2f3c66b6e00369e95bba906b5302dfd6e94a6f9e122232a0674ac6c5eb",
+  "channel": "招标公告",
+  "date": "2026-03-11",
+  "numbers": [
+    "CG1500022002259736"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "583.00"
+      },
+      "name": "南网科研院基于驭电大模型的智能仿真器平台V1.0建设项目"
+    }
+  ],
+  "published_at": "2026-03-11 11:43:38",
+  "stage": "招标",
+  "stage_group": "CG1500022002259736|招标",
+  "title": "南网科研院基于驭电大模型的智能仿真器平台V1.0建设项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200424537.jhtml"
+}

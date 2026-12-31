@@ -1,0 +1,41 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "f948e30dec9faec0433e8b980561d60271127fb1ad05ea300125d6065b6683db",
+  "channel": "招标公告",
+  "date": "2025-05-27",
+  "numbers": [
+    "CG0000022002049211"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "526"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "526"
+      },
+      "name": "标包1：基于AI的系统运行创新项目全过程协同评估基础技术研究"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "225"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "225"
+      },
+      "name": "标包2：基于AI的创新项目全过程管理辅助决策平台开发"
+    }
+  ],
+  "published_at": "2025-05-27 16:26:18",
+  "stage": "招标",
+  "stage_group": "CG0000022002049211|招标",
+  "title": "南网总调基于AI的系统运行创新项目全过程协同评估关键技术研究项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200395186.jhtml"
+}
