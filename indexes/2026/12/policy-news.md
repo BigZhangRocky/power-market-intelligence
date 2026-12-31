@@ -205,3 +205,12 @@
 - ID/规范化键：https://www.cpnn.com.cn/news/ydylnyhz/202612/t20261224_1934979.html；发布日期：2026-12-24（转载页日期）；标题：福建绿证年度交易超700万张，园区电碳因子实现15分钟级更新；文号：未披露；阶段：新闻进展；URL：https://www.cpnn.com.cn/news/ydylnyhz/202612/t20261224_1934979.html；归档路径：daily/policy-news/2026/12/2026-12-30.md
 - ID/规范化键：https://www.cnesa.org/policy/detail/?column_id=6&id=8990；发布日期：2026-12-29；标题：安徽独立储能容量电价清单和备选库公布报道；文号：未披露；阶段：新闻进展；URL：https://www.cnesa.org/policy/detail/?column_id=6&id=8990；归档路径：daily/policy-news/2026/12/2026-12-30.md
 - ID/规范化键：https://paper.people.com.cn/zgnyb/pc/content/202612/14/content_30196998.html；发布日期：2026-12-14（补录）；标题：中国能源报独立采访：新版售电管理办法下零售市场的持续经营与风险管理；文号：未披露（关联发改能源规〔2026〕1741号）；阶段：新闻进展；URL：https://paper.people.com.cn/zgnyb/pc/content/202612/14/content_30196998.html；归档路径：daily/policy-news/2026/12/2026-12-30.md
+
+## 2026-12-31
+
+- ID/规范化键：政策|国家能源局|国能发新能〔2026〕114号|正式发布；发布日期：2026-12-30（官方解读及公开页面日期）；标题：国家能源局印发抽水蓄能高质量发展指导意见，推进长时储能和辅助服务市场；文号：国能发新能〔2026〕114号；阶段：正式发布；URL：https://www.nea.gov.cn/20261230/3cb95a8f6bd54815ba6aaab81b5f8e42/c.html；归档路径：daily/policy-news/2026/12/2026-12-31.md
+- ID/规范化键：政策|国家能源局西北监管局、国家能源局甘肃监管办公室、国家能源局新疆监管办公室|西北监能市场〔2026〕97号|正式发布；发布日期：2026-12-30；标题：西北区域省间电力中长期市场实施细则正式印发；文号：西北监能市场〔2026〕97号；阶段：正式发布；URL：https://xbj.nea.gov.cn/dtyw/tzgg/202612/t20261230_315351.html；归档路径：daily/policy-news/2026/12/2026-12-31.md
+- ID/规范化键：政策|广东省发展改革委、广东省能源局|粤发改价格函〔2026〕2304号|正式发布；发布日期：2026-12-25（江门市发改局公开转发；文件落款12月24日）；标题：广东公布2026年新能源机制电价竞价结果；文号：粤发改价格函〔2026〕2304号；阶段：正式发布；URL：https://www.jiangmen.gov.cn/attachment/0/399/399188/3608607.pdf；归档路径：daily/policy-news/2026/12/2026-12-31.md
+- ID/规范化键：https://xjb.nea.gov.cn/dtyw/jgdt/202612/t20261224_314986.html；发布日期：2026-12-23（页面正文标注，补录）；标题：新疆备用辅助服务市场完成整月结算试运行；文号：未披露；阶段：新闻进展；URL：https://xjb.nea.gov.cn/dtyw/jgdt/202612/t20261224_314986.html；归档路径：daily/policy-news/2026/12/2026-12-31.md
+- ID/规范化键：https://www.ne21.com/news/show-238585.html；发布日期：2026-12-30（转载页）；标题：江苏11月零售市场售后服务处理情况通报（转载）；文号：未披露（关联苏电注册公告2026-21号）；阶段：新闻进展；URL：https://www.ne21.com/news/show-238585.html；归档路径：daily/policy-news/2026/12/2026-12-31.md
+- ID/规范化键：https://www.cpnn.com.cn/news/ydylnyhz/202612/t20261230_1936029.html；发布日期：2026-12-30；标题：内蒙古电力交易平台首笔跨境绿证交易报道；文号：未披露；阶段：新闻进展；URL：https://www.cpnn.com.cn/news/ydylnyhz/202612/t20261230_1936029.html；归档路径：daily/policy-news/2026/12/2026-12-31.md
