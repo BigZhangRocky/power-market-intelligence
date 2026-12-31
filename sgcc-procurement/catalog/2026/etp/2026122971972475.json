@@ -3,14 +3,8 @@
   "attachment": null,
   "attachment_notes": [],
   "attachment_status": "not_offered",
-  "awards": [
-    {
-      "分包编号": "包1",
-      "分标名称": "标1",
-      "分标编号": "NARI-S1-3-2026428"
-    }
-  ],
-  "body_sha256": "ec933396ec7e13a570f50eca1f3d4b7be8be6069bacbf65fe53150207b99c42f",
+  "awards": [],
+  "body_sha256": "3be23af8af42f32164874a3f7cc4bf5ed3d8c398578f037b34f1299565ae9e41",
   "buyer": "中电普瑞电力工程有限公司",
   "channel": "doci-win",
   "date": "2026-12-29",

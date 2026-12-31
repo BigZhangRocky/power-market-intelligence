@@ -1,0 +1,22 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "unsupported_public_control",
+  "awards": [],
+  "body_sha256": "b3615a2d742bb555cff2e163dd7309c37ab252d19cfd3d6afb9db0b5454524a6",
+  "buyer": "国网江苏省电力有限公司电力科学研究院",
+  "channel": "doci-win",
+  "date": "2026-12-30",
+  "demand": [],
+  "notice_id": "2612303801437488",
+  "numbers": [],
+  "org": "国网江苏省电力有限公司电力科学研究院",
+  "packages": [],
+  "published_at": "2026-12-30 17:56:01",
+  "round": "未明示",
+  "source": "ecp",
+  "stage": "中标或成交",
+  "title": "国网江苏电力电科院2026年第二次服务授权框架公开谈判采购项目成交结果公告",
+  "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2612303801437488_2018060501171111"
+}

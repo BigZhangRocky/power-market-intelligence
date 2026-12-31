@@ -1,0 +1,38 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "not_offered",
+  "awards": [
+    {
+      "分标名称": "后勤服务",
+      "包号": "包1"
+    },
+    {
+      "分标名称": "中介服务",
+      "包号": "包1"
+    },
+    {
+      "分标名称": "中介服务",
+      "包号": "包2"
+    }
+  ],
+  "body_sha256": "863da30858c86bcf1059d6720088562c9b0ab359e212e1df8ddce2e18688ac5c",
+  "buyer": "国网黑龙江省电力有限公司电力科学研究院",
+  "channel": "doci-win",
+  "date": "2026-12-31",
+  "demand": [],
+  "lifecycle_key": "24FQA4",
+  "notice_id": "2612313806121058",
+  "numbers": [
+    "24FQA4"
+  ],
+  "org": "国网黑龙江省电力有限公司电力科学研究院",
+  "packages": [],
+  "published_at": "2026-12-31 10:13:45",
+  "round": "未明示",
+  "source": "ecp",
+  "stage": "候选",
+  "title": "国网黑龙江电力电科院2026年第四次服务类授权竞争性谈判采购项目推荐的成交候选人公示",
+  "url": "https://ecp.sgcc.com.cn/ecp2.0/portal/#/doc/doci-win/2612313806121058_2018060501171107"
+}
