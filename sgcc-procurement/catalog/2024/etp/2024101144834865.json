@@ -1,0 +1,25 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "not_offered",
+  "awards": [],
+  "body_sha256": "9d6e997228ff0cd3c8e60db3a1e736ae2cf0fa5ec7ac3dfc79628d29860a8a1c",
+  "buyer": "国网(嘉兴)综合能源服务有限公司",
+  "channel": "doci-win",
+  "date": "2024-10-11",
+  "demand": [],
+  "lifecycle_key": "ZHNYJX20240705-BN",
+  "notice_id": "2024101144834865",
+  "numbers": [
+    "ZHNYJX20240705-BN"
+  ],
+  "org": "国网(嘉兴)综合能源服务有限公司",
+  "packages": [],
+  "published_at": "2024-10-11 09:20:32",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "候选",
+  "title": "国网（嘉兴）综合能源服务有限公司2024年能效诊断辅助服务框架招标项目 采购推荐的 成交候选人公示",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2024101144834865_2018060501171107"
+}

@@ -1,0 +1,81 @@
+{
+  "amount_fields": [],
+  "attachment": {
+    "bytes": 34127,
+    "filename": "招标公告.zip",
+    "members": [
+      {
+        "bytes": 4081,
+        "file": "货物清单_国网（嘉兴）综合能源服务有限公司2024年电能质量评估辅助服务项目20240920_100527_469.xlsx",
+        "sha256": "a7ab1ffbb58b559650586b28f62d8239772afe887fdabf0b643079e5ea01052d",
+        "sheets": [
+          {
+            "name": "ZNHYJX20240801",
+            "rows": 1
+          }
+        ],
+        "status": "parsed"
+      },
+      {
+        "bytes": 31936,
+        "file": "公告.docx",
+        "sha256": "1fa6a5d3cd21436ea2be5fe4a8fa79d260dc454554409942718a00a2f05753df",
+        "status": "parsed"
+      }
+    ],
+    "sha256": "2667e14a44a6e32470c8c3abc9106fd718d5b4569c5aa5ab8069b206baefd5e8",
+    "url": "https://sgccetp.com.cn/ecpwcmcore/index/downLoadBid?noticeId=2024092021289668&noticeDetId="
+  },
+  "attachment_notes": [],
+  "attachment_status": "downloaded",
+  "awards": [],
+  "body_sha256": "a478d9924fd32085d7704bf1ff79650f515f09c7034750cafca71d92d913bc76",
+  "buyer": "国网(嘉兴)综合能源服务有限公司",
+  "channel": "doci-bid",
+  "date": "2024-09-20",
+  "demand": [
+    {
+      "sheet": "ZNHYJX20240801",
+      "source_file": "货物清单_国网（嘉兴）综合能源服务有限公司2024年电能质量评估辅助服务项目20240920_100527_469.xlsx",
+      "分包编号": "100",
+      "分标编号": "ZNHYJX20240801",
+      "包名称": "包1",
+      "单位": "项",
+      "数量": "1",
+      "物资名称": "产业单位服务",
+      "物资描述": "产业单位服务",
+      "需求单位": "国网（嘉兴）综合能源服务有限公司",
+      "项目名称": "无"
+    }
+  ],
+  "lifecycle_key": "ZNHYJX20240801",
+  "notice_id": "2024092021289668",
+  "numbers": [
+    "ZNHYJX20240801"
+  ],
+  "org": "国网(嘉兴)综合能源服务有限公司",
+  "packages": [
+    {
+      "association": "待复核",
+      "demand_rows": 1,
+      "demand_units": [
+        "国网（嘉兴）综合能源服务有限公司"
+      ],
+      "lot_names": [
+        "ZNHYJX20240801"
+      ],
+      "lot_number": "ZNHYJX20240801",
+      "package_name": "包1",
+      "package_numbers": [
+        "100"
+      ],
+      "project_units": []
+    }
+  ],
+  "published_at": "2024-09-20",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "招标或采购",
+  "title": "国网（嘉兴）综合能源服务有限公司2024年电能质量评估辅助服务项目",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-bid/2024092021289668_2018032700291334"
+}

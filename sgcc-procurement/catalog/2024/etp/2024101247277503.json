@@ -1,0 +1,38 @@
+{
+  "amount_fields": [],
+  "attachment": {
+    "bytes": 39403,
+    "filename": "采购公告.zip",
+    "members": [
+      {
+        "bytes": 41949,
+        "file": "国网濉溪供电公司2024年低压分布式光伏观测控建设项目光伏刚性控制辅助服务采购公告.docx",
+        "sha256": "7c61ba8aa7177dc24a8251db770f5a345737fdf8a8fff9d2a0dfd65c424d5ce6",
+        "status": "parsed"
+      }
+    ],
+    "sha256": "77342c7bb483928162eef05df5d45d20509b8fdc8b7e46f584571204f5b3cf05",
+    "url": "https://sgccetp.com.cn/ecpwcmcore/index/downLoadBid?noticeId=2024101247277503&noticeDetId="
+  },
+  "attachment_notes": [],
+  "attachment_status": "downloaded",
+  "awards": [],
+  "body_sha256": "6a6ccdfd487b2f390cdfa1807717a392b54188d1e1518000ea908bb325923127",
+  "buyer": "国电南瑞南京控制系统有限公司",
+  "channel": "doci-bid",
+  "date": "2024-10-12",
+  "demand": [],
+  "lifecycle_key": "NARI-YDGS-SW02-20241009",
+  "notice_id": "2024101247277503",
+  "numbers": [
+    "NARI-YDGS-SW02-20241009"
+  ],
+  "org": "国电南瑞用电分公司",
+  "packages": [],
+  "published_at": "2024-10-12",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "招标或采购",
+  "title": "国网濉溪供电公司2024年低压分布式光伏观测控建设项目光伏刚性控制辅助服务",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-bid/2024101247277503_2018032900295987"
+}
