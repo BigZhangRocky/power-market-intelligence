@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "a62d63440e9dfb2064bbd93252097d442d136437bea52c1d5079f81290cf6574",
+  "channel": "招标公告",
+  "date": "2026-04-03",
+  "numbers": [
+    "CG3100022002241171"
+  ],
+  "org": "南方电网新型电力系统（北京）研究院有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "300"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "300"
+      },
+      "name": "2026年南网北京研究院芯片物理版图布线加工及仿真测试服务采购项目"
+    }
+  ],
+  "published_at": "2026-04-03 15:20:08",
+  "stage": "招标",
+  "stage_group": "CG3100022002241171|招标",
+  "title": "2026年南网北京研究院芯片物理版图布线加工及仿真测试服务采购项目(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200426419.jhtml"
+}

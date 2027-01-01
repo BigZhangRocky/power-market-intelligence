@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "146fd5cb0894bb95a86689f0d9be10ebd857f6de5e6f72a30fc1e1ccf77e4e80",
+  "channel": "招标公告",
+  "date": "2026-10-22",
+  "numbers": [
+    "CG2100022002428036"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "170"
+      },
+      "name": "电网运行业务智能体辅助非核心功能开发（运行辅助部分）"
+    }
+  ],
+  "published_at": "2026-10-22 20:38:36",
+  "stage": "招标",
+  "stage_group": "CG2100022002428036|招标",
+  "title": "2026年南方电网人工智能科技有限公司调度业务第六批服务类专项采购招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200446753.jhtml"
+}

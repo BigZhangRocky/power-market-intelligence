@@ -1,0 +1,41 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "05e54eb820f514c65fe9876924b1e0abfda7473ddc9d7339f2945d4e2985eb74",
+  "channel": "招标公告",
+  "date": "2025-06-12",
+  "numbers": [
+    "CG3800022002016104"
+  ],
+  "org": "南方电网产业投资集团有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "下浮率报价，单价限价详见报价明细表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "600"
+      },
+      "name": "无人机取证及输配电类电力巡检训练辅助服务（输配电类综合A）"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "下浮率报价，单价限价详见报价明细表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "200"
+      },
+      "name": "无人机取证及变电类电力巡检训练辅助服务（变电类综合B）"
+    }
+  ],
+  "published_at": "2025-06-12 17:35:31",
+  "stage": "招标",
+  "stage_group": "CG3800022002016104|招标",
+  "title": "南网通航公司2025年无人机训练及保障辅助服务项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200396947.jhtml"
+}

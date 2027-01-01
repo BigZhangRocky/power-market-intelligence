@@ -1,0 +1,34 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "040dd3539daf4f0df58fa1404416b635efc7ecc78787e4e051998a1c8972b06d",
+  "channel": "公示公告",
+  "date": "2026-07-13",
+  "numbers": [
+    "CG0000022002310932"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "name": "2027-2029年南方电网调度数据网运行维护项目"
+    },
+    {
+      "name": "2026-2029年南方电网综合数据网运行维护项目"
+    },
+    {
+      "name": "2026-2029年南方电网语音视频局域网运行维护项目"
+    },
+    {
+      "name": "2026-2029年南方电网主干ASON网运行维护项目"
+    },
+    {
+      "name": "2026-2029年南方电网保底网骨干域及主备调华为OTN设备运行维护项目"
+    }
+  ],
+  "published_at": "2026-07-13 14:35:05",
+  "stage": "中标",
+  "stage_group": "CG0000022002310932|中标",
+  "title": "2026-2029年南方总调通信设备类运行维护项目中标公告",
+  "url": "https://www.bidding.csg.cn/zbhxrgs/1200435774.jhtml"
+}

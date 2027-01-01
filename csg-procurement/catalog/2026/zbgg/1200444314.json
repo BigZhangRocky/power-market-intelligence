@@ -1,0 +1,84 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "eb8c3564dd1e0010c5b00a4483fe53da8fd52c72054375e2bc11782fc521bfdb",
+  "channel": "招标公告",
+  "date": "2026-09-28",
+  "numbers": [
+    "CG0300022002379074"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "131.8"
+      },
+      "name": "基于包覆改性技术的高性能直流ZnO避雷器样机试制（二次）"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "194.4"
+      },
+      "name": "高压直挂储能实时仿真平台"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "360.4"
+      },
+      "name": "高压直挂储能用分层控制器试制（二次）"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "321.3"
+      },
+      "name": "电力北斗高精度终端试制及安装调试"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "131.08"
+      },
+      "name": "GIS-电缆过渡终端关键材料试验平台试制"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "48"
+      },
+      "name": "六氟化硫泄漏检测仪试制"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "327.7"
+      },
+      "name": "改进型高通量脉冲汤逊实验装置"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "101.7"
+      },
+      "name": "高精度气液平衡装置"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "508.5"
+      },
+      "name": "气体分子多维构效内禀关系分析系列软件"
+    }
+  ],
+  "published_at": "2026-09-28 16:44:54",
+  "stage": "招标",
+  "stage_group": "CG0300022002379074|招标",
+  "title": "广东电科院2026年第6批货物（基于包覆改性技术的高性能直流ZnO避雷器样机试制（二次）、高压直挂储能实时仿真平台、高压直挂储能用分层控制器试制（二次）等9个标的）公开招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200444314.jhtml"
+}

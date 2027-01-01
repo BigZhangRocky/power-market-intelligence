@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "3e1e4fb6953de686b9ac623a6d3dc10ede6bf74d3b6eb295bcf5ece4c4360066",
+  "channel": "招标公告",
+  "date": "2026-05-09",
+  "numbers": [
+    "CG2100022002309899"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "493"
+      },
+      "name": "研发仿真（云平台、硬件维保、安全）技术服务"
+    }
+  ],
+  "published_at": "2026-05-09 11:39:06",
+  "stage": "招标",
+  "stage_group": "CG2100022002309899|招标",
+  "title": "2026年-2027年南网数字运营软件科技（广东）有限公司研发仿真（云平台、硬件维保、安全）技术服务采购项目公开招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200429137.jhtml"
+}

@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "94a89f422707f14afe537feec5554b666140af1ce6b41e2a0f05a6cb3db17ce4",
+  "channel": "招标公告",
+  "date": "2026-09-24",
+  "numbers": [
+    "CG0900022002369186"
+  ],
+  "org": "深圳供电局有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "175"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "175"
+      },
+      "name": "并网性能试验及短路试验"
+    }
+  ],
+  "published_at": "2026-09-24 14:43:47",
+  "stage": "招标",
+  "stage_group": "CG0900022002369186|招标",
+  "title": "深圳电网智慧能源技术有限公司2026年构网型电化学储能系统技术改造项目（储能系统仿真测试、调试及搬迁配套服务，并网性能试验及人工短路试验，安全评价）专项服务公开招标(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200443978.jhtml"
+}

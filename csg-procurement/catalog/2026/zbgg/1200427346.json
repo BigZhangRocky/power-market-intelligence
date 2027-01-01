@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "1b4b051b0ed9fe8da2ffd181b3303b8f2ae9b74b7d8f774253f5c166918d65a1",
+  "channel": "招标公告",
+  "date": "2026-04-16",
+  "numbers": [
+    "CG2800022002256153"
+  ],
+  "org": "南方电网能源发展研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "140"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "140"
+      },
+      "name": "面向新型电力系统仿真维数灾挑战的规模化量子优化方法研究"
+    }
+  ],
+  "published_at": "2026-04-16 11:12:27",
+  "stage": "招标",
+  "stage_group": "CG2800022002256153|招标",
+  "title": "南网能源院面向新型电力系统仿真维数灾挑战的规模化量子优化方法研究招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200427346.jhtml"
+}

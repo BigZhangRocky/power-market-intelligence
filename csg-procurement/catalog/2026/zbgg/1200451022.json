@@ -1,0 +1,36 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [
+    "daily/procurement/2026/12/2026-12-29.md",
+    "indexes/2026/12/procurement.md"
+  ],
+  "attachment_labels": [],
+  "body_sha256": "61f0104ef2c906e592bbe247ce2fa27a31d0dcc14f5826fbbb6c2e1956baccab",
+  "channel": "招标公告",
+  "date": "2026-11-20",
+  "numbers": [
+    "CG2100022002461785"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "3349.86"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "3349.86"
+      },
+      "name": "优化求解算子开发与实现"
+    },
+    {
+      "name": "标包1：优化求解算子开发与实现"
+    }
+  ],
+  "published_at": "2026-11-20 22:07:21",
+  "stage": "招标",
+  "stage_group": "CG2100022002461785|招标",
+  "title": "2026年南方电网人工智能科技有限公司优化算子开发与实现采购项目公开招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200451022.jhtml"
+}

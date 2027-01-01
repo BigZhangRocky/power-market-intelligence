@@ -1,0 +1,40 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "43aa4b74b0ae1d9eef2152bfc543acc67d6cb309e0297b78a1861427a4742b96",
+  "channel": "招标公告",
+  "date": "2026-04-29",
+  "numbers": [
+    "CG0300022002292049"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "293"
+      },
+      "name": "高性能机电-电磁混合仿真平台"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "355.95"
+      },
+      "name": "水下机器人海缆运维观测评估系统"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "100"
+      },
+      "name": "粤电大厦健身场所采购健身器材"
+    }
+  ],
+  "published_at": "2026-04-29 18:43:31",
+  "stage": "招标",
+  "stage_group": "CG0300022002292049|招标",
+  "title": "广东电科院2026年第1批货物（高性能机电-电磁混合仿真平台、水下机器人海缆运维观测评估系统、粤电大厦健身场所采购健身器材）公开招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200428577.jhtml"
+}

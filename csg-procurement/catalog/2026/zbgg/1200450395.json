@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "516836de4db62b94aab8cdba6606d96a2f319a7298cf98e1b7459ff81600a885",
+  "channel": "招标公告",
+  "date": "2026-11-17",
+  "numbers": [
+    "CG2100022002421777"
+  ],
+  "org": "广东电力人工智能试验研究院有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "870"
+      },
+      "name": "数据资源购置"
+    }
+  ],
+  "published_at": "2026-11-17 19:23:31",
+  "stage": "招标",
+  "stage_group": "CG2100022002421777|招标",
+  "title": "2026年广东电力人工智能试验研究院有限公司中试基础资源购置项目(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200450395.jhtml"
+}

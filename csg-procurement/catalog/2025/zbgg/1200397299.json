@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "3e40ad2f032e16f43b8d6385799017ac7a980229d86454fc3af1863af37ab6f8",
+  "channel": "招标公告",
+  "date": "2025-06-16",
+  "numbers": [
+    "CG0300022002064717"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "单价限价，详见报价表"
+      },
+      "name": "广东电网能源投资有限公司2025-2026年业务辅助服务框架采购项目"
+    }
+  ],
+  "published_at": "2025-06-16 17:59:21",
+  "stage": "招标",
+  "stage_group": "CG0300022002064717|招标",
+  "title": "广东电网能源投资有限公司2025-2026年业务辅助服务框架采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200397299.jhtml"
+}

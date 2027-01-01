@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "e2b990ee245bab4df858b8bd4d1a8ec0e657b439cdf6fe90166626bf1a043854",
+  "channel": "招标公告",
+  "date": "2025-11-05",
+  "numbers": [
+    "CG0400022002181923"
+  ],
+  "org": "广西电网公司",
+  "packages": [
+    {
+      "name": "电网管理平台远程监造供应商数据采集租赁服务"
+    },
+    {
+      "name": "一次设备、材料及安全工器具检测服务"
+    },
+    {
+      "name": "二次设备、系统及辅助设施检测服务"
+    }
+  ],
+  "published_at": "2025-11-05 17:43:03",
+  "stage": "招标",
+  "stage_group": "CG0400022002181923|招标",
+  "title": "广西电网公司2025年第四批供应链专业物资品控辅助服务等2个公开框架招标采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200412720.jhtml"
+}

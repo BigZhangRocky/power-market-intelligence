@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "a862c8f8cda72d8757db498550ef5f32fc9959bd18f243261148a49dc20346d8",
+  "channel": "招标公告",
+  "date": "2026-10-22",
+  "numbers": [
+    "CG2100022002431402"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "400"
+      },
+      "name": "基于大模型的电力工程图文多模态信息智能理解与生成技术研究服务采购项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "100.01"
+      },
+      "name": "基于大模型的电力工程图文多模态信息智能理解与生成技术验证系统开发服务采购项目"
+    }
+  ],
+  "published_at": "2026-10-22 20:35:58",
+  "stage": "招标",
+  "stage_group": "CG2100022002431402|招标",
+  "title": "2026年南方电网人工智能科技有限公司基于大模型的电力工程图文多模态信息智能理解与生成技术研究与验证系统开发服务采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200446739.jhtml"
+}

@@ -1,0 +1,22 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "eb0b53817e62ac5ef963ce1c709338289cdd1d00c50167191d5aecc815a59e52",
+  "channel": "公示公告",
+  "date": "2026-07-27",
+  "numbers": [
+    "CG0000022002196142"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "name": "标包1"
+    }
+  ],
+  "published_at": "2026-07-27 14:12:04",
+  "stage": "中标",
+  "stage_group": "CG0000022002196142|中标",
+  "title": "南方总调全网一体化配电变压器负荷及电压预测功能建设项目中标公告",
+  "url": "https://www.bidding.csg.cn/zbhxrgs/1200437199.jhtml"
+}

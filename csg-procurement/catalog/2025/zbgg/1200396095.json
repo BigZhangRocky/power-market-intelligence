@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "9e9dbe274df73411e80da2a7b95f62deadbfe4a614d3e40e645f36290774db82",
+  "channel": "招标公告",
+  "date": "2025-06-05",
+  "numbers": [
+    "CG0600022002069458"
+  ],
+  "org": "贵州电网公司",
+  "packages": [
+    {
+      "estimate": {
+        "column": "预计采购金额(万元)",
+        "value_text": "1890"
+      },
+      "name": "【1-1】贵州电力建设监理咨询有限责任公司2025年-2026年监理业务辅助服务项目"
+    }
+  ],
+  "published_at": "2025-06-05 17:47:26",
+  "stage": "招标",
+  "stage_group": "CG0600022002069458|招标",
+  "title": "贵州电力建设监理咨询有限责任公司2025年-2026年监理业务辅助服务项目公开招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200396095.jhtml"
+}

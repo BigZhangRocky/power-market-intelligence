@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "d5bc214499d346a8eb3ff97cf3017f83dd10eea6b7ae487094dbfa5c93190606",
+  "channel": "招标公告",
+  "date": "2026-10-29",
+  "numbers": [
+    "CG2100022002438247"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "144.43"
+      },
+      "name": "标包1：电力设备多维数据与业务闭环调度模块开发项目"
+    }
+  ],
+  "published_at": "2026-10-29 18:21:08",
+  "stage": "招标",
+  "stage_group": "CG2100022002438247|招标",
+  "title": "2026年人工智能公司电力设备多维数据与业务闭环调度模块开发项目服务类专项采购招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200447717.jhtml"
+}

@@ -1,0 +1,41 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "0f6b9f275c6c1a4cb24f00babd69d9da5bd986a9d6a8d5fd02d5bfe550046bd0",
+  "channel": "招标公告",
+  "date": "2026-09-23",
+  "numbers": [
+    "CG2700022002392678"
+  ],
+  "org": "广州供电局",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "199.708"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "199.708"
+      },
+      "name": "标包1.电科院新型电力系统电能质量真型实验平台监控平台建设项目"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "199.6896"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "199.6896"
+      },
+      "name": "标包1.电科院新型电力系统电能质量真型实验平台直流成套仿真项目"
+    }
+  ],
+  "published_at": "2026-09-23 11:22:43",
+  "stage": "招标",
+  "stage_group": "CG2700022002392678|招标",
+  "title": "广州供电局电科院电科院新型电力系统电能质量真型实验平台监控平台建设、新型电力系统电能质量真型实验平台直流成套仿真项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200443698.jhtml"
+}

@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "4442ffb5c42de3292381c72b6ba0ab905e6388680cf54a51f72961ca1f26f23c",
+  "channel": "招标公告",
+  "date": "2026-11-02",
+  "numbers": [
+    "CG2100022002441040"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "116"
+      },
+      "name": "园区源荷预测与碳排放智能核算技术研究"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "228"
+      },
+      "name": "园区碳足迹溯源与绿电交易优化运行技术研究"
+    }
+  ],
+  "published_at": "2026-11-02 18:49:19",
+  "stage": "招标",
+  "stage_group": "CG2100022002441040|招标",
+  "title": "2026年南方电网人工智能科技有限公司大模型驱动的园区能碳智能管理关键技术研究应用服务类专项采购项目公开招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200448173.jhtml"
+}

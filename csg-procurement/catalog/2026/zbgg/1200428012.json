@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "125f94ff5faa3e24a974d062f76ea81a3d1bb507e337870ab91e014d0de7c726",
+  "channel": "招标公告",
+  "date": "2026-04-23",
+  "numbers": [
+    "CG1500022002272650"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "60"
+      },
+      "name": "源荷协同的稳定控制资源管理与技术支撑系统技术"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "30"
+      },
+      "name": "离线电磁暂态仿真机原材料（超高比例新能源仿真机）采购"
+    }
+  ],
+  "published_at": "2026-04-23 17:10:06",
+  "stage": "招标",
+  "stage_group": "CG1500022002272650|招标",
+  "title": "南网科研院2026年离线电磁暂态仿真机材料公开招标采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200428012.jhtml"
+}

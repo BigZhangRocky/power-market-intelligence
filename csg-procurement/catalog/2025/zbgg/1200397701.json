@@ -1,0 +1,41 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "b8c2ca73f841fb8c68c89bcac877dfff9f08c401e7a1aa52a8ea0607f8af3d33",
+  "channel": "招标公告",
+  "date": "2025-06-19",
+  "numbers": [
+    "CG3800022002030083"
+  ],
+  "org": "南方电网绿能科技（广东）有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "详见报价明细表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "960"
+      },
+      "name": "南方电网绿能科技（广东）有限公司2025-2026年应急装备维保试验检修劳务辅助服务及备品备件采购1"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "详见报价明细表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "640"
+      },
+      "name": "南方电网绿能科技（广东）有限公司2025-2026年应急装备维保试验检修劳务辅助服务及备品备件采购2"
+    }
+  ],
+  "published_at": "2025-06-19 17:36:24",
+  "stage": "招标",
+  "stage_group": "CG3800022002030083|招标",
+  "title": "南方电网绿能科技（广东）有限公司2025-2026年应急装备维保试验检修劳务辅助服务及备品备件采购框架(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200397701.jhtml"
+}

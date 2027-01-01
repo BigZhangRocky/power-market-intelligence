@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "2f95c0390fb65dbbccecf85da7b123934e6c8d4e6bfe5611c2d979488c285490",
+  "channel": "招标公告",
+  "date": "2025-11-25",
+  "numbers": [
+    "CG0600022002200813"
+  ],
+  "org": "管理咨询有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "/"
+      },
+      "name": "【1-1】贵州贵龙管理咨询有限公司2026-2027年管理咨询培训辅助服务"
+    }
+  ],
+  "published_at": "2025-11-25 16:33:00",
+  "stage": "招标",
+  "stage_group": "CG0600022002200813|招标",
+  "title": "贵州贵龙管理咨询有限公司2026-2027年管理咨询培训辅助服务项目公开招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200415443.jhtml"
+}

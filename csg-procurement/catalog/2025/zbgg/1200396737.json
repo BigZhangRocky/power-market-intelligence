@@ -1,0 +1,35 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "6e585d4aed5bef61090a63f743bafe9365b8c74fdca8bda0faf35937444f82e3",
+  "channel": "招标公告",
+  "date": "2025-06-11",
+  "numbers": [
+    "CG0400022002059585"
+  ],
+  "org": "广西电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "有"
+      },
+      "name": "广西电科院、南宁区域仓物资试验检验辅助服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "有"
+      },
+      "name": "柳州区域仓物资试验检验辅助服务"
+    }
+  ],
+  "published_at": "2025-06-11 11:11:53",
+  "stage": "招标",
+  "stage_group": "CG0400022002059585|招标",
+  "title": "广西电网公司2025年第二批供应链专业物资试验检验辅助服务公开招标采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200396737.jhtml"
+}

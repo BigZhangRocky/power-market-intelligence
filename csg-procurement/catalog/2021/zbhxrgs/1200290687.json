@@ -1,0 +1,28 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "6da75e8c30f7e1b8c1e9ff3ddc91d0985d45c102cec198d452308d0a9352e40e",
+  "channel": "公示公告",
+  "date": "2021-06-17",
+  "numbers": [
+    "0006200000082544"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "68"
+      },
+      "name": "南网总调安全稳定综合防御系统权限模块及安全防护改造"
+    }
+  ],
+  "published_at": "2021-06-17 11:09:42",
+  "stage": "公示",
+  "stage_group": "0006200000082544|公示",
+  "title": "南网总调安全稳定综合防御系统权限模块及安全防护改造[0006200000082544]-公示公告",
+  "url": "https://www.bidding.csg.cn/zbhxrgs/1200290687.jhtml"
+}
