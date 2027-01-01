@@ -1,0 +1,38 @@
+{
+  "amount_fields": [],
+  "attachment": {
+    "bytes": 11754,
+    "filename": "招标公告.zip",
+    "members": [
+      {
+        "bytes": 35840,
+        "file": "招标公告（调度自动化设备维护服务采购）.doc",
+        "sha256": "ddb5c8fe9e26fa0973c409c2dec5af6ab053a2d7c8e61687d7f8ccca8382602d",
+        "status": "unsupported_format"
+      }
+    ],
+    "sha256": "47751b24e4b631d8f29c73650a6f8386d6a5dda5dd97c44d540f5cd12f73f653",
+    "url": "https://sgccetp.com.cn/ecpwcmcore/index/downLoadBid?noticeId=2022061557753464&noticeDetId="
+  },
+  "attachment_notes": [],
+  "attachment_status": "partial_parse",
+  "awards": [],
+  "body_sha256": null,
+  "buyer": "十堰巨能电力集团有限责任公司",
+  "channel": "doci-bid",
+  "date": "2022-06-15",
+  "demand": [],
+  "lifecycle_key": "HBYCDL2022-38",
+  "notice_id": "2022061557753464",
+  "numbers": [
+    "HBYCDL2022-38"
+  ],
+  "org": "十堰巨能电力集团有限责任公司",
+  "packages": [],
+  "published_at": "2022-06-15",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "招标或采购",
+  "title": "调度自动化设备维护服务采购",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-bid/2022061557753464_2018032700291334"
+}

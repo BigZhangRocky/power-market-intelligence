@@ -1,0 +1,25 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "unsupported_public_control",
+  "awards": [],
+  "body_sha256": "9b165f768a3a8acac491b8038d0313333aeb6e54945dcd19732766b9b7e39422",
+  "buyer": "湖北思极科技有限公司咸宁分公司",
+  "channel": "doci-win",
+  "date": "2022-05-23",
+  "demand": [],
+  "lifecycle_key": "HBSJ2022-0401",
+  "notice_id": "2022052334369181",
+  "numbers": [
+    "HBSJ2022-0401"
+  ],
+  "org": "湖北汇民实业集团有限公司咨询服务分公司",
+  "packages": [],
+  "published_at": "2022-05-23 16:25:41",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "中标或成交",
+  "title": "湖北思极科技有限公司咸宁分公司南玻110kV项目调度自动化及通信设备购置项目中标公告",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2022052334369181_2018060501171111"
+}

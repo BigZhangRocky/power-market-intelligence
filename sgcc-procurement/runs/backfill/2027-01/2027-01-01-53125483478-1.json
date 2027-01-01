@@ -1,0 +1,2008 @@
+{
+  "start": "2015-01-01",
+  "end": "2026-12-09",
+  "collected_date": "2027-01-01",
+  "mode": "backfill",
+  "coverage_complete": false,
+  "records": [
+    {
+      "source": "etp",
+      "notice_id": "2024032653974733",
+      "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2024032653974733_2018060501171111",
+      "date": "2024-03-26",
+      "numbers": [
+        "DD-FW-2024-J01"
+      ],
+      "stage": "中标或成交"
+    },
+    {
+      "source": "etp",
+      "notice_id": "2024031119318572",
+      "url": "https://sgccetp.com.cn/portal/#/doc/doci-bid/2024031119318572_2018032900295987",
+      "date": "2024-03-11",
+      "numbers": [
+        "DD-FW-2024-J01"
+      ],
+      "stage": "招标或采购"
+    },
+    {
+      "source": "etp",
+      "notice_id": "2024012357427964",
+      "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2024012357427964_2018060501171111",
+      "date": "2024-01-23",
+      "numbers": [
+        "NARL-YDGS-D81-20231163"
+      ],
+      "stage": "中标或成交"
+    },
+    {
+      "source": "etp",
+      "notice_id": "2024011849486714",
+      "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2024011849486714_2018060501171107",
+      "date": "2024-01-18",
+      "numbers": [
+        "NARL-YDGS-D81-20231163"
+      ],
+      "stage": "候选"
+    },
+    {
+      "source": "etp",
+      "notice_id": "2023122922840079",
+      "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2023122922840079_2018060501171111",
+      "date": "2023-12-29",
+      "numbers": [
+        "DD-FW-2023-J02"
+      ],
+      "stage": "中标或成交"
+    },
+    {
+      "source": "etp",
+      "notice_id": "2023121991802738",
+      "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2023121991802738_2018060501171107",
+      "date": "2023-12-19",
+      "numbers": [
+        "NARI-S2-3-2023488L1"
+      ],
+      "stage": "候选"
+    },
+    {
+      "source": "etp",
+      "notice_id": "2023121267299604",
+      "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2023121267299604_2018060501171111",
+      "date": "2023-12-12",
+      "numbers": [
+        "NARI-BJKD-N21-202311010"
+      ],
+      "stage": "中标或成交"
+    },
+    {
+      "source": "etp",
+      "notice_id": "2023121267240769",
+      "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2023121267240769_2018060501171107",
+      "date": "2023-12-12",
+      "numbers": [
+        "NARI-BJKD-N21-202311010"
+      ],
+      "stage": "中标或成交"
+    },
+    {
+      "source": "etp",
+      "notice_id": "2023121164626727",
+      "url": "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023121164626727_2018032900295987",
+      "date": "2023-12-11",
+      "numbers": [
+        "NARI-JYDW-D01-202312022"
+      ],
+      "stage": "招标或采购"
+    },
+    {
+      "source": "etp",
+      "notice_id": "2023120753740292",
+      "url": "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023120753740292_2018032900295987",
+      "date": "2023-12-07",
+      "numbers": [
+        "NARI-JYDW-D01-202312021"
+      ],
+      "stage": "招标或采购"
+    },
+    {
+      "source": "etp",
+      "notice_id": "2023120445199180",
+      "url": "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023120445199180_2018032900295987",
+      "date": "2023-12-04",
+      "numbers": [
+        "NARI-S2-3-2023488L1"
+      ],
+      "stage": "招标或采购"
+    },
+    {
+      "source": "etp",
+      "notice_id": "2023120443848351",
+      "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2023120443848351_2018060501171111",
+      "date": "2023-12-04",
+      "numbers": [
+        "HBPH-2023-077"
+      ],
+      "stage": "中标或成交"
+    },
+    {
+      "source": "etp",
+      "notice_id": "2023112932982075",
+      "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2023112932982075_2018060501171107",
+      "date": "2023-11-29",
+      "numbers": [
+        "HBPH-2023-077"
+      ],
+      "stage": "候选"
+    },
+    {
+      "source": "etp",
+      "notice_id": "2023112831669388",
+      "url": "https://sgccetp.com.cn/portal/#/doc/doci-change/2023112831669388_2018032900295987",
+      "date": "2023-11-29",
+      "numbers": [
+        "NARI-S2-3-2023488"
+      ],
+      "stage": "变更"
+    },
+    {
+      "source": "etp",
+      "notice_id": "2023112424055030",
+      "url": "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023112424055030_2018032900295987",
+      "date": "2023-11-24",
+      "numbers": [
+        "NARI-S2-3-2023488"
+      ],
+      "stage": "招标或采购"
+    },
+    {
+      "source": "etp",
+      "notice_id": "2022121917925698",
+      "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2022121917925698_2018060501171111",
+      "date": "2022-12-19",
+      "numbers": [
+        "SGCYWZ-2022-DDGK01"
+      ],
+      "stage": "中标或成交"
+    },
+    {
+      "source": "etp",
+      "notice_id": "2022121917826640",
+      "url": "https://sgccetp.com.cn/portal/#/doc/doci-change/2022121917826640_2018032700291334",
+      "date": "2022-12-19",
+      "numbers": [
+        "HC-JC-F01-2022431-Z"
+      ],
+      "stage": "变更"
+    },
+    {
+      "source": "etp",
+      "notice_id": "2022121615162876",
+      "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2022121615162876_2018060501171107",
+      "date": "2022-12-16",
+      "numbers": [
+        "SGCYFW-2022-DDGK01"
+      ],
+      "stage": "候选"
+    },
+    {
+      "source": "etp",
+      "notice_id": "2022121411222866",
+      "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2022121411222866_2018060501171107",
+      "date": "2022-12-14",
+      "numbers": [
+        "SGCYWZ-2022-DDGK01"
+      ],
+      "stage": "候选"
+    },
+    {
+      "source": "etp",
+      "notice_id": "2022113088055455",
+      "url": "https://sgccetp.com.cn/portal/#/doc/doci-bid/2022113088055455_2018032700291334",
+      "date": "2022-11-30",
+      "numbers": [
+        "HC-JC-F01-2022431-Z"
+      ],
+      "stage": "招标或采购"
+    },
+    {
+      "source": "etp",
+      "notice_id": "2022061557753464",
+      "url": "https://sgccetp.com.cn/portal/#/doc/doci-bid/2022061557753464_2018032700291334",
+      "date": "2022-06-15",
+      "numbers": [
+        "HBYCDL2022-38"
+      ],
+      "stage": "招标或采购"
+    },
+    {
+      "source": "etp",
+      "notice_id": "2022053040714027",
+      "url": "https://sgccetp.com.cn/portal/#/doc/doci-bid/2022053040714027_2018032700291334",
+      "date": "2022-05-30",
+      "numbers": [
+        "HC-XX-F01-2022191-Z"
+      ],
+      "stage": "招标或采购"
+    },
+    {
+      "source": "etp",
+      "notice_id": "2022052334369181",
+      "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2022052334369181_2018060501171111",
+      "date": "2022-05-23",
+      "numbers": [
+        "HBSJ2022-0401"
+      ],
+      "stage": "中标或成交"
+    },
+    {
+      "source": "etp",
+      "notice_id": "2022052333325492",
+      "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2022052333325492_2018060501171111",
+      "date": "2022-05-23",
+      "numbers": [
+        "ZYHHBSYDL2022-010"
+      ],
+      "stage": "中标或成交"
+    },
+    {
+      "source": "etp",
+      "notice_id": "2022051930818292",
+      "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2022051930818292_2018060501171107",
+      "date": "2022-05-19",
+      "numbers": [
+        "ZYHHBSYDL2022-",
+        "ZYHHBSYDL2022-010"
+      ],
+      "stage": "候选"
+    }
+  ],
+  "coverage": [
+    {
+      "source": "etp",
+      "keyword": "调度自动化",
+      "robots": "no_response",
+      "list_status": "page_budget",
+      "outcomes": {
+        "new": 5
+      },
+      "detail_errors": [],
+      "detail_budget": true,
+      "unresolved_details": 150,
+      "unresolved_attachments": 5,
+      "pages": [
+        {
+          "first_day": "2026-03-19",
+          "last_day": "2026-11-25",
+          "notice_ids": [
+            "2026112564443731",
+            "2026112459674812",
+            "2026112459349989",
+            "2026112357224451",
+            "2026112043643077",
+            "2026112041881976",
+            "2026111005782199",
+            "2026111005408646",
+            "2026101409566479",
+            "2026101206856860",
+            "2026091462440803",
+            "2026090845758373",
+            "2026090742132441",
+            "2026083128869446",
+            "2026081190719004",
+            "2026080785246749",
+            "2026071632159911",
+            "2026070812933811",
+            "2026032381428576",
+            "2026031973790858"
+          ],
+          "notices": [
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2026112564443731_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2026112459674812_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2026112459349989_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2026112357224451_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2026112043643077_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2026112041881976_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2026111005782199_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2026111005408646_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2026101409566479_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2026101206856860_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2026091462440803_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2026090845758373_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doc-com/2026090742132441_2020053001358732",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2026083128869446_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2026081190719004_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2026080785246749_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doc-com/2026071632159911_2020053001358732",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2026070812933811_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2026032381428576_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2026031973790858_2018060501171107"
+          ],
+          "page": 1,
+          "request": {
+            "json": {
+              "index": "1",
+              "keyWord": "调度自动化",
+              "searchValue": "",
+              "size": 20
+            },
+            "method": "POST",
+            "url": "https://sgccetp.com.cn/ecpwcmcore/index/searchList"
+          },
+          "rows": 20,
+          "signature": "2f027cdb15d7527013c140c7302de1d185f6748776186004d312df20b3eb44da",
+          "total": 199
+        },
+        {
+          "first_day": "2025-10-09",
+          "last_day": "2026-02-13",
+          "notice_ids": [
+            "2026021368697951",
+            "2026021165777152",
+            "2026012912542951",
+            "2026011639982202",
+            "2026010925507107",
+            "2025122568950569",
+            "2025121598407187",
+            "2025120963100719",
+            "2025120554474004",
+            "2025120343997413",
+            "2025120136176013",
+            "2025112468873803",
+            "2025112153132667",
+            "2025111944941564",
+            "2025111841975387",
+            "2025111228445804",
+            "2025111023399081",
+            "2025111023259635",
+            "2025102894433600",
+            "2025100943495589"
+          ],
+          "notices": [
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2026021368697951_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2026021165777152_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doc-com/2026012912542951_2020053001358732",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2026011639982202_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doc-com/2026010925507107_2020053001358732",
+            "https://sgccetp.com.cn/portal/#/doc/doc-com/2025122568950569_2020053001358732",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2025121598407187_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2025120963100719_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2025120554474004_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2025120343997413_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2025120136176013_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2025112468873803_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2025112153132667_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2025111944941564_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2025111841975387_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2025111228445804_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2025111023399081_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2025111023259635_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2025102894433600_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doc-com/2025100943495589_2020053001358732"
+          ],
+          "page": 2,
+          "request": {
+            "json": {
+              "index": 2,
+              "keyWord": "调度自动化",
+              "searchValue": "",
+              "size": 20
+            },
+            "method": "POST",
+            "url": "https://sgccetp.com.cn/ecpwcmcore/index/searchList"
+          },
+          "rows": 20,
+          "signature": "bd927ea735590e9b7316b9fee81a54ca8797ad249d6bcb990d3deeec393c638c",
+          "total": 199
+        },
+        {
+          "first_day": "2024-06-11",
+          "last_day": "2025-09-18",
+          "notice_ids": [
+            "2025091899296915",
+            "2025091695287691",
+            "2025091290015057",
+            "2025090167643750",
+            "2025081291121774",
+            "2025080771315407",
+            "2025062713863585",
+            "2025011590952721",
+            "2024121305583309",
+            "2024120978889230",
+            "2024120235874359",
+            "2024112825542679",
+            "2024112620039217",
+            "2024110883935215",
+            "2024101448638578",
+            "2024101043801066",
+            "2024090395931000",
+            "2024070821115476",
+            "2024070821080314",
+            "2024061175419010"
+          ],
+          "notices": [
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2025091899296915_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2025091695287691_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doc-com/2025091290015057_2020053001358732",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2025090167643750_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2025081291121774_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2025080771315407_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2025062713863585_2018032700291334",
+            "https://sgccetp.com.cn/portal/#/doc/doc-com/2025011590952721_2020053001358732",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024121305583309_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024120978889230_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024120235874359_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2024112825542679_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024112620039217_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2024110883935215_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024101448638578_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024101043801066_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2024090395931000_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024070821115476_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024070821080314_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024061175419010_2018060501171111"
+          ],
+          "page": 3,
+          "request": {
+            "json": {
+              "index": 3,
+              "keyWord": "调度自动化",
+              "searchValue": "",
+              "size": 20
+            },
+            "method": "POST",
+            "url": "https://sgccetp.com.cn/ecpwcmcore/index/searchList"
+          },
+          "rows": 20,
+          "signature": "0395a7c8c06a4bce77dd732962169fdd9f0dce94c4b358aa3f270e1054b3f3a1",
+          "total": 199
+        },
+        {
+          "first_day": "2023-11-29",
+          "last_day": "2024-06-11",
+          "notice_ids": [
+            "2024061175415549",
+            "2024061175413920",
+            "2024061175403972",
+            "2024051733813456",
+            "2024051328071713",
+            "2024042813590148",
+            "2024042301632414",
+            "2024041994893689",
+            "2024041178559839",
+            "2024040874113729",
+            "2024010326836172",
+            "2023122921719636",
+            "2023122819777682",
+            "2023122509769771",
+            "2023121478753195",
+            "2023121267299604",
+            "2023121267240769",
+            "2023121164626727",
+            "2023120443848351",
+            "2023112932982075"
+          ],
+          "notices": [
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024061175415549_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024061175413920_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024061175403972_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024051733813456_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024051328071713_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2024042813590148_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024042301632414_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024041994893689_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doc-com/2024041178559839_2020053001358732",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2024040874113729_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024010326836172_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023122921719636_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023122819777682_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023122509769771_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023121478753195_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023121267299604_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023121267240769_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023121164626727_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023120443848351_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023112932982075_2018060501171107"
+          ],
+          "page": 4,
+          "request": {
+            "json": {
+              "index": 4,
+              "keyWord": "调度自动化",
+              "searchValue": "",
+              "size": 20
+            },
+            "method": "POST",
+            "url": "https://sgccetp.com.cn/ecpwcmcore/index/searchList"
+          },
+          "rows": 20,
+          "signature": "3ad61fba7d998902ab9479d88ccf50c42daf4055f32f9900384354e9a82f4f52",
+          "total": 199
+        },
+        {
+          "first_day": "2023-05-23",
+          "last_day": "2023-11-18",
+          "notice_ids": [
+            "2023111813363978",
+            "2023111302374924",
+            "2023110897654512",
+            "2023101166453889",
+            "2023091842009842",
+            "2023091136133801",
+            "2023072787453861",
+            "2023070766265409",
+            "2023070360998987",
+            "2023070360843730",
+            "2023061230751402",
+            "2023061229976226",
+            "2023060928249977",
+            "2023060724632108",
+            "2023060522798993",
+            "2023060522582176",
+            "2023060221292059",
+            "2023052514396405",
+            "2023052311727596",
+            "2023052311317099"
+          ],
+          "notices": [
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023111813363978_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023111302374924_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023110897654512_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023101166453889_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023091842009842_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023091136133801_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023072787453861_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023070766265409_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023070360998987_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023070360843730_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-change/2023061230751402_2018032700291334",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023061229976226_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023060928249977_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023060724632108_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023060522798993_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023060522582176_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023060221292059_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023052514396405_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023052311727596_2018032700291334",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023052311317099_2018032900295987"
+          ],
+          "page": 5,
+          "request": {
+            "json": {
+              "index": 5,
+              "keyWord": "调度自动化",
+              "searchValue": "",
+              "size": 20
+            },
+            "method": "POST",
+            "url": "https://sgccetp.com.cn/ecpwcmcore/index/searchList"
+          },
+          "rows": 20,
+          "signature": "ffe316ad8f26386b27071df978a190f82c53637577cd19f0375b21a54b64de3c",
+          "total": 199
+        },
+        {
+          "first_day": "2022-11-15",
+          "last_day": "2023-05-18",
+          "notice_ids": [
+            "2023051804073967",
+            "2023011658952548",
+            "2023011658951160",
+            "2023011356747838",
+            "2023011356465029",
+            "2023011356424997",
+            "2023011356415366",
+            "2023010949663075",
+            "2023010444094594",
+            "2023010444092374",
+            "2022121614647859",
+            "2022121308092622",
+            "2022121205956299",
+            "2022121205915174",
+            "2022121205448428",
+            "2022120902972954",
+            "2022113087044002",
+            "2022112581290795",
+            "2022111769650472",
+            "2022111566279332"
+          ],
+          "notices": [
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023051804073967_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023011658952548_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023011658951160_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023011356747838_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023011356465029_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023011356424997_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023011356415366_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023010949663075_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023010444094594_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023010444092374_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2022121614647859_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2022121308092622_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doc-com/2022121205956299_2020053001358732",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2022121205915174_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2022121205448428_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2022120902972954_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2022113087044002_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2022112581290795_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2022111769650472_2018032700291334",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2022111566279332_2018032700291334"
+          ],
+          "page": 6,
+          "request": {
+            "json": {
+              "index": 6,
+              "keyWord": "调度自动化",
+              "searchValue": "",
+              "size": 20
+            },
+            "method": "POST",
+            "url": "https://sgccetp.com.cn/ecpwcmcore/index/searchList"
+          },
+          "rows": 20,
+          "signature": "6ef62d9c511dcf269a3898c6c5c122f88de6f18123ac30b16d8eda7868454916",
+          "total": 199
+        },
+        {
+          "first_day": "2022-09-07",
+          "last_day": "2022-11-11",
+          "notice_ids": [
+            "2022111162236646",
+            "2022110447497825",
+            "2022103141422108",
+            "2022103141121981",
+            "2022103140735292",
+            "2022102738167836",
+            "2022102737067826",
+            "2022102124122791",
+            "2022102124110015",
+            "2022102021427977",
+            "2022102021274779",
+            "2022101617384978",
+            "2022101416990543",
+            "2022101113669247",
+            "2022101113267015",
+            "2022092701771191",
+            "2022092397607680",
+            "2022092090416109",
+            "2022091478346240",
+            "2022090769061736"
+          ],
+          "notices": [
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2022111162236646_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2022110447497825_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2022103141422108_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2022103141121981_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2022103140735292_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2022102738167836_2018032700291334",
+            "https://sgccetp.com.cn/portal/#/doc/doci-change/2022102737067826_2018032700291334",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2022102124122791_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2022102124110015_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2022102021427977_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2022102021274779_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2022101617384978_2018032700291334",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2022101416990543_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2022101113669247_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2022101113267015_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2022092701771191_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2022092397607680_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2022092090416109_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2022091478346240_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2022090769061736_2018032900295987"
+          ],
+          "page": 7,
+          "request": {
+            "json": {
+              "index": 7,
+              "keyWord": "调度自动化",
+              "searchValue": "",
+              "size": 20
+            },
+            "method": "POST",
+            "url": "https://sgccetp.com.cn/ecpwcmcore/index/searchList"
+          },
+          "rows": 20,
+          "signature": "13d678a27b3b6073b4350d1a8e5177f58d8274eb2343a828445c8ae62c0f1295",
+          "total": 199
+        },
+        {
+          "first_day": "2022-05-19",
+          "last_day": "2022-09-07",
+          "notice_ids": [
+            "2022090769063801",
+            "2022090769063683",
+            "2022082445251628",
+            "2022081029170700",
+            "2022081029106343",
+            "2022080523940465",
+            "2022080523925743",
+            "2022071803052222",
+            "2022071802247300",
+            "2022071398414226",
+            "2022071195548481",
+            "2022070589386971",
+            "2022070185426884",
+            "2022070185065475",
+            "2022061760387132",
+            "2022061557753464",
+            "2022053040714027",
+            "2022052334369181",
+            "2022052333325492",
+            "2022051930818292"
+          ],
+          "notices": [
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2022090769063801_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2022090769063683_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2022082445251628_2018032700291334",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2022081029170700_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2022081029106343_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2022080523940465_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2022080523925743_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2022071803052222_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2022071802247300_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2022071398414226_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2022071195548481_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doc-com/2022070589386971_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2022070185426884_2018032700291334",
+            "https://sgccetp.com.cn/portal/#/doc/doc-com/2022070185065475_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2022061760387132_2018032700291334",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2022061557753464_2018032700291334",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2022053040714027_2018032700291334",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2022052334369181_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2022052333325492_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2022051930818292_2018060501171107"
+          ],
+          "page": 8,
+          "request": {
+            "json": {
+              "index": 8,
+              "keyWord": "调度自动化",
+              "searchValue": "",
+              "size": 20
+            },
+            "method": "POST",
+            "url": "https://sgccetp.com.cn/ecpwcmcore/index/searchList"
+          },
+          "rows": 20,
+          "signature": "fa7588526e9e87b424a69768fe76c5d13e96fdc8827729c51ed7bc752ed17da9",
+          "total": 199
+        }
+      ]
+    },
+    {
+      "source": "etp",
+      "keyword": "调度控制",
+      "robots": "no_response",
+      "list_status": "failed",
+      "error": "本页行数与官网总条数不一致",
+      "pages": [
+        {
+          "first_day": "2025-12-20",
+          "last_day": "2026-12-02",
+          "notice_ids": [
+            "2026120296234746",
+            "2026113087521755",
+            "2026111727525807",
+            "2026111727245697",
+            "2026111314004236",
+            "2026110581699686",
+            "2026110375418114",
+            "2026110273252926",
+            "2026110273252924",
+            "2026102964306307",
+            "2026102760172716",
+            "2026102349231757",
+            "2026101308279290",
+            "2026091871856898",
+            "2026091156724956",
+            "2026062560022891",
+            "2026062352653343",
+            "2026060919136363",
+            "2026052783395595",
+            "2025122042518898"
+          ],
+          "notices": [
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2026120296234746_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2026113087521755_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2026111727525807_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2026111727245697_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2026111314004236_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2026110581699686_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2026110375418114_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2026110273252926_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2026110273252924_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2026102964306307_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2026102760172716_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2026102349231757_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2026101308279290_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-change/2026091871856898_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2026091156724956_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2026062560022891_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2026062352653343_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2026060919136363_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2026052783395595_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2025122042518898_2018060501171111"
+          ],
+          "page": 1,
+          "request": {
+            "json": {
+              "index": "1",
+              "keyWord": "调度控制",
+              "searchValue": "",
+              "size": 20
+            },
+            "method": "POST",
+            "url": "https://sgccetp.com.cn/ecpwcmcore/index/searchList"
+          },
+          "rows": 20,
+          "signature": "601b141f81abf819bd035c7523a1d87cb3aab0672897ec7e7d02bcb74753f7de",
+          "total": 156
+        },
+        {
+          "first_day": "2025-05-30",
+          "last_day": "2025-12-18",
+          "notice_ids": [
+            "2025121818188239",
+            "2025120446514470",
+            "2025112152085789",
+            "2025112048235563",
+            "2025111945389393",
+            "2025111841229232",
+            "2025111125822616",
+            "2025110512627403",
+            "2025110306709175",
+            "2025101659578813",
+            "2025101454402798",
+            "2025092932377451",
+            "2025091904040270",
+            "2025091798103847",
+            "2025090475364760",
+            "2025070122535985",
+            "2025062502900653",
+            "2025061149499219",
+            "2025060434832149",
+            "2025053027402560"
+          ],
+          "notices": [
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2025121818188239_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2025120446514470_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2025112152085789_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2025112048235563_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2025111945389393_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2025111841229232_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2025111125822616_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2025110512627403_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2025110306709175_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2025101659578813_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2025101454402798_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2025092932377451_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2025091904040270_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2025091798103847_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2025090475364760_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2025070122535985_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2025062502900653_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2025061149499219_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2025060434832149_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2025053027402560_2018060501171107"
+          ],
+          "page": 2,
+          "request": {
+            "json": {
+              "index": 2,
+              "keyWord": "调度控制",
+              "searchValue": "",
+              "size": 20
+            },
+            "method": "POST",
+            "url": "https://sgccetp.com.cn/ecpwcmcore/index/searchList"
+          },
+          "rows": 20,
+          "signature": "f51c613e6f57f5dd648eddb1cbf23f131c0d497cfe4dd96bdc9706a5f86d003a",
+          "total": 156
+        },
+        {
+          "first_day": "2024-10-12",
+          "last_day": "2025-04-30",
+          "notice_ids": [
+            "2025043074714920",
+            "2024122754558906",
+            "2024122340995337",
+            "2024122034392782",
+            "2024121619660807",
+            "2024121310142733",
+            "2024121298390918",
+            "2024120979423903",
+            "2024120665133137",
+            "2024120343078135",
+            "2024120343063852",
+            "2024112930399363",
+            "2024112722134079",
+            "2024112211191309",
+            "2024112005574240",
+            "2024111800333754",
+            "2024111186711306",
+            "2024110476831204",
+            "2024110174749770",
+            "2024101247361865"
+          ],
+          "notices": [
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2025043074714920_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024122754558906_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024122340995337_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024122034392782_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024121619660807_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2024121310142733_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024121298390918_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024120979423903_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024120665133137_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2024120343078135_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2024120343063852_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024112930399363_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2024112722134079_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024112211191309_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2024112005574240_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024111800333754_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024111186711306_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024110476831204_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2024110174749770_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2024101247361865_2018032900295987"
+          ],
+          "page": 3,
+          "request": {
+            "json": {
+              "index": 3,
+              "keyWord": "调度控制",
+              "searchValue": "",
+              "size": 20
+            },
+            "method": "POST",
+            "url": "https://sgccetp.com.cn/ecpwcmcore/index/searchList"
+          },
+          "rows": 20,
+          "signature": "ac0289f40a6a2987d6badc372ec79d85431d135b5ee673c5fedf149a52e491fa",
+          "total": 156
+        },
+        {
+          "first_day": "2023-11-24",
+          "last_day": "2024-08-20",
+          "notice_ids": [
+            "2024082073555139",
+            "2024081466584641",
+            "2024080153326646",
+            "2024071938665421",
+            "2024071531314878",
+            "2024070417534662",
+            "2024013070045374",
+            "2024013070031909",
+            "2023122921707690",
+            "2023122510445370",
+            "2023122510430175",
+            "2023122509763664",
+            "2023122205349592",
+            "2023122205249077",
+            "2023121991809084",
+            "2023121991802738",
+            "2023120753740292",
+            "2023120445199180",
+            "2023112831669388",
+            "2023112424055030"
+          ],
+          "notices": [
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024082073555139_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024081466584641_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2024080153326646_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024071938665421_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024071531314878_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2024070417534662_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024013070045374_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024013070031909_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023122921707690_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023122510445370_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023122510430175_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023122509763664_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023122205349592_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023122205249077_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023121991809084_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023121991802738_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023120753740292_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023120445199180_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-change/2023112831669388_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023112424055030_2018032900295987"
+          ],
+          "page": 4,
+          "request": {
+            "json": {
+              "index": 4,
+              "keyWord": "调度控制",
+              "searchValue": "",
+              "size": 20
+            },
+            "method": "POST",
+            "url": "https://sgccetp.com.cn/ecpwcmcore/index/searchList"
+          },
+          "rows": 20,
+          "signature": "9c49d93b45901484218b9a9b866f30d076660e297e2b4ae1042707ed23ad6908",
+          "total": 156
+        },
+        {
+          "first_day": "2023-06-19",
+          "last_day": "2023-11-24",
+          "notice_ids": [
+            "2023112423996657",
+            "2023100862256085",
+            "2023092858880810",
+            "2023091136054551",
+            "2023082114409488",
+            "2023081509495779",
+            "2023072787583436",
+            "2023072787572819",
+            "2023072686115226",
+            "2023072482304648",
+            "2023072482303041",
+            "2023070462513105",
+            "2023070360831472",
+            "2023062644772083",
+            "2023062644732493",
+            "2023062543423646",
+            "2023062141336454",
+            "2023061938154024",
+            "2023061938062455",
+            "2023061938057629"
+          ],
+          "notices": [
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023112423996657_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023100862256085_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023092858880810_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023091136054551_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023082114409488_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023081509495779_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023072787583436_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023072787572819_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023072686115226_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023072482304648_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023072482303041_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023070462513105_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023070360831472_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023062644772083_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023062644732493_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023062543423646_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023062141336454_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023061938154024_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023061938062455_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023061938057629_2018060501171107"
+          ],
+          "page": 5,
+          "request": {
+            "json": {
+              "index": 5,
+              "keyWord": "调度控制",
+              "searchValue": "",
+              "size": 20
+            },
+            "method": "POST",
+            "url": "https://sgccetp.com.cn/ecpwcmcore/index/searchList"
+          },
+          "rows": 20,
+          "signature": "1790613bcf8ce4f834e0803c86c6c8c6f615572dd845309b3f2598d232cf924d",
+          "total": 156
+        },
+        {
+          "first_day": "2022-11-24",
+          "last_day": "2023-06-14",
+          "notice_ids": [
+            "2023061432845349",
+            "2023060928534686",
+            "2023060928500938",
+            "2023060522575963",
+            "2023060221295116",
+            "2023053119113201",
+            "2023052917396175",
+            "2023051601084029",
+            "2023051298470050",
+            "2023050486772236",
+            "2023042578925488",
+            "2023041355513805",
+            "2023041152195701",
+            "2023032120822671",
+            "2023031511766827",
+            "2023031511762175",
+            "2023030295326004",
+            "2022112884514090",
+            "2022112883375593",
+            "2022112479173081"
+          ],
+          "notices": [
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023061432845349_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023060928534686_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023060928500938_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023060522575963_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023060221295116_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023053119113201_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023052917396175_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023051601084029_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023051298470050_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023050486772236_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023042578925488_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-change/2023041355513805_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023041152195701_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023032120822671_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023031511766827_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023031511762175_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023030295326004_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2022112884514090_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2022112883375593_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2022112479173081_2018060501171107"
+          ],
+          "page": 6,
+          "request": {
+            "json": {
+              "index": 6,
+              "keyWord": "调度控制",
+              "searchValue": "",
+              "size": 20
+            },
+            "method": "POST",
+            "url": "https://sgccetp.com.cn/ecpwcmcore/index/searchList"
+          },
+          "rows": 20,
+          "signature": "58280cc9ea69ba5d3e235a1ec8505a1a3677fb291a788534b86aad5046bb6695",
+          "total": 156
+        },
+        {
+          "first_day": "2022-08-02",
+          "last_day": "2022-11-23",
+          "notice_ids": [
+            "2022112377113376",
+            "2022111464253888",
+            "2022111162277497",
+            "2022111161824094",
+            "2022111161815748",
+            "2022110447312996",
+            "2022102634577303",
+            "2022101416591665",
+            "2022101214716041",
+            "2022100810218235",
+            "2022093008211961",
+            "2022092600283944",
+            "2022092699038391",
+            "2022092092080378",
+            "2022091477876094",
+            "2022090264560827",
+            "2022082952716919",
+            "2022082344079491",
+            "2022080220386326",
+            "2022080220385802"
+          ],
+          "notices": [
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2022112377113376_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2022111464253888_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2022111162277497_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2022111161824094_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2022111161815748_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2022110447312996_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2022102634577303_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2022101416591665_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2022101214716041_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2022100810218235_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2022093008211961_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2022092600283944_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2022092699038391_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2022092092080378_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2022091477876094_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2022090264560827_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2022082952716919_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2022082344079491_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2022080220386326_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2022080220385802_2018032900295987"
+          ],
+          "page": 7,
+          "request": {
+            "json": {
+              "index": 7,
+              "keyWord": "调度控制",
+              "searchValue": "",
+              "size": 20
+            },
+            "method": "POST",
+            "url": "https://sgccetp.com.cn/ecpwcmcore/index/searchList"
+          },
+          "rows": 20,
+          "signature": "7022ec3b76723532fb82ab7f036ffae12fb839073195493a1b5309898576fbc8",
+          "total": 156
+        }
+      ]
+    },
+    {
+      "source": "etp",
+      "keyword": "电力调度",
+      "robots": "no_response",
+      "list_status": "page_budget",
+      "outcomes": {
+        "new": 5
+      },
+      "detail_errors": [],
+      "detail_budget": true,
+      "unresolved_details": 148,
+      "unresolved_attachments": 5,
+      "pages": [
+        {
+          "first_day": "2025-07-10",
+          "last_day": "2026-06-25",
+          "notice_ids": [
+            "2026062560022891",
+            "2026062352653343",
+            "2026060919136363",
+            "2026052783395595",
+            "2026030405328936",
+            "2026030405269977",
+            "2026030296889448",
+            "2026030296881547",
+            "2025122360143962",
+            "2025121936664462",
+            "2025112151189906",
+            "2025112048235563",
+            "2025111841229232",
+            "2025110512627403",
+            "2025102276121397",
+            "2025101659578813",
+            "2025101454402798",
+            "2025092932377451",
+            "2025091593371066",
+            "2025071040176710"
+          ],
+          "notices": [
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2026062560022891_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2026062352653343_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2026060919136363_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2026052783395595_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2026030405328936_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2026030405269977_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2026030296889448_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2026030296881547_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2025122360143962_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2025121936664462_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2025112151189906_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2025112048235563_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2025111841229232_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2025110512627403_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doc-com/2025102276121397_2020053001358732",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2025101659578813_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2025101454402798_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2025092932377451_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doc-com/2025091593371066_2020053001358732",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2025071040176710_2018060501171107"
+          ],
+          "page": 1,
+          "request": {
+            "json": {
+              "index": "1",
+              "keyWord": "电力调度",
+              "searchValue": "",
+              "size": 20
+            },
+            "method": "POST",
+            "url": "https://sgccetp.com.cn/ecpwcmcore/index/searchList"
+          },
+          "rows": 20,
+          "signature": "2b866785f7b7fd911b615d621c8bbfc18e5450ffdbc45624f8a1c0a511de2d00",
+          "total": 256
+        },
+        {
+          "first_day": "2024-10-22",
+          "last_day": "2025-04-03",
+          "notice_ids": [
+            "2025040321837214",
+            "2025040321832017",
+            "2025040114856315",
+            "2025031267604294",
+            "2024123159027388",
+            "2024123057179625",
+            "2024122753166614",
+            "2024121298390918",
+            "2024120979423903",
+            "2024112927420238",
+            "2024112722134079",
+            "2024112620004262",
+            "2024112515880088",
+            "2024112515217860",
+            "2024112515123049",
+            "2024111186711306",
+            "2024110476831204",
+            "2024102868151276",
+            "2024102566321976",
+            "2024102261528279"
+          ],
+          "notices": [
+            "https://sgccetp.com.cn/portal/#/doc/doc-com/2025040321837214_2020053001358732",
+            "https://sgccetp.com.cn/portal/#/doc/doc-com/2025040321832017_2020053001358732",
+            "https://sgccetp.com.cn/portal/#/doc/doc-com/2025040114856315_2020053001358732",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2025031267604294_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024123159027388_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024123057179625_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024122753166614_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024121298390918_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024120979423903_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024112927420238_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2024112722134079_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024112620004262_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2024112515880088_2018032700291334",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024112515217860_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2024112515123049_2018032700291334",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024111186711306_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024110476831204_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024102868151276_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024102566321976_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024102261528279_2018060501171107"
+          ],
+          "page": 2,
+          "request": {
+            "json": {
+              "index": 2,
+              "keyWord": "电力调度",
+              "searchValue": "",
+              "size": 20
+            },
+            "method": "POST",
+            "url": "https://sgccetp.com.cn/ecpwcmcore/index/searchList"
+          },
+          "rows": 20,
+          "signature": "7e7130429379ea896c8603c40357af3f0e928cfaeb6df74c9d898dce86178fc2",
+          "total": 256
+        },
+        {
+          "first_day": "2024-08-01",
+          "last_day": "2024-10-21",
+          "notice_ids": [
+            "2024102159443908",
+            "2024102159390848",
+            "2024101549500740",
+            "2024101247361865",
+            "2024101043703374",
+            "2024091415786082",
+            "2024091415631054",
+            "2024091004960645",
+            "2024090598601120",
+            "2024083091983762",
+            "2024082786698267",
+            "2024082073555139",
+            "2024081972899062",
+            "2024081466584641",
+            "2024081264130658",
+            "2024081264126626",
+            "2024081263966207",
+            "2024080758982844",
+            "2024080657490446",
+            "2024080153326646"
+          ],
+          "notices": [
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024102159443908_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2024102159390848_2018032700291334",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024101549500740_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2024101247361865_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024101043703374_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2024091415786082_2018032700291334",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2024091415631054_2018032700291334",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024091004960645_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024090598601120_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2024083091983762_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024082786698267_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024082073555139_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2024081972899062_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024081466584641_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024081264130658_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024081264126626_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2024081263966207_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024080758982844_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024080657490446_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2024080153326646_2018032900295987"
+          ],
+          "page": 3,
+          "request": {
+            "json": {
+              "index": 3,
+              "keyWord": "电力调度",
+              "searchValue": "",
+              "size": 20
+            },
+            "method": "POST",
+            "url": "https://sgccetp.com.cn/ecpwcmcore/index/searchList"
+          },
+          "rows": 20,
+          "signature": "3da17e2210dab87d79f12ba22810f10ceba457fdd1c3829c5680a9c688ca67b4",
+          "total": 256
+        },
+        {
+          "first_day": "2023-12-29",
+          "last_day": "2024-07-26",
+          "notice_ids": [
+            "2024072647269706",
+            "2024070821675273",
+            "2024070821577814",
+            "2024070417917371",
+            "2024062403567654",
+            "2024062403321319",
+            "2024062096490946",
+            "2024061993143770",
+            "2024052239221264",
+            "2024052137936440",
+            "2024052137792779",
+            "2024051631899170",
+            "2024042813459691",
+            "2024041587040497",
+            "2024040163211819",
+            "2024032653974733",
+            "2024031119318572",
+            "2024012357427964",
+            "2024011849486714",
+            "2023122922840079"
+          ],
+          "notices": [
+            "https://sgccetp.com.cn/portal/#/doc/doci-change/2024072647269706_2018032700291334",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2024070821675273_2018032700291334",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2024070821577814_2018032700291334",
+            "https://sgccetp.com.cn/portal/#/doc/doc-com/2024070417917371_2020053001358735",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024062403567654_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024062403321319_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024062096490946_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024061993143770_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024052239221264_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2024052137936440_2018032700291334",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2024052137792779_2018032700291334",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024051631899170_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-change/2024042813459691_2018032700291334",
+            "https://sgccetp.com.cn/portal/#/doc/doci-change/2024041587040497_2018032700291334",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2024040163211819_2018032700291334",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024032653974733_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2024031119318572_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024012357427964_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2024011849486714_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023122922840079_2018060501171111"
+          ],
+          "page": 4,
+          "request": {
+            "json": {
+              "index": 4,
+              "keyWord": "电力调度",
+              "searchValue": "",
+              "size": 20
+            },
+            "method": "POST",
+            "url": "https://sgccetp.com.cn/ecpwcmcore/index/searchList"
+          },
+          "rows": 20,
+          "signature": "2b90f1926e59ae25d3cb0eb26ad0b3c1614a6f74ef43d1dab73c72b7505c465c",
+          "total": 256
+        },
+        {
+          "first_day": "2023-10-31",
+          "last_day": "2023-12-22",
+          "notice_ids": [
+            "2023122205254519",
+            "2023122203383828",
+            "2023122203351601",
+            "2023121582973014",
+            "2023121582377091",
+            "2023121372301243",
+            "2023121268029404",
+            "2023121267838848",
+            "2023121267719552",
+            "2023121267299604",
+            "2023121267240769",
+            "2023121061176125",
+            "2023121060776188",
+            "2023120650534546",
+            "2023112933748809",
+            "2023112727762980",
+            "2023111303958804",
+            "2023111303725942",
+            "2023110694214511",
+            "2023103188686514"
+          ],
+          "notices": [
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023122205254519_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023122203383828_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023122203351601_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023121582973014_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023121582377091_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-change/2023121372301243_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-change/2023121268029404_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023121267838848_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023121267719552_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023121267299604_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023121267240769_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023121061176125_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023121060776188_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023120650534546_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023112933748809_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023112727762980_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023111303958804_2018032700291334",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023111303725942_2018032700291334",
+            "https://sgccetp.com.cn/portal/#/doc/doci-change/2023110694214511_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023103188686514_2018060501171111"
+          ],
+          "page": 5,
+          "request": {
+            "json": {
+              "index": 5,
+              "keyWord": "电力调度",
+              "searchValue": "",
+              "size": 20
+            },
+            "method": "POST",
+            "url": "https://sgccetp.com.cn/ecpwcmcore/index/searchList"
+          },
+          "rows": 20,
+          "signature": "0d1a1d1bdd7aa479af8dbb3ca905dfc938d2046966bb21dab954bc5a9408172d",
+          "total": 256
+        },
+        {
+          "first_day": "2023-06-30",
+          "last_day": "2023-10-30",
+          "notice_ids": [
+            "2023103087909886",
+            "2023103087637716",
+            "2023102581729765",
+            "2023102480624415",
+            "2023100862256085",
+            "2023092858880810",
+            "2023092758010761",
+            "2023092757736364",
+            "2023091136054551",
+            "2023090429416412",
+            "2023090429317542",
+            "2023082924017753",
+            "2023082923877029",
+            "2023073190774204",
+            "2023073190489354",
+            "2023071474733530",
+            "2023071474697569",
+            "2023070766766570",
+            "2023070766766542",
+            "2023063051658907"
+          ],
+          "notices": [
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023103087909886_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023103087637716_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023102581729765_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023102480624415_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023100862256085_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023092858880810_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023092758010761_2018032700291334",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023092757736364_2018032700291334",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023091136054551_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023090429416412_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023090429317542_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023082924017753_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023082923877029_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023073190774204_2018032700291334",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023073190489354_2018032700291334",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023071474733530_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023071474697569_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023070766766570_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023070766766542_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023063051658907_2018060501171111"
+          ],
+          "page": 6,
+          "request": {
+            "json": {
+              "index": 6,
+              "keyWord": "电力调度",
+              "searchValue": "",
+              "size": 20
+            },
+            "method": "POST",
+            "url": "https://sgccetp.com.cn/ecpwcmcore/index/searchList"
+          },
+          "rows": 20,
+          "signature": "86bf81a46c523af4995f55d25694de020de32cc99100dd2280979780fa67f1f2",
+          "total": 256
+        },
+        {
+          "first_day": "2023-03-21",
+          "last_day": "2023-06-27",
+          "notice_ids": [
+            "2023062747063380",
+            "2023062645017461",
+            "2023062141509928",
+            "2023061938409658",
+            "2023061433638650",
+            "2023053018180309",
+            "2023052615883639",
+            "2023052208148338",
+            "2023051905473864",
+            "2023051905434596",
+            "2023051600941322",
+            "2023050892737758",
+            "2023041758540689",
+            "2023041758827805",
+            "2023041152017828",
+            "2023041048489308",
+            "2023040439865708",
+            "2023040439861953",
+            "2023032933126191",
+            "2023032120822671"
+          ],
+          "notices": [
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023062747063380_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023062645017461_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023062141509928_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023061938409658_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023061433638650_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023053018180309_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023052615883639_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023052208148338_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023051905473864_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023051905434596_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023051600941322_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023050892737758_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023041758540689_2018032700291334",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023041758827805_2018032700291334",
+            "https://sgccetp.com.cn/portal/#/doc/doc-spec/2023041152017828_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023041048489308_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023040439865708_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023040439861953_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023032933126191_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023032120822671_2018060501171111"
+          ],
+          "page": 7,
+          "request": {
+            "json": {
+              "index": 7,
+              "keyWord": "电力调度",
+              "searchValue": "",
+              "size": 20
+            },
+            "method": "POST",
+            "url": "https://sgccetp.com.cn/ecpwcmcore/index/searchList"
+          },
+          "rows": 20,
+          "signature": "abd064c85869a34e98285c57e703239085ae95ed9fad576502eddb95a1715e4f",
+          "total": 256
+        },
+        {
+          "first_day": "2022-11-30",
+          "last_day": "2023-03-15",
+          "notice_ids": [
+            "2023031511766827",
+            "2023031511762175",
+            "2023030703619793",
+            "2023030295326004",
+            "2023022790769601",
+            "2023022790510518",
+            "2023022790504462",
+            "2023022185135513",
+            "2023022184972277",
+            "2023013063199214",
+            "2023011861483303",
+            "2023011357549226",
+            "2023011659574586",
+            "2022122832003480",
+            "2022121918092932",
+            "2022121917826640",
+            "2022121917925698",
+            "2022121615162876",
+            "2022121411222866",
+            "2022113088055455"
+          ],
+          "notices": [
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023031511766827_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023031511762175_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023030703619793_2018032700291334",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023030295326004_2018032900295987",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023022790769601_2018032700291334",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023022790510518_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023022790504462_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023022185135513_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023022184972277_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023013063199214_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2023011861483303_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023011357549226_2018032700291334",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2023011659574586_2018032700291334",
+            "https://sgccetp.com.cn/portal/#/doc/doci-change/2022122832003480_2018032700291334",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2022121918092932_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-change/2022121917826640_2018032700291334",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2022121917925698_2018060501171111",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2022121615162876_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-win/2022121411222866_2018060501171107",
+            "https://sgccetp.com.cn/portal/#/doc/doci-bid/2022113088055455_2018032700291334"
+          ],
+          "page": 8,
+          "request": {
+            "json": {
+              "index": 8,
+              "keyWord": "电力调度",
+              "searchValue": "",
+              "size": 20
+            },
+            "method": "POST",
+            "url": "https://sgccetp.com.cn/ecpwcmcore/index/searchList"
+          },
+          "rows": 20,
+          "signature": "7c91a946aaafbeaa0eeb5616fa6bf6000fc9c25cbb4670f4bc7675f4a6d4c74d",
+          "total": 256
+        }
+      ]
+    },
+    {
+      "source": "etp",
+      "keyword": "安全校核",
+      "robots": "no_response",
+      "list_status": "failed",
+      "error": "本页行数与官网总条数不一致",
+      "pages": []
+    }
+  ],
+  "requests": [
+    {
+      "source": "etp",
+      "method": "GET",
+      "url": "https://sgccetp.com.cn/robots.txt",
+      "attempt": 1,
+      "error": "ConnectionError"
+    },
+    {
+      "source": "etp",
+      "method": "POST",
+      "url": "https://sgccetp.com.cn/ecpwcmcore/index/searchList",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "etp",
+      "method": "POST",
+      "url": "https://sgccetp.com.cn/ecpwcmcore/index/searchList",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "etp",
+      "method": "POST",
+      "url": "https://sgccetp.com.cn/ecpwcmcore/index/searchList",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "etp",
+      "method": "POST",
+      "url": "https://sgccetp.com.cn/ecpwcmcore/index/searchList",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "etp",
+      "method": "POST",
+      "url": "https://sgccetp.com.cn/ecpwcmcore/index/searchList",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "etp",
+      "method": "POST",
+      "url": "https://sgccetp.com.cn/ecpwcmcore/index/searchList",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "etp",
+      "method": "POST",
+      "url": "https://sgccetp.com.cn/ecpwcmcore/index/getNoticeWin",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "etp",
+      "method": "POST",
+      "url": "https://sgccetp.com.cn/ecpwcmcore/index/getNoticeWin",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "etp",
+      "method": "POST",
+      "url": "https://sgccetp.com.cn/ecpwcmcore/index/getNoticeWin",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "etp",
+      "method": "POST",
+      "url": "https://sgccetp.com.cn/ecpwcmcore/index/getNoticeBid",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "etp",
+      "method": "GET",
+      "url": "https://sgccetp.com.cn/ecpwcmcore/index/downLoadBid?noticeId=2022053040714027&noticeDetId=",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "APPLICATION/OCTET-STREAM"
+    },
+    {
+      "source": "etp",
+      "method": "POST",
+      "url": "https://sgccetp.com.cn/ecpwcmcore/index/getNoticeBid",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "etp",
+      "method": "GET",
+      "url": "https://sgccetp.com.cn/ecpwcmcore/index/downLoadBid?noticeId=2022061557753464&noticeDetId=",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "APPLICATION/OCTET-STREAM"
+    },
+    {
+      "source": "etp",
+      "method": "POST",
+      "url": "https://sgccetp.com.cn/ecpwcmcore/index/searchList",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "etp",
+      "method": "POST",
+      "url": "https://sgccetp.com.cn/ecpwcmcore/index/searchList",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "etp",
+      "method": "POST",
+      "url": "https://sgccetp.com.cn/ecpwcmcore/index/searchList",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "etp",
+      "method": "POST",
+      "url": "https://sgccetp.com.cn/ecpwcmcore/index/searchList",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "etp",
+      "method": "POST",
+      "url": "https://sgccetp.com.cn/ecpwcmcore/index/searchList",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "etp",
+      "method": "POST",
+      "url": "https://sgccetp.com.cn/ecpwcmcore/index/searchList",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "etp",
+      "method": "POST",
+      "url": "https://sgccetp.com.cn/ecpwcmcore/index/searchList",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "etp",
+      "method": "POST",
+      "url": "https://sgccetp.com.cn/ecpwcmcore/index/searchList",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "etp",
+      "method": "POST",
+      "url": "https://sgccetp.com.cn/ecpwcmcore/index/searchList",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "etp",
+      "method": "POST",
+      "url": "https://sgccetp.com.cn/ecpwcmcore/index/searchList",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "etp",
+      "method": "POST",
+      "url": "https://sgccetp.com.cn/ecpwcmcore/index/searchList",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "etp",
+      "method": "POST",
+      "url": "https://sgccetp.com.cn/ecpwcmcore/index/searchList",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "etp",
+      "method": "POST",
+      "url": "https://sgccetp.com.cn/ecpwcmcore/index/getNoticeBid",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "etp",
+      "method": "GET",
+      "url": "https://sgccetp.com.cn/ecpwcmcore/index/downLoadBid?noticeId=2022113088055455&noticeDetId=",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "APPLICATION/OCTET-STREAM"
+    },
+    {
+      "source": "etp",
+      "method": "POST",
+      "url": "https://sgccetp.com.cn/ecpwcmcore/index/getNoticeWin",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "etp",
+      "method": "POST",
+      "url": "https://sgccetp.com.cn/ecpwcmcore/index/getNoticeWin",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "etp",
+      "method": "POST",
+      "url": "https://sgccetp.com.cn/ecpwcmcore/index/getChangeBid",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "etp",
+      "method": "POST",
+      "url": "https://sgccetp.com.cn/ecpwcmcore/index/getNoticeWin",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    },
+    {
+      "source": "etp",
+      "method": "POST",
+      "url": "https://sgccetp.com.cn/ecpwcmcore/index/searchList",
+      "http_status": 200,
+      "attempt": 1,
+      "content_type": "application/json;charset=UTF-8"
+    }
+  ],
+  "source_errors": [],
+  "uncovered_sources": [
+    "中国招标投标公共服务平台、旧平台迁移前缺少验证"
+  ],
+  "outcomes": {
+    "unchanged": 15,
+    "new": 10
+  }
+}

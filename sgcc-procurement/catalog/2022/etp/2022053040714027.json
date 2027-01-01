@@ -1,0 +1,38 @@
+{
+  "amount_fields": [],
+  "attachment": {
+    "bytes": 485277,
+    "filename": "招标公告.zip",
+    "members": [
+      {
+        "bytes": 489459,
+        "file": "招标公告-HC-XX-F01-2022191-Z.zip",
+        "sha256": "c05b8df1cb92a3cc3db8ab1be989a8a7de1ae5c292dc54150a587a8ea5673dc1",
+        "status": "unsupported_format"
+      }
+    ],
+    "sha256": "3f1a2a0b23aabb00701668517ce5e6269e188ad3615d51c2122855b0cad2bed7",
+    "url": "https://sgccetp.com.cn/ecpwcmcore/index/downLoadBid?noticeId=2022053040714027&noticeDetId="
+  },
+  "attachment_notes": [],
+  "attachment_status": "partial_parse",
+  "awards": [],
+  "body_sha256": null,
+  "buyer": "嘉兴恒创电力集团有限公司",
+  "channel": "doci-bid",
+  "date": "2022-05-30",
+  "demand": [],
+  "lifecycle_key": "HC-XX-F01-2022191-Z",
+  "notice_id": "2022053040714027",
+  "numbers": [
+    "HC-XX-F01-2022191-Z"
+  ],
+  "org": "嘉兴恒创电力集团有限公司博创物资分公司",
+  "packages": [],
+  "published_at": "2022-05-30",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "招标或采购",
+  "title": "华创信息2022年嘉兴调度自动化系统维护服务项目招标",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-bid/2022053040714027_2018032700291334"
+}

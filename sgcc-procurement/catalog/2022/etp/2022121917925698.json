@@ -1,0 +1,25 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "unsupported_public_control",
+  "awards": [],
+  "body_sha256": "02fc2a840411c615a220337aa09d711b52c9f9b9dd01db543477941aac4547b4",
+  "buyer": "黑龙江电力调度实业有限公司",
+  "channel": "doci-win",
+  "date": "2022-12-19",
+  "demand": [],
+  "lifecycle_key": "SGCYWZ-2022-DDGK01",
+  "notice_id": "2022121917925698",
+  "numbers": [
+    "SGCYWZ-2022-DDGK01"
+  ],
+  "org": "黑龙江电力调度实业有限公司",
+  "packages": [],
+  "published_at": "2022-12-19 14:05:21",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "中标或成交",
+  "title": "黑龙江电力调度实业有限公司2022年第一次物资公开招标采购",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2022121917925698_2018060501171111"
+}

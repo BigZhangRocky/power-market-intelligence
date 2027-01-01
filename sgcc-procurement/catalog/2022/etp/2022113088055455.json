@@ -1,0 +1,38 @@
+{
+  "amount_fields": [],
+  "attachment": {
+    "bytes": 526784,
+    "filename": "招标公告.zip",
+    "members": [
+      {
+        "bytes": 526631,
+        "file": "HC-JC-F01-2022431-Z招标公告.zip",
+        "sha256": "7ce3833cef6a81a22a358fb59bb1cd5b310544614d275ce17c9c298fa7948259",
+        "status": "unsupported_format"
+      }
+    ],
+    "sha256": "4eea5c1af8c55fec8760b1f3f833a6fa2a4a7b9662a6396959f326167271a22d",
+    "url": "https://sgccetp.com.cn/ecpwcmcore/index/downLoadBid?noticeId=2022113088055455&noticeDetId="
+  },
+  "attachment_notes": [],
+  "attachment_status": "partial_parse",
+  "awards": [],
+  "body_sha256": "02fc2a840411c615a220337aa09d711b52c9f9b9dd01db543477941aac4547b4",
+  "buyer": "嘉兴恒创电力集团有限公司",
+  "channel": "doci-bid",
+  "date": "2022-11-30",
+  "demand": [],
+  "lifecycle_key": "HC-JC-F01-2022431-Z",
+  "notice_id": "2022113088055455",
+  "numbers": [
+    "HC-JC-F01-2022431-Z"
+  ],
+  "org": "嘉兴恒创电力集团有限公司",
+  "packages": [],
+  "published_at": "2022-11-30",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "招标或采购",
+  "title": "佳创公司2023年-2024年电力调度大楼等物业外包服务框架招标",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-bid/2022113088055455_2018032700291334"
+}

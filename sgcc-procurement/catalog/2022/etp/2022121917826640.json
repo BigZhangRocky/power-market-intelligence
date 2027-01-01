@@ -1,0 +1,25 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "unsupported_public_control",
+  "awards": [],
+  "body_sha256": "6b128db7314e09b9dfee5473fd73d213c92accda62857c53a38e1a0135188471",
+  "buyer": "嘉兴恒创电力集团有限公司",
+  "channel": "doci-change",
+  "date": "2022-12-19",
+  "demand": [],
+  "lifecycle_key": "HC-JC-F01-2022431-Z",
+  "notice_id": "2022121917826640",
+  "numbers": [
+    "HC-JC-F01-2022431-Z"
+  ],
+  "org": "嘉兴恒创电力集团有限公司",
+  "packages": [],
+  "published_at": "2022-12-19",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "变更",
+  "title": "佳创公司2023年-2024年电力调度大楼等物业外包服务框架招标变更公告1",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-change/2022121917826640_2018032700291334"
+}

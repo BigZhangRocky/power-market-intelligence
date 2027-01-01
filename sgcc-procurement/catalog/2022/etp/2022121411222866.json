@@ -1,0 +1,34 @@
+{
+  "amount_fields": [],
+  "attachment": null,
+  "attachment_notes": [],
+  "attachment_status": "not_offered",
+  "awards": [
+    {
+      "分标名称": "办公区桌椅采购",
+      "包号": "包1"
+    },
+    {
+      "分标名称": "资源管理系统",
+      "包号": "包1"
+    }
+  ],
+  "body_sha256": "171751ca6bc3d8793e4fcc2e25185003355b4923f4f170ab2ad057d1998aff84",
+  "buyer": "黑龙江电力调度实业有限公司",
+  "channel": "doci-win",
+  "date": "2022-12-14",
+  "demand": [],
+  "lifecycle_key": "SGCYWZ-2022-DDGK01",
+  "notice_id": "2022121411222866",
+  "numbers": [
+    "SGCYWZ-2022-DDGK01"
+  ],
+  "org": "黑龙江电力调度实业有限公司",
+  "packages": [],
+  "published_at": "2022-12-14 17:11:45",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "候选",
+  "title": "黑龙江电力调度实业有限公司2022年第一次物资公开招标采购推荐的中标候选人公示",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-win/2022121411222866_2018060501171107"
+}
