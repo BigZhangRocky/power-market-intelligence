@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "cbfda2975a22d6aa27a4fb70783814923cafe66f4546dd99151550c4afec8cea",
+  "channel": "招标公告",
+  "date": "2024-09-27",
+  "numbers": [
+    "CG0500022001831124"
+  ],
+  "org": "试验研究院（集团）",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "按照明细详见，详见报价明细表格"
+      },
+      "name": "包01：2024-2026知识产权委托代理服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "按照明细详见，详见报价明细表格"
+      },
+      "name": "包01：2024-2026年科技成果转化辅助服务"
+    }
+  ],
+  "published_at": "2024-09-27 15:57:05",
+  "stage": "招标",
+  "stage_group": "CG0500022001831124|招标",
+  "title": "云南电力试验研究院（集团）有限公司知识产权委托代理、科技成果转化辅助服务框架采购（公开招标）招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200372693.jhtml"
+}

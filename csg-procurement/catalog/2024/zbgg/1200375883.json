@@ -1,0 +1,52 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "5fd9d9c4745efc6bd1aa776a133ebe19c95ff3b8383db90e0bbcb0a5cfc4798e",
+  "channel": "招标公告",
+  "date": "2024-10-28",
+  "numbers": [
+    "CG3800022001900343"
+  ],
+  "org": "南方电网产业投资集团有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "详见报价明细表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "700"
+      },
+      "name": "南方电网通用航空服务有限公司2024年X光无损检测及技术研究辅助服务标的1标包1"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "详见报价明细表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "400"
+      },
+      "name": "南方电网通用航空服务有限公司2024年X光无损检测辅助服务标的2标包1"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "详见报价明细表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "200"
+      },
+      "name": "南方电网通用航空服务有限公司2024年X光无损检测辅助服务标的2标包2"
+    }
+  ],
+  "published_at": "2024-10-28 17:56:18",
+  "stage": "招标",
+  "stage_group": "CG3800022001900343|招标",
+  "title": "南方电网通用航空服务有限公司2024年X光无损检测辅助服务项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200375883.jhtml"
+}

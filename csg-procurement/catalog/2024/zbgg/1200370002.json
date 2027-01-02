@@ -1,0 +1,129 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "22886188e671843635e5b9f3d1b472128c26304eecca58df4d08c794d20d379a",
+  "channel": "招标公告",
+  "date": "2024-09-03",
+  "numbers": [
+    "CG3800022001829101"
+  ],
+  "org": "南方电网产业投资集团有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "详见报价明细表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "646"
+      },
+      "name": "接触式设备温控监测的检测工具委托加工服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "详见报价明细表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "315"
+      },
+      "name": "姿态检测的吊车限高检测工具委托加工服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "详见报价明细表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "450"
+      },
+      "name": "自组网技术视频监控终端委托加工服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "详见报价明细表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "400"
+      },
+      "name": "自组网技术视频监控终端维保服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "详见报价明细表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "60"
+      },
+      "name": "无人机电池维护箱委托加工服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "详见报价明细表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "60"
+      },
+      "name": "超温警示器委托加工服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "详见报价明细表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "476"
+      },
+      "name": "无人机训练辅助服务A"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "详见报价明细表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "102"
+      },
+      "name": "无人机训练辅助服务B"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "详见报价明细表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "68"
+      },
+      "name": "无人机训练后勤服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "详见报价明细表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "34"
+      },
+      "name": "青少年无人机与航空科普服务"
+    }
+  ],
+  "published_at": "2024-09-03 15:28:20",
+  "stage": "招标",
+  "stage_group": "CG3800022001829101|招标",
+  "title": "南方电网通用航空服务有限公司2024年科创产品委托加工及无人机训练辅助服务第一批公开招标框架采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200370002.jhtml"
+}

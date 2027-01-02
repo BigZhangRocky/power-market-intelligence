@@ -1,0 +1,52 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "d797cacf479a1162de9ad805d51d0b3bc97629f0c8c1dd1cbbe84a71b1a99841",
+  "channel": "招标公告",
+  "date": "2024-10-25",
+  "numbers": [
+    "CG3800022001904450"
+  ],
+  "org": "南方电网产业投资集团有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "详见报价明细表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "1200"
+      },
+      "name": "运维部门2024年-2025年业务辅助服务采购"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "详见报价明细表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "1069"
+      },
+      "name": "其他业务部门2024年-2025年业务辅助服务采购"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "详见报价明细表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "246"
+      },
+      "name": "云南通航公司2024年-2025年业务辅助服务采购"
+    }
+  ],
+  "published_at": "2024-10-25 15:55:31",
+  "stage": "招标",
+  "stage_group": "CG3800022001904450|招标",
+  "title": "南方电网通用航空服务有限公司2024-2025年业务辅助服务框架采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200375618.jhtml"
+}

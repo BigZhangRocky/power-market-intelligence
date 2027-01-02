@@ -1,0 +1,60 @@
+{
+  "archive_exact": [
+    "daily/procurement/2026/12/2026-12-28.md"
+  ],
+  "archive_number_candidates": [
+    "daily/procurement/2026/12/2026-12-31.md",
+    "indexes/2026/12/procurement.md"
+  ],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "280abba52800ffd9d93ec50a762570c0474ddd52c0fadbc97e552a80dc288d54",
+  "channel": "招标公告",
+  "date": "2026-11-26",
+  "numbers": [
+    "CG2100022002391096"
+  ],
+  "org": "南方电网数字电网集团（广东）有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "155.62"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "155.62"
+      },
+      "name": "智能网管关键技术服务采购子项"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "133.41"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "133.41"
+      },
+      "name": "基于人工智能的源代码审计技术研究子项"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "110"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "110"
+      },
+      "name": "电力应急数字化作战能力建设与应用采购子项"
+    }
+  ],
+  "published_at": "2026-11-26 19:56:07",
+  "stage": "招标",
+  "stage_group": "CG2100022002391096|招标",
+  "title": "2026年南方电网数字电网集团（广东）有限公司智能网管关键技术服务、基于人工智能的源代码审计技术研究、电力应急数字化作战能力建设与应用专项公开招标采购招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200451882.jhtml"
+}

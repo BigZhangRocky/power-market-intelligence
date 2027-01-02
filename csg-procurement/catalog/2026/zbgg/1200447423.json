@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "41a5cd8c9bb97472b5a37a52ea686d05d4137732c901447ea2f96241f9c8d85b",
+  "channel": "招标公告",
+  "date": "2026-10-27",
+  "numbers": [
+    "CG1500022002406092"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "373"
+      },
+      "name": "电力系统多类型仿真一体化管理技术研究及智能体开发"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "110"
+      },
+      "name": "电力系统多类型仿真分布式数据管理技术研究"
+    }
+  ],
+  "published_at": "2026-10-27 17:43:36",
+  "stage": "招标",
+  "stage_group": "CG1500022002406092|招标",
+  "title": "南网科研院电力系统多类型仿真一体化管理技术研究及系统开发招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200447423.jhtml"
+}

@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "9950e655028f4696546b47f81247a586bec64d68c536bb3825ad65e48a265918",
+  "channel": "招标公告",
+  "date": "2024-07-26",
+  "numbers": [
+    "CG3800022001837172"
+  ],
+  "org": "南方电网产业投资集团有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "201"
+      },
+      "name": "南方电网互联网服务有限公司可行性研究报告评审和项目终验评审及监理服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "40"
+      },
+      "name": "南方电网互联网服务有限公司研发项目后评价服务"
+    }
+  ],
+  "published_at": "2024-07-26 14:29:29",
+  "stage": "招标",
+  "stage_group": "CG3800022001837172|招标",
+  "title": "南方电网互联网服务有限公司2024年研发管理辅助服务项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200365504.jhtml"
+}

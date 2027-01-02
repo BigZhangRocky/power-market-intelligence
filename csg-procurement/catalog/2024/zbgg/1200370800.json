@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "6da64e3f43202549134049d8e34269099c8542152aef9ff0d420016a78e4c5ec",
+  "channel": "招标公告",
+  "date": "2024-09-10",
+  "numbers": [
+    "CG3800022001837172"
+  ],
+  "org": "南方电网产业投资集团有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "40"
+      },
+      "name": "南方电网互联网服务有限公司研发项目后评价服务"
+    }
+  ],
+  "published_at": "2024-09-10 15:39:15",
+  "stage": "招标",
+  "stage_group": "CG3800022001837172|招标",
+  "title": "南方电网互联网服务有限公司2024年研发管理辅助服务项目(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200370800.jhtml"
+}

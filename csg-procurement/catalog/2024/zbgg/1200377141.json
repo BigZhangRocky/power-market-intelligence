@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "9c8ddbf2a4e6ec7eaca2f615dd341c4009568cf222fe8d637b6ef7aa01bda108",
+  "channel": "招标公告",
+  "date": "2024-11-06",
+  "numbers": [
+    "CG0000022001905838"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "78.66"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "78.66"
+      },
+      "name": "提升公平开放性的黑启动电力辅助服务市场交易机制优化研究"
+    }
+  ],
+  "published_at": "2024-11-06 15:44:28",
+  "stage": "招标",
+  "stage_group": "CG0000022001905838|招标",
+  "title": "提升公平开放性的黑启动电力辅助服务市场交易机制优化研究项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200377141.jhtml"
+}

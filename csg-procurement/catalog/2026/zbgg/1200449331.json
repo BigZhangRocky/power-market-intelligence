@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "5cce75ea7fe4698b36352a8899213aa26c0a971d51afbb0a8d9a0e15fcbcbcbf",
+  "channel": "招标公告",
+  "date": "2026-11-10",
+  "numbers": [
+    "CG1500022002422880"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "200"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "200"
+      },
+      "name": "新型电力系统机电暂态仿真数值收敛性研究"
+    }
+  ],
+  "published_at": "2026-11-10 15:37:52",
+  "stage": "招标",
+  "stage_group": "CG1500022002422880|招标",
+  "title": "南网科研院新型电力系统机电暂态仿真数值收敛性研究公开招标采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200449331.jhtml"
+}

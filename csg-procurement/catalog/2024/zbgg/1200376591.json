@@ -1,0 +1,74 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "c08f2b7d38bb72e468c132f82aef9fce82d27afbdb192dfc8ced87cd9a09585e",
+  "channel": "招标公告",
+  "date": "2024-11-01",
+  "numbers": [
+    "CG3800022001913291"
+  ],
+  "org": "南方电网产业投资集团有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "详见报价明细表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "408"
+      },
+      "name": "变电站主变间隔、进出线间隔、电容器组间隔激光点云采集及无人机航迹规划辅助服务项目标包1"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "详见报价明细表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "272"
+      },
+      "name": "变电站主变间隔、进出线间隔、电容器组间隔激光点云采集及无人机航迹规划辅助服务项目标包2"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "详见报价明细表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "450"
+      },
+      "name": "光伏发电设施智能化检查辅助服务项目标包1"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "详见报价明细表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "270"
+      },
+      "name": "光伏发电设施智能化检查辅助服务项目标包2"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "详见报价明细表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "180"
+      },
+      "name": "光伏发电设施智能化检查辅助服务项目标包3"
+    }
+  ],
+  "published_at": "2024-11-01 16:40:19",
+  "stage": "招标",
+  "stage_group": "CG3800022001913291|招标",
+  "title": "南方电网通用航空服务有限公司北方地区变电站及光伏发电设施（第二批）智能巡检辅助服务项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200376591.jhtml"
+}

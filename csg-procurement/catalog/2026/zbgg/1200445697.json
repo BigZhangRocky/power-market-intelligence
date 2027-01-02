@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "cca1bf4bb90ca4e0bf3d1b4fca5a9512ab3ff3cfcf56531dbebe8f2a0c808181",
+  "channel": "招标公告",
+  "date": "2026-10-14",
+  "numbers": [
+    "CG0300022002418485"
+  ],
+  "org": "广东电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "160"
+      },
+      "name": "广东电网有限责任公司电网规划研究中心2026年度可再生能源与电动汽车负荷仿真计算集成工具试制采购"
+    }
+  ],
+  "published_at": "2026-10-14 18:12:41",
+  "stage": "招标",
+  "stage_group": "CG0300022002418485|招标",
+  "title": "广东电网有限责任公司电网规划研究中心2026年度可再生能源与电动汽车负荷仿真计算集成工具试制采购招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200445697.jhtml"
+}

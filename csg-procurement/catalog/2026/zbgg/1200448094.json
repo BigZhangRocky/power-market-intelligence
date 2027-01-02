@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "4fc4a19954edc7b34abf04830b05d3dae5d2707594ce7532a92ebbabdc55e374",
+  "channel": "招标公告",
+  "date": "2026-11-02",
+  "numbers": [
+    "CG0200022002405200"
+  ],
+  "org": "南方电网储能股份有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "231.000000"
+      },
+      "name": "储能科研院分布式MMC直流直挂储能系统控制算法开发技术服务"
+    },
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "105.000000"
+      },
+      "name": "储能科研院压缩空气储能系统物理仿真技术服务"
+    }
+  ],
+  "published_at": "2026-11-02 16:19:58",
+  "stage": "招标",
+  "stage_group": "CG0200022002405200|招标",
+  "title": "南网储能科研院分布式MMC直流直挂储能系统控制算法开发、压缩空气储能系统物理仿真服务类公开招标项目(二次招标)招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200448094.jhtml"
+}

@@ -1,0 +1,33 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [
+    "已发现公开正文链接",
+    "已发现公开正文链接"
+  ],
+  "body_sha256": "3c131cc565dcd4865ad398904522f9335e1c8ac9fb429453812296b7168e3ab0",
+  "channel": "招标公告",
+  "date": "2026-12-04",
+  "numbers": [
+    "CG2100022002428648"
+  ],
+  "org": "南方电网数字电网集团（广东）有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "详见报价表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "318.54"
+      },
+      "name": "AI数据增强与物联网终端智能管理及配网虚拟仿真研究技术服务框架子项"
+    }
+  ],
+  "published_at": "2026-12-04 18:14:53",
+  "stage": "招标",
+  "stage_group": "CG2100022002428648|招标",
+  "title": "2026年南方电网数字电网集团（广东）有限公司电力AI数据增强与物联网终端智能管理及配网虚拟仿真研究技术服务框架公开招标采购招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200453158.jhtml"
+}

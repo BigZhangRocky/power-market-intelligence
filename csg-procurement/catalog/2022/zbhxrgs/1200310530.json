@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "da59c968277f8c0b17ef9499788dd966dbdacfd1a6e9e733e393e3e98d3ae1f9",
+  "channel": "公示公告",
+  "date": "2022-05-23",
+  "numbers": [
+    "0006200000089623"
+  ],
+  "org": "南方电网公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价(万元)",
+        "value_text": "397.678"
+      },
+      "name": "南网总调安全稳定综合防御系统并行计算平台容器化改造及与稳控管理主站接口加装"
+    }
+  ],
+  "published_at": "2022-05-23 16:43:28",
+  "stage": "公示",
+  "stage_group": "0006200000089623|公示",
+  "title": "南网总调安全稳定综合防御系统并行计算平台容器化改造及与稳控管理主站接口加装项目[0006200000089623]-公示公告",
+  "url": "https://www.bidding.csg.cn/zbhxrgs/1200310530.jhtml"
+}

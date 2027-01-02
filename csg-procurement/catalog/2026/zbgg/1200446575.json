@@ -1,0 +1,30 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "bee6b3b6542a5c49fe0025ac8cda62ff84e3fb10496317ac7408e9be30cc5f58",
+  "channel": "招标公告",
+  "date": "2026-10-22",
+  "numbers": [
+    "CG1500022002405860"
+  ],
+  "org": "南方电网科学研究院有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "410"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "410"
+      },
+      "name": "南网科研院电磁暂态仿真模型通用化数据结构设计入库及跨平台模型出库配套服务公开招标采购项目"
+    }
+  ],
+  "published_at": "2026-10-22 08:43:26",
+  "stage": "招标",
+  "stage_group": "CG1500022002405860|招标",
+  "title": "南网科研院电磁暂态仿真模型通用化数据结构设计入库及跨平台模型出库配套服务公开招标采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200446575.jhtml"
+}

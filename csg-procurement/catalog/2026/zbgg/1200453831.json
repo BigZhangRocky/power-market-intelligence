@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "e6541245c18685fee28307d7673c68b933f11978a0255c723b5aa1d2b6068d2b",
+  "channel": "招标公告",
+  "date": "2026-12-09",
+  "numbers": [
+    "CG2100022002471110"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "39.06"
+      },
+      "name": "数据库审计及敏感数据监测组件采购"
+    }
+  ],
+  "published_at": "2026-12-09 19:01:28",
+  "stage": "招标",
+  "stage_group": "CG2100022002471110|招标",
+  "title": "2026年南方电网人工智能科技有限公司数据库审计及敏感数据监测组件采购公开招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200453831.jhtml"
+}

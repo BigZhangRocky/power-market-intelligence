@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "8396079742f3a858abb8fd19af0dc9a7b4d87d0c71854aca5db3a9f07334caa2",
+  "channel": "招标公告",
+  "date": "2024-09-11",
+  "numbers": [
+    "CG0200022001864419"
+  ],
+  "org": "南方电网储能股份有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "/"
+      },
+      "name": "2024-2026年人员培训辅助服务"
+    }
+  ],
+  "published_at": "2024-09-11 10:40:32",
+  "stage": "招标",
+  "stage_group": "CG0200022001864419|招标",
+  "title": "南网储能公司2024-2026年人员培训辅助服务公开招标项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200370924.jhtml"
+}
