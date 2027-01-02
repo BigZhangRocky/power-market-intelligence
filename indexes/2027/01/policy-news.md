@@ -10,3 +10,8 @@
 - ID/规范化键：https://scb.nea.gov.cn/dtyw/jgdt/202612/t20261230_315345.html；发布日期：2026-12-30；标题：四川能源监管办集体约谈12家存在市场交易异常行为的发电企业；文号：未披露；阶段：新闻进展；URL：https://scb.nea.gov.cn/dtyw/jgdt/202612/t20261230_315345.html；归档路径：daily/policy-news/2027/01/2027-01-01.md
 - ID/规范化键：https://gzb.nea.gov.cn/dtyw/jgdt/202612/t20261231_315425.html；发布日期：2026-12-31；标题：贵州部署电网公平开放监管办法落地及接网业务风险防控；文号：未披露；阶段：新闻进展；URL：https://gzb.nea.gov.cn/dtyw/jgdt/202612/t20261231_315425.html；归档路径：daily/policy-news/2027/01/2027-01-01.md
 - ID/规范化键：https://www.thepaper.cn/newsDetail_forward_34815716；发布日期：2026-12-30；标题：上海首个绿电直连项目并网，完成市场注册和交易单元建立；文号：未披露；阶段：新闻进展；URL：https://www.thepaper.cn/newsDetail_forward_34815716；归档路径：daily/policy-news/2027/01/2027-01-01.md
+
+## 2027-01-02
+
+- ID/规范化键：政策|华东能源监管局、上海市发展改革委|华东监能市场〔2026〕114号|正式发布；发布日期：2026-12-30；标题：上海印发电力调频辅助服务市场实施细则，明确新型主体准入及与现货市场顺次出清；文号：华东监能市场〔2026〕114号；阶段：正式发布；URL：https://hdj.nea.gov.cn/xxgk/zcjd/202612/P020261230576204918784.pdf；归档路径：daily/policy-news/2027/01/2027-01-02.md
+- ID/规范化键：https://www.ndrc.gov.cn/hdjl/yjzq/yjfk/dllsscjbgz/202612/t20261231_1410956.html；发布日期：2026-12-31；标题：国家发展改革委通报电力零售市场基本规则征求意见情况，累计收到意见74条；文号：未披露；阶段：新闻进展；URL：https://www.ndrc.gov.cn/hdjl/yjzq/yjfk/dllsscjbgz/202612/t20261231_1410956.html；归档路径：daily/policy-news/2027/01/2027-01-02.md
