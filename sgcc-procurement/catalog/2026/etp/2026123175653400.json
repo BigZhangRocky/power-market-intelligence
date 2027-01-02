@@ -1,0 +1,38 @@
+{
+  "amount_fields": [],
+  "attachment": {
+    "bytes": 38453,
+    "filename": "采购公告.zip",
+    "members": [
+      {
+        "bytes": 40117,
+        "file": "国网安徽电力电科院2027年原集体企业第一次服务授权框架协议（自主执行）竞争性谈判采购采购公告.zip",
+        "sha256": "6e4a6369506e2b63760dde2fca19cf993019c2f77f0db2047116b58b052c3d4a",
+        "status": "unsupported_format"
+      }
+    ],
+    "sha256": "f720aa73a91ba4880cc07ad794db6d6bec4ee08ea62cdab6fad536dd55f31f8e",
+    "url": "https://sgccetp.com.cn/ecpwcmcore/index/downLoadBid?noticeId=2026123175653400&noticeDetId="
+  },
+  "attachment_notes": [],
+  "attachment_status": "partial_parse",
+  "awards": [],
+  "body_sha256": null,
+  "buyer": "国网安徽省电力有限公司电力科学研究院",
+  "channel": "doci-bid",
+  "date": "2026-12-31",
+  "demand": [],
+  "lifecycle_key": "CY1227SKY003",
+  "notice_id": "2026123175653400",
+  "numbers": [
+    "CY1227SKY003"
+  ],
+  "org": "国网安徽省电力有限公司电力科学研究院",
+  "packages": [],
+  "published_at": "2026-12-31",
+  "round": "未明示",
+  "source": "etp",
+  "stage": "招标或采购",
+  "title": "国网安徽电力电科院2027年原集体企业第一次服务授权框架协议（自主执行）竞争性谈判采购",
+  "url": "https://sgccetp.com.cn/portal/#/doc/doci-bid/2026123175653400_2018032900295987"
+}
