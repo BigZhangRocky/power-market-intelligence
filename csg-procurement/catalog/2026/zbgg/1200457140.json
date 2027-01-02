@@ -1,0 +1,26 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "d71e48be92c279b6b5c3f2ce5f279b320e43eed3b7bf420ac3edb66f4c158c5a",
+  "channel": "招标公告",
+  "date": "2026-12-31",
+  "numbers": [
+    "CG2100022002488278"
+  ],
+  "org": "南方电网数字电网集团有限公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高限价（万元）",
+        "value_text": "175"
+      },
+      "name": "2027—2030年度南方电网人工智能科技有限公司资质培育与维护咨询服务采购框架项目公开招标"
+    }
+  ],
+  "published_at": "2026-12-31 20:05:43",
+  "stage": "招标",
+  "stage_group": "CG2100022002488278|招标",
+  "title": "2027—2030年度南方电网人工智能科技有限公司资质培育与维护咨询服务采购框架项目公开招标招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200457140.jhtml"
+}

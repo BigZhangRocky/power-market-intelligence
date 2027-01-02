@@ -1,0 +1,41 @@
+{
+  "archive_exact": [],
+  "archive_number_candidates": [],
+  "attachment_labels": [],
+  "body_sha256": "2712c3e8c7c60fcb54e4d1e900d6320b8002fea07d88eb10a7d3cc7bc2e14d14",
+  "channel": "招标公告",
+  "date": "2026-12-31",
+  "numbers": [
+    "CG3800022002486297"
+  ],
+  "org": "南方电网产业投资集团有限责任公司",
+  "packages": [
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "详见报价明细表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "1400"
+      },
+      "name": "标包1：南方电网通用航空服务有限公2027-2028年业务辅助服务A"
+    },
+    {
+      "ceiling": {
+        "column": "最高投标限价（万元）",
+        "value_text": "详见报价明细表"
+      },
+      "estimate": {
+        "column": "预计采购金额（万元）",
+        "value_text": "800"
+      },
+      "name": "标包2：南方电网通用航空服务有限公2027-2028年业务辅助服务B"
+    }
+  ],
+  "published_at": "2026-12-31 17:38:41",
+  "stage": "招标",
+  "stage_group": "CG3800022002486297|招标",
+  "title": "南方电网通用航空服务有限公司2027-2028年业务辅助服务框架采购项目招标公告",
+  "url": "https://www.bidding.csg.cn/zbgg/1200457123.jhtml"
+}
